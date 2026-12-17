@@ -14,6 +14,207 @@
  },
  "activitats": [
   {
+   "id": "el-mirall-magic",
+   "titol": "El mirall màgic",
+   "resum": "Pinta caselles i descobreix com es reflecteixen al mirall.",
+   "paraules": "simetria geometria figures mirall reflex",
+   "motor": "manipulables",
+   "icona": "mirall",
+   "area": "mates",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "mates.1.c3.2",
+     "text": "Incorporar la utilització de la visualització i del raonament geomètric com a forma de raonament per entendre i gestionar la informació referida a l’espai",
+     "infant": "M'imagino formes i camins a l'espai.",
+     "rubrica": [
+      "Reprodueix una figura o un recorregut amb el model al davant.",
+      "Descriu la posició d'objectes amb paraules com a sobre, a dins o al costat.",
+      "Reconeix formes en objectes i segueix un recorregut dibuixat.",
+      "Fa servir la visualització per descriure formes, posicions i recorreguts propers."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "mates.1.b10.1",
+     "text": "Identificació i classificació de formes geomètriques de dues dimensions en objectes de la vida quotidiana tenint en compte els seus elements."
+    },
+    {
+     "id": "mates.1.b12.1",
+     "text": "Construcció de figures a partir de moviments, girs, fent simetries, superposant figures per comprovar semblances, diferències, encaixos, fer noves agrupacions…"
+    },
+    {
+     "id": "mates.1.b13.2",
+     "text": "Reconeixement de l’entorn a través de les relacions geomètriques."
+    }
+   ]
+  },
+  {
+   "id": "el-robot-de-lescola",
+   "titol": "El robot de l'escola",
+   "resum": "Dona ordres a un robot perquè arribi a la porta sense xocar.",
+   "paraules": "programació ordres passos camí robot repetir",
+   "motor": "programa",
+   "icona": "programa",
+   "area": "mates",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "mates.1.c4.1",
+     "text": "Descriure rutines i activitats senzilles que es realitzin pas a pas, en situacions de l’aula i de la vida quotidiana.",
+     "infant": "Explico els passos d'una rutina.",
+     "rubrica": [
+      "Ordena dues o tres imatges d'una rutina amb ajuda.",
+      "Diu els passos d'una rutina amb imatges.",
+      "Descriu en ordre els passos d'una activitat senzilla.",
+      "Descriu rutines i activitats pas a pas de manera que un altre les pot seguir."
+     ]
+    },
+    {
+     "id": "mates.1.c4.3",
+     "text": "Explicar instruccions pas a pas per resoldre un problema i d’altres de similars provant i duent a terme possibles solucions amb dispositius digitals i sense.",
+     "infant": "Dic els passos per resoldre un problema.",
+     "rubrica": [
+      "Segueix una instrucció cada vegada.",
+      "Explica un o dos passos amb material.",
+      "Explica els passos d'una solució i la prova.",
+      "Explica instruccions pas a pas i prova solucions amb dispositius i sense."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "mates.1.b11.1",
+     "text": "Descripció de la posició relativa d’objectes en l’espai amb relació a un mateix amb el vocabulari adequat (a dalt, a baix, davant, darrere, entremig, a prop, lluny…) i també de dos objectes entre si (junts, separats, un sobre l’altre, etc.) en situacions d’interpretació de moviments."
+    },
+    {
+     "id": "mates.1.b11.2",
+     "text": "Representació i elaboració d’itineraris senzills amb referents de l’entorn proper."
+    },
+    {
+     "id": "mates.1.b17.1",
+     "text": "Descoberta i comprensió d’estratègies quan s’interpreten, modifiquen o creen algorismes senzills que incorporen processos seqüencials i instruccions de bucle i condicionals."
+    }
+   ]
+  },
+  {
+   "id": "fem-desenes",
+   "titol": "Fem desenes",
+   "resum": "Construeix nombres amb blocs i canvia deu unitats per una desena.",
+   "paraules": "nombres desenes unitats centenes blocs sumar",
+   "motor": "manipulables",
+   "icona": "blocs",
+   "area": "mates",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "mates.1.c1.2",
+     "text": "Proposar representacions matemàtiques, amb recursos manipulatius, gràfics i digitals, orientades a la resolució de problemes i de situacions de la vida quotidiana.",
+     "infant": "Represento el problema amb objectes o dibuixos.",
+     "rubrica": [
+      "Representa la situació amb objectes i ajuda.",
+      "Fa un dibuix de les dades seguint un exemple.",
+      "Tria material o dibuix per representar un problema.",
+      "Proposa representacions manipulatives, gràfiques o digitals que ajuden a resoldre'l."
+     ]
+    },
+    {
+     "id": "mates.1.c5.1",
+     "text": "Reconèixer connexions entre els diferents elements matemàtics relacionant i ampliar coneixements en un context matemàtic.",
+     "infant": "Veig com es relacionen les coses de mates.",
+     "rubrica": [
+      "Relaciona una quantitat amb el seu nombre amb material.",
+      "Connecta suma i resta amb exemples manipulatius.",
+      "Reconeix una relació entre dos conceptes treballats.",
+      "Reconeix connexions entre elements matemàtics i les fa servir per aprendre'n més."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "mates.1.b2.2",
+     "text": "Domini de la lectura, representació (inclosa la recta numèrica), composició, descomposició de nombres naturals fins al 199."
+    },
+    {
+     "id": "mates.1.b2.3",
+     "text": "Exploració de la representació d’una mateixa quantitat de diferents maneres (manipulativa, gràfica o numèrica) i estratègies d’elecció de la representació adequada per a cada situació problematitzada fent especial esment al nombre 10."
+    },
+    {
+     "id": "mates.1.b4.1",
+     "text": "Aplicació de les relacions que es generen en les operacions fent ús del sistema de numeració de base deu fins al 199."
+    },
+    {
+     "id": "mates.1.b4.2",
+     "text": "Comparació i ordenació dels nombres naturals en contextos de la vida quotidiana."
+    }
+   ]
+  },
+  {
+   "id": "la-balanca",
+   "titol": "La balança",
+   "resum": "Posa peces als dos plats i troba l'equilibri. Què vol dir el signe igual?",
+   "paraules": "igual major menor signes pes quilo equilibri",
+   "motor": "manipulables",
+   "icona": "balanca",
+   "area": "mates",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "mates.1.c2.2",
+     "text": "Comprovar que les solucions obtingudes es corresponen amb la pregunta formulada relacionant les solucions amb la pregunta.",
+     "infant": "Comprovo si la resposta té sentit.",
+     "rubrica": [
+      "Torna a llegir la pregunta quan se li demana.",
+      "Diu si la resposta contesta la pregunta amb ajuda.",
+      "Comprova el resultat amb material o dibuix.",
+      "Comprova que la solució correspon a la pregunta formulada."
+     ]
+    },
+    {
+     "id": "mates.1.c6.1",
+     "text": "Seleccionar el llenguatge matemàtic bàsic present en la vida quotidiana donant-li significat.",
+     "infant": "Conec paraules i signes de mates.",
+     "rubrica": [
+      "Reconeix nombres i formes en objectes propers.",
+      "Fa servir paraules com més, menys o igual amb ajuda.",
+      "Utilitza signes i vocabulari bàsic en tasques conegudes.",
+      "Selecciona el llenguatge matemàtic bàsic de la vida quotidiana i en sap el significat."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "mates.1.b7.1",
+     "text": "Apreciació dels atributs mesurables dels objectes (longitud, massa, capacitat), distàncies i temps."
+    },
+    {
+     "id": "mates.1.b7.2",
+     "text": "Introducció de les unitats convencionals (metre, quilo i litre) i no convencionals en situacions en què es facin mesuraments en el context escolar o de la vida quotidiana."
+    },
+    {
+     "id": "mates.1.b16.1",
+     "text": "Comprensió de l’expressió de relacions d’igualtat i desigualtat amb els signes = i ≠, < i > entre expressions que incloguin operacions."
+    },
+    {
+     "id": "mates.1.b16.2",
+     "text": "Comprensió i representació de la igualtat com a expressió d’una relació d’equivalència entre dos elements i obtenció de dades senzilles desconegudes (representades a través d’un símbol) en qualsevol dels dos elements."
+    }
+   ]
+  },
+  {
    "id": "la-botiga-del-barri",
    "titol": "La botiga del barri",
    "resum": "Compra, paga amb monedes i bitllets, i mira quin canvi et tornen.",
@@ -67,6 +268,233 @@
     {
      "id": "mates.1.b6.1",
      "text": "Reconeixement del sistema monetari europeu: monedes i bitllets d’euro (1, 2, 5, 10, 20 i 50), valor i equivalència."
+    }
+   ]
+  },
+  {
+   "id": "fabrica-de-sanefes",
+   "titol": "La fàbrica de sanefes",
+   "resum": "Inventa un patró, repeteix-lo i endevina quina peça vindrà.",
+   "paraules": "patrons sèries seqüències figures repetir",
+   "motor": "manipulables",
+   "icona": "patrons",
+   "area": "mates",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "mates.1.c3.1",
+     "text": "Iniciar-se en la realització de conjectures matemàtiques investigant patrons i propietats, fent deduccions i comprovant- les",
+     "infant": "Penso què passarà i ho comprovo.",
+     "rubrica": [
+      "Continua una sèrie senzilla amb material.",
+      "Diu què creu que ve després en un patró.",
+      "Fa una predicció sobre un patró i la comprova.",
+      "S'inicia en conjectures sobre patrons i propietats, dedueix i comprova."
+     ]
+    },
+    {
+     "id": "mates.1.c4.2",
+     "text": "Reconèixer patrons, similituds i tendències en els problemes o situacions que es volen solucionar.",
+     "infant": "Trobo coses que es repeteixen.",
+     "rubrica": [
+      "Assenyala un element que es repeteix.",
+      "Reconeix un patró senzill i el continua amb ajuda.",
+      "Troba semblances entre dos problemes o sèries.",
+      "Reconeix patrons, similituds i tendències en situacions properes."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "mates.1.b14.2",
+     "text": "Exploració d’estratègies per identificar, descriure, completar i estendre seqüències a partir de regularitats en una col·lecció de nombres, figures o imatges."
+    },
+    {
+     "id": "mates.1.b10.1",
+     "text": "Identificació i classificació de formes geomètriques de dues dimensions en objectes de la vida quotidiana tenint en compte els seus elements."
+    }
+   ]
+  },
+  {
+   "id": "mesurem-la-classe",
+   "titol": "Mesurem la classe",
+   "resum": "En parella, estimeu quantes passes fa la classe i comproveu-ho.",
+   "paraules": "mesurar passes parella equip explicar estimar",
+   "motor": "quadern",
+   "icona": "quadern",
+   "area": "mates",
+   "cicle": 1,
+   "cobertura": "suport",
+   "durada": 35,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "mates.1.c6.2",
+     "text": "Explicar idees i processos matemàtics utilitzats en la resolució d’un problema o justificant la solució obtinguda de forma verbal, amb l’ajuda del gest o de la representació gràfica.",
+     "infant": "Explico com ho he resolt.",
+     "rubrica": [
+      "Mostra amb gestos o material què ha fet.",
+      "Diu el resultat i algun pas amb preguntes guia.",
+      "Explica com ho ha resolt amb un dibuix.",
+      "Explica idees i processos i justifica la solució amb paraules, gestos o dibuixos."
+     ]
+    },
+    {
+     "id": "mates.1.c6.3",
+     "text": "Expressar actituds positives davant de nous reptes matemàtics, com ara la predisposició i la receptivitat, entenent l’error com una oportunitat d’aprenentatge.",
+     "infant": "Ho provo encara que em costi.",
+     "rubrica": [
+      "Comença la tasca quan se l'anima.",
+      "Accepta l'ajuda i torna a provar-ho.",
+      "Afronta la tasca amb bona disposició i corregeix una errada.",
+      "Mostra actituds positives davant de reptes nous i aprèn de l'error."
+     ]
+    },
+    {
+     "id": "mates.1.c7.1",
+     "text": "Participar en el treball en equip, tant en entorn presencial com virtual, escoltant les altres persones reconeixent les seves aportacions, en situacions en què es comparteixi i construeixi coneixement matemàtic de manera conjunta.",
+     "infant": "Fem mates junts i ens escoltem.",
+     "rubrica": [
+      "Treballa al costat dels altres amb acompanyament.",
+      "Escolta l'estratègia d'un company quan se li demana.",
+      "Participa en la tasca del grup i comparteix una idea.",
+      "Participa en equip, escolta i reconeix les aportacions per construir coneixement matemàtic."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "mates.1.b8.1",
+     "text": "Aplicació de processos de mesura a través d’una repetició d’una unitat i a través de la utilització d’instruments no convencionals."
+    },
+    {
+     "id": "mates.1.b9.2",
+     "text": "Estimació de mesures (distàncies, mides, masses, capacitats...) cercant formes de comparar-les amb altres mesures."
+    },
+    {
+     "id": "mates.1.b21.1",
+     "text": "Identificació i expressió de les pròpies emocions en situacions d’aprenentatge de les matemàtiques amb curiositat i iniciativa envers aquests aprenentatges."
+    },
+    {
+     "id": "mates.1.b22.1",
+     "text": "Participació activa en el treball en equip en matemàtiques valorant i incorporant les idees de tots i totes."
+    }
+   ]
+  },
+  {
+   "id": "que-berenem",
+   "titol": "Què berenem?",
+   "resum": "Pregunta a la classe, fes un gràfic i descobreix què agrada més.",
+   "paraules": "dades enquesta gràfic barres estadística comptar",
+   "motor": "dades",
+   "icona": "dades",
+   "area": "mates",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "mates.1.c1.1",
+     "text": "Iniciar-se en la interpretació de la informació d’un problema i d’una situació de la vida quotidiana responent a les preguntes plantejades o fent noves preguntes.",
+     "infant": "Entenc què em demana el problema.",
+     "rubrica": [
+      "Explica la situació amb objectes o dibuixos i ajuda.",
+      "Diu què passa en el problema i què es pregunta, amb suport.",
+      "Identifica les dades i la pregunta d'un problema senzill.",
+      "Interpreta la informació d'un problema quotidià i respon o fa noves preguntes."
+     ]
+    },
+    {
+     "id": "mates.1.c6.1",
+     "text": "Seleccionar el llenguatge matemàtic bàsic present en la vida quotidiana donant-li significat.",
+     "infant": "Conec paraules i signes de mates.",
+     "rubrica": [
+      "Reconeix nombres i formes en objectes propers.",
+      "Fa servir paraules com més, menys o igual amb ajuda.",
+      "Utilitza signes i vocabulari bàsic en tasques conegudes.",
+      "Selecciona el llenguatge matemàtic bàsic de la vida quotidiana i en sap el significat."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "mates.1.b18.1",
+     "text": "Reconeixement i formulació de preguntes en situacions properes que es resolen recollint dades."
+    },
+    {
+     "id": "mates.1.b18.2",
+     "text": "Organització i estratègies per a la recollida de dades."
+    },
+    {
+     "id": "mates.1.b19.1",
+     "text": "Representació gràfica i interpretació de les dades recollides (tenint en compte la classificació de les dades, la durada de la recollida i el context)"
+    },
+    {
+     "id": "mates.1.b19.2",
+     "text": "Introducció a la lectura i interpretació de la freqüència absoluta."
+    },
+    {
+     "id": "mates.1.b19.3",
+     "text": "Identificació dels elements que intervenen en els gràfics estadístics de fets o situacions de la vida quotidiana."
+    }
+   ]
+  },
+  {
+   "id": "salts-a-la-recta",
+   "titol": "Salts a la recta",
+   "resum": "Fes saltar la granota endavant i enrere per sumar i restar.",
+   "paraules": "recta numèrica suma resta càlcul mental dobles",
+   "motor": "manipulables",
+   "icona": "recta",
+   "area": "mates",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "mates.1.c2.1",
+     "text": "Emprar estratègies i formes pròpies de raonar per resoldre un problema i explicar-ne el procés",
+     "infant": "Penso com resoldre-ho i ho explico.",
+     "rubrica": [
+      "Resol amb material la part que li indica l'adult.",
+      "Aplica una estratègia mostrada a un problema semblant.",
+      "Fa servir una estratègia pròpia i en diu algun pas.",
+      "Empra estratègies pròpies per resoldre el problema i n'explica el procés."
+     ]
+    },
+    {
+     "id": "mates.1.c5.1",
+     "text": "Reconèixer connexions entre els diferents elements matemàtics relacionant i ampliar coneixements en un context matemàtic.",
+     "infant": "Veig com es relacionen les coses de mates.",
+     "rubrica": [
+      "Relaciona una quantitat amb el seu nombre amb material.",
+      "Connecta suma i resta amb exemples manipulatius.",
+      "Reconeix una relació entre dos conceptes treballats.",
+      "Reconeix connexions entre elements matemàtics i les fa servir per aprendre'n més."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "mates.1.b2.2",
+     "text": "Domini de la lectura, representació (inclosa la recta numèrica), composició, descomposició de nombres naturals fins al 199."
+    },
+    {
+     "id": "mates.1.b3.1",
+     "text": "Familiarització d’estratègies de càlcul mental amb nombres naturals fins al 199, posant especial atenció al rang 1-20 en situacions en què es treballi la descomposició de dígits, especialment el 10, dobles i quasi dobles."
+    },
+    {
+     "id": "mates.1.b3.2",
+     "text": "Pràctica de la suma i la resta de nombres naturals amb flexibilitat i sentit en situacions contextualitzades, usant estratègies i eines de resolució i propietats."
+    },
+    {
+     "id": "mates.1.b4.3",
+     "text": "Identificació de les relacions entre la suma i la resta descobrint la seva aplicació en contextos quotidians."
     }
    ]
   },

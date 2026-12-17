@@ -39,7 +39,7 @@ function pinta() {
     return h("details", { class: "comp", open: n > 0 },
       h("summary", {}, h("span", { class: "num" }, String(i + 1)), h("span", {}, c.text), h("span", { class: "compte" }, `${n} de ${c.criteris.length} criteris`)),
       h("ul", {}, c.criteris.map((x) => h("li", { class: "crit" }, x.infant && h("q", {}, x.infant), h("p", { class: x.infant && "suau" }, x.text),
-        (perCriteri[x.id] || []).map((a) => h("a", { href: `activitat.html?id=${a.id}` }, icona(a.motor), a.titol))))));
+        (perCriteri[x.id] || []).map((a) => h("a", { href: `activitat.html?id=${a.id}` }, icona(a.icona || a.motor), a.titol))))));
   }));
 }
 pinta();

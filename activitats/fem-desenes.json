@@ -1,0 +1,134 @@
+{
+  "id": "fem-desenes",
+  "titol": "Fem desenes",
+  "resum": "Construeix nombres amb blocs i canvia deu unitats per una desena.",
+  "paraules": "nombres desenes unitats centenes blocs sumar",
+  "motor": "manipulables",
+  "icona": "blocs",
+  "area": "mates",
+  "cicle": 1,
+  "criteris": [
+    "mates.1.c1.2",
+    "mates.1.c5.1"
+  ],
+  "sabers": [
+    "mates.1.b2.2",
+    "mates.1.b2.3",
+    "mates.1.b4.1",
+    "mates.1.b4.2"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "Feu servir blocs reals abans o alhora. Pregunteu quantes maneres hi ha de fer un mateix nombre i per què convé agrupar de deu en deu.",
+  "explora": {
+    "consigna": "Construeix nombres amb blocs.",
+    "text": "Què passa quan tens deu unitats?",
+    "config": {
+      "eina": "blocs"
+    },
+    "pistes": [
+      "Afegeix unitats fins que en tinguis deu.",
+      "Toca una peça per treure-la."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Fes el número 14.",
+      "config": {
+        "eina": "blocs",
+        "objectiu": 14,
+        "minim": true
+      },
+      "pistes": [
+        "Quantes desenes hi ha al 14?"
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "Tens 3 desenes i 5 unitats. Quin nombre és?",
+      "resposta": 35,
+      "retro": {
+        "be": "3 desenes són 30. I 5 més, 35.",
+        "revisa": "Compta de deu en deu: 10, 20, 30..."
+      },
+      "errors": {
+        "53": "Has girat les xifres. Les desenes van primer.",
+        "8": "Cada desena val deu, no una."
+      },
+      "pistes": [
+        "Cada desena val deu."
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Fes el número 32 amb poques peces.",
+      "config": {
+        "eina": "blocs",
+        "objectiu": 32,
+        "minim": true
+      },
+      "pistes": [
+        "Fes servir totes les desenes que puguis."
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena de més petit a més gran.",
+      "elements": [
+        "28",
+        "45",
+        "82",
+        "105"
+      ],
+      "retro": {
+        "be": "Has mirat primer les xifres més grans.",
+        "revisa": "Mira primer quantes desenes té cada nombre."
+      },
+      "pistes": [
+        "Quin té menys desenes? Posa'l a dalt."
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Fes el número 120.",
+      "config": {
+        "eina": "blocs",
+        "objectiu": 120,
+        "centenes": true,
+        "minim": true
+      },
+      "pistes": [
+        "Una centena són deu desenes."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Prepara 35 galetes per a la festa.",
+    "text": "Desa dues maneres diferents de fer-ho.",
+    "config": {
+      "eina": "blocs",
+      "objectiu": 35,
+      "maneres": 2,
+      "noms": {
+        "d": [
+          "caixa de 10",
+          "caixes de 10"
+        ],
+        "u": [
+          "galeta",
+          "galetes"
+        ]
+      }
+    },
+    "pistes": [
+      "Comença amb tres caixes i cinc galetes.",
+      "Desa-ho. Després obre una caixa."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa-hi i tria una resposta."
+  }
+}

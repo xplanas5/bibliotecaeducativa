@@ -1,0 +1,175 @@
+{
+  "id": "el-robot-de-lescola",
+  "titol": "El robot de l'escola",
+  "resum": "Dona ordres a un robot perquè arribi a la porta sense xocar.",
+  "paraules": "programació ordres passos camí robot repetir",
+  "motor": "programa",
+  "icona": "programa",
+  "area": "mates",
+  "cicle": 1,
+  "criteris": [
+    "mates.1.c4.1",
+    "mates.1.c4.3"
+  ],
+  "sabers": [
+    "mates.1.b11.1",
+    "mates.1.b11.2",
+    "mates.1.b17.1"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Abans d'usar la pantalla, feu el joc amb una persona que fa de robot. Provar, fallar i corregir és part de l'activitat: no és cap error greu.",
+  "explora": {
+    "consigna": "Dona ordres al robot.",
+    "text": "Prova el programa i mira on va.",
+    "config": {
+      "cols": 5,
+      "files": 4,
+      "inici": [
+        0,
+        3
+      ],
+      "parets": [
+        [
+          2,
+          2
+        ]
+      ],
+      "meta": [
+        4,
+        0
+      ]
+    },
+    "pistes": [
+      "Afegeix una fletxa i prova-ho.",
+      "Toca el nombre per repetir una ordre."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Porta el robot a la porta.",
+      "config": {
+        "cols": 5,
+        "files": 4,
+        "inici": [
+          0,
+          3
+        ],
+        "meta": [
+          3,
+          3
+        ]
+      },
+      "pistes": [
+        "Quantes caselles hi ha fins a la porta?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Què fa l'ordre «Dreta × 3»?",
+      "opcions": [
+        {
+          "text": "Avança tres caselles a la dreta",
+          "be": true,
+          "retro": "Repeteix la mateixa ordre tres vegades."
+        },
+        {
+          "text": "Va a la tercera fila",
+          "retro": "Les fletxes mouen el robot des d'on és."
+        },
+        {
+          "text": "Avança una casella",
+          "retro": "Això seria «Dreta × 1»."
+        }
+      ],
+      "pistes": [
+        "Mira el nombre."
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Arriba-hi amb dues ordres.",
+      "config": {
+        "cols": 5,
+        "files": 4,
+        "inici": [
+          0,
+          3
+        ],
+        "meta": [
+          2,
+          1
+        ],
+        "parets": [
+          [
+            1,
+            2
+          ]
+        ],
+        "maxOrdres": 2
+      },
+      "pistes": [
+        "Toca el nombre per repetir.",
+        "Primer dreta i després amunt."
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena els passos per rentar-te les mans.",
+      "elements": [
+        "Obro l'aixeta i em mullo les mans",
+        "Hi poso sabó i frego",
+        "M'esbandeixo amb aigua",
+        "M'eixugo les mans"
+      ],
+      "retro": {
+        "be": "Has pensat pas a pas, com un robot.",
+        "revisa": "Imagina que ho fas. Què passa primer?"
+      },
+      "pistes": [
+        "Es pot posar sabó amb les mans seques?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Agafa el llibre i porta'l a la porta.",
+    "text": "Fes-ho amb quatre ordres.",
+    "config": {
+      "cols": 5,
+      "files": 4,
+      "inici": [
+        0,
+        0
+      ],
+      "recull": [
+        4,
+        1
+      ],
+      "meta": [
+        1,
+        3
+      ],
+      "parets": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "maxOrdres": 4
+    },
+    "pistes": [
+      "Primer porta'l fins al llibre.",
+      "Prova un tros i després afegeix la resta."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa-hi i tria una resposta."
+  }
+}

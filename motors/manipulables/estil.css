@@ -1,0 +1,53 @@
+.feina h3{font-size:1em;margin:16px 0 8px}
+/* Blocs */
+.taulaBlocs{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0 10px}
+.zona{flex:1 1 7rem;display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start;min-height:190px;padding:12px;border:2px dashed var(--linia-forta);border-radius:var(--radi);background:var(--paper)}
+.zona-c{flex-grow:0}
+.bloc{--q:16px;padding:0;border:1px solid #1F2933;background-color:var(--c);background-image:linear-gradient(#0003 1px,transparent 1px),linear-gradient(90deg,#0003 1px,transparent 1px);background-size:var(--q) var(--q)}
+.bloc-u{--c:#F2C14E;--q:26px;width:27px;height:27px;border-radius:4px}
+.bloc-d{--c:#6FA8DC;width:17px;height:161px;border-radius:4px;margin-inline:4px}
+.bloc-c{--c:#8CC59A;width:161px;height:161px;border-radius:4px}
+.bloc:hover{outline:3px solid var(--enllac)}
+.resumBlocs{font-size:1.2em;margin-bottom:12px}
+.desaManera{margin-top:16px;display:grid;gap:10px;justify-items:start}
+.maneres{display:grid;gap:8px}.maneres li{padding:8px 16px;background:var(--accio-suau);border-radius:var(--radi)}
+/* Recta */
+.rectaLloc{background:var(--paper);border:1px solid var(--linia);border-radius:var(--radi);margin:0;overflow-x:auto;max-width:100%}
+.recta{width:100%;min-width:720px}
+.recta .eix{stroke:var(--tinta);stroke-width:3;fill:none}
+.recta text{text-anchor:middle;fill:var(--tinta);font-size:19px;letter-spacing:0}
+.recta .meta{font-weight:700;font-size:25px}
+.recta g path{fill:none;stroke-width:4}.recta g text{font-weight:700;font-size:20px}
+.salt-mes path{stroke:#3F8F4F}.salt-menys path{stroke:#C8443C;stroke-dasharray:8 6}
+.bandera{fill:#E3B127;stroke:var(--tinta);stroke-width:2}.granota{fill:#3F8F4F}
+.compteRecta{font-size:1.4em;font-weight:700;margin:12px 0}
+.saltsFila{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}.saltsFila .boto{min-width:4.2rem}
+/* Patrons */
+.figura{width:44px;height:44px}
+.pecaPatro{padding:8px}
+.tros{min-height:64px}
+.tira{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.tira li{display:grid;justify-items:center;padding:6px;background:var(--paper);border:1px solid var(--linia);border-radius:8px}
+.tira .parell{background:var(--accio-suau)}
+.lloc{font-size:.8rem;line-height:1.3;color:var(--tinta-2)}
+.buitPatro,.amagada{display:grid;place-items:center;width:48px;height:48px;border-radius:8px;font-weight:700;padding:0}
+.buitPatro{border:3px dashed var(--linia-forta);background:var(--fons)}
+.buitPatro[aria-pressed=true]{border-color:var(--enllac);border-style:solid}
+.amagada{background:var(--linia)}
+/* Mirall */
+.graellaMirall{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,56px));gap:4px;width:100%;max-width:calc(var(--cols)*60px)}
+.casella{aspect-ratio:1;width:100%;min-width:0;padding:0;border:2px solid var(--linia-forta);border-radius:6px;background:var(--paper);position:relative}
+.casella.fixa{background:var(--linia)}
+.casella.pintada{background:#2F6FB0;border-color:#1B4674}
+button.casella:hover{border-color:var(--enllac)}
+.eix-v .vora::before{content:"";position:absolute;left:-7px;top:-6px;bottom:-6px;border-left:6px solid #C8443C}
+.eix-h .vora::before{content:"";position:absolute;top:-7px;left:-6px;right:-6px;border-top:6px solid #C8443C}
+/* Balança */
+.dibuixBalanca{max-width:520px}
+.peuBal{fill:var(--tinta-2)}.barraBal{stroke:var(--tinta);stroke-width:9;stroke-linecap:round}
+.cordes{fill:none;stroke:var(--tinta-2);stroke-width:3}.platBal{fill:#E3B127;stroke:#7A5600;stroke-width:2}
+.plats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(15rem,100%),1fr));gap:20px;max-width:820px}
+.plat{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start;min-height:78px;padding:12px;margin-bottom:10px;border:2px dashed var(--linia-forta);border-radius:var(--radi);background:var(--paper)}
+.pesa{min-height:var(--toc);display:inline-grid;place-items:center;padding:4px 14px;border:2px solid #1B4674;border-radius:8px 8px 4px 4px;background:#CFE2F3;color:#1F2933;font-weight:700}
+.fixaPes{background:#DDE1E4;border-color:#5C6670}.caixaPes{background:#D9974A;border-color:#6B4A2B}
+.signe{font-size:1.1em;margin-top:14px}.signe b{font-size:1.5em;margin-right:8px}

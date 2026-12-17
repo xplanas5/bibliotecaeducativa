@@ -1,0 +1,180 @@
+{
+  "id": "salts-a-la-recta",
+  "titol": "Salts a la recta",
+  "resum": "Fes saltar la granota endavant i enrere per sumar i restar.",
+  "paraules": "recta numèrica suma resta càlcul mental dobles",
+  "motor": "manipulables",
+  "icona": "recta",
+  "area": "mates",
+  "cicle": 1,
+  "criteris": [
+    "mates.1.c2.1",
+    "mates.1.c5.1"
+  ],
+  "sabers": [
+    "mates.1.b2.2",
+    "mates.1.b3.1",
+    "mates.1.b3.2",
+    "mates.1.b4.3"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "Demaneu que diguin el salt abans de fer-lo. Compareu estratègies: passar pel 10, fer dobles o saltar 10 i tornar 1. Qualsevol camí que hi arriba és bo.",
+  "explora": {
+    "consigna": "Fes saltar la granota.",
+    "text": "De quantes maneres pots anar del 0 al 10?",
+    "config": {
+      "eina": "recta",
+      "min": 0,
+      "max": 20,
+      "inici": 0,
+      "salts": [
+        1,
+        2,
+        5,
+        10
+      ]
+    },
+    "pistes": [
+      "Prova salts grans i salts petits.",
+      "Salta endavant i torna enrere igual."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Ves del 3 al 10.",
+      "config": {
+        "eina": "recta",
+        "min": 0,
+        "max": 20,
+        "inici": 3,
+        "salts": [
+          1,
+          2,
+          5,
+          10
+        ],
+        "ruta": [
+          10
+        ]
+      },
+      "pistes": [
+        "Quants passos hi ha del 3 al 10?"
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Ves del 14 al 9.",
+      "config": {
+        "eina": "recta",
+        "min": 0,
+        "max": 20,
+        "inici": 14,
+        "salts": [
+          1,
+          2,
+          5,
+          10
+        ],
+        "ruta": [
+          9
+        ]
+      },
+      "pistes": [
+        "El 9 és més petit. Cap a on has d'anar?"
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "Quant fan 8 + 8?",
+      "resposta": 16,
+      "retro": {
+        "be": "És el doble de 8.",
+        "revisa": "Passa pel 10: 8 + 2 i després 6 més."
+      },
+      "errors": {
+        "0": "Això seria 8 - 8.",
+        "15": "Quasi! Torna a comptar l'últim salt.",
+        "88": "Suma els dos nombres. No els ajuntis."
+      },
+      "pistes": [
+        "7 + 7 són 14. Ara hi ha 2 més."
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Ves del 6 al 15 amb dos salts.",
+      "config": {
+        "eina": "recta",
+        "min": 0,
+        "max": 20,
+        "inici": 6,
+        "salts": [
+          1,
+          2,
+          5,
+          10
+        ],
+        "ruta": [
+          15
+        ],
+        "maxSalts": 2
+      },
+      "pistes": [
+        "Pots passar-te i tornar enrere."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Saltes +6. Quin salt et torna al principi?",
+      "opcions": [
+        {
+          "text": "-6",
+          "be": true,
+          "retro": "Restar 6 desfà el salt de sumar 6."
+        },
+        {
+          "text": "+6",
+          "retro": "Així t'allunyes encara més."
+        },
+        {
+          "text": "-1",
+          "retro": "Només tornes un pas enrere."
+        }
+      ],
+      "pistes": [
+        "Prova-ho a la recta."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Porta una carta al 15 i torna.",
+    "text": "La granota viu al 8. Mira quant suma i quant resta.",
+    "config": {
+      "eina": "recta",
+      "min": 0,
+      "max": 20,
+      "inici": 8,
+      "salts": [
+        1,
+        2,
+        5,
+        10
+      ],
+      "ruta": [
+        15,
+        8
+      ]
+    },
+    "pistes": [
+      "Primer ves fins al 15.",
+      "Per tornar, fes els mateixos salts enrere."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa-hi i tria una resposta."
+  }
+}

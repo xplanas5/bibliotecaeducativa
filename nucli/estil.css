@@ -133,7 +133,7 @@ mv-fitxa{display:grid}
 /* Reproductor */
 .capAct{background:var(--area);color:#fff}
 .capAct .cont{display:flex;flex-wrap:wrap;align-items:center;gap:12px;min-height:72px;padding-block:8px}
-.capAct h1{font-size:clamp(1rem,3vw,1.35rem);flex:1 1 8rem;min-width:0;line-height:1.25}
+.capAct h1{font-size:clamp(1rem,3vw,1.35rem);flex:1 1 5rem;min-width:0;line-height:1.25}
 .capAct small{display:block;font-size:.89rem;font-weight:400}
 .capAct .boto{background:transparent;border-color:rgb(255 255 255/.6);color:#fff}
 .capAct .boto:hover,.capAct .boto[aria-pressed=true]{background:#fff;color:#1F2933;border-color:#fff}
@@ -195,6 +195,7 @@ label.opcio{cursor:pointer}
 /* Amb lletra i espaiat molt grans, les paraules llargues es parteixen abans de sortir de la pantalla */
 .comp summary span,.crit,.opcio,.consigna,.retro p{min-width:0;overflow-wrap:anywhere}
 .comp summary{grid-template-columns:auto minmax(0,1fr) auto}.respostes,.ajust{grid-template-columns:minmax(0,1fr)}
+.feina>*,.feina>div>*,.calaix,.rol,.boto{min-width:0}.feina{grid-template-columns:minmax(0,1fr)}.calaixos,.calaix{grid-template-columns:repeat(auto-fit,minmax(min(13rem,100%),1fr))}.calaix .boto,.calaix .opcio,.rol{overflow-wrap:anywhere;max-width:100%}
 /* Lectura en veu alta i ajustos */
 .mot{border-radius:4px}
 .mot.actiu{background:var(--actiu);box-shadow:0 0 0 3px var(--actiu)}
@@ -217,3 +218,4 @@ label.opcio{cursor:pointer}
 .triaAjust[class*="to-"]:not(.to-cap) span{color:#1F2933}
 .commuta{grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start;cursor:pointer}.commuta input{width:28px;height:28px;margin:4px 0;accent-color:var(--enllac)}.commuta .nota{display:block}
 @media(prefers-reduced-motion:no-preference){.boto,.opcio,.area,.cicle{transition:background-color .15s,border-color .15s}}
+@media(max-width:480px){.capAct h1 small{display:none}}

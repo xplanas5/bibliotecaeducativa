@@ -9,14 +9,14 @@ Fitxer generat per `scripts/genera.py`. No l'editis a mà.
 | Educació física | 0 / 15 | 0 / 15 | 0 / 15 |
 | Llengua catalana, castellana i aranès | 0 / 23 | 0 / 23 | 0 / 23 |
 | Llengua estrangera | 0 / 17 | 0 / 25 | 0 / 25 |
-| Matemàtiques | 3 / 14 | 0 / 20 | 0 / 21 |
+| Matemàtiques | 14 / 14 | 0 / 20 | 0 / 21 |
 | Educació en valors cívics i ètics | – | – | 0 / 17 |
 | Competència ciutadana | 0 / 9 | 0 / 9 | 0 / 10 |
 | Competència digital | 0 / 7 | 0 / 16 | 0 / 17 |
 | Competència emprenedora | 0 / 7 | 0 / 9 | 0 / 9 |
 | Competència personal, social i d'aprendre a aprendre | 0 / 10 | 0 / 14 | 0 / 14 |
 
-Total: 6 de 503 criteris.
+Total: 17 de 503 criteris.
 
 ## Criteris pendents
 
@@ -361,20 +361,6 @@ Total: 6 de 503 criteris.
 - `estrangera.3.c9.3` Identificar, registrar i utilitzar, de manera guiada, els progressos i dificultats d’aprenentatge de la llengua estrangera, reconeixent els aspectes que ajuden a millorar i realitzant activitats d’autoavaluació i coavaluació.
 - `estrangera.3.c10.1` Rebutjar els usos lingüístics discriminatoris i els abusos de poder a través de la paraula identificats mitjançant la reflexió grupal acompanyada sobre diferents aspectes, verbals i no verbals, que regeixen la comunicació, i tenint en compte la perspectiva de gènere.
 - `estrangera.3.c10.2` Utilitzar, amb l’acompanyament i planificació necessaris, estratègies bàsiques per a la deliberació argumentada i la gestió dialogada de conflictes, proposant solucions creatives.
-
-### Matemàtiques, cicle 1
-
-- `mates.1.c1.2` Proposar representacions matemàtiques, amb recursos manipulatius, gràfics i digitals, orientades a la resolució de problemes i de situacions de la vida quotidiana.
-- `mates.1.c3.1` Iniciar-se en la realització de conjectures matemàtiques investigant patrons i propietats, fent deduccions i comprovant- les
-- `mates.1.c3.2` Incorporar la utilització de la visualització i del raonament geomètric com a forma de raonament per entendre i gestionar la informació referida a l’espai
-- `mates.1.c4.1` Descriure rutines i activitats senzilles que es realitzin pas a pas, en situacions de l’aula i de la vida quotidiana.
-- `mates.1.c4.2` Reconèixer patrons, similituds i tendències en els problemes o situacions que es volen solucionar.
-- `mates.1.c4.3` Explicar instruccions pas a pas per resoldre un problema i d’altres de similars provant i duent a terme possibles solucions amb dispositius digitals i sense.
-- `mates.1.c5.1` Reconèixer connexions entre els diferents elements matemàtics relacionant i ampliar coneixements en un context matemàtic.
-- `mates.1.c6.1` Seleccionar el llenguatge matemàtic bàsic present en la vida quotidiana donant-li significat.
-- `mates.1.c6.2` Explicar idees i processos matemàtics utilitzats en la resolució d’un problema o justificant la solució obtinguda de forma verbal, amb l’ajuda del gest o de la representació gràfica.
-- `mates.1.c6.3` Expressar actituds positives davant de nous reptes matemàtics, com ara la predisposició i la receptivitat, entenent l’error com una oportunitat d’aprenentatge.
-- `mates.1.c7.1` Participar en el treball en equip, tant en entorn presencial com virtual, escoltant les altres persones reconeixent les seves aportacions, en situacions en què es comparteixi i construeixi coneixement matemàtic de manera conjunta.
 
 ### Matemàtiques, cicle 2
 

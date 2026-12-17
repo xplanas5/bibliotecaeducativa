@@ -1,0 +1,172 @@
+{
+  "id": "fabrica-de-sanefes",
+  "titol": "La fàbrica de sanefes",
+  "resum": "Inventa un patró, repeteix-lo i endevina quina peça vindrà.",
+  "paraules": "patrons sèries seqüències figures repetir",
+  "motor": "manipulables",
+  "icona": "patrons",
+  "area": "mates",
+  "cicle": 1,
+  "criteris": [
+    "mates.1.c3.1",
+    "mates.1.c4.2"
+  ],
+  "sabers": [
+    "mates.1.b14.2",
+    "mates.1.b10.1"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "Feu dir la sanefa en veu alta i rodegeu el tros que es repeteix. Al repte, demaneu primer la predicció i després com ho saben.",
+  "explora": {
+    "consigna": "Inventa una sanefa.",
+    "text": "Canvia el tros i mira què es repeteix.",
+    "config": {
+      "eina": "patrons",
+      "peces": [
+        "cercle",
+        "quadrat",
+        "triangle",
+        "estrella"
+      ],
+      "patro": [
+        "cercle",
+        "quadrat"
+      ],
+      "llarg": 12
+    },
+    "pistes": [
+      "Toca una peça per afegir-la al tros.",
+      "Prova un tros amb dues peces iguals."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Omple els llocs buits.",
+      "config": {
+        "eina": "patrons",
+        "peces": [
+          "cercle",
+          "quadrat",
+          "triangle"
+        ],
+        "patro": [
+          "cercle",
+          "quadrat"
+        ],
+        "llarg": 8,
+        "buits": [
+          5,
+          6
+        ]
+      },
+      "pistes": [
+        "Digues la sanefa en veu alta."
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Ara es repeteixen tres peces.",
+      "config": {
+        "eina": "patrons",
+        "peces": [
+          "cercle",
+          "quadrat",
+          "triangle",
+          "estrella"
+        ],
+        "patro": [
+          "triangle",
+          "estrella",
+          "quadrat"
+        ],
+        "llarg": 10,
+        "buits": [
+          4,
+          7,
+          8
+        ]
+      },
+      "pistes": [
+        "Busca on torna a sortir el triangle groc."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quin tros es repeteix?",
+      "text": "Pam, pam, pum, pam, pam, pum.",
+      "opcions": [
+        {
+          "text": "Pam, pam, pum",
+          "be": true,
+          "retro": "Cada tros té tres sons."
+        },
+        {
+          "text": "Pam, pum",
+          "retro": "Mira-ho bé: hi ha dos pam seguits."
+        },
+        {
+          "text": "Pum, pum, pam",
+          "retro": "Aquí només sona un pum cada vegada."
+        }
+      ],
+      "pistes": [
+        "Pica de mans mentre ho dius."
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "2, 4, 6, 8... Quin nombre ve després?",
+      "resposta": 10,
+      "retro": {
+        "be": "Cada vegada en sumes 2.",
+        "revisa": "Quant augmenta cada vegada?"
+      },
+      "errors": {
+        "9": "Has sumat 1. Mira del 6 al 8.",
+        "12": "T'has saltat un nombre."
+      },
+      "pistes": [
+        "Del 2 al 4, quants n'hi ha?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Quina peça anirà al lloc 10? I al 12?",
+    "text": "Hi ha peces amagades. Pensa abans de triar.",
+    "config": {
+      "eina": "patrons",
+      "peces": [
+        "cercle",
+        "triangle",
+        "quadrat"
+      ],
+      "patro": [
+        "cercle",
+        "triangle",
+        "triangle"
+      ],
+      "llarg": 12,
+      "buits": [
+        9,
+        11
+      ],
+      "ocults": [
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    "pistes": [
+      "Quantes peces té el tros?",
+      "Continua la sanefa amb el dit."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa-hi i tria una resposta."
+  }
+}

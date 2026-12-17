@@ -14,7 +14,7 @@ customElements.define("mv-fitxa", class extends HTMLElement {
   set dades(a) {
     const llesta = a.estat !== "prevista";
     this.replaceChildren(h("article", { class: `fitxa ${llesta ? "" : "prevista"}`, "data-area": a.area },
-      h("div", { class: "vinyeta" }, icona(a.motor)),
+      h("div", { class: "vinyeta" }, icona(a.icona || a.motor)),
       llesta && botoPreferit(a.id, a.titol),
       h("div", { class: "dins" },
         h("h2", {}, llesta ? h("a", { href: `activitat.html?id=${a.id}` }, a.titol) : a.titol),

@@ -1,0 +1,12 @@
+.robotLloc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}
+.robotLloc h3{font-size:1em;margin:0 0 8px}
+.taulaRobot{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:4px;max-width:560px}
+.cel{position:relative;aspect-ratio:1;background:var(--paper);border:2px solid var(--linia);border-radius:8px}
+.cel svg{position:absolute;inset:8%;width:84%;height:84%}
+.cel .robot{inset:14%;width:72%;height:72%}
+.fletxes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(8.5rem,100%),1fr));gap:10px;margin-bottom:20px}
+.ordres{display:grid;gap:8px;margin-bottom:16px}
+.ordres li{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:6px 6px 6px 14px;background:var(--paper);border:2px solid var(--linia);border-radius:var(--radi)}
+.ordres .ara{border-color:var(--enllac);background:var(--accio-suau)}
+.dirOrdre{display:flex;align-items:center;gap:8px;flex:1}
+@media(max-width:800px){.robotLloc{grid-template-columns:minmax(0,1fr)}}

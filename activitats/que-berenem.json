@@ -1,0 +1,296 @@
+{
+  "id": "que-berenem",
+  "titol": "Què berenem?",
+  "resum": "Pregunta a la classe, fes un gràfic i descobreix què agrada més.",
+  "paraules": "dades enquesta gràfic barres estadística comptar",
+  "motor": "dades",
+  "icona": "dades",
+  "area": "mates",
+  "cicle": 1,
+  "criteris": [
+    "mates.1.c1.1",
+    "mates.1.c6.1"
+  ],
+  "sabers": [
+    "mates.1.b18.1",
+    "mates.1.b18.2",
+    "mates.1.b19.1",
+    "mates.1.b19.2",
+    "mates.1.b19.3"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Continueu amb una enquesta real de la vostra classe. Cada quadret és una persona: comproveu que hi ha tants quadrets com persones.",
+  "explora": {
+    "consigna": "Pregunta què berena cadascú.",
+    "text": "Mira com creix el gràfic.",
+    "config": {
+      "joc": "enquesta",
+      "pregunta": "Què t'agrada per berenar?",
+      "categories": [
+        "Poma",
+        "Pa",
+        "Plàtan",
+        "Galetes"
+      ],
+      "persones": [
+        [
+          "Laila",
+          0
+        ],
+        [
+          "Pau",
+          1
+        ],
+        [
+          "Nora",
+          0
+        ],
+        [
+          "Omar",
+          2
+        ],
+        [
+          "Júlia",
+          0
+        ],
+        [
+          "Iker",
+          3
+        ],
+        [
+          "Mei",
+          1
+        ],
+        [
+          "Arnau",
+          0
+        ],
+        [
+          "Fatou",
+          2
+        ],
+        [
+          "Martí",
+          1
+        ]
+      ]
+    },
+    "pistes": [
+      "Toca un nom per saber què respon.",
+      "Quina columna és més alta?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Quantes persones trien pa?",
+      "config": {
+        "joc": "llegeix",
+        "categories": [
+          "Poma",
+          "Pa",
+          "Plàtan",
+          "Galetes"
+        ],
+        "valors": [
+          5,
+          3,
+          6,
+          2
+        ],
+        "resposta": 3,
+        "unitat": "persones",
+        "retro": {
+          "be": "La columna del pa té 3 quadrets.",
+          "revisa": "Busca la columna del pa i compta'n els quadrets."
+        }
+      },
+      "pistes": [
+        "Cada quadret és una persona."
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Quantes persones més trien plàtan que pa?",
+      "config": {
+        "joc": "llegeix",
+        "categories": [
+          "Poma",
+          "Pa",
+          "Plàtan",
+          "Galetes"
+        ],
+        "valors": [
+          5,
+          3,
+          6,
+          2
+        ],
+        "resposta": 3,
+        "unitat": "persones més",
+        "retro": {
+          "be": "6 - 3 = 3",
+          "revisa": "Compara l'alçada de les dues columnes."
+        },
+        "errors": {
+          "6": "6 són totes les del plàtan. Quantes més que el pa?",
+          "9": "Has sumat. Busca la diferència."
+        }
+      },
+      "pistes": [
+        "Quants quadrets sobresurten?"
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Fes el gràfic d'aquestes respostes.",
+      "config": {
+        "joc": "construeix",
+        "categories": [
+          "Poma",
+          "Pa",
+          "Plàtan",
+          "Galetes"
+        ],
+        "persones": [
+          [
+            "Aina",
+            1
+          ],
+          [
+            "Hamza",
+            0
+          ],
+          [
+            "Pol",
+            1
+          ],
+          [
+            "Sira",
+            3
+          ],
+          [
+            "Biel",
+            1
+          ],
+          [
+            "Yasmin",
+            0
+          ]
+        ]
+      },
+      "pistes": [
+        "Compta una opció cada vegada."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quina pregunta pots respondre fent una enquesta?",
+      "opcions": [
+        {
+          "text": "Quin color agrada més a la classe?",
+          "be": true,
+          "retro": "Preguntes a tothom i comptes les respostes."
+        },
+        {
+          "text": "Quant fan 5 + 3?",
+          "retro": "Això es calcula. No cal preguntar-ho."
+        },
+        {
+          "text": "De quin color és aquest llapis?",
+          "retro": "Només cal mirar-lo."
+        }
+      ],
+      "pistes": [
+        "Pensa què has de preguntar a molta gent."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Com veniu a l'escola?",
+    "text": "Fes el gràfic i després tria la frase certa.",
+    "config": {
+      "joc": "construeix",
+      "categories": [
+        "A peu",
+        "Bici",
+        "Bus",
+        "Cotxe"
+      ],
+      "persones": [
+        [
+          "Laila",
+          0
+        ],
+        [
+          "Pau",
+          2
+        ],
+        [
+          "Nora",
+          0
+        ],
+        [
+          "Omar",
+          1
+        ],
+        [
+          "Júlia",
+          0
+        ],
+        [
+          "Iker",
+          1
+        ],
+        [
+          "Mei",
+          0
+        ],
+        [
+          "Arnau",
+          3
+        ],
+        [
+          "Fatou",
+          2
+        ],
+        [
+          "Martí",
+          0
+        ],
+        [
+          "Ona",
+          1
+        ]
+      ],
+      "conclusio": {
+        "pregunta": "Què en pots dir?",
+        "opcions": [
+          {
+            "text": "Venir a peu és el que més es repeteix.",
+            "be": true,
+            "retro": "És la columna més alta."
+          },
+          {
+            "text": "Tothom ve en bici.",
+            "retro": "Mira les altres columnes. També tenen quadrets."
+          },
+          {
+            "text": "Ningú no ve en bus.",
+            "retro": "La columna del bus té quadrets."
+          }
+        ]
+      }
+    },
+    "pistes": [
+      "Comença per les persones que venen a peu.",
+      "Hi ha d'haver un quadret per persona."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa-hi i tria una resposta."
+  }
+}

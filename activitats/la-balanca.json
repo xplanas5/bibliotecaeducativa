@@ -1,0 +1,168 @@
+{
+  "id": "la-balanca",
+  "titol": "La balança",
+  "resum": "Posa peces als dos plats i troba l'equilibri. Què vol dir el signe igual?",
+  "paraules": "igual major menor signes pes quilo equilibri",
+  "motor": "manipulables",
+  "icona": "balanca",
+  "area": "mates",
+  "cicle": 1,
+  "criteris": [
+    "mates.1.c2.2",
+    "mates.1.c6.1"
+  ],
+  "sabers": [
+    "mates.1.b7.1",
+    "mates.1.b7.2",
+    "mates.1.b16.1",
+    "mates.1.b16.2"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "El signe igual vol dir que les dues bandes valen el mateix, no que ara ve el resultat. Feu llegir les expressions en els dos sentits.",
+  "explora": {
+    "consigna": "Posa peces als dos plats.",
+    "text": "Quan queda recta la balança?",
+    "config": {
+      "eina": "balanca",
+      "peses": [
+        1,
+        2,
+        5,
+        10
+      ]
+    },
+    "pistes": [
+      "Posa 5 kg en un plat i prova l'altre.",
+      "Mira com canvia el signe."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Busca l'equilibri.",
+      "config": {
+        "eina": "balanca",
+        "peses": [
+          1,
+          2,
+          5
+        ],
+        "esquerra": [
+          5,
+          2
+        ]
+      },
+      "pistes": [
+        "Quant pesa el plat esquerre?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quin signe va entre 6 i 9?",
+      "opcions": [
+        {
+          "text": "6 < 9",
+          "be": true,
+          "retro": "6 és més petit que 9."
+        },
+        {
+          "text": "6 > 9",
+          "retro": "La part oberta mira el nombre gran."
+        },
+        {
+          "text": "6 = 9",
+          "retro": "Igual vol dir que valen el mateix."
+        }
+      ],
+      "pistes": [
+        "La part oberta mira el nombre gran."
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Acaba d'omplir el plat dret.",
+      "config": {
+        "eina": "balanca",
+        "peses": [
+          1,
+          2,
+          5
+        ],
+        "esquerra": [
+          10
+        ],
+        "dreta": [
+          6
+        ]
+      },
+      "pistes": [
+        "Del 6 al 10, quants en falten?"
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "8 = 5 + ?",
+      "text": "Quin nombre falta?",
+      "resposta": 3,
+      "retro": {
+        "be": "8 i 5 + 3 valen el mateix.",
+        "revisa": "Quant falta per anar del 5 al 8?"
+      },
+      "errors": {
+        "13": "Has sumat 8 i 5. Les dues bandes han de ser iguals."
+      },
+      "pistes": [
+        "Imagina 8 en un plat i 5 a l'altre."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quina és certa?",
+      "opcions": [
+        {
+          "text": "4 + 3 = 5 + 2",
+          "be": true,
+          "retro": "Les dues bandes valen 7."
+        },
+        {
+          "text": "4 + 3 = 8",
+          "retro": "4 + 3 són 7."
+        },
+        {
+          "text": "4 + 3 < 7",
+          "retro": "Valen el mateix. Hi va el signe igual."
+        }
+      ],
+      "pistes": [
+        "Calcula cada banda per separat."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Quant pesa la caixa misteriosa?",
+    "text": "Busca l'equilibri i després escriu la resposta.",
+    "config": {
+      "eina": "balanca",
+      "peses": [
+        1,
+        2,
+        5
+      ],
+      "esquerra": [
+        2
+      ],
+      "caixa": 6,
+      "preguntaCaixa": "La caixa pesa"
+    },
+    "pistes": [
+      "Afegeix peces fins que quedi recta.",
+      "Al plat esquerre també hi ha 2 kg."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa-hi i tria una resposta."
+  }
+}

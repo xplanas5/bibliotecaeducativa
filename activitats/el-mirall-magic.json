@@ -1,0 +1,222 @@
+{
+  "id": "el-mirall-magic",
+  "titol": "El mirall màgic",
+  "resum": "Pinta caselles i descobreix com es reflecteixen al mirall.",
+  "paraules": "simetria geometria figures mirall reflex",
+  "motor": "manipulables",
+  "icona": "mirall",
+  "area": "mates",
+  "cicle": 1,
+  "criteris": [
+    "mates.1.c3.2"
+  ],
+  "sabers": [
+    "mates.1.b10.1",
+    "mates.1.b12.1",
+    "mates.1.b13.2"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "Porteu un mirall petit per comprovar-ho sobre paper. La idea clau és la distància: cada casella queda igual de lluny del mirall.",
+  "explora": {
+    "consigna": "Pinta i mira el reflex.",
+    "text": "Què fa el mirall amb cada casella?",
+    "config": {
+      "eina": "mirall",
+      "files": 6,
+      "cols": 8,
+      "eix": "v",
+      "figura": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    "pistes": [
+      "Pinta una casella ben lluny del mirall.",
+      "Prova de dibuixar una cara."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Acaba la figura.",
+      "config": {
+        "eina": "mirall",
+        "files": 5,
+        "cols": 6,
+        "eix": "v",
+        "figura": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "pistes": [
+        "Comença per les caselles que toquen el mirall."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "On es reflecteix una casella enganxada al mirall?",
+      "opcions": [
+        {
+          "text": "Enganxada a l'altra banda",
+          "be": true,
+          "retro": "Està igual de lluny: zero caselles."
+        },
+        {
+          "text": "A la punta de la graella",
+          "retro": "Això passa si comences a l'altra punta."
+        },
+        {
+          "text": "No es reflecteix",
+          "retro": "El mirall ho reflecteix tot."
+        }
+      ],
+      "pistes": [
+        "Prova-ho a Explora."
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Ara una de més difícil.",
+      "config": {
+        "eina": "mirall",
+        "files": 5,
+        "cols": 6,
+        "eix": "v",
+        "figura": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ]
+        ]
+      },
+      "pistes": [
+        "Compta les caselles fins al mirall."
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Quants costats té cada figura?",
+      "calaixos": [
+        "Tres costats",
+        "Quatre costats",
+        "Cap costat recte"
+      ],
+      "elements": [
+        {
+          "text": "Triangle",
+          "calaix": 0,
+          "retro": "El triangle té tres costats."
+        },
+        {
+          "text": "Quadrat",
+          "calaix": 1,
+          "retro": "El quadrat té quatre costats iguals."
+        },
+        {
+          "text": "Rectangle",
+          "calaix": 1,
+          "retro": "El rectangle té quatre costats."
+        },
+        {
+          "text": "Cercle",
+          "calaix": 2,
+          "retro": "El cercle és rodó. No té costats rectes."
+        }
+      ],
+      "retro": {
+        "be": "Coneixes molt bé les figures.",
+        "revisa": "Ressegueix els costats amb el dit."
+      },
+      "pistes": [
+        "Pensa en una porta i en un plat."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Pinta el vaixell reflectit a l'aigua.",
+    "text": "Ara el mirall està estirat.",
+    "config": {
+      "eina": "mirall",
+      "files": 6,
+      "cols": 6,
+      "eix": "h",
+      "figura": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ]
+    },
+    "pistes": [
+      "La línia vermella és l'aigua.",
+      "El que és a dalt surt al revés, a baix."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa-hi i tria una resposta."
+  }
+}

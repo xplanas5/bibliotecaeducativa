@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 
 ARREL = Path(__file__).resolve().parent.parent
-CAMPS = ("id", "titol", "resum", "paraules", "motor", "area", "cicle", "cobertura", "durada", "estat")
+CAMPS = ("id", "titol", "resum", "paraules", "motor", "icona", "area", "cicle", "cobertura", "durada", "estat")
 
 NOMS_CURTS = {
     "medi": "Medi natural i social", "art": "Artística", "ef": "Educació física", "llengua": "Llengua",

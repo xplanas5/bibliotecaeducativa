@@ -1,0 +1,173 @@
+{
+  "id": "mesurem-la-classe",
+  "titol": "Mesurem la classe",
+  "resum": "En parella, estimeu quantes passes fa la classe i comproveu-ho.",
+  "paraules": "mesurar passes parella equip explicar estimar",
+  "motor": "quadern",
+  "icona": "quadern",
+  "area": "mates",
+  "cicle": 1,
+  "criteris": [
+    "mates.1.c6.2",
+    "mates.1.c6.3",
+    "mates.1.c7.1"
+  ],
+  "sabers": [
+    "mates.1.b8.1",
+    "mates.1.b9.2",
+    "mates.1.b21.1",
+    "mates.1.b22.1"
+  ],
+  "cobertura": "suport",
+  "durada": 35,
+  "estat": "esborrany",
+  "docent": "Es fa dempeus i en parella: la pantalla només guia i registra. Al final, pregunteu per què els resultats són diferents i si caldria una unitat igual per a tothom.",
+  "explora": {
+    "consigna": "Repartiu-vos la feina.",
+    "text": "Llegiu què fa cadascú i canvieu els papers.",
+    "config": {
+      "joc": "rols",
+      "material": "espai per caminar i una paret a cada banda.",
+      "rols": [
+        {
+          "nom": "Qui mesura",
+          "fa": [
+            "Camina d'una paret a l'altra.",
+            "Posa un peu davant de l'altre."
+          ]
+        },
+        {
+          "nom": "Qui compta",
+          "fa": [
+            "Compta les passes en veu alta.",
+            "Escriu el nombre al quadern."
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Decidiu qui comença."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "La teva parella s'equivoca. Què li dius?",
+      "opcions": [
+        {
+          "text": "Ho tornem a comptar plegats?",
+          "be": true,
+          "retro": "Així apreneu totes dues persones."
+        },
+        {
+          "text": "No en saps!",
+          "retro": "Això fa sentir malament i no ajuda."
+        },
+        {
+          "text": "Ja ho faig jo.",
+          "retro": "Així l'altra persona no pot aprendre."
+        }
+      ],
+      "pistes": [
+        "Què t'agradaria que et diguessin?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Què vol dir estimar una mesura?",
+      "opcions": [
+        {
+          "text": "Pensar quant farà abans de mesurar",
+          "be": true,
+          "retro": "Mires i fas una proposta amb sentit."
+        },
+        {
+          "text": "Mesurar amb un regle",
+          "retro": "Això ja és mesurar."
+        },
+        {
+          "text": "Dir un nombre qualsevol",
+          "retro": "Cal mirar i pensar abans."
+        }
+      ],
+      "pistes": [
+        "Es fa abans de mesurar."
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena els passos per mesurar.",
+      "elements": [
+        "Penso quantes passes farà",
+        "Camino i compto les passes",
+        "Escric el nombre",
+        "Comparo amb el que pensava"
+      ],
+      "retro": {
+        "be": "Primer penses i al final compares.",
+        "revisa": "Què pots fer abans de caminar?"
+      },
+      "pistes": [
+        "L'estimació sempre va primer."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Una persona fa 20 passes i l'altra 24. Per què?",
+      "opcions": [
+        {
+          "text": "Els seus peus no fan el mateix",
+          "be": true,
+          "retro": "Amb peus més curts calen més passes."
+        },
+        {
+          "text": "La classe ha crescut",
+          "retro": "La classe és sempre igual."
+        },
+        {
+          "text": "Segur que algú ho ha fet malament",
+          "retro": "Pot ser que totes dues ho facin bé."
+        }
+      ],
+      "pistes": [
+        "Compareu les vostres sabates."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Mesureu la classe amb els peus.",
+    "text": "Marqueu cada pas quan estigui fet.",
+    "config": {
+      "joc": "passos",
+      "passos": [
+        "Cadascú pensa quantes passes farà.",
+        "La persona 1 camina i la persona 2 compta.",
+        "Canvieu els papers i torneu-hi.",
+        "Expliqueu com ho heu comptat."
+      ],
+      "registre": {
+        "titol": "El vostre quadern",
+        "files": [
+          "Persona 1",
+          "Persona 2"
+        ],
+        "columnes": [
+          "He pensat",
+          "He comptat"
+        ]
+      },
+      "retro": {
+        "iguals": "Us ha sortit igual! Compareu ara els vostres peus.",
+        "diferents": "Són nombres diferents. Per què deu ser?"
+      }
+    },
+    "pistes": [
+      "Comenceu tocant la paret amb el taló.",
+      "Si us descompteu, no passa res. Torneu-hi."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa-hi i tria una resposta."
+  }
+}
