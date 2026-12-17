@@ -1,0 +1,14 @@
+{
+  "id": "de-lesborrany-al-text-final",
+  "titol": "De l'esborrany al text final",
+  "resum": "Planifica, escriu i millora un text amb ajudes pas a pas.",
+  "motor": "taller-textos",
+  "area": "llengua",
+  "cicle": 3,
+  "criteris": [
+    "llengua.3.c5.2",
+    "llengua.3.c9.2"
+  ],
+  "sabers": [],
+  "estat": "prevista"
+}

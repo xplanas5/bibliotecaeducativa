@@ -1,0 +1,14 @@
+{
+  "id": "at-the-market",
+  "titol": "At the market",
+  "resum": "Parla amb la gent d'un mercat, en anglès, i aconsegueix el que busques.",
+  "motor": "conversa",
+  "area": "estrangera",
+  "cicle": 2,
+  "criteris": [
+    "estrangera.2.c2.1",
+    "estrangera.2.c2.2"
+  ],
+  "sabers": [],
+  "estat": "prevista"
+}

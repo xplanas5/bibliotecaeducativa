@@ -1,0 +1,14 @@
+{
+  "id": "la-maquina-de-ritmes",
+  "titol": "La màquina de ritmes",
+  "resum": "Crea un ritme amb sons diferents i comparteix-lo amb la classe.",
+  "motor": "estudi",
+  "area": "art",
+  "cicle": 1,
+  "criteris": [
+    "art.1.c3.1",
+    "art.1.c3.2"
+  ],
+  "sabers": [],
+  "estat": "prevista"
+}

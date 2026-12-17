@@ -1,0 +1,14 @@
+{
+  "id": "men-puc-refiar",
+  "titol": "Me'n puc refiar?",
+  "resum": "Busca en un cercador fictici i decideix quines pàgines són fiables.",
+  "motor": "entorn-digital",
+  "area": "digital",
+  "cicle": 3,
+  "criteris": [
+    "digital.3.c1.1",
+    "digital.3.c1.2"
+  ],
+  "sabers": [],
+  "estat": "prevista"
+}

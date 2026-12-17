@@ -1,0 +1,84 @@
+{
+  "id": "la-botiga-del-barri",
+  "titol": "La botiga del barri",
+  "resum": "Compra, paga amb monedes i bitllets, i mira quin canvi et tornen.",
+  "paraules": "diners euros canvi suma resta compra",
+  "motor": "botiga",
+  "area": "mates",
+  "cicle": 1,
+  "criteris": ["mates.1.c1.1", "mates.1.c2.1", "mates.1.c2.2"],
+  "sabers": ["mates.1.b3.2", "mates.1.b6.1"],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "A l'Explora no hi ha respostes correctes: deixeu que paguin de més i comparin el canvi. L'explicació oral del procés s'ha de fer a l'aula.",
+  "explora": {
+    "consigna": "Omple el cistell i paga.",
+    "text": "Què passa si pagues de més?",
+    "config": {
+      "joc": "lliure",
+      "preus": { "poma": 1, "pa": 2, "suc": 3, "galetes": 4, "formatge": 6, "platans": 2, "aigua": 1, "globus": 5 },
+      "moneder": [1, 2, 5, 10, 20]
+    },
+    "pistes": ["Toca un producte per agafar-lo.", "Prova de pagar amb un sol bitllet."]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Paga 8 € justos.",
+      "config": { "joc": "paga", "import": 8, "moneder": [1, 2, 5, 10] },
+      "pistes": ["Comença amb el bitllet de 5 €.", "Del 5 al 8, quants en falten?"]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Una poma val 1 €. Quant valen tres pomes?",
+      "opcions": [
+        { "text": "3 €", "be": true, "retro": "1 + 1 + 1 = 3" },
+        { "text": "1 €", "retro": "1 € és el preu d'una poma. Aquí n'hi ha tres." },
+        { "text": "4 €", "retro": "Compta un euro per cada poma." }
+      ],
+      "pistes": ["Dibuixa un euro al costat de cada poma."]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena de menys valor a més valor.",
+      "elements": ["Moneda d'1 €", "Moneda de 2 €", "Bitllet de 5 €", "Bitllet de 10 €", "Bitllet de 20 €"],
+      "retro": { "be": "Has mirat el nombre de cada peça.", "revisa": "Mira el nombre de cada peça. El més petit va a dalt." },
+      "pistes": ["Quina peça val menys? Posa-la a dalt."]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "El pa val 2 €. Pagues amb 5 €. Quin canvi reps?",
+      "despres": "€",
+      "etiqueta": "Canvi en euros",
+      "resposta": 3,
+      "retro": { "be": "5 - 2 = 3. També pots comptar del 2 al 5.", "revisa": "Compta del 2 fins al 5." },
+      "errors": { "7": "Has sumat. El canvi és el que sobra.", "2": "2 € és el preu del pa. Què sobra?", "5": "5 € és el que pagues. Què sobra?" },
+      "pistes": ["Compta amb els dits del 2 al 5."]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Paga 13 € amb només tres peces.",
+      "config": { "joc": "paga", "import": 13, "peces": 3, "moneder": [1, 2, 5, 10] },
+      "pistes": ["Busca primer la peça més gran que hi cap."]
+    }
+  ],
+  "repte": {
+    "consigna": "Prepara una festa amb 20 €.",
+    "text": "Hi ha moltes maneres de fer-ho bé.",
+    "config": {
+      "joc": "encarrec",
+      "preus": { "poma": 1, "pa": 2, "suc": 3, "galetes": 4, "formatge": 6, "platans": 2, "aigua": 1, "globus": 5 },
+      "pressupost": 20,
+      "sobra": 2,
+      "condicions": [
+        { "text": "Una beguda, com a mínim.", "tipus": "beguda", "minim": 1, "retro": "Encara no hi ha cap beguda." },
+        { "text": "Dues coses per menjar, com a mínim.", "tipus": "menjar", "minim": 2, "retro": "Calen dues coses per menjar." },
+        { "text": "Globus per decorar.", "tipus": "festa", "minim": 1, "retro": "Encara falten els globus." },
+        { "text": "Han de sobrar 2 € o més." }
+      ]
+    },
+    "pistes": ["Comença pels globus. Són obligatoris.", "Suma els preus d'un en un."]
+  },
+  "reflexiona": { "consigna": "Com t'ha anat?", "text": "Pensa-hi i tria una resposta." }
+}

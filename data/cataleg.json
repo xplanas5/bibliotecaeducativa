@@ -1,0 +1,267 @@
+{
+ "arees": {
+  "medi": "Medi natural i social",
+  "art": "Artística",
+  "ef": "Educació física",
+  "llengua": "Llengua",
+  "estrangera": "Llengua estrangera",
+  "mates": "Matemàtiques",
+  "valors": "Valors",
+  "ciutadana": "Ciutadana",
+  "digital": "Digital",
+  "emprenedora": "Emprenedora",
+  "personal": "Aprendre a aprendre"
+ },
+ "activitats": [
+  {
+   "id": "la-botiga-del-barri",
+   "titol": "La botiga del barri",
+   "resum": "Compra, paga amb monedes i bitllets, i mira quin canvi et tornen.",
+   "paraules": "diners euros canvi suma resta compra",
+   "motor": "botiga",
+   "area": "mates",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "mates.1.c1.1",
+     "text": "Iniciar-se en la interpretació de la informació d’un problema i d’una situació de la vida quotidiana responent a les preguntes plantejades o fent noves preguntes.",
+     "infant": "Entenc què em demana el problema.",
+     "rubrica": [
+      "Explica la situació amb objectes o dibuixos i ajuda.",
+      "Diu què passa en el problema i què es pregunta, amb suport.",
+      "Identifica les dades i la pregunta d'un problema senzill.",
+      "Interpreta la informació d'un problema quotidià i respon o fa noves preguntes."
+     ]
+    },
+    {
+     "id": "mates.1.c2.1",
+     "text": "Emprar estratègies i formes pròpies de raonar per resoldre un problema i explicar-ne el procés",
+     "infant": "Penso com resoldre-ho i ho explico.",
+     "rubrica": [
+      "Resol amb material la part que li indica l'adult.",
+      "Aplica una estratègia mostrada a un problema semblant.",
+      "Fa servir una estratègia pròpia i en diu algun pas.",
+      "Empra estratègies pròpies per resoldre el problema i n'explica el procés."
+     ]
+    },
+    {
+     "id": "mates.1.c2.2",
+     "text": "Comprovar que les solucions obtingudes es corresponen amb la pregunta formulada relacionant les solucions amb la pregunta.",
+     "infant": "Comprovo si la resposta té sentit.",
+     "rubrica": [
+      "Torna a llegir la pregunta quan se li demana.",
+      "Diu si la resposta contesta la pregunta amb ajuda.",
+      "Comprova el resultat amb material o dibuix.",
+      "Comprova que la solució correspon a la pregunta formulada."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "mates.1.b3.2",
+     "text": "Pràctica de la suma i la resta de nombres naturals amb flexibilitat i sentit en situacions contextualitzades, usant estratègies i eines de resolució i propietats."
+    },
+    {
+     "id": "mates.1.b6.1",
+     "text": "Reconeixement del sistema monetari europeu: monedes i bitllets d’euro (1, 2, 5, 10, 20 i 50), valor i equivalència."
+    }
+   ]
+  },
+  {
+   "id": "que-necessita-una-planta",
+   "titol": "Què necessita una planta?",
+   "resum": "Cultiva dues mongeteres, canvia les condicions i descobreix què les fa créixer.",
+   "paraules": "plantes llum aigua temperatura experiment variables ciència",
+   "motor": "laboratori",
+   "area": "medi",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 30,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.2.c2.1",
+     "text": "Demostrar curiositat, formulant-se preguntes investigables i fer prediccions raonades per conèixer objectes, fets i fenòmens.",
+     "infant": "Em faig preguntes que es poden investigar.",
+     "rubrica": [
+      "Fa preguntes sobre el que observa amb suport.",
+      "Formula una pregunta i una predicció amb una pauta.",
+      "Formula preguntes que es poden comprovar i en diu una predicció.",
+      "Formula preguntes investigables i prediccions raonades."
+     ]
+    },
+    {
+     "id": "medi.2.c2.3",
+     "text": "Dissenyar i realitzar experiments senzills, utilitzant diferents tècniques d’indagació, emprant de forma segura instruments i dispositius analògics i digitals, per realitzar observacions, fent mesuraments precisos i registres per respondre la pregunta plantejada",
+     "infant": "Dissenyo experiments i prenc mesures.",
+     "rubrica": [
+      "Segueix un experiment pautat i registra una dada.",
+      "Fa servir instruments amb ajuda i anota mesures.",
+      "Realitza l'experiment amb seguretat i registra les dades en una taula.",
+      "Dissenya i fa experiments senzills amb mesures precises i registres clars."
+     ]
+    },
+    {
+     "id": "medi.2.c2.4",
+     "text": "Comparar i interpretar la informació, les dades obtingudes en la investigació i les prediccions realitzades per proposar respostes possibles a les qüestions plantejades.",
+     "infant": "Comparo les dades amb el que pensava.",
+     "rubrica": [
+      "Llegeix una dada de la taula amb ajuda.",
+      "Compara dues dades i diu quina és més gran o diferent.",
+      "Compara els resultats amb la predicció.",
+      "Interpreta dades i prediccions i proposa respostes possibles."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.2.b1.1",
+     "text": "Selecció de tècniques d’indagació (observacions, identificació i classificació, formulació de preguntes i prediccions, planificació i realització d’experiments i recerques, cerca de patrons, creació de models, cerca d’informació i de dades, experiments amb control de variables, comunicació dels resultats…) adequades a les necessitats de la investigació."
+    },
+    {
+     "id": "medi.2.b2.1",
+     "text": "Estudi i anàlisi de les característiques dels diferents ecosistemes com espais, on els factors abiòtics i biòtics es mantenen en equilibri per tal d’entendre i prendre bones decisions respecte a l’ús dels recursos naturals del planeta."
+    }
+   ]
+  },
+  {
+   "id": "la-maquina-de-ritmes",
+   "titol": "La màquina de ritmes",
+   "resum": "Crea un ritme amb sons diferents i comparteix-lo amb la classe.",
+   "motor": "estudi",
+   "area": "art",
+   "cicle": 1,
+   "estat": "prevista",
+   "criteris": [
+    {
+     "id": "art.1.c3.1",
+     "text": "Experimentar algunes possibilitats expressives i comunicatives del cos i de diferents eines d’expressió dels llenguatges artístics, a través de l’aplicació pràctica, mostrant confiança en les pròpies capacitats.",
+     "infant": "Provo maneres d'expressar-me amb art.",
+     "rubrica": [
+      "Prova un material, un so o un moviment imitant un model.",
+      "Experimenta amb eines artístiques quan se li proposa.",
+      "Fa servir el cos i diferents eines per expressar una idea senzilla.",
+      "Experimenta possibilitats expressives de diferents llenguatges amb confiança."
+     ]
+    },
+    {
+     "id": "art.1.c3.2",
+     "text": "Compartir creacions personals, evidenciant empatia i respecte envers les dels altres i acceptant-ne les diferents lectures i interpretacions.",
+     "infant": "Ensenyo el que he fet i respecto el dels altres.",
+     "rubrica": [
+      "Mostra la seva creació amb acompanyament.",
+      "Ensenya la seva obra i mira la dels altres amb atenció.",
+      "Comparteix la creació i fa un comentari amable de la dels altres.",
+      "Comparteix les creacions amb empatia i accepta que els altres hi vegin coses diferents."
+     ]
+    }
+   ],
+   "sabers": []
+  },
+  {
+   "id": "at-the-market",
+   "titol": "At the market",
+   "resum": "Parla amb la gent d'un mercat, en anglès, i aconsegueix el que busques.",
+   "motor": "conversa",
+   "area": "estrangera",
+   "cicle": 2,
+   "estat": "prevista",
+   "criteris": [
+    {
+     "id": "estrangera.2.c2.1",
+     "text": "Reconèixer i comprendre paraules, frases i el sentit global de textos orals i multimodals breus i senzills sobre temes freqüents i quotidians de rellevància personal i pròxims a la pròpia experiència, així com de textos de ficció adequats al nivell de desenvolupament de l’alumnat, expressats de forma entenedora, clara i en llengua estàndard a través de diferents suports.",
+     "infant": "Entenc textos orals senzills.",
+     "rubrica": [
+      "Reconeix paraules conegudes amb imatges.",
+      "Entén frases curtes sobre temes coneguts.",
+      "Entén la idea general d'un text oral breu.",
+      "Comprèn paraules, frases i sentit global de textos orals i de ficció adequats."
+     ]
+    },
+    {
+     "id": "estrangera.2.c2.2",
+     "text": "Seleccionar i aplicar de forma guiada estratègies adequades en situacions comunicatives quotidianes i de rellevància per a l’alumnat per captar el sentit global i processar informacions explícites en textos breus i senzills sobre temes familiars.",
+     "infant": "Faig servir estratègies per entendre el que escolto.",
+     "rubrica": [
+      "Fa servir imatges per anticipar el tema.",
+      "Escolta buscant una informació concreta.",
+      "Combina paraules conegudes i context.",
+      "Aplica, guiat, estratègies per captar el sentit global i informació explícita."
+     ]
+    }
+   ],
+   "sabers": []
+  },
+  {
+   "id": "de-lesborrany-al-text-final",
+   "titol": "De l'esborrany al text final",
+   "resum": "Planifica, escriu i millora un text amb ajudes pas a pas.",
+   "motor": "taller-textos",
+   "area": "llengua",
+   "cicle": 3,
+   "estat": "prevista",
+   "criteris": [
+    {
+     "id": "llengua.3.c5.2",
+     "text": "Aplicar estratègies de planificació, redacció, revisió i edició de textos, de forma autònoma, amb ús de bastides, si escau, de manera individual o grupal.",
+     "infant": "Gestiono tot el procés d'escriure.",
+     "rubrica": [
+      "Planifica amb una pauta.",
+      "Fa esborrany i revisa amb criteris donats.",
+      "Revisa contingut i forma abans d'editar.",
+      "Planifica, redacta, revisa i edita de manera autònoma amb bastides si cal."
+     ]
+    },
+    {
+     "id": "llengua.3.c9.2",
+     "text": "Revisar i millorar els textos propis i aliens i esmenar alguns problemes de comprensió i producció, de manera progressivament autònoma, a partir de la reflexió metalingüística i usant la terminologia bàsica adequada.",
+     "infant": "Reviso textos amb arguments lingüístics.",
+     "rubrica": [
+      "Corregeix amb una pauta.",
+      "Detecta errors de sentit o concordança.",
+      "Millora textos propis i fa suggeriments a altres.",
+      "Revisa i esmena textos amb autonomia creixent i terminologia bàsica."
+     ]
+    }
+   ],
+   "sabers": []
+  },
+  {
+   "id": "men-puc-refiar",
+   "titol": "Me'n puc refiar?",
+   "resum": "Busca en un cercador fictici i decideix quines pàgines són fiables.",
+   "motor": "entorn-digital",
+   "area": "digital",
+   "cicle": 3,
+   "estat": "prevista",
+   "criteris": [
+    {
+     "id": "digital.3.c1.1",
+     "text": "Utilitzar de forma autònoma cercadors genèrics fent ús d’opcions i d’estratègies senzilles en relació amb el repte plantejat.",
+     "infant": "Cerco a internet de manera autònoma.",
+     "rubrica": [
+      "Fa cerques amb paraules donades.",
+      "Tria paraules clau i opcions amb ajuda.",
+      "Cerca amb diverses opcions i revisa resultats.",
+      "Utilitza cercadors de manera autònoma amb opcions i estratègies adequades."
+     ]
+    },
+    {
+     "id": "digital.3.c1.2",
+     "text": "Verificar, de manera guiada, la validesa (font digital, autoria, data d’actualització, etc.) i la fiabilitat de la informació en relació amb el repte plantejat.",
+     "infant": "Verifico la informació.",
+     "rubrica": [
+      "Busca autor i data amb pauta.",
+      "Aplica criteris de validesa.",
+      "Compara la informació amb una altra font.",
+      "Verifica, guiat, la validesa i fiabilitat segons el repte."
+     ]
+    }
+   ],
+   "sabers": []
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+// Motor laboratori: dos tests, variables, predicció, mesura i registre.
+// Els resultats surten del model declarat al JSON: inici + base × producte dels factors.
+import { h, s } from "../../nucli/comu.js";
+
+let comptador = 0;
+
+const factor = (cfg, tria, clau) => cfg.variables.reduce((p, v) => p * v.opcions[tria[v.id]].efecte[clau], 1);
+const mesura = (cfg, tria, clau) => Math.round((cfg.mesures[clau].inici || 0) + cfg.mesures[clau].base * factor(cfg, tria, clau));
+
+function barreja(a, b, t) {
+  const canal = (i) => Math.round(parseInt(a.slice(i, i + 2), 16) * (1 - t) + parseInt(b.slice(i, i + 2), 16) * t);
+  return `rgb(${canal(1)} ${canal(3)} ${canal(5)})`;
+}
+
+/** Planta: l'alçada i les fulles venen de les mesures; el color i la inclinació, de la vitalitat. */
+function planta(alcada, fulles, vital, llum) {
+  const alt = 12 + alcada * 3.6, terra = 148, color = barreja("#D9C76A", "#3D8B45", vital);
+  const pas = (alt - 10) / Math.max(fulles, 1);
+  const [corba, punta] = vital < 0.1 ? [98, 112] : vital < 0.3 ? [94, 84] : [84, 80];
+  return s("svg", { viewBox: "0 0 160 200", class: "test", "aria-hidden": "true" },
+    s("rect", { width: 160, height: 200, rx: 10, fill: { fosc: "#3B4450", ombra: "#C9D4D8", sol: "#FFF1C4" }[llum] }),
+    llum === "sol" && s("circle", { cx: 134, cy: 26, r: 14, fill: "#F2B84B" }),
+    s("path", { d: `M80 ${terra}Q${corba} ${terra - alt / 2} ${punta} ${terra - alt}`, fill: "none", stroke: color, "stroke-width": 5, "stroke-linecap": "round" }),
+    Array.from({ length: fulles }, (_, i) => s("path", { d: "M0 0C8-14 26-14 32-4 24 6 8 8 0 0Z", fill: color,
+      transform: `translate(82 ${terra - 8 - pas * (i + 0.6)}) scale(${i % 2 ? -1 : 1} 1)` })),
+    s("path", { d: "M48 146h64l-8 44H56Z", fill: "#B5623C" }), s("path", { d: "M44 140h72v11H44Z", fill: "#CC7A50" }));
+}
+
+export function munta(el, cfg, { mode, mostra }) {
+  const k = ++comptador, vars = cfg.variables, claus = Object.keys(cfg.mesures);
+  const inicials = cfg.inicials || [{}, {}];
+  const tests = ["A", "B"].map((nom, i) => ({ nom, vista: h("div"), dades: h("p", { class: "dades" }),
+    tria: Object.fromEntries(vars.map((v) => [v.id, inicials[i][v.id] ?? v.defecte])) }));
+  const registre = [];
+  let prediccio = null;
+
+  function dibuixa(t, fet) {
+    const r = claus.map((c) => (fet ? mesura(cfg, t.tria, c) : cfg.mesures[c].inici || 0));
+    t.vista.replaceChildren(planta(r[0], fet ? r[1] : 2, fet ? Math.min(1, factor(cfg, t.tria, claus[1])) : 0.9, t.tria.llum));
+    t.dades.replaceChildren(...claus.map((c, i) => h("span", {}, `${cfg.mesures[c].nom}: `, h("b", {}, fet ? `${r[i]}${cfg.mesures[c].unitat}` : "?"))));
+  }
+  function opcions(nom, llegenda, llista, enTriar, classe = "") {
+    return h("fieldset", { class: `variable ${classe}` }, h("legend", {}, llegenda), h("div", {}, llista.map(([valor, text, triat]) =>
+      h("label", {}, h("input", { type: "radio", name: nom, value: valor, checked: !!triat, onchange: () => enTriar(valor) }), h("span", {}, text)))));
+  }
+  const banc = h("div", { class: "banc" }, tests.map((t) => h("section", { class: "muntatge", "aria-label": `Test ${t.nom}` },
+    h("h3", {}, `Test ${t.nom}`), h("div", {}, t.vista, t.dades),
+    h("div", {}, vars.map((v) => opcions(`v${k}${t.nom}${v.id}`, v.nom, Object.entries(v.opcions).map(([id, o]) => [id, o.nom, t.tria[v.id] === id]),
+      (id) => { t.tria[v.id] = id; tests.forEach((x) => dibuixa(x, false)); }))))));
+  tests.forEach((t) => dibuixa(t, false));
+
+  const pred = opcions(`p${k}`, cfg.prediccio, [["A", "Test A"], ["B", "Test B"], ["=", "Igual"]], (v) => { prediccio = v; }, "pred");
+  const cos = h("tbody");
+  const quadern = h("div", { class: "desplaca", tabindex: "0", role: "region", "aria-label": "Quadern de proves", hidden: true },
+    h("table", { class: "registre" }, h("caption", {}, "Quadern de proves"),
+      h("thead", {}, h("tr", {}, ["Prova", "Test", ...vars.map((v) => v.nom), ...claus.map((c) => cfg.mesures[c].nom)].map((t) => h("th", { scope: "col" }, t)))), cos));
+
+  function fesProva() {
+    if (!prediccio) return mostra(null, "Abans de començar, digues què creus que passarà.");
+    tests.forEach((t) => dibuixa(t, true));
+    const diferents = vars.filter((v) => tests[0].tria[v.id] !== tests[1].tria[v.id]);
+    const r = tests.map((t) => claus.map((c) => mesura(cfg, t.tria, c)));
+    registre.push({ tries: tests.map((t) => ({ ...t.tria })), diferents: diferents.map((v) => v.id) });
+    cos.append(...tests.map((t, i) => h("tr", {}, i === 0 && h("th", { scope: "rowgroup", rowspan: 2 }, String(registre.length)), h("td", {}, t.nom),
+      vars.map((v) => h("td", {}, v.opcions[t.tria[v.id]].nom)), r[i].map((x, j) => h("td", {}, `${x}${cfg.mesures[claus[j]].unitat}`)))));
+    quadern.hidden = false;
+    const [a, b] = r.map((x) => x[claus.indexOf(cfg.compara)]);
+    const real = a === b ? "=" : a > b ? "A" : "B";
+    const encert = prediccio === real ? "Ha passat el que havies predit. " : "No ha passat el que havies predit. ";
+    const pensa = !diferents.length ? "Els dos tests eren iguals. Què canviaries per comparar?"
+      : diferents.length === 1 ? `Només has canviat una cosa: ${diferents[0].nom.toLowerCase()}. Què en pots dir?`
+        : `Has canviat ${diferents.length} coses alhora. Com sabràs quina ha fet l'efecte?`;
+    pred.querySelectorAll("input").forEach((i) => { i.checked = false; });
+    prediccio = null;
+    mostra(null, encert + pensa);
+  }
+  el.append(banc, h("div", { class: "marxa" }, pred, h("button", { type: "button", class: "boto fort", onclick: fesProva }, cfg.accio)), quadern);
+  if (mode !== "repte") return undefined;
+
+  const o = cfg.objectiu;
+  el.append(h("fieldset", { class: "opcions conclusio" }, h("legend", {}, o.pregunta), o.conclusions.map((c, i) =>
+    h("label", { class: "opcio" }, h("input", { type: "radio", name: `c${k}`, value: i }), c.text))));
+  return () => {
+    if (!registre.length) return { be: null, text: "Primer fes com a mínim una prova." };
+    const justa = registre.some((r) => r.diferents.length === 1 && r.diferents[0] === o.variable
+      && (!o.calComparar || r.tries.some((t) => t[o.variable] === o.calComparar)));
+    if (!justa) return { be: false, text: o.retroProva };
+    const i = el.querySelector(".conclusio input:checked")?.value;
+    if (i == null) return { be: null, text: "Ja tens una bona prova. Ara tria una conclusió." };
+    return { be: !!o.conclusions[i].be, text: o.conclusions[i].retro };
+  };
+}

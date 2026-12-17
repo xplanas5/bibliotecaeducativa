@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa curricular · Mapa Viu</title>
+<meta name="description" content="Activitats interactives de simulació i pràctica per a les competències de primària.">
+<link rel="icon" href="nucli/icona.svg" type="image/svg+xml">
+<link rel="preload" href="nucli/fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="nucli/estil.css">
+<script type="module" src="nucli/mapa.js"></script>
+</head>
+<body>
+<mv-cap pagina="mapa"></mv-cap>
+<main id="principal" class="cont">
+  <section class="triaMapa">
+    <div><h1>Mapa curricular</h1><p class="suau">Totes les competències i els criteris d'avaluació, amb les activitats que els treballen.</p></div>
+    <div class="segment" id="cicles" role="group" aria-label="Curs"></div>
+    <div class="arees" id="arees" role="group" aria-label="Àrea"></div>
+  </section>
+  <h2 id="titolArea"></h2>
+  <p class="recompte" id="recompte" role="status"></p>
+  <div id="llista"></div>
+</main>
+<footer class="cont llocpeu">Versió de prova. Contingut CC BY-SA 4.0. Les respostes de l’alumnat no surten d’aquest dispositiu.</footer>
+</body>
+</html>

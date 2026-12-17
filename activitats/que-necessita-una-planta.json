@@ -1,0 +1,386 @@
+{
+  "id": "que-necessita-una-planta",
+  "titol": "Què necessita una planta?",
+  "resum": "Cultiva dues mongeteres, canvia les condicions i descobreix què les fa créixer.",
+  "paraules": "plantes llum aigua temperatura experiment variables ciència",
+  "motor": "laboratori",
+  "area": "medi",
+  "cicle": 2,
+  "criteris": [
+    "medi.2.c2.1",
+    "medi.2.c2.3",
+    "medi.2.c2.4"
+  ],
+  "sabers": [
+    "medi.2.b1.1",
+    "medi.2.b2.1"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "Les mesures són simulades i simplificades: serveixen per raonar, no com a dades reals. A la foscor la planta s'allarga, però es torna groguenca i fa poques fulles. Convé completar-ho amb un cultiu real a l'aula.",
+  "explora": {
+    "consigna": "Cultiva dues mongeteres i compara-les",
+    "text": "Tria les condicions de cada test, fes una predicció i deixa passar els dies. Ho pots repetir tantes vegades com vulguis.",
+    "config": {
+      "variables": [
+        {
+          "id": "aigua",
+          "nom": "Aigua",
+          "defecte": "justa",
+          "opcions": {
+            "gens": {
+              "nom": "Gens",
+              "efecte": {
+                "alcada": 0.05,
+                "fulles": 0
+              }
+            },
+            "justa": {
+              "nom": "La justa",
+              "efecte": {
+                "alcada": 1,
+                "fulles": 1
+              }
+            },
+            "massa": {
+              "nom": "Massa",
+              "efecte": {
+                "alcada": 0.4,
+                "fulles": 0.35
+              }
+            }
+          }
+        },
+        {
+          "id": "llum",
+          "nom": "Llum",
+          "defecte": "sol",
+          "opcions": {
+            "fosc": {
+              "nom": "Fosc",
+              "efecte": {
+                "alcada": 1.35,
+                "fulles": 0.2
+              }
+            },
+            "ombra": {
+              "nom": "Ombra",
+              "efecte": {
+                "alcada": 1.1,
+                "fulles": 0.65
+              }
+            },
+            "sol": {
+              "nom": "Sol",
+              "efecte": {
+                "alcada": 1,
+                "fulles": 1
+              }
+            }
+          }
+        },
+        {
+          "id": "temp",
+          "nom": "Temperatura",
+          "defecte": "suau",
+          "opcions": {
+            "fred": {
+              "nom": "8 °C",
+              "efecte": {
+                "alcada": 0.25,
+                "fulles": 0.3
+              }
+            },
+            "suau": {
+              "nom": "20 °C",
+              "efecte": {
+                "alcada": 1,
+                "fulles": 1
+              }
+            },
+            "calor": {
+              "nom": "40 °C",
+              "efecte": {
+                "alcada": 0.2,
+                "fulles": 0.2
+              }
+            }
+          }
+        }
+      ],
+      "mesures": {
+        "alcada": {
+          "nom": "Alçada",
+          "unitat": " cm",
+          "inici": 5,
+          "base": 17
+        },
+        "fulles": {
+          "nom": "Fulles verdes",
+          "unitat": "",
+          "base": 9
+        }
+      },
+      "compara": "fulles",
+      "prediccio": "Quin test tindrà més fulles verdes?",
+      "accio": "Deixa passar 14 dies",
+      "inicials": [
+        {},
+        {
+          "llum": "ombra"
+        }
+      ]
+    },
+    "pistes": [
+      "Prova de canviar una sola condició i deixar les altres iguals.",
+      "Mira alhora l'alçada i les fulles. Diuen el mateix?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "Quina pregunta es pot investigar amb els dos tests?",
+      "opcions": [
+        {
+          "text": "Fa més fulles una mongetera al sol o a l'ombra?",
+          "be": true,
+          "retro": "Pots canviar la llum i comptar les fulles."
+        },
+        {
+          "text": "Són boniques les mongeteres?",
+          "retro": "Això és una opinió. No es pot mesurar."
+        },
+        {
+          "text": "Per què hi ha plantes al món?",
+          "retro": "És massa àmplia per respondre-la amb dos tests."
+        }
+      ],
+      "pistes": [
+        "Busca la pregunta que es respon mesurant o comptant."
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Vols saber si l'aigua fa créixer més la planta. Què canvies i què deixes igual?",
+      "calaixos": [
+        "Ho canvio",
+        "Ho deixo igual"
+      ],
+      "elements": [
+        {
+          "text": "Quantitat d'aigua",
+          "calaix": 0,
+          "retro": "L'aigua és el que vols investigar: l'has de canviar."
+        },
+        {
+          "text": "Llum",
+          "calaix": 1,
+          "retro": "Si també canvies la llum, no sabràs què ha fet l'efecte."
+        },
+        {
+          "text": "Temperatura",
+          "calaix": 1,
+          "retro": "Si també canvies la temperatura, no sabràs què ha fet l'efecte."
+        },
+        {
+          "text": "Tipus de planta",
+          "calaix": 1,
+          "retro": "Cal comparar dues plantes del mateix tipus."
+        }
+      ],
+      "retro": {
+        "be": "Només canvies el que vols investigar. Això és una prova justa.",
+        "revisa": "Canvia només el que vols investigar."
+      },
+      "pistes": [
+        "Torna a llegir la pregunta: què vols investigar?"
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena els passos d'un experiment",
+      "elements": [
+        "Faig una pregunta",
+        "Dic què crec que passarà",
+        "Faig la prova i mesuro",
+        "Comparo els resultats amb la predicció"
+      ],
+      "retro": {
+        "be": "La predicció va abans de la prova. Si no, no seria una predicció!",
+        "revisa": "Pensa què has de tenir abans de començar la prova."
+      },
+      "pistes": [
+        "Què va primer, la prova o la predicció?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quina planta ha rebut més llum?",
+      "text": "La planta A fa 28 cm i té 2 fulles groguenques. La planta B fa 22 cm i té 9 fulles ben verdes.",
+      "opcions": [
+        {
+          "text": "La B",
+          "be": true,
+          "retro": "Amb llum fa fulles verdes. L'A s'ha allargat buscant-ne."
+        },
+        {
+          "text": "L'A, perquè és més alta",
+          "retro": "Ser més alta no vol dir estar més sana. Fixa't en les fulles."
+        },
+        {
+          "text": "Han rebut la mateixa",
+          "retro": "Si fos així, s'assemblarien més. Compara'n les fulles."
+        }
+      ],
+      "pistes": [
+        "A l'Explora, posa un test a les fosques i mira què passa."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "El misteri de l'armari",
+    "text": "La Laila ha trobat una planta dins d'un armari: és alta, però groga i amb poques fulles. Creu que és per la foscor. Dissenya una prova justa per comprovar-ho.",
+    "config": {
+      "variables": [
+        {
+          "id": "aigua",
+          "nom": "Aigua",
+          "defecte": "justa",
+          "opcions": {
+            "gens": {
+              "nom": "Gens",
+              "efecte": {
+                "alcada": 0.05,
+                "fulles": 0
+              }
+            },
+            "justa": {
+              "nom": "La justa",
+              "efecte": {
+                "alcada": 1,
+                "fulles": 1
+              }
+            },
+            "massa": {
+              "nom": "Massa",
+              "efecte": {
+                "alcada": 0.4,
+                "fulles": 0.35
+              }
+            }
+          }
+        },
+        {
+          "id": "llum",
+          "nom": "Llum",
+          "defecte": "sol",
+          "opcions": {
+            "fosc": {
+              "nom": "Fosc",
+              "efecte": {
+                "alcada": 1.35,
+                "fulles": 0.2
+              }
+            },
+            "ombra": {
+              "nom": "Ombra",
+              "efecte": {
+                "alcada": 1.1,
+                "fulles": 0.65
+              }
+            },
+            "sol": {
+              "nom": "Sol",
+              "efecte": {
+                "alcada": 1,
+                "fulles": 1
+              }
+            }
+          }
+        },
+        {
+          "id": "temp",
+          "nom": "Temperatura",
+          "defecte": "suau",
+          "opcions": {
+            "fred": {
+              "nom": "8 °C",
+              "efecte": {
+                "alcada": 0.25,
+                "fulles": 0.3
+              }
+            },
+            "suau": {
+              "nom": "20 °C",
+              "efecte": {
+                "alcada": 1,
+                "fulles": 1
+              }
+            },
+            "calor": {
+              "nom": "40 °C",
+              "efecte": {
+                "alcada": 0.2,
+                "fulles": 0.2
+              }
+            }
+          }
+        }
+      ],
+      "mesures": {
+        "alcada": {
+          "nom": "Alçada",
+          "unitat": " cm",
+          "inici": 5,
+          "base": 17
+        },
+        "fulles": {
+          "nom": "Fulles verdes",
+          "unitat": "",
+          "base": 9
+        }
+      },
+      "compara": "fulles",
+      "prediccio": "Quin test tindrà més fulles verdes?",
+      "accio": "Deixa passar 14 dies",
+      "inicials": [
+        {
+          "aigua": "massa",
+          "llum": "fosc",
+          "temp": "fred"
+        },
+        {}
+      ],
+      "objectiu": {
+        "variable": "llum",
+        "calComparar": "fosc",
+        "pregunta": "Què pot dir la Laila?",
+        "retroProva": "Encara no tens una prova justa. Compara un test a les fosques amb un altre que només canviï en la llum.",
+        "conclusions": [
+          {
+            "text": "A les fosques, la planta s'allarga però fa poques fulles verdes.",
+            "be": true,
+            "retro": "La teva prova ho demostra, perquè només ha canviat la llum."
+          },
+          {
+            "text": "La foscor fa que la planta estigui més sana, perquè és més alta.",
+            "retro": "És més alta, però mira quantes fulles verdes té."
+          },
+          {
+            "text": "La llum no hi té res a veure.",
+            "retro": "Compara les fulles verdes dels dos tests al quadern."
+          }
+        ]
+      }
+    },
+    "pistes": [
+      "Quina condició vol investigar la Laila?",
+      "L'aigua i la temperatura han de ser iguals als dos tests."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}
