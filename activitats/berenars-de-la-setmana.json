@@ -1,0 +1,294 @@
+{
+  "id": "berenars-de-la-setmana",
+  "titol": "Berenars de la setmana",
+  "resum": "Prepara berenars variats i descobreix hàbits per estar bé.",
+  "paraules": "menjar fruita berenar salut higiene dormir",
+  "motor": "entorn",
+  "icona": "plat",
+  "area": "medi",
+  "cicle": 1,
+  "criteris": [
+    "medi.1.c4.2"
+  ],
+  "sabers": [
+    "medi.1.b2.1"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "No parleu de pes ni de cossos, ni d'aliments prohibits: la idea és la varietat i què mengem més sovint. Tingueu en compte al·lèrgies, costums i la situació de cada família.",
+  "explora": {
+    "consigna": "Prepara cinc berenars.",
+    "text": "Un per a cada dia d'escola. Com queda la setmana?",
+    "config": {
+      "eina": "combina",
+      "parts": [
+        {
+          "nom": "Fruita",
+          "inici": 1,
+          "max": 5,
+          "valors": [
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "nom": "Entrepà",
+          "inici": 1,
+          "max": 5,
+          "valors": [
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "nom": "Iogurt",
+          "inici": 1,
+          "max": 5,
+          "valors": [
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "nom": "Pastes",
+          "inici": 2,
+          "max": 5,
+          "valors": [
+            1,
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "indicadors": [
+        {
+          "nom": "Berenars",
+          "unitat": "",
+          "min": 5,
+          "max": 5,
+          "avis": "Calen cinc berenars."
+        },
+        {
+          "nom": "Dies amb fruita",
+          "unitat": "",
+          "min": 2,
+          "avis": "Posa-hi més fruita."
+        },
+        {
+          "nom": "Dies amb pastes",
+          "unitat": "",
+          "max": 1,
+          "avis": "Deixa les pastes per a algun dia."
+        },
+        {
+          "nom": "Entrepà o iogurt",
+          "unitat": "",
+          "min": 1,
+          "avis": "Posa-hi un entrepà o un iogurt."
+        }
+      ]
+    },
+    "pistes": [
+      "Canvia un dia de pastes per fruita.",
+      "Mira què diu cada línia."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "Tinc set al pati. Què bec?",
+      "opcions": [
+        {
+          "text": "Aigua",
+          "be": true,
+          "retro": "És el que el cos necessita més sovint."
+        },
+        {
+          "text": "Refresc",
+          "retro": "Té molt sucre. Millor que no sigui cada dia."
+        },
+        {
+          "text": "Res, ja beuré demà",
+          "retro": "Si tens set, el cos necessita aigua."
+        }
+      ],
+      "pistes": [
+        "Què surt de la font?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Quan em rento les mans?",
+      "calaixos": [
+        "Cal rentar-les",
+        "No cal"
+      ],
+      "elements": [
+        {
+          "text": "Abans de dinar",
+          "calaix": 0,
+          "retro": "Així no et menges els microbis."
+        },
+        {
+          "text": "Després del lavabo",
+          "calaix": 0,
+          "retro": "Sempre! Amb aigua i sabó."
+        },
+        {
+          "text": "Me les acabo de rentar",
+          "calaix": 1,
+          "retro": "Ja les tens netes."
+        },
+        {
+          "text": "Quan he tocat terra",
+          "calaix": 0,
+          "retro": "A la terra hi ha microbis."
+        }
+      ],
+      "retro": {
+        "be": "Rentar-se les mans evita moltes malalties.",
+        "revisa": "Pensa si tens les mans brutes o si menjaràs."
+      },
+      "pistes": [
+        "Què toquen les mans després?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "En Pau té son a classe. Què l'ajudarà?",
+      "opcions": [
+        {
+          "text": "Anar a dormir més d'hora",
+          "be": true,
+          "retro": "Dormint, el cos descansa i el cap aprèn."
+        },
+        {
+          "text": "Mirar la tauleta al llit",
+          "retro": "La pantalla fa que costi més adormir-se."
+        },
+        {
+          "text": "Dormir menys",
+          "retro": "Encara tindrà més son."
+        }
+      ],
+      "pistes": [
+        "Què fa el cos a la nit?"
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ens rentem les dents.",
+      "elements": [
+        "Poso pasta al raspall",
+        "Raspallo totes les dents",
+        "Escupo l'escuma",
+        "Guardo el raspall net"
+      ],
+      "retro": {
+        "be": "Fes-ho cada dia, sobretot abans de dormir.",
+        "revisa": "Pensa què fas quan arribes al lavabo."
+      },
+      "pistes": [
+        "Què cal posar al raspall?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Els berenars de la Duna.",
+    "text": "Vol tres dies de fruita i cap de pastes. Són cinc dies.",
+    "config": {
+      "eina": "combina",
+      "parts": [
+        {
+          "nom": "Fruita",
+          "inici": 0,
+          "max": 5,
+          "valors": [
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "nom": "Entrepà",
+          "inici": 0,
+          "max": 5,
+          "valors": [
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "nom": "Iogurt",
+          "inici": 0,
+          "max": 5,
+          "valors": [
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "nom": "Pastes",
+          "inici": 3,
+          "max": 5,
+          "valors": [
+            1,
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "indicadors": [
+        {
+          "nom": "Berenars",
+          "unitat": "",
+          "min": 5,
+          "max": 5,
+          "avis": "Calen cinc berenars, un per dia."
+        },
+        {
+          "nom": "Dies amb fruita",
+          "unitat": "",
+          "min": 3,
+          "max": 3,
+          "avis": "La Duna vol tres dies de fruita."
+        },
+        {
+          "nom": "Dies amb pastes",
+          "unitat": "",
+          "max": 0,
+          "avis": "Aquesta setmana no vol pastes."
+        },
+        {
+          "nom": "Entrepà o iogurt",
+          "unitat": "",
+          "min": 2,
+          "avis": "Encara falten berenars diferents."
+        }
+      ],
+      "retro": "Una setmana ben variada! Al cos li van bé aliments diferents."
+    },
+    "pistes": [
+      "Primer treu les pastes.",
+      "Tres de fruita i dos més. Quins?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

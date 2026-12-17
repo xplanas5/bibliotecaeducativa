@@ -1,0 +1,302 @@
+{
+  "id": "dues-plantes",
+  "titol": "Dues plantes",
+  "resum": "Cuida dues plantes i apunta què passa amb l'aigua i la llum.",
+  "paraules": "plantes aigua llum experiment observar apuntar",
+  "motor": "laboratori",
+  "icona": "laboratori",
+  "area": "medi",
+  "cicle": 1,
+  "criteris": [
+    "medi.1.c2.1",
+    "medi.1.c2.3"
+  ],
+  "sabers": [
+    "medi.1.b1.1",
+    "medi.1.b1.2",
+    "medi.1.b2.1"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Les mesures són simulades. Feu-ho també de debò amb dos tests de llenties: digueu què passarà, mireu-los cada dia i dibuixeu-los. A les fosques, la planta s'allarga però queda groga i feble.",
+  "explora": {
+    "consigna": "Cuida dues plantes.",
+    "text": "Digues què passarà i deixa passar els dies.",
+    "config": {
+      "variables": [
+        {
+          "id": "aigua",
+          "nom": "Aigua",
+          "defecte": "justa",
+          "opcions": {
+            "gens": {
+              "nom": "Gens",
+              "efecte": {
+                "alcada": 0.05,
+                "fulles": 0
+              }
+            },
+            "justa": {
+              "nom": "Una mica",
+              "efecte": {
+                "alcada": 1,
+                "fulles": 1
+              }
+            }
+          }
+        },
+        {
+          "id": "llum",
+          "nom": "Llum",
+          "defecte": "sol",
+          "opcions": {
+            "fosc": {
+              "nom": "Fosc",
+              "efecte": {
+                "alcada": 1.35,
+                "fulles": 0.2
+              }
+            },
+            "sol": {
+              "nom": "Sol",
+              "efecte": {
+                "alcada": 1,
+                "fulles": 1
+              }
+            }
+          }
+        }
+      ],
+      "mesures": {
+        "alcada": {
+          "nom": "Alçada",
+          "unitat": " cm",
+          "inici": 5,
+          "base": 17
+        },
+        "fulles": {
+          "nom": "Fulles verdes",
+          "unitat": "",
+          "base": 9
+        }
+      },
+      "compara": "fulles",
+      "prediccio": "Quin test tindrà més fulles?",
+      "accio": "Deixa passar 14 dies",
+      "inicials": [
+        {},
+        {
+          "aigua": "gens"
+        }
+      ]
+    },
+    "pistes": [
+      "Canvia només una cosa.",
+      "Compta les fulles verdes."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "Què necessita una planta per viure?",
+      "opcions": [
+        {
+          "text": "Aigua i llum",
+          "be": true,
+          "retro": "Amb aigua i llum pot créixer bé."
+        },
+        {
+          "text": "Només foscor",
+          "retro": "Sense llum es torna groga."
+        },
+        {
+          "text": "Sabates i jaqueta",
+          "retro": "Les plantes no porten roba!"
+        }
+      ],
+      "pistes": [
+        "Recorda quina planta tenia més fulles."
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Com fem l'experiment?",
+      "elements": [
+        "Faig una pregunta",
+        "Dic què crec que passarà",
+        "Cuido les plantes",
+        "Apunto què ha passat"
+      ],
+      "retro": {
+        "be": "Primer penses, després proves i al final apuntes.",
+        "revisa": "Què has de fer abans de començar?"
+      },
+      "pistes": [
+        "Comença per la pregunta."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Com saps quina és més alta?",
+      "opcions": [
+        {
+          "text": "Les mesuro amb un regle",
+          "be": true,
+          "retro": "Així ho saps segur i ho pots apuntar."
+        },
+        {
+          "text": "Trio la més bonica",
+          "retro": "Bonica no vol dir alta."
+        },
+        {
+          "text": "Les estiro una mica",
+          "retro": "Les pots trencar! Només cal mirar-les i mesurar."
+        }
+      ],
+      "pistes": [
+        "Quin estri serveix per mesurar?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Ho faig o no ho faig?",
+      "calaixos": [
+        "Ho faig",
+        "No ho faig"
+      ],
+      "elements": [
+        {
+          "text": "Rentar-me les mans",
+          "calaix": 0,
+          "retro": "Després de tocar terra, sempre!"
+        },
+        {
+          "text": "Tastar la terra",
+          "calaix": 1,
+          "retro": "En un experiment no es tasta res."
+        },
+        {
+          "text": "Apuntar el dia",
+          "calaix": 0,
+          "retro": "Així saps quant temps ha passat."
+        },
+        {
+          "text": "Arrencar les fulles",
+          "calaix": 1,
+          "retro": "Faries mal a la planta."
+        }
+      ],
+      "retro": {
+        "be": "Experimentar amb cura ens protegeix a tothom.",
+        "revisa": "Pensa si algú es pot fer mal."
+      },
+      "pistes": [
+        "I si hi ha terra bruta?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "La planta de l'Amir.",
+    "text": "L'Amir pregunta: necessita aigua la planta? Fes la prova.",
+    "config": {
+      "variables": [
+        {
+          "id": "aigua",
+          "nom": "Aigua",
+          "defecte": "justa",
+          "opcions": {
+            "gens": {
+              "nom": "Gens",
+              "efecte": {
+                "alcada": 0.05,
+                "fulles": 0
+              }
+            },
+            "justa": {
+              "nom": "Una mica",
+              "efecte": {
+                "alcada": 1,
+                "fulles": 1
+              }
+            }
+          }
+        },
+        {
+          "id": "llum",
+          "nom": "Llum",
+          "defecte": "sol",
+          "opcions": {
+            "fosc": {
+              "nom": "Fosc",
+              "efecte": {
+                "alcada": 1.35,
+                "fulles": 0.2
+              }
+            },
+            "sol": {
+              "nom": "Sol",
+              "efecte": {
+                "alcada": 1,
+                "fulles": 1
+              }
+            }
+          }
+        }
+      ],
+      "mesures": {
+        "alcada": {
+          "nom": "Alçada",
+          "unitat": " cm",
+          "inici": 5,
+          "base": 17
+        },
+        "fulles": {
+          "nom": "Fulles verdes",
+          "unitat": "",
+          "base": 9
+        }
+      },
+      "compara": "fulles",
+      "prediccio": "Quin test tindrà més fulles?",
+      "accio": "Deixa passar 14 dies",
+      "inicials": [
+        {
+          "llum": "fosc"
+        },
+        {
+          "aigua": "gens"
+        }
+      ],
+      "objectiu": {
+        "variable": "aigua",
+        "calComparar": "gens",
+        "pregunta": "Què li dius a l'Amir?",
+        "retroProva": "Canvia només l'aigua. La llum ha de ser igual als dos tests.",
+        "conclusions": [
+          {
+            "text": "Sense aigua, la planta no creix.",
+            "be": true,
+            "retro": "Ho saps perquè només has canviat l'aigua."
+          },
+          {
+            "text": "L'aigua no fa res.",
+            "retro": "Compta les fulles dels dos tests."
+          },
+          {
+            "text": "La planta vol estar seca.",
+            "retro": "Mira quantes fulles té la planta seca."
+          }
+        ]
+      }
+    },
+    "pistes": [
+      "Posa la mateixa llum als dos tests.",
+      "Un test amb aigua i l'altre sense."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

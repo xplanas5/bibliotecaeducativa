@@ -170,9 +170,9 @@ label.opcio{cursor:pointer}
 .opcio:has(input:checked),.opcio[aria-pressed=true]{border-color:var(--enllac);background:var(--accio-suau)}
 .opcio:has(input:focus-visible){outline:3px solid var(--enllac);outline-offset:3px}
 .opcio input:focus-visible{outline:0}
-.ordena{display:grid;gap:10px;max-width:560px}
+.ordena{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;max-width:560px}
 .ordena li{display:flex;align-items:center;gap:8px;padding:8px 8px 8px 18px;background:var(--paper);border:2px solid var(--linia-forta);border-radius:var(--radi)}
-.ordena li>span{flex:1}
+.ordena li>span{flex:1;min-width:0;overflow-wrap:anywhere}
 .calaixos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:14px;max-width:820px}
 .calaix{display:grid;align-content:start;gap:10px;padding:14px;min-height:150px;border:2px dashed var(--linia-forta);border-radius:var(--radi)}
 .fitxes{display:flex;flex-wrap:wrap;gap:10px}

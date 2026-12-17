@@ -1,0 +1,353 @@
+{
+  "id": "sura-o-senfonsa",
+  "titol": "Sura o s'enfonsa?",
+  "resum": "Canvia la massa, el volum i la forma i descobreix què fa surar un objecte.",
+  "paraules": "flotabilitat densitat massa volum aigua experiment",
+  "motor": "laboratori",
+  "icona": "laboratori",
+  "area": "medi",
+  "cicle": 3,
+  "criteris": [
+    "medi.3.c2.3",
+    "medi.3.c2.4"
+  ],
+  "sabers": [
+    "medi.3.b1.1",
+    "medi.3.b1.2",
+    "medi.3.b3.1"
+  ],
+  "cobertura": "parcial",
+  "durada": 35,
+  "estat": "esborrany",
+  "docent": "El model compara objectes massissos i tancats en aigua dolça, on 1 cm³ pesa 1 g. Si la massa en grams és més petita que el volum en cm³, sura. La forma no hi influeix en objectes massissos, però un vaixell sura perquè la seva forma tanca molt volum d'aire. Feu-ho després amb plastilina: una bola i una barca.",
+  "explora": {
+    "consigna": "Deixa anar dos objectes a l'aigua.",
+    "text": "Digues quin quedarà més enfonsat. Si arriba al 100 %, se'n va al fons.",
+    "config": {
+      "dibuix": "aigua",
+      "nomTest": "Objecte",
+      "variables": [
+        {
+          "id": "massa",
+          "nom": "Massa",
+          "defecte": "mitjana",
+          "opcions": {
+            "poca": {
+              "nom": "100 g",
+              "efecte": {
+                "dins": 1
+              }
+            },
+            "mitjana": {
+              "nom": "300 g",
+              "efecte": {
+                "dins": 3
+              }
+            },
+            "molta": {
+              "nom": "450 g",
+              "efecte": {
+                "dins": 4.5
+              }
+            }
+          }
+        },
+        {
+          "id": "volum",
+          "nom": "Volum",
+          "defecte": "mitja",
+          "opcions": {
+            "petit": {
+              "nom": "200 cm³",
+              "efecte": {
+                "dins": 0.5
+              }
+            },
+            "mitja": {
+              "nom": "500 cm³",
+              "efecte": {
+                "dins": 0.2
+              }
+            },
+            "gran": {
+              "nom": "1000 cm³",
+              "efecte": {
+                "dins": 0.1
+              }
+            }
+          }
+        },
+        {
+          "id": "forma",
+          "nom": "Forma",
+          "defecte": "cub",
+          "opcions": {
+            "cub": {
+              "nom": "Cub",
+              "efecte": {
+                "dins": 1
+              }
+            },
+            "bola": {
+              "nom": "Bola",
+              "efecte": {
+                "dins": 1
+              }
+            }
+          }
+        }
+      ],
+      "mesures": {
+        "dins": {
+          "nom": "Part sota l'aigua",
+          "unitat": " %",
+          "base": 100,
+          "maxim": 100
+        }
+      },
+      "compara": "dins",
+      "prediccio": "Quin quedarà més enfonsat?",
+      "accio": "Deixa'ls anar a l'aigua",
+      "inicials": [
+        {},
+        {
+          "massa": "molta"
+        }
+      ]
+    },
+    "pistes": [
+      "Deixa el volum igual i canvia la massa.",
+      "Compara els grams amb els centímetres cúbics."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "Un objecte té 300 g i 400 cm³. Què farà a l'aigua?",
+      "opcions": [
+        {
+          "text": "Surarà, amb tres quartes parts a sota",
+          "be": true,
+          "retro": "300 és tres quartes parts de 400."
+        },
+        {
+          "text": "S'enfonsarà, perquè 300 g és molt",
+          "retro": "El pes sol no ho decideix. Cal mirar també el volum."
+        },
+        {
+          "text": "Surarà del tot per sobre",
+          "retro": "Sempre hi ha una part a sota."
+        }
+      ],
+      "pistes": [
+        "Compara 300 i 400."
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Sura o s'enfonsa en aigua dolça?",
+      "calaixos": [
+        "Sura",
+        "S'enfonsa"
+      ],
+      "elements": [
+        {
+          "text": "200 g i 500 cm³",
+          "calaix": 0,
+          "retro": "Té menys grams que centímetres cúbics."
+        },
+        {
+          "text": "90 g i 30 cm³",
+          "calaix": 1,
+          "retro": "Té més grams que centímetres cúbics."
+        },
+        {
+          "text": "1000 g i 1500 cm³",
+          "calaix": 0,
+          "retro": "Pesa molt, però encara té més volum."
+        },
+        {
+          "text": "12 g i 10 cm³",
+          "calaix": 1,
+          "retro": "És petit i lleuger, però massa dens."
+        }
+      ],
+      "retro": {
+        "be": "El que compta és la relació entre massa i volum: la densitat.",
+        "revisa": "Compara els grams amb els centímetres cúbics."
+      },
+      "pistes": [
+        "L'aigua té 1 g a cada cm³."
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "Una pedra té 270 g i 100 cm³. Quants grams té cada centímetre cúbic?",
+      "resposta": 2.7,
+      "retro": {
+        "be": "270 : 100 = 2,7. És més densa que l'aigua i s'enfonsa.",
+        "revisa": "Reparteix els grams entre els centímetres cúbics."
+      },
+      "decimal": true,
+      "despres": "g/cm³",
+      "errors": {
+        "27": "Revisa la coma: 270 entre 100.",
+        "170": "Has restat. Cal repartir els grams."
+      },
+      "pistes": [
+        "Divideix la massa entre el volum."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Una bola de plastilina s'enfonsa, però feta barca sura. Per què?",
+      "opcions": [
+        {
+          "text": "La barca ocupa més volum amb la mateixa massa",
+          "be": true,
+          "retro": "A dins hi ha aire: el conjunt és menys dens."
+        },
+        {
+          "text": "La barca pesa menys",
+          "retro": "És la mateixa plastilina: pesa igual."
+        },
+        {
+          "text": "La plastilina canvia de material",
+          "retro": "És el mateix material. Ha canviat la forma."
+        }
+      ],
+      "pistes": [
+        "Què hi ha dins de la barca?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "El dubte de la Queralt.",
+    "text": "La Queralt creu que sempre s'enfonsa el que té més volum. Dissenya una prova justa.",
+    "config": {
+      "dibuix": "aigua",
+      "nomTest": "Objecte",
+      "variables": [
+        {
+          "id": "massa",
+          "nom": "Massa",
+          "defecte": "mitjana",
+          "opcions": {
+            "poca": {
+              "nom": "100 g",
+              "efecte": {
+                "dins": 1
+              }
+            },
+            "mitjana": {
+              "nom": "300 g",
+              "efecte": {
+                "dins": 3
+              }
+            },
+            "molta": {
+              "nom": "450 g",
+              "efecte": {
+                "dins": 4.5
+              }
+            }
+          }
+        },
+        {
+          "id": "volum",
+          "nom": "Volum",
+          "defecte": "mitja",
+          "opcions": {
+            "petit": {
+              "nom": "200 cm³",
+              "efecte": {
+                "dins": 0.5
+              }
+            },
+            "mitja": {
+              "nom": "500 cm³",
+              "efecte": {
+                "dins": 0.2
+              }
+            },
+            "gran": {
+              "nom": "1000 cm³",
+              "efecte": {
+                "dins": 0.1
+              }
+            }
+          }
+        },
+        {
+          "id": "forma",
+          "nom": "Forma",
+          "defecte": "cub",
+          "opcions": {
+            "cub": {
+              "nom": "Cub",
+              "efecte": {
+                "dins": 1
+              }
+            },
+            "bola": {
+              "nom": "Bola",
+              "efecte": {
+                "dins": 1
+              }
+            }
+          }
+        }
+      ],
+      "mesures": {
+        "dins": {
+          "nom": "Part sota l'aigua",
+          "unitat": " %",
+          "base": 100,
+          "maxim": 100
+        }
+      },
+      "compara": "dins",
+      "prediccio": "Quin quedarà més enfonsat?",
+      "accio": "Deixa'ls anar a l'aigua",
+      "inicials": [
+        {
+          "massa": "poca",
+          "volum": "petit",
+          "forma": "bola"
+        },
+        {
+          "massa": "molta",
+          "volum": "gran"
+        }
+      ],
+      "objectiu": {
+        "variable": "volum",
+        "pregunta": "Què ha de concloure la Queralt?",
+        "retroProva": "Encara no pots respondre. Deixa iguals la massa i la forma i canvia només el volum.",
+        "conclusions": [
+          {
+            "text": "Amb la mateixa massa, com més volum, millor sura.",
+            "be": true,
+            "retro": "És el contrari del que pensava. Les dades l'han fet canviar d'idea."
+          },
+          {
+            "text": "Els objectes grans sempre s'enfonsen.",
+            "retro": "Mira quina part queda sota l'aigua en l'objecte gran."
+          },
+          {
+            "text": "El volum no hi té res a veure.",
+            "retro": "Compara els dos percentatges: són diferents."
+          }
+        ]
+      }
+    },
+    "pistes": [
+      "Quina variable vol investigar?",
+      "La massa i la forma han de ser iguals."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "id": "on-viu-cada-animal",
+  "titol": "On viu cada animal?",
+  "resum": "Compara el bosc, la bassa, el mar i la muntanya.",
+  "paraules": "animals bosc mar bassa muntanya hàbitat natura",
+  "motor": "entorn",
+  "icona": "habitat",
+  "area": "medi",
+  "cicle": 1,
+  "criteris": [
+    "medi.1.c5.2",
+    "medi.1.c6.1"
+  ],
+  "sabers": [
+    "medi.1.b2.2",
+    "medi.1.b2.3",
+    "medi.1.b9.1"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Trieu un espai natural proper i feu-hi la mateixa taula: com és, qui hi viu, com s'hi adapten i com el cuidem. L'esquirol, la granota o l'isard només són exemples.",
+  "explora": {
+    "consigna": "Tria dos llocs i compara'ls.",
+    "text": "En què són diferents?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Bosc",
+          "aspectes": {
+            "Com és?": "Hi ha molts arbres i ombra.",
+            "Qui hi viu?": "L'esquirol i el pica-soques.",
+            "Com s'hi adapten?": "L'esquirol té urpes per grimpar.",
+            "Com el cuidem?": "No hi deixem brossa ni fem foc."
+          }
+        },
+        {
+          "nom": "Bassa",
+          "aspectes": {
+            "Com és?": "Hi ha aigua quieta i joncs.",
+            "Qui hi viu?": "La granota i la libèl·lula.",
+            "Com s'hi adapten?": "La granota té peus per nedar.",
+            "Com el cuidem?": "No agafem els capgrossos."
+          }
+        },
+        {
+          "nom": "Mar",
+          "aspectes": {
+            "Com és?": "Hi ha molta aigua salada.",
+            "Qui hi viu?": "El pop i la sardina.",
+            "Com s'hi adapten?": "La sardina respira amb brànquies.",
+            "Com el cuidem?": "Ens emportem els plàstics de la platja."
+          }
+        },
+        {
+          "nom": "Alta muntanya",
+          "aspectes": {
+            "Com és?": "Hi fa fred i hi ha neu.",
+            "Qui hi viu?": "L'isard i la marmota.",
+            "Com s'hi adapten?": "La marmota dorm tot l'hivern.",
+            "Com el cuidem?": "Anem pel camí i fem poc soroll."
+          }
+        }
+      ]
+    },
+    "pistes": [
+      "Compara el mar i la muntanya.",
+      "Mira què té cada animal al cos."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "On viu cada animal?",
+      "config": {
+        "eina": "compara",
+        "llocs": [
+          {
+            "nom": "Bosc",
+            "aspectes": {
+              "Com és?": "Hi ha molts arbres i ombra.",
+              "Qui hi viu?": "L'esquirol i el pica-soques.",
+              "Com s'hi adapten?": "L'esquirol té urpes per grimpar.",
+              "Com el cuidem?": "No hi deixem brossa ni fem foc."
+            }
+          },
+          {
+            "nom": "Bassa",
+            "aspectes": {
+              "Com és?": "Hi ha aigua quieta i joncs.",
+              "Qui hi viu?": "La granota i la libèl·lula.",
+              "Com s'hi adapten?": "La granota té peus per nedar.",
+              "Com el cuidem?": "No agafem els capgrossos."
+            }
+          },
+          {
+            "nom": "Mar",
+            "aspectes": {
+              "Com és?": "Hi ha molta aigua salada.",
+              "Qui hi viu?": "El pop i la sardina.",
+              "Com s'hi adapten?": "La sardina respira amb brànquies.",
+              "Com el cuidem?": "Ens emportem els plàstics de la platja."
+            }
+          },
+          {
+            "nom": "Alta muntanya",
+            "aspectes": {
+              "Com és?": "Hi fa fred i hi ha neu.",
+              "Qui hi viu?": "L'isard i la marmota.",
+              "Com s'hi adapten?": "La marmota dorm tot l'hivern.",
+              "Com el cuidem?": "Anem pel camí i fem poc soroll."
+            }
+          }
+        ],
+        "casos": [
+          {
+            "text": "La sardina",
+            "lloc": 2,
+            "retro": "Necessita aigua salada per viure."
+          },
+          {
+            "text": "L'esquirol",
+            "lloc": 0,
+            "retro": "Grimpa als arbres i hi menja."
+          },
+          {
+            "text": "La marmota",
+            "lloc": 3,
+            "retro": "Viu als prats alts i dorm a l'hivern."
+          },
+          {
+            "text": "La granota",
+            "lloc": 1,
+            "retro": "Neda i pon els ous a l'aigua dolça."
+          }
+        ],
+        "retro": "Cada animal viu on troba el que necessita."
+      },
+      "pistes": [
+        "Pensa què menja i com es mou."
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Com es mou?",
+      "calaixos": [
+        "Vola",
+        "Neda",
+        "Camina"
+      ],
+      "elements": [
+        {
+          "text": "L'orenella",
+          "calaix": 0,
+          "retro": "Té ales per volar."
+        },
+        {
+          "text": "La truita de riu",
+          "calaix": 1,
+          "retro": "Té aletes per nedar."
+        },
+        {
+          "text": "El senglar",
+          "calaix": 2,
+          "retro": "Té quatre potes fortes."
+        },
+        {
+          "text": "La papallona",
+          "calaix": 0,
+          "retro": "Té quatre ales."
+        }
+      ],
+      "retro": {
+        "be": "El cos ens diu com es mou.",
+        "revisa": "Busca ales, aletes o potes."
+      },
+      "pistes": [
+        "Què té al cos?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "L'ànec té pell entre els dits. Per a què?",
+      "opcions": [
+        {
+          "text": "Per nedar millor",
+          "be": true,
+          "retro": "Fan de rem dins de l'aigua."
+        },
+        {
+          "text": "Per grimpar als arbres",
+          "retro": "Per grimpar van bé les urpes."
+        },
+        {
+          "text": "Per fer bonic",
+          "retro": "Al cos, gairebé tot serveix per a alguna cosa."
+        }
+      ],
+      "pistes": [
+        "On passa moltes hores l'ànec?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Trobes un niu amb ous. Què fas?",
+      "opcions": [
+        {
+          "text": "El miro de lluny i no el toco",
+          "be": true,
+          "retro": "Els pares poden tornar a covar-los."
+        },
+        {
+          "text": "M'emporto un ou",
+          "retro": "De l'ou no en naixeria cap ocell."
+        },
+        {
+          "text": "El moc de branca",
+          "retro": "Els pares no el trobarien."
+        }
+      ],
+      "pistes": [
+        "Què necessiten els ous per néixer?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Som guardes de la natura.",
+    "text": "On fa falta cada cura?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Bosc",
+          "aspectes": {
+            "Com és?": "Hi ha molts arbres i ombra.",
+            "Qui hi viu?": "L'esquirol i el pica-soques.",
+            "Com s'hi adapten?": "L'esquirol té urpes per grimpar.",
+            "Com el cuidem?": "No hi deixem brossa ni fem foc."
+          }
+        },
+        {
+          "nom": "Bassa",
+          "aspectes": {
+            "Com és?": "Hi ha aigua quieta i joncs.",
+            "Qui hi viu?": "La granota i la libèl·lula.",
+            "Com s'hi adapten?": "La granota té peus per nedar.",
+            "Com el cuidem?": "No agafem els capgrossos."
+          }
+        },
+        {
+          "nom": "Mar",
+          "aspectes": {
+            "Com és?": "Hi ha molta aigua salada.",
+            "Qui hi viu?": "El pop i la sardina.",
+            "Com s'hi adapten?": "La sardina respira amb brànquies.",
+            "Com el cuidem?": "Ens emportem els plàstics de la platja."
+          }
+        },
+        {
+          "nom": "Alta muntanya",
+          "aspectes": {
+            "Com és?": "Hi fa fred i hi ha neu.",
+            "Qui hi viu?": "L'isard i la marmota.",
+            "Com s'hi adapten?": "La marmota dorm tot l'hivern.",
+            "Com el cuidem?": "Anem pel camí i fem poc soroll."
+          }
+        }
+      ],
+      "casos": [
+        {
+          "text": "Recollim una xarxa de pescar trencada.",
+          "lloc": 2,
+          "retro": "Les xarxes de pescar són al mar."
+        },
+        {
+          "text": "Apaguem bé i no fem mai foc.",
+          "lloc": 0,
+          "retro": "On hi ha molts arbres, el foc corre."
+        },
+        {
+          "text": "Deixem els capgrossos a l'aigua.",
+          "lloc": 1,
+          "retro": "Els capgrossos seran granotes."
+        },
+        {
+          "text": "No espantem les marmotes.",
+          "lloc": 3,
+          "retro": "Les marmotes viuen molt amunt."
+        }
+      ],
+      "retro": "La natura és de tots. Per això la cuidem entre tots."
+    },
+    "pistes": [
+      "Torna a pensar en la taula del principi.",
+      "Què és un capgròs? Una granota petita."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "id": "a-qui-ho-pregunto",
+  "titol": "A qui ho pregunto?",
+  "resum": "Busca qui sap la resposta: un llibre, una web o una persona.",
+  "paraules": "informació llibre web preguntar fiable cercar",
+  "motor": "entorn",
+  "icona": "fonts",
+  "area": "medi",
+  "cicle": 1,
+  "criteris": [
+    "medi.1.c1.1",
+    "medi.1.c2.2"
+  ],
+  "sabers": [
+    "medi.1.b4.1",
+    "medi.1.b1.4"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "Totes les fonts són inventades. Si cal, llegiu-les en veu alta. La pregunta clau és «i aquesta persona, com ho sap?». Porteu un llibre de natura a l'aula i busqueu-hi la mateixa pregunta.",
+  "explora": {
+    "consigna": "Qui sap la resposta?",
+    "text": "Mira qui ho diu i com ho sap.",
+    "config": {
+      "eina": "fonts",
+      "pregunta": "Què mengen els eriçons?",
+      "fonts": [
+        {
+          "titol": "Llibre d'animals",
+          "tros": "Mengen insectes, cucs i cargols.",
+          "dades": {
+            "Qui ho diu?": "Una biòloga.",
+            "Com ho sap?": "Fa anys que estudia eriçons."
+          },
+          "fiable": true,
+          "motiu": "Qui l'ha escrit coneix bé els eriçons."
+        },
+        {
+          "titol": "Un dibuix animat",
+          "tros": "Els eriçons mengen pastís cada dia.",
+          "dades": {
+            "Qui ho diu?": "Un conte per riure.",
+            "Com ho sap?": "S'ho ha inventat."
+          },
+          "fiable": false,
+          "motiu": "És divertit, però és inventat."
+        },
+        {
+          "titol": "Web del museu",
+          "tros": "Surten de nit a buscar insectes.",
+          "dades": {
+            "Qui ho diu?": "Un museu de natura.",
+            "Com ho sap?": "Hi treballen persones que estudien animals."
+          },
+          "fiable": true,
+          "motiu": "El museu ha estudiat el tema."
+        }
+      ]
+    },
+    "pistes": [
+      "Toca «Investiga la font».",
+      "Dues fonts diuen gairebé el mateix?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "Vull saber què menja una marieta. On ho busco?",
+      "opcions": [
+        {
+          "text": "En un llibre d'insectes",
+          "be": true,
+          "retro": "Parla just del que vols saber."
+        },
+        {
+          "text": "En un llibre de cuina",
+          "retro": "Parla de menjar, però no d'insectes."
+        },
+        {
+          "text": "En un conte de dracs",
+          "retro": "És inventat. No parla de marietes."
+        }
+      ],
+      "pistes": [
+        "De què ha de parlar el llibre?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quines paraules escric per buscar?",
+      "opcions": [
+        {
+          "text": "marieta què menja",
+          "be": true,
+          "retro": "Són curtes i diuen el que vols saber."
+        },
+        {
+          "text": "bitxo",
+          "retro": "Sortiran molts animals diferents."
+        },
+        {
+          "text": "hola ordinador",
+          "retro": "L'ordinador no sabrà què busques."
+        }
+      ],
+      "pistes": [
+        "Digues l'animal i la pregunta."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Surt un missatge: «Has guanyat un premi!». Què faig?",
+      "opcions": [
+        {
+          "text": "No el toco i aviso una persona adulta",
+          "be": true,
+          "retro": "Pot ser un engany. Demanar ajuda és molt bona idea."
+        },
+        {
+          "text": "Hi escric el meu nom",
+          "retro": "El teu nom no s'ha d'escriure en llocs desconeguts."
+        },
+        {
+          "text": "El toco de seguida",
+          "retro": "Pot ser un engany. Para i avisa."
+        }
+      ],
+      "pistes": [
+        "Coneixes qui t'envia el missatge?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "És de veritat o és inventat?",
+      "calaixos": [
+        "Explica fets",
+        "És inventat"
+      ],
+      "elements": [
+        {
+          "text": "Un conte de fades",
+          "calaix": 1,
+          "retro": "Les fades surten als contes."
+        },
+        {
+          "text": "Un llibre de plantes",
+          "calaix": 0,
+          "retro": "Explica com són les plantes."
+        },
+        {
+          "text": "Una guia d'ocells",
+          "calaix": 0,
+          "retro": "Serveix per conèixer ocells reals."
+        },
+        {
+          "text": "Una pel·lícula de monstres",
+          "calaix": 1,
+          "retro": "Els monstres són inventats."
+        }
+      ],
+      "retro": {
+        "be": "Tots poden agradar-te, però no serveixen per al mateix.",
+        "revisa": "Pensa si passa al món real."
+      },
+      "pistes": [
+        "Has vist mai una fada?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Tria les bones fonts.",
+    "text": "La Mariama vol saber si les aranyes són insectes.",
+    "config": {
+      "eina": "fonts",
+      "pregunta": "Les aranyes són insectes?",
+      "fonts": [
+        {
+          "titol": "Guia de bestioles",
+          "tros": "Les aranyes tenen vuit potes. Els insectes, sis.",
+          "dades": {
+            "Qui ho diu?": "Un biòleg.",
+            "Com ho sap?": "Les observa amb una lupa."
+          },
+          "fiable": true,
+          "motiu": "Un biòleg estudia els éssers vius."
+        },
+        {
+          "titol": "Anunci d'un esprai",
+          "tros": "Totes les bestioles són insectes!",
+          "dades": {
+            "Qui ho diu?": "Una botiga.",
+            "Per què?": "Vol vendre l'esprai."
+          },
+          "fiable": false,
+          "motiu": "Vol vendre. No vol ensenyar."
+        },
+        {
+          "titol": "La mestra de ciències",
+          "tros": "No ho són. Compta-li les potes!",
+          "dades": {
+            "Qui ho diu?": "Una mestra.",
+            "Com ho sap?": "Ho ha estudiat i ho pots comprovar."
+          },
+          "fiable": true,
+          "motiu": "T'explica com ho pots comprovar."
+        }
+      ],
+      "retro": "Dues bones fonts diuen el mateix. Les aranyes no són insectes."
+    },
+    "pistes": [
+      "Pensa qui vol ensenyar i qui vol vendre.",
+      "Pots triar més d'una font."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

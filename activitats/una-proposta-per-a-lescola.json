@@ -1,0 +1,201 @@
+{
+  "id": "una-proposta-per-a-lescola",
+  "titol": "Una proposta per a l'escola",
+  "resum": "Prepareu una proposta sostenible i porteu-la al consell de delegats.",
+  "paraules": "participar proposta ODS escola delegats sostenible acord",
+  "motor": "quadern",
+  "icona": "institucio",
+  "area": "medi",
+  "cicle": 3,
+  "criteris": [
+    "medi.3.c6.2",
+    "medi.3.c6.3",
+    "medi.3.c9.1"
+  ],
+  "sabers": [
+    "medi.3.b9.6",
+    "medi.3.b8.1",
+    "medi.3.b9.2"
+  ],
+  "cobertura": "suport",
+  "durada": 90,
+  "estat": "esborrany",
+  "docent": "Cal que la proposta pugui arribar de debò a algú que la pugui acceptar: parleu abans amb l'equip directiu. Expliqueu la resposta, encara que sigui que no. Feu dues mesures, abans i després, perquè es vegi si hi ha canvi.",
+  "explora": {
+    "consigna": "Repartiu-vos els papers.",
+    "text": "Trieu un problema de l'escola: malbaratament, soroll, llum o residus.",
+    "config": {
+      "joc": "rols",
+      "material": "paper, una balança o un comptador segons el problema, i permís per observar.",
+      "rols": [
+        {
+          "nom": "Qui investiga",
+          "fa": [
+            "Mesura el problema amb dades.",
+            "Pregunta a qui hi treballa."
+          ]
+        },
+        {
+          "nom": "Qui escolta",
+          "fa": [
+            "Recull opinions diferents.",
+            "Apunta a qui podria perjudicar."
+          ]
+        },
+        {
+          "nom": "Qui redacta",
+          "fa": [
+            "Escriu la proposta en deu línies.",
+            "Hi posa qui, què i quan."
+          ]
+        },
+        {
+          "nom": "Qui modera",
+          "fa": [
+            "Dona la paraula per torns.",
+            "Llegeix els acords en veu alta."
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Trieu un problema que pugueu mesurar."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "Quina proposta té més possibilitats?",
+      "opcions": [
+        {
+          "text": "«Dos torns per apagar els llums al pati, durant un mes»",
+          "be": true,
+          "retro": "És concreta, barata i es pot comprovar."
+        },
+        {
+          "text": "«Que l'escola sigui sostenible»",
+          "retro": "No diu què s'ha de fer."
+        },
+        {
+          "text": "«Que canviïn totes les finestres demà»",
+          "retro": "Pot ser bona idea, però no és viable tan de pressa."
+        }
+      ],
+      "pistes": [
+        "Qui l'ha de fer? Quan?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Amb quin objectiu lliga cada acció?",
+      "calaixos": [
+        "Producció i consum",
+        "Reducció de desigualtats"
+      ],
+      "elements": [
+        {
+          "text": "Pesar el menjar que es llença",
+          "calaix": 0,
+          "retro": "Ajuda a malbaratar menys."
+        },
+        {
+          "text": "Un banc de material escolar per a tothom",
+          "calaix": 1,
+          "retro": "Ningú es queda sense per falta de diners."
+        },
+        {
+          "text": "Reparar joguines en lloc de llençar-les",
+          "calaix": 0,
+          "retro": "Allarga la vida dels objectes."
+        },
+        {
+          "text": "Una rampa a l'entrada",
+          "calaix": 1,
+          "retro": "Tothom hi pot accedir."
+        }
+      ],
+      "retro": {
+        "be": "Els objectius de desenvolupament sostenible parlen del planeta i també de les persones.",
+        "revisa": "Parla de recursos o de persones amb menys oportunitats?"
+      },
+      "pistes": [
+        "A qui beneficia?"
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "En un dia es llencen 9 kg de menjar al menjador. Quants en 5 dies?",
+      "resposta": 45,
+      "retro": {
+        "be": "9 × 5 = 45 kg en una setmana d'escola.",
+        "revisa": "Són 5 dies iguals."
+      },
+      "despres": "kg",
+      "errors": {
+        "14": "Has sumat. Cada dia són 9 kg."
+      },
+      "pistes": [
+        "Suma 9 cinc vegades."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Mitja classe no està d'acord amb la proposta. Què feu?",
+      "opcions": [
+        {
+          "text": "Els preguntem per què i la modifiquem",
+          "be": true,
+          "retro": "Un acord amb més gent dura més."
+        },
+        {
+          "text": "Votem ràpid, abans que convencin algú",
+          "retro": "Guanyar una votació no és convèncer."
+        },
+        {
+          "text": "La deixem córrer",
+          "retro": "Les objeccions serveixen per millorar."
+        }
+      ],
+      "pistes": [
+        "Què poden haver vist que vosaltres no?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "De la idea a l'acord.",
+    "text": "Mesureu abans i després de provar la vostra proposta.",
+    "config": {
+      "joc": "passos",
+      "passos": [
+        "Mesureu el problema i apunteu-ho.",
+        "Escriviu la proposta amb qui, què i quan.",
+        "Presenteu-la al consell i escolteu objeccions.",
+        "Proveu-la durant una setmana.",
+        "Torneu a mesurar i decidiu si continua."
+      ],
+      "registre": {
+        "titol": "El quadern de la proposta",
+        "files": [
+          "Abans",
+          "Després"
+        ],
+        "columnes": [
+          "Dies mesurats",
+          "Quantitat (kg, vegades o minuts)"
+        ]
+      },
+      "retro": {
+        "iguals": "No ha canviat. Cal més temps o una altra idea?",
+        "diferents": "Ha canviat! Ha millorat? Expliqueu-ho a tota l'escola."
+      }
+    },
+    "pistes": [
+      "Mesureu sempre de la mateixa manera.",
+      "Un no ben explicat també ensenya."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

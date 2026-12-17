@@ -1,0 +1,272 @@
+{
+  "id": "laigua-de-cada-dia",
+  "titol": "L'aigua de cada dia",
+  "resum": "Canvia els teus hàbits i mira quants litres d'aigua estalvies.",
+  "paraules": "aigua estalvi sequera hàbits sostenible litres",
+  "motor": "entorn",
+  "icona": "aigua",
+  "area": "medi",
+  "cicle": 2,
+  "criteris": [
+    "medi.2.c6.1",
+    "medi.2.c6.2",
+    "medi.2.c6.3"
+  ],
+  "sabers": [
+    "medi.2.b9.2",
+    "medi.2.b9.3",
+    "medi.2.b3.2"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "Els litres són aproximats i depenen de cada aparell: 10 litres per minut de dutxa, 9 la cisterna sencera, 4 la mitja i 6 per minut d'aixeta. No feu comparar el consum de cada casa: hi ha famílies que no poden triar. Relacioneu-ho amb les sequeres i amb el consum de l'agricultura i la indústria.",
+  "explora": {
+    "consigna": "Quanta aigua gastes?",
+    "text": "Canvia els hàbits sense deixar de rentar-te.",
+    "config": {
+      "eina": "combina",
+      "parts": [
+        {
+          "nom": "Minuts de dutxa",
+          "inici": 10,
+          "max": 15,
+          "valors": [
+            10,
+            1,
+            0
+          ]
+        },
+        {
+          "nom": "Cisterna sencera",
+          "inici": 5,
+          "max": 8,
+          "valors": [
+            9,
+            0,
+            1
+          ]
+        },
+        {
+          "nom": "Mitja cisterna",
+          "inici": 0,
+          "max": 8,
+          "valors": [
+            4,
+            0,
+            1
+          ]
+        },
+        {
+          "nom": "Minuts d'aixeta oberta",
+          "inici": 4,
+          "max": 10,
+          "valors": [
+            6,
+            0,
+            0
+          ]
+        }
+      ],
+      "indicadors": [
+        {
+          "nom": "Aigua",
+          "unitat": "litres",
+          "max": 80,
+          "avis": "Encara gastes molta aigua."
+        },
+        {
+          "nom": "Dutxa",
+          "unitat": "minuts",
+          "min": 4,
+          "avis": "Cal una dutxa d'uns quants minuts per quedar net."
+        },
+        {
+          "nom": "Vàter",
+          "unitat": "vegades",
+          "min": 5,
+          "avis": "Cal tirar la cadena cada vegada."
+        }
+      ]
+    },
+    "pistes": [
+      "Quin hàbit gasta més litres?",
+      "Tanca l'aixeta mentre et raspalles les dents."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "omple",
+      "consigna": "Una dutxa gasta 10 litres per minut. Quants n'estalvies si passes de 12 a 5 minuts?",
+      "resposta": 70,
+      "retro": {
+        "be": "Són 7 minuts menys: 7 × 10 = 70 litres.",
+        "revisa": "Primer busca quants minuts menys són."
+      },
+      "despres": "litres",
+      "errors": {
+        "7": "Aquests són els minuts. Cada minut són 10 litres.",
+        "50": "Això és el que gastes ara, no el que estalvies.",
+        "120": "Això és el que gastaves abans."
+      },
+      "pistes": [
+        "12 - 5 = 7."
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena el viatge de l'aigua.",
+      "elements": [
+        "Plou i s'omple el riu",
+        "Es fa potable",
+        "Arriba a l'aixeta",
+        "Es depura i torna al riu"
+      ],
+      "retro": {
+        "be": "Abans i després de casa, l'aigua necessita molta feina.",
+        "revisa": "Què passa abans d'obrir l'aixeta?"
+      },
+      "pistes": [
+        "Comença per la pluja."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "El riu del poble baixa amb escuma. Què és el primer que feu?",
+      "opcions": [
+        {
+          "text": "Busquem d'on ve i avisem l'ajuntament",
+          "be": true,
+          "retro": "Cal saber la causa per trobar una solució."
+        },
+        {
+          "text": "Hi llencem més aigua",
+          "retro": "La contaminació continuaria arribant."
+        },
+        {
+          "text": "Mirem cap a una altra banda",
+          "retro": "El problema no desapareix sol."
+        }
+      ],
+      "pistes": [
+        "Què cal saber per arreglar-ho?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Qui ho pot fer?",
+      "calaixos": [
+        "Jo, a casa",
+        "Entre tots, al poble"
+      ],
+      "elements": [
+        {
+          "text": "Tancar bé l'aixeta",
+          "calaix": 0,
+          "retro": "És un gest teu de cada dia."
+        },
+        {
+          "text": "Arreglar fuites dels carrers",
+          "calaix": 1,
+          "retro": "Se n'ocupa l'ajuntament amb els diners de tots."
+        },
+        {
+          "text": "Fer dutxes curtes",
+          "calaix": 0,
+          "retro": "Ho pots fer avui mateix."
+        },
+        {
+          "text": "Regar els parcs amb aigua depurada",
+          "calaix": 1,
+          "retro": "Cal una decisió de l'ajuntament."
+        }
+      ],
+      "retro": {
+        "be": "Calen els gestos petits i les decisions grans.",
+        "revisa": "Ho pots fer tot sol?"
+      },
+      "pistes": [
+        "Qui té la clau dels carrers?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Quatre persones i 300 litres.",
+    "text": "A casa de la Fàtima volen gastar com a màxim 300 litres aquest dissabte.",
+    "config": {
+      "eina": "combina",
+      "parts": [
+        {
+          "nom": "Dutxa curta",
+          "inici": 1,
+          "max": 4,
+          "valors": [
+            50,
+            1,
+            0
+          ]
+        },
+        {
+          "nom": "Bany",
+          "inici": 3,
+          "max": 4,
+          "valors": [
+            150,
+            1,
+            0
+          ]
+        },
+        {
+          "nom": "Rentadora plena",
+          "inici": 0,
+          "max": 4,
+          "valors": [
+            50,
+            0,
+            7
+          ]
+        },
+        {
+          "nom": "Rentadora mig buida",
+          "inici": 3,
+          "max": 4,
+          "valors": [
+            40,
+            0,
+            3
+          ]
+        }
+      ],
+      "indicadors": [
+        {
+          "nom": "Aigua",
+          "unitat": "litres",
+          "max": 300,
+          "avis": "Passen de 300 litres. Què gasta més?"
+        },
+        {
+          "nom": "Persones netes",
+          "unitat": "",
+          "min": 4,
+          "max": 4,
+          "avis": "A casa són quatre. Una dutxa o un bany per persona."
+        },
+        {
+          "nom": "Roba neta",
+          "unitat": "kg",
+          "min": 8,
+          "avis": "Han de rentar com a mínim 8 kg de roba."
+        }
+      ],
+      "retro": "Dutxes curtes i rentadores plenes: gasten menys i van igual de nets."
+    },
+    "pistes": [
+      "Un bany gasta com tres dutxes.",
+      "Quants quilos renta una rentadora plena?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

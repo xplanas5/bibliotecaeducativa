@@ -1,0 +1,223 @@
+{
+  "id": "una-infografia-entre-tots",
+  "titol": "Una infografia entre tots",
+  "resum": "Organitzeu dades, feu una infografia compartida i adapteu-la al públic.",
+  "paraules": "infografia digital col·laboratiu document compartit públic dades",
+  "motor": "quadern",
+  "icona": "dades",
+  "area": "medi",
+  "cicle": 3,
+  "criteris": [
+    "medi.3.c1.2",
+    "medi.3.c1.3",
+    "medi.3.c1.4",
+    "medi.3.c2.5"
+  ],
+  "sabers": [
+    "medi.3.b4.1",
+    "medi.3.b4.3",
+    "medi.3.b4.4"
+  ],
+  "cobertura": "suport",
+  "durada": 90,
+  "estat": "esborrany",
+  "docent": "Cal un espai de treball col·laboratiu del centre amb comptes educatius. Aquesta web només guia el procés i no desa cap treball. Comproveu les llicències de les imatges i els permisos del document abans de compartir-lo.",
+  "explora": {
+    "consigna": "Repartiu-vos els papers.",
+    "text": "Feu una infografia sobre una recerca vostra.",
+    "config": {
+      "joc": "rols",
+      "material": "un document compartit del centre i les dades de la vostra recerca.",
+      "rols": [
+        {
+          "nom": "Qui organitza",
+          "fa": [
+            "Crea el document i dona permisos.",
+            "Reparteix les parts i posa dates."
+          ]
+        },
+        {
+          "nom": "Qui dissenya",
+          "fa": [
+            "Tria dos o tres colors amb contrast.",
+            "Posa títols clars i curts."
+          ]
+        },
+        {
+          "nom": "Qui verifica",
+          "fa": [
+            "Contrasta cada dada amb dues fonts.",
+            "Escriu d'on surt cada imatge."
+          ]
+        },
+        {
+          "nom": "Qui adapta",
+          "fa": [
+            "Pensa qui la llegirà.",
+            "Canvia les paraules difícils."
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Acordeu primer a qui va dirigida."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "Voleu mostrar com ha canviat la pluja en dotze mesos. Què trieu?",
+      "opcions": [
+        {
+          "text": "Un gràfic de línies o de barres",
+          "be": true,
+          "retro": "Mostra el canvi al llarg del temps d'un cop d'ull."
+        },
+        {
+          "text": "Un paràgraf amb els dotze nombres",
+          "retro": "Costa molt de comparar."
+        },
+        {
+          "text": "Una foto de pluja",
+          "retro": "És bonica, però no dona dades."
+        }
+      ],
+      "pistes": [
+        "Què es veu més ràpid?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Com es treballa en un document compartit?",
+      "calaixos": [
+        "Ajuda l'equip",
+        "Complica la feina"
+      ],
+      "elements": [
+        {
+          "text": "Deixar un comentari amb un suggeriment",
+          "calaix": 0,
+          "retro": "L'altra persona decideix què en fa."
+        },
+        {
+          "text": "Esborrar el text d'algú sense avisar",
+          "calaix": 1,
+          "retro": "Primer cal parlar-ho."
+        },
+        {
+          "text": "Dir quina part fas",
+          "calaix": 0,
+          "retro": "Evita fer la feina dues vegades."
+        },
+        {
+          "text": "Compartir l'enllaç amb tot internet",
+          "calaix": 1,
+          "retro": "Només hi ha d'entrar l'equip."
+        }
+      ],
+      "retro": {
+        "be": "Parlar abans de canviar estalvia conflictes.",
+        "revisa": "Com et sentiries si t'ho fessin?"
+      },
+      "pistes": [
+        "Qui hauria de poder editar?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Ho heu d'explicar a primer i a les famílies. Què feu?",
+      "opcions": [
+        {
+          "text": "Dues versions: una amb dibuixos i una altra amb més dades",
+          "be": true,
+          "retro": "El missatge s'adapta a qui escolta."
+        },
+        {
+          "text": "La mateixa per a tothom",
+          "retro": "Un nen de sis anys i un adult no necessiten el mateix."
+        },
+        {
+          "text": "La de primer, però amb lletra més petita",
+          "retro": "La mida no canvia la dificultat."
+        }
+      ],
+      "pistes": [
+        "Què sap ja cada públic?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Quina imatge podeu fer servir?",
+      "calaixos": [
+        "Sí",
+        "No, sense permís"
+      ],
+      "elements": [
+        {
+          "text": "Una foto feta per l'equip",
+          "calaix": 0,
+          "retro": "És vostra."
+        },
+        {
+          "text": "Una imatge amb llicència lliure, citant l'autoria",
+          "calaix": 0,
+          "retro": "La llicència ho permet si se cita."
+        },
+        {
+          "text": "La primera que surt al cercador",
+          "calaix": 1,
+          "retro": "Que surti no vol dir que sigui lliure."
+        },
+        {
+          "text": "La foto d'un company sense preguntar-li",
+          "calaix": 1,
+          "retro": "Té dret a decidir sobre la seva imatge."
+        }
+      ],
+      "retro": {
+        "be": "Respectar l'autoria també és saber fer servir internet.",
+        "revisa": "Qui n'és l'autor? Ho permet?"
+      },
+      "pistes": [
+        "Ho has preguntat?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Primera versió i versió revisada.",
+    "text": "Intercanvieu-la amb un altre equip i milloreu-la.",
+    "config": {
+      "joc": "passos",
+      "passos": [
+        "Acordeu el públic i el missatge principal.",
+        "Repartiu les parts al document compartit.",
+        "Feu la primera versió.",
+        "Demaneu a un altre equip què no s'entén.",
+        "Reviseu-la i citeu totes les fonts."
+      ],
+      "registre": {
+        "titol": "El quadern de la infografia",
+        "files": [
+          "Primera versió",
+          "Versió revisada"
+        ],
+        "columnes": [
+          "Fonts citades",
+          "Paraules"
+        ]
+      },
+      "retro": {
+        "iguals": "Té les mateixes paraules. Què heu canviat de la imatge o l'ordre?",
+        "diferents": "El text ha canviat. El missatge principal es veu abans?"
+      }
+    },
+    "pistes": [
+      "Menys text acostuma a ser millor.",
+      "Feu-la mirar cinc segons a algú. Què en recorda?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

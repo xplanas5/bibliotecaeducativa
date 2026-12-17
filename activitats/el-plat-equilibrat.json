@@ -1,0 +1,368 @@
+{
+  "id": "el-plat-equilibrat",
+  "titol": "El plat equilibrat",
+  "resum": "Omple un plat amb verdura, cereals i proteïna, i decideix amb criteri.",
+  "paraules": "alimentació menú plat salut verdura llegums higiene microbis",
+  "motor": "entorn",
+  "icona": "plat",
+  "area": "medi",
+  "cicle": 2,
+  "criteris": [
+    "medi.2.c4.1",
+    "medi.2.c4.2"
+  ],
+  "sabers": [
+    "medi.2.b2.4",
+    "medi.2.b2.3"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "El repartiment és el del plat saludable: meitat verdura, un quart cereals i un quart proteïna. És una guia per al conjunt de la setmana. No parleu de pes, cossos ni calories i tingueu en compte al·lèrgies, creences i la situació de cada família.",
+  "explora": {
+    "consigna": "Omple les vuit parts.",
+    "text": "La meitat verdura, un quart cereals i un quart proteïna.",
+    "config": {
+      "eina": "combina",
+      "parts": [
+        {
+          "nom": "Amanida",
+          "inici": 1,
+          "max": 4,
+          "valors": [
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "nom": "Verdura cuita",
+          "inici": 0,
+          "max": 4,
+          "valors": [
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "nom": "Arròs integral",
+          "inici": 2,
+          "max": 4,
+          "valors": [
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "nom": "Pasta",
+          "inici": 3,
+          "max": 4,
+          "valors": [
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "nom": "Cigrons",
+          "inici": 0,
+          "max": 4,
+          "valors": [
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "nom": "Peix",
+          "inici": 1,
+          "max": 4,
+          "valors": [
+            1,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "indicadors": [
+        {
+          "nom": "Parts del plat",
+          "unitat": "de 8",
+          "min": 8,
+          "max": 8,
+          "avis": "El plat té vuit parts. Omple'l just."
+        },
+        {
+          "nom": "Verdura i hortalissa",
+          "unitat": "parts",
+          "min": 4,
+          "max": 4,
+          "avis": "La meitat del plat ha de ser verdura."
+        },
+        {
+          "nom": "Cereals",
+          "unitat": "parts",
+          "min": 2,
+          "max": 2,
+          "avis": "Un quart del plat són dues parts de cereals."
+        },
+        {
+          "nom": "Proteïna",
+          "unitat": "parts",
+          "min": 2,
+          "max": 2,
+          "avis": "Un quart del plat són dues parts de proteïna."
+        }
+      ]
+    },
+    "pistes": [
+      "La meitat de vuit són quatre parts.",
+      "Els cigrons són llegum: porten proteïna."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "classifica",
+      "consigna": "En quin grup va?",
+      "calaixos": [
+        "Verdura i hortalissa",
+        "Cereals",
+        "Proteïna"
+      ],
+      "elements": [
+        {
+          "text": "Pastanaga",
+          "calaix": 0,
+          "retro": "És una hortalissa."
+        },
+        {
+          "text": "Pa integral",
+          "calaix": 1,
+          "retro": "Es fa amb blat, que és un cereal."
+        },
+        {
+          "text": "Llenties",
+          "calaix": 2,
+          "retro": "Els llegums tenen molta proteïna."
+        },
+        {
+          "text": "Ou",
+          "calaix": 2,
+          "retro": "L'ou és un aliment ric en proteïna."
+        },
+        {
+          "text": "Mongeta tendra",
+          "calaix": 0,
+          "retro": "Es menja com a verdura."
+        }
+      ],
+      "retro": {
+        "be": "Un plat variat barreja els tres grups.",
+        "revisa": "Pensa de quina planta o animal ve."
+      },
+      "pistes": [
+        "D'on surt el pa?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Tens un refredat. Què protegeix més els altres?",
+      "opcions": [
+        {
+          "text": "Tapar-te amb el colze i rentar-te les mans",
+          "be": true,
+          "retro": "Així els microbis passen menys d'una persona a l'altra."
+        },
+        {
+          "text": "Esternudar a la mà",
+          "retro": "Després ho toques tot amb la mà."
+        },
+        {
+          "text": "Compartir l'ampolla d'aigua",
+          "retro": "La saliva porta microbis."
+        }
+      ],
+      "pistes": [
+        "Com viatgen els microbis?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "En Teo s'ha saltat l'esmorzar i a classe no es concentra. Què li proposes?",
+      "opcions": [
+        {
+          "text": "Fruita i un entrepà petit",
+          "be": true,
+          "retro": "Li donen energia per a tot el matí."
+        },
+        {
+          "text": "Una beguda energètica",
+          "retro": "No és per a infants i pot treure el son."
+        },
+        {
+          "text": "Esperar fins a dinar",
+          "retro": "El cos necessita energia per aprendre."
+        }
+      ],
+      "pistes": [
+        "Què necessita el cos al matí?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Un producte diu «Natural i saludable!» a la capsa. Què fas?",
+      "opcions": [
+        {
+          "text": "Llegeixo la llista d'ingredients",
+          "be": true,
+          "retro": "El primer ingredient és el que n'hi ha més."
+        },
+        {
+          "text": "Me'l crec, si ho diu la capsa",
+          "retro": "La capsa la fa qui ho vol vendre."
+        },
+        {
+          "text": "Trio el que té la mascota més divertida",
+          "retro": "La mascota no diu què hi ha a dins."
+        }
+      ],
+      "pistes": [
+        "Qui ha escrit la capsa?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Ve a dinar la Samira.",
+    "text": "La Samira no menja carn ni peix. Prepara-li un plat equilibrat.",
+    "config": {
+      "eina": "combina",
+      "parts": [
+        {
+          "nom": "Amanida",
+          "inici": 0,
+          "max": 4,
+          "valors": [
+            1,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nom": "Verdura cuita",
+          "inici": 1,
+          "max": 4,
+          "valors": [
+            1,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nom": "Arròs integral",
+          "inici": 0,
+          "max": 4,
+          "valors": [
+            1,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "nom": "Pasta",
+          "inici": 2,
+          "max": 4,
+          "valors": [
+            1,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "nom": "Cigrons",
+          "inici": 0,
+          "max": 4,
+          "valors": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "nom": "Peix",
+          "inici": 3,
+          "max": 4,
+          "valors": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ],
+      "indicadors": [
+        {
+          "nom": "Parts del plat",
+          "unitat": "de 8",
+          "min": 8,
+          "max": 8,
+          "avis": "El plat té vuit parts. Omple'l just."
+        },
+        {
+          "nom": "Verdura i hortalissa",
+          "unitat": "parts",
+          "min": 4,
+          "max": 4,
+          "avis": "La meitat del plat ha de ser verdura."
+        },
+        {
+          "nom": "Cereals",
+          "unitat": "parts",
+          "min": 2,
+          "max": 2,
+          "avis": "Un quart del plat són dues parts de cereals."
+        },
+        {
+          "nom": "Proteïna",
+          "unitat": "parts",
+          "min": 2,
+          "max": 2,
+          "avis": "Un quart del plat són dues parts de proteïna."
+        },
+        {
+          "nom": "Carn i peix",
+          "unitat": "parts",
+          "max": 0,
+          "avis": "La Samira no menja carn ni peix. Busca una altra proteïna."
+        }
+      ],
+      "retro": "La proteïna també pot venir dels llegums."
+    },
+    "pistes": [
+      "Quin aliment té proteïna i ve d'una planta?",
+      "Primer treu el peix."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

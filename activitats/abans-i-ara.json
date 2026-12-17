@@ -1,0 +1,215 @@
+{
+  "id": "abans-i-ara",
+  "titol": "Abans i ara",
+  "resum": "Compara com es vivia abans i com vivim ara.",
+  "paraules": "temps abans ara àvia família canvis història",
+  "motor": "entorn",
+  "icona": "temps",
+  "area": "medi",
+  "cicle": 1,
+  "criteris": [
+    "medi.1.c7.2",
+    "medi.1.c8.1"
+  ],
+  "sabers": [
+    "medi.1.b7.1",
+    "medi.1.b7.2"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Les èpoques són aproximades i cada família és diferent. Convideu persones grans a explicar-ho, o porteu objectes antics. No demaneu l'arbre genealògic: no tothom coneix o té els avis.",
+  "explora": {
+    "consigna": "Viatja en el temps.",
+    "text": "Què ha canviat? Què és igual?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Fa uns 60 anys",
+          "aspectes": {
+            "Escola": "Escrivia en paper i a la pissarra.",
+            "Trucar": "Amb un telèfon amb cable, a casa.",
+            "Jocs": "Corda, bales i fet i amagar.",
+            "Rentar": "Cada cop més cases tenien rentadora."
+          }
+        },
+        {
+          "nom": "Fa uns 30 anys",
+          "aspectes": {
+            "Escola": "Hi havia algun ordinador gros.",
+            "Trucar": "Amb telèfon de casa i cabines al carrer.",
+            "Jocs": "Corda, pilota i consoles.",
+            "Rentar": "Amb la rentadora."
+          }
+        },
+        {
+          "nom": "Ara",
+          "aspectes": {
+            "Escola": "Fem servir paper i també tauletes.",
+            "Trucar": "Amb un mòbil, des de qualsevol lloc.",
+            "Jocs": "Corda, pilota i jocs digitals.",
+            "Rentar": "Amb la rentadora."
+          }
+        }
+      ]
+    },
+    "pistes": [
+      "Compara fa 60 anys amb ara.",
+      "Busca un joc que surti sempre."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena la vida.",
+      "elements": [
+        "Soc un nadó",
+        "Camino sol",
+        "Vaig a l'escola",
+        "Soc una persona gran"
+      ],
+      "retro": {
+        "be": "Tothom creix en aquest ordre.",
+        "revisa": "Pensa què va passar primer."
+      },
+      "pistes": [
+        "Com eres quan vas néixer?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Ha canviat o és igual?",
+      "calaixos": [
+        "Ha canviat",
+        "És igual"
+      ],
+      "elements": [
+        {
+          "text": "El telèfon",
+          "calaix": 0,
+          "retro": "Abans tenia cable i ara cap a la butxaca."
+        },
+        {
+          "text": "Saltar a corda",
+          "calaix": 1,
+          "retro": "S'hi jugava abans i s'hi juga ara."
+        },
+        {
+          "text": "Les càmeres de fotos",
+          "calaix": 0,
+          "retro": "Ara també són dins del mòbil."
+        },
+        {
+          "text": "Explicar contes",
+          "calaix": 1,
+          "retro": "Sempre ens han agradat els contes."
+        }
+      ],
+      "retro": {
+        "be": "Unes coses canvien i altres duren molt de temps.",
+        "revisa": "Pensa si fa 60 anys es feia igual."
+      },
+      "pistes": [
+        "Què hi ha a la taula del principi?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Com sabem com era abans?",
+      "opcions": [
+        {
+          "text": "Preguntant i mirant fotos",
+          "be": true,
+          "retro": "Les persones grans i els objectes ens ho expliquen."
+        },
+        {
+          "text": "No es pot saber",
+          "retro": "Hi ha fotos, objectes i records!"
+        },
+        {
+          "text": "Inventant-ho",
+          "retro": "Si ho inventem, no sabrem què va passar."
+        }
+      ],
+      "pistes": [
+        "Qui ho va viure?"
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena el temps.",
+      "elements": [
+        "Abans-d'ahir",
+        "Ahir",
+        "Avui",
+        "Demà"
+      ],
+      "retro": {
+        "be": "Avui és ara. Demà encara ha d'arribar.",
+        "revisa": "Busca primer el dia més llunyà."
+      },
+      "pistes": [
+        "Quin dia és ara? Posa'l i mira què va abans."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "De quan és l'objecte?",
+    "text": "Hem trobat una capsa de records. On va cada cosa?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Fa uns 60 anys",
+          "aspectes": {
+            "Escola": "Escrivia en paper i a la pissarra.",
+            "Trucar": "Amb un telèfon amb cable, a casa.",
+            "Jocs": "Corda, bales i fet i amagar.",
+            "Rentar": "Cada cop més cases tenien rentadora."
+          }
+        },
+        {
+          "nom": "Ara",
+          "aspectes": {
+            "Escola": "Fem servir paper i també tauletes.",
+            "Trucar": "Amb un mòbil, des de qualsevol lloc.",
+            "Jocs": "Corda, pilota i jocs digitals.",
+            "Rentar": "Amb la rentadora."
+          }
+        }
+      ],
+      "casos": [
+        {
+          "text": "Una foto feta amb el mòbil.",
+          "lloc": 1,
+          "retro": "Fa 60 anys no hi havia mòbils."
+        },
+        {
+          "text": "Un telèfon negre amb cable.",
+          "lloc": 0,
+          "retro": "Els mòbils d'ara no tenen cable."
+        },
+        {
+          "text": "Una tauleta de l'escola.",
+          "lloc": 1,
+          "retro": "Les tauletes són d'ara."
+        },
+        {
+          "text": "Una foto d'escola en blanc i negre.",
+          "lloc": 0,
+          "retro": "Llavors moltes fotos eren en blanc i negre."
+        }
+      ],
+      "retro": "Els objectes ens expliquen com es vivia."
+    },
+    "pistes": [
+      "Necessita cable o no?",
+      "Mira la taula del principi."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

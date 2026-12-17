@@ -1,0 +1,280 @@
+{
+  "id": "una-finestra-al-passat",
+  "titol": "Una finestra al passat",
+  "resum": "Compara com vivia la gent en èpoques diferents i descobreix què en queda.",
+  "paraules": "història prehistòria romans edat mitjana temps fonts",
+  "motor": "entorn",
+  "icona": "temps",
+  "area": "medi",
+  "cicle": 2,
+  "criteris": [
+    "medi.2.c7.1",
+    "medi.2.c7.2",
+    "medi.2.c7.3"
+  ],
+  "sabers": [
+    "medi.2.b7.1",
+    "medi.2.b7.2",
+    "medi.2.b7.5"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "Les descripcions són generals: dins d'una època hi havia grans diferències entre rics i pobres, i també persones esclavitzades. Pregunteu sempre «i les dones, els infants i la gent pobra, com vivien?». Busqueu un rastre de cada època a prop vostre.",
+  "explora": {
+    "consigna": "Compara dues èpoques.",
+    "text": "Què ha canviat? Què s'assembla?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Prehistòria",
+          "quan": "abans de l'escriptura",
+          "aspectes": {
+            "Casa": "Coves, cabanes i, al final, petits poblats.",
+            "Menjar": "Cacen i recullen. Més tard, conreen.",
+            "Eines": "De pedra, os i fusta.",
+            "Com ho sabem?": "Per pintures, eines i restes."
+          }
+        },
+        {
+          "nom": "Època romana",
+          "quan": "fa uns 2000 anys",
+          "aspectes": {
+            "Casa": "Cases de ciutat i vil·les al camp.",
+            "Menjar": "Pa, oli, vi i llegums.",
+            "Eines": "De ferro. Fan calçades i aqüeductes.",
+            "Com ho sabem?": "Per edificis, monedes i textos en llatí."
+          }
+        },
+        {
+          "nom": "Edat mitjana",
+          "quan": "fa uns 800 anys",
+          "aspectes": {
+            "Casa": "Masies, viles amb muralla i castells.",
+            "Menjar": "Pa, sopes i verdures de l'hort.",
+            "Eines": "Molins d'aigua i arades.",
+            "Com ho sabem?": "Per castells, esglésies i pergamins."
+          }
+        },
+        {
+          "nom": "Avui",
+          "quan": "ara",
+          "aspectes": {
+            "Casa": "Pisos i cases amb llum i aigua.",
+            "Menjar": "Aliments de tot el món.",
+            "Eines": "Màquines elèctriques i digitals.",
+            "Com ho sabem?": "Hi vivim! I en deixem rastre."
+          }
+        }
+      ]
+    },
+    "pistes": [
+      "Fixa't en les eines.",
+      "Hi ha un aliment que surt més d'una vegada."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena les èpoques, de la més antiga a la més nova.",
+      "elements": [
+        "Prehistòria",
+        "Època romana",
+        "Edat mitjana",
+        "Avui"
+      ],
+      "retro": {
+        "be": "Cada època recull coses de l'anterior.",
+        "revisa": "Mira quants anys fa de cada una."
+      },
+      "pistes": [
+        "Quina és d'abans de l'escriptura?"
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "De quina època és la troballa?",
+      "config": {
+        "eina": "compara",
+        "llocs": [
+          {
+            "nom": "Prehistòria",
+            "quan": "abans de l'escriptura",
+            "aspectes": {
+              "Casa": "Coves, cabanes i, al final, petits poblats.",
+              "Menjar": "Cacen i recullen. Més tard, conreen.",
+              "Eines": "De pedra, os i fusta.",
+              "Com ho sabem?": "Per pintures, eines i restes."
+            }
+          },
+          {
+            "nom": "Època romana",
+            "quan": "fa uns 2000 anys",
+            "aspectes": {
+              "Casa": "Cases de ciutat i vil·les al camp.",
+              "Menjar": "Pa, oli, vi i llegums.",
+              "Eines": "De ferro. Fan calçades i aqüeductes.",
+              "Com ho sabem?": "Per edificis, monedes i textos en llatí."
+            }
+          },
+          {
+            "nom": "Edat mitjana",
+            "quan": "fa uns 800 anys",
+            "aspectes": {
+              "Casa": "Masies, viles amb muralla i castells.",
+              "Menjar": "Pa, sopes i verdures de l'hort.",
+              "Eines": "Molins d'aigua i arades.",
+              "Com ho sabem?": "Per castells, esglésies i pergamins."
+            }
+          },
+          {
+            "nom": "Avui",
+            "quan": "ara",
+            "aspectes": {
+              "Casa": "Pisos i cases amb llum i aigua.",
+              "Menjar": "Aliments de tot el món.",
+              "Eines": "Màquines elèctriques i digitals.",
+              "Com ho sabem?": "Hi vivim! I en deixem rastre."
+            }
+          }
+        ],
+        "casos": [
+          {
+            "text": "Una destral de pedra polida",
+            "lloc": 0,
+            "retro": "Encara no es feien eines de metall."
+          },
+          {
+            "text": "Una inscripció en llatí en un mur",
+            "lloc": 1,
+            "retro": "El llatí era la llengua dels romans."
+          },
+          {
+            "text": "Un pergamí sobre un castell i els seus pagesos",
+            "lloc": 2,
+            "retro": "Els castells i els pergamins són propis d'aquesta època."
+          },
+          {
+            "text": "Un telèfon trencat",
+            "lloc": 3,
+            "retro": "Els telèfons mòbils són d'ara."
+          }
+        ],
+        "retro": "Els objectes són pistes per entendre com es vivia."
+      },
+      "pistes": [
+        "De quin material és?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Per què moltes ciutats catalanes són on hi va haver una ciutat romana?",
+      "opcions": [
+        {
+          "text": "Perquè el lloc tenia camins, aigua o port",
+          "be": true,
+          "retro": "Un bon lloc continua sent bo segles després."
+        },
+        {
+          "text": "Per casualitat",
+          "retro": "Els llocs es triaven amb molta cura."
+        },
+        {
+          "text": "Perquè els romans hi van fer pisos",
+          "retro": "Els edificis han canviat. El que compta és el lloc."
+        }
+      ],
+      "pistes": [
+        "Què necessita una ciutat?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Per què es van construir muralles a l'edat mitjana?",
+      "opcions": [
+        {
+          "text": "Per protegir la gent i els béns",
+          "be": true,
+          "retro": "Hi havia guerres i atacs."
+        },
+        {
+          "text": "Perquè no entrés el fred",
+          "retro": "Una muralla no atura el fred."
+        },
+        {
+          "text": "Per fer ombra",
+          "retro": "Eren massa cares per fer només ombra."
+        }
+      ],
+      "pistes": [
+        "Què passava fora de la vila?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Què en queda, avui?",
+    "text": "Cada cosa d'avui ve del passat. De quina època?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Prehistòria",
+          "quan": "abans de l'escriptura",
+          "aspectes": {
+            "Casa": "Coves, cabanes i, al final, petits poblats.",
+            "Menjar": "Cacen i recullen. Més tard, conreen.",
+            "Eines": "De pedra, os i fusta.",
+            "Com ho sabem?": "Per pintures, eines i restes."
+          }
+        },
+        {
+          "nom": "Època romana",
+          "quan": "fa uns 2000 anys",
+          "aspectes": {
+            "Casa": "Cases de ciutat i vil·les al camp.",
+            "Menjar": "Pa, oli, vi i llegums.",
+            "Eines": "De ferro. Fan calçades i aqüeductes.",
+            "Com ho sabem?": "Per edificis, monedes i textos en llatí."
+          }
+        },
+        {
+          "nom": "Edat mitjana",
+          "quan": "fa uns 800 anys",
+          "aspectes": {
+            "Casa": "Masies, viles amb muralla i castells.",
+            "Menjar": "Pa, sopes i verdures de l'hort.",
+            "Eines": "Molins d'aigua i arades.",
+            "Com ho sabem?": "Per castells, esglésies i pergamins."
+          }
+        }
+      ],
+      "casos": [
+        {
+          "text": "Conreem blat i criem animals.",
+          "lloc": 0,
+          "retro": "Al final de la prehistòria es va començar a conrear i criar animals."
+        },
+        {
+          "text": "Moltes paraules catalanes venen del llatí.",
+          "lloc": 1,
+          "retro": "Els romans hi van portar el llatí."
+        },
+        {
+          "text": "Un carrer es diu «de la Muralla» i acaba en un castell.",
+          "lloc": 2,
+          "retro": "Molts castells i muralles són d'aquesta època."
+        }
+      ],
+      "retro": "El present està fet de trossos del passat."
+    },
+    "pistes": [
+      "Qui parlava llatí?",
+      "Torna a pensar en la taula del principi."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "id": "un-dia-de-24-hores",
+  "titol": "Un dia de 24 hores",
+  "resum": "Reparteix les hores del dia i pren decisions de salut amb criteri científic.",
+  "paraules": "son pantalles exercici hàbits salut vacunes antibiòtics",
+  "motor": "entorn",
+  "icona": "equilibri",
+  "area": "medi",
+  "cicle": 3,
+  "criteris": [
+    "medi.3.c4.1",
+    "medi.3.c4.2"
+  ],
+  "sabers": [
+    "medi.3.b2.4",
+    "medi.3.b2.2"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "Les recomanacions habituals per a aquesta edat són de 9 a 12 hores de son i una mitjana de 60 minuts diaris d'activitat física. Cada família té horaris diferents: no feu comparar dies reals en veu alta. El límit de pantalla de l'activitat és un acord per pensar, no una norma mèdica exacta.",
+  "explora": {
+    "consigna": "Arregla aquest dia.",
+    "text": "Dorm poc i mira molta pantalla. Què canviaries?",
+    "config": {
+      "eina": "combina",
+      "parts": [
+        {
+          "nom": "Dormir",
+          "inici": 7,
+          "max": 12,
+          "valors": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nom": "Escola i deures",
+          "inici": 7,
+          "max": 10,
+          "valors": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nom": "Moure's",
+          "inici": 0,
+          "max": 6,
+          "valors": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "nom": "Pantalla per distreure's",
+          "inici": 6,
+          "max": 10,
+          "valors": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "nom": "Família i amistats",
+          "inici": 1,
+          "max": 8,
+          "valors": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "nom": "Menjar i higiene",
+          "inici": 3,
+          "max": 6,
+          "valors": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "indicadors": [
+        {
+          "nom": "Hores del dia",
+          "unitat": "",
+          "min": 24,
+          "max": 24,
+          "avis": "Un dia té 24 hores justes."
+        },
+        {
+          "nom": "Son",
+          "unitat": "hores",
+          "min": 9,
+          "max": 12,
+          "avis": "A la teva edat cal dormir entre 9 i 12 hores."
+        },
+        {
+          "nom": "Escola i deures",
+          "unitat": "hores",
+          "min": 7,
+          "max": 7,
+          "avis": "És un dia d'escola: calen 7 hores."
+        },
+        {
+          "nom": "Moviment",
+          "unitat": "hores",
+          "min": 1,
+          "avis": "El cos necessita moure's més."
+        },
+        {
+          "nom": "Pantalla",
+          "unitat": "hores",
+          "max": 2,
+          "avis": "Hi ha massa pantalla. Què hi podries posar?"
+        },
+        {
+          "nom": "Família i amistats",
+          "unitat": "hores",
+          "min": 1,
+          "avis": "Falta estona per estar amb gent."
+        }
+      ]
+    },
+    "pistes": [
+      "Passa hores de pantalla a una altra cosa.",
+      "Les hores han de sumar sempre 24."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "La metgessa diu que tens un virus. Per què no et dona antibiòtic?",
+      "opcions": [
+        {
+          "text": "Els antibiòtics actuen contra bacteris, no contra virus",
+          "be": true,
+          "retro": "Prendre'n sense necessitat fa que els bacteris s'hi tornin resistents."
+        },
+        {
+          "text": "Perquè són massa cars",
+          "retro": "El motiu és que no serveixen contra els virus."
+        },
+        {
+          "text": "Perquè són només per a persones grans",
+          "retro": "Els infants també en prenen si hi ha una infecció per bacteris."
+        }
+      ],
+      "pistes": [
+        "Què és diferent entre un virus i un bacteri?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Què fa cada cosa?",
+      "calaixos": [
+        "Prevé la malaltia",
+        "Ajuda a curar-la"
+      ],
+      "elements": [
+        {
+          "text": "Vacunar-se",
+          "calaix": 0,
+          "retro": "Prepara el cos abans que arribi el microbi."
+        },
+        {
+          "text": "Rentar-se les mans",
+          "calaix": 0,
+          "retro": "Evita que els microbis entrin al cos."
+        },
+        {
+          "text": "Prendre el medicament que ha receptat la metgessa",
+          "calaix": 1,
+          "retro": "Es pren quan ja hi ha malaltia."
+        },
+        {
+          "text": "Fer repòs amb febre",
+          "calaix": 1,
+          "retro": "Dona forces al cos per recuperar-se."
+        }
+      ],
+      "retro": {
+        "be": "Prevenir protegeix també la gent del voltant.",
+        "revisa": "Es fa abans o després de posar-se malalt?"
+      },
+      "pistes": [
+        "Quan et vacunen, estàs malalt?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "En Dídac vol dormir millor. Quin pla es pot complir i comprovar?",
+      "opcions": [
+        {
+          "text": "Apagar pantalles a les 9 i apuntar a quina hora s'adorm",
+          "be": true,
+          "retro": "És concret i es pot mesurar."
+        },
+        {
+          "text": "Dormir més",
+          "retro": "No diu com ni quan."
+        },
+        {
+          "text": "No mirar mai més cap pantalla",
+          "retro": "És tan difícil que el deixarà aviat."
+        }
+      ],
+      "pistes": [
+        "Com sabrà si funciona?"
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Què fa el cos quan corres?",
+      "elements": [
+        "Els músculs demanen més oxigen",
+        "Respires més de pressa",
+        "El cor batega més ràpid",
+        "L'oxigen arriba als músculs"
+      ],
+      "retro": {
+        "be": "La respiració i la circulació treballen juntes.",
+        "revisa": "Segueix l'oxigen fins al múscul."
+      },
+      "pistes": [
+        "Comença pel múscul que treballa."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "El dia d'entrenament.",
+    "text": "La Jana té partit. Vol moure's 2 hores, 1 hora de pantalla com a màxim i 2 hores amb la família.",
+    "config": {
+      "eina": "combina",
+      "parts": [
+        {
+          "nom": "Dormir",
+          "inici": 8,
+          "max": 12,
+          "valors": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nom": "Escola i deures",
+          "inici": 7,
+          "max": 10,
+          "valors": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nom": "Moure's",
+          "inici": 1,
+          "max": 6,
+          "valors": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "nom": "Pantalla per distreure's",
+          "inici": 5,
+          "max": 10,
+          "valors": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "nom": "Família i amistats",
+          "inici": 0,
+          "max": 8,
+          "valors": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "nom": "Menjar i higiene",
+          "inici": 3,
+          "max": 6,
+          "valors": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "indicadors": [
+        {
+          "nom": "Hores del dia",
+          "unitat": "",
+          "min": 24,
+          "max": 24,
+          "avis": "Un dia té 24 hores justes."
+        },
+        {
+          "nom": "Son",
+          "unitat": "hores",
+          "min": 9,
+          "max": 12,
+          "avis": "A la teva edat cal dormir entre 9 i 12 hores."
+        },
+        {
+          "nom": "Escola i deures",
+          "unitat": "hores",
+          "min": 7,
+          "max": 7,
+          "avis": "És un dia d'escola: calen 7 hores."
+        },
+        {
+          "nom": "Moviment",
+          "unitat": "hores",
+          "min": 2,
+          "avis": "El cos necessita moure's més."
+        },
+        {
+          "nom": "Pantalla",
+          "unitat": "hores",
+          "max": 1,
+          "avis": "Hi ha massa pantalla. Què hi podries posar?"
+        },
+        {
+          "nom": "Família i amistats",
+          "unitat": "hores",
+          "min": 2,
+          "avis": "Falta estona per estar amb gent."
+        }
+      ],
+      "retro": "Les hores són limitades: triar-ne unes vol dir deixar-ne d'altres."
+    },
+    "pistes": [
+      "Comença pel son i el moviment.",
+      "Quantes hores queden per repartir?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

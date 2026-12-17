@@ -1,0 +1,243 @@
+{
+  "id": "hi-puc-confiar",
+  "titol": "Hi puc confiar?",
+  "resum": "Investiga qui ho diu, quan i per què abans de creure-t'ho.",
+  "paraules": "fonts fiables internet cercar web autor data privacitat",
+  "motor": "entorn",
+  "icona": "fonts",
+  "area": "medi",
+  "cicle": 2,
+  "criteris": [
+    "medi.2.c1.1",
+    "medi.2.c2.2"
+  ],
+  "sabers": [
+    "medi.2.b4.3",
+    "medi.2.b4.4"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Totes les fonts són inventades. Feu servir sempre les mateixes tres preguntes: qui ho diu, quan ho va dir i què en treu. Després, apliqueu-les a una cerca real del vostre projecte.",
+  "explora": {
+    "consigna": "Investiga cada font.",
+    "text": "Qui ho diu? De quan és? Què en vol treure?",
+    "config": {
+      "eina": "fonts",
+      "pregunta": "Les ratapinyades són perilloses?",
+      "fonts": [
+        {
+          "titol": "Museu de ciències naturals",
+          "tros": "Les nostres ratapinyades mengen insectes. No ataquen les persones.",
+          "dades": {
+            "Qui ho diu?": "L'equip de zoologia del museu.",
+            "De quan és?": "D'aquest any.",
+            "Què en vol treure?": "Informar."
+          },
+          "fiable": true,
+          "motiu": "Hi ha autoria experta, és recent i vol informar."
+        },
+        {
+          "titol": "Vídeo: «Ratapinyades assassines!»",
+          "tros": "No miris aquest vídeo de nit! Et quedaràs sense alè!",
+          "dades": {
+            "Qui ho diu?": "Un canal sense nom.",
+            "De quan és?": "No ho diu.",
+            "Què en vol treure?": "Moltes visites."
+          },
+          "fiable": false,
+          "motiu": "Vol espantar per tenir visites i no diu d'on ho treu."
+        },
+        {
+          "titol": "Guia de camp de la biblioteca",
+          "tros": "Si en trobes una, no la toquis i avisa una persona adulta.",
+          "dades": {
+            "Qui ho diu?": "Una biòloga, amb el seu nom.",
+            "De quan és?": "De fa tres anys.",
+            "Què en vol treure?": "Ensenyar a conèixer animals."
+          },
+          "fiable": true,
+          "motiu": "Sabem qui l'ha escrit i dona un consell prudent."
+        },
+        {
+          "titol": "Comentari en un xat",
+          "tros": "El cosí d'un amic diu que et xuclen la sang.",
+          "dades": {
+            "Qui ho diu?": "Algú que ho ha sentit a dir.",
+            "De quan és?": "D'ahir.",
+            "Què en vol treure?": "Fer conversa."
+          },
+          "fiable": false,
+          "motiu": "És recent, però ningú sap si és cert."
+        }
+      ]
+    },
+    "pistes": [
+      "Un títol que espanta és un bon senyal d'alerta.",
+      "Dues fonts diferents diuen el mateix?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "Quina cerca és millor per saber què mengen les ratapinyades?",
+      "opcions": [
+        {
+          "text": "ratapinyada alimentació",
+          "be": true,
+          "retro": "Dues paraules clau i prou."
+        },
+        {
+          "text": "ratapinyada",
+          "retro": "Sortiran fotos, disfresses i pel·lícules."
+        },
+        {
+          "text": "m'agradaria molt saber coses d'animals",
+          "retro": "Té moltes paraules, però no diu quin animal."
+        }
+      ],
+      "pistes": [
+        "Quines són les paraules importants?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Ho puc escriure en una web?",
+      "calaixos": [
+        "Sí",
+        "No, pregunto abans"
+      ],
+      "elements": [
+        {
+          "text": "El tema que busco",
+          "calaix": 0,
+          "retro": "Cal escriure'l per trobar informació."
+        },
+        {
+          "text": "La meva adreça",
+          "calaix": 1,
+          "retro": "És una dada personal."
+        },
+        {
+          "text": "El nom de l'escola i el meu",
+          "calaix": 1,
+          "retro": "Amb això algú et podria trobar."
+        },
+        {
+          "text": "El nom d'una planta",
+          "calaix": 0,
+          "retro": "No diu res de tu."
+        }
+      ],
+      "retro": {
+        "be": "Les teves dades són teves. Si te les demanen, pregunta a una persona adulta.",
+        "revisa": "Pensa si algú podria saber qui ets."
+      },
+      "pistes": [
+        "Què diu de tu cada cosa?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Dues webs diuen coses diferents. Què fas?",
+      "opcions": [
+        {
+          "text": "En busco una tercera i miro qui les ha escrit",
+          "be": true,
+          "retro": "Contrastar ajuda a decidir."
+        },
+        {
+          "text": "Em quedo la primera que ha sortit",
+          "retro": "Sortir primera no vol dir que sigui la millor."
+        },
+        {
+          "text": "Trio la que té més colors",
+          "retro": "El disseny no diu si és certa."
+        }
+      ],
+      "pistes": [
+        "Com sabries qui té raó?"
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena una bona cerca.",
+      "elements": [
+        "Escric la pregunta",
+        "Trio les paraules clau",
+        "Miro qui ha fet cada web",
+        "Ho escric amb les meves paraules"
+      ],
+      "retro": {
+        "be": "Copiar i enganxar no és aprendre.",
+        "revisa": "Què necessites saber abans de buscar?"
+      },
+      "pistes": [
+        "Acaba amb el teu text."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Prepara la recerca.",
+    "text": "La classe vol saber si cal donar pa als ànecs. Marca les fonts que faries servir.",
+    "config": {
+      "eina": "fonts",
+      "pregunta": "És bo donar pa als ànecs?",
+      "fonts": [
+        {
+          "titol": "Web d'un parc natural",
+          "tros": "El pa no els alimenta bé i embruta l'aigua.",
+          "dades": {
+            "Qui ho diu?": "Les guardes del parc.",
+            "De quan és?": "De l'any passat.",
+            "Què en vol treure?": "Protegir els animals."
+          },
+          "fiable": true,
+          "motiu": "Les guardes hi treballen i expliquen el motiu."
+        },
+        {
+          "titol": "Anunci de pa sec",
+          "tros": "Compra el nostre pa! Als ànecs els encanta!",
+          "dades": {
+            "Qui ho diu?": "Una marca de pa.",
+            "De quan és?": "D'aquest mes.",
+            "Què en vol treure?": "Vendre pa."
+          },
+          "fiable": false,
+          "motiu": "Que els agradi no vol dir que els vagi bé. A més, vol vendre."
+        },
+        {
+          "titol": "Conte de l'ànec golós",
+          "tros": "L'ànec va menjar cent pans i va volar fins a la lluna.",
+          "dades": {
+            "Qui ho diu?": "Un escriptor de contes.",
+            "De quan és?": "De fa deu anys.",
+            "Què en vol treure?": "Fer-nos passar una bona estona."
+          },
+          "fiable": false,
+          "motiu": "És un bon conte, però no explica fets."
+        },
+        {
+          "titol": "Entrevista a una veterinària",
+          "tros": "És millor no donar-los menjar i observar-los de lluny.",
+          "dades": {
+            "Qui ho diu?": "Una veterinària d'aus.",
+            "De quan és?": "De fa dos anys.",
+            "Què en vol treure?": "Informar."
+          },
+          "fiable": true,
+          "motiu": "És experta en aus i el consell coincideix amb el del parc."
+        }
+      ],
+      "retro": "Dues fonts expertes diuen el mateix i expliquen per què."
+    },
+    "pistes": [
+      "Qui hi guanya alguna cosa?",
+      "Pots marcar més d'una font."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

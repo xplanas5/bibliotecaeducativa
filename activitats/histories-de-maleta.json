@@ -1,0 +1,302 @@
+{
+  "id": "histories-de-maleta",
+  "titol": "Històries de maleta",
+  "resum": "Coneix quatre persones que van marxar i entén per què ho van fer.",
+  "paraules": "migracions marxar refugiats feina drets diversitat",
+  "motor": "entorn",
+  "icona": "camins",
+  "area": "medi",
+  "cicle": 2,
+  "criteris": [
+    "medi.2.c9.2",
+    "medi.2.c10.2"
+  ],
+  "sabers": [
+    "medi.2.b6.5",
+    "medi.2.b8.2",
+    "medi.2.b8.1"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "Les quatre persones són inventades, però els motius són reals. No demaneu a ningú que expliqui la seva història si no ho vol. Remarqueu que també ha marxat molta gent de Catalunya, i que migrar i refugiar-se no és el mateix.",
+  "explora": {
+    "consigna": "Compara dues històries.",
+    "text": "Per què van marxar? Què van aportar?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Rosario",
+          "aspectes": {
+            "D'on i cap a on?": "D'Andalusia a Terrassa, l'any 1960.",
+            "Per què?": "Al poble no hi havia feina.",
+            "Què va deixar?": "Els pares i el camp.",
+            "Què hi va aportar?": "Va treballar a una fàbrica de teixits."
+          }
+        },
+        {
+          "nom": "Enric",
+          "aspectes": {
+            "D'on i cap a on?": "De Girona a Mèxic, l'any 1939.",
+            "Per què?": "Fugia de la guerra i la dictadura.",
+            "Què va deixar?": "La casa i l'escola on feia classe.",
+            "Què hi va aportar?": "Va fer de mestre a Mèxic."
+          }
+        },
+        {
+          "nom": "Awa",
+          "aspectes": {
+            "D'on i cap a on?": "Del Senegal a Salt, fa deu anys.",
+            "Per què?": "Volia una vida millor per a la família.",
+            "Què va deixar?": "Les germanes i el mar.",
+            "Què hi va aportar?": "Cuida persones grans i parla quatre llengües."
+          }
+        },
+        {
+          "nom": "Jordi",
+          "aspectes": {
+            "D'on i cap a on?": "De Vic a Alemanya, fa tres anys.",
+            "Per què?": "Hi va trobar feina d'enginyer.",
+            "Què va deixar?": "Les amistats i la colla castellera.",
+            "Què hi va aportar?": "Dissenya trens."
+          }
+        }
+      ]
+    },
+    "pistes": [
+      "Compara l'Enric i la Rosario.",
+      "Busca qui va marxar de Catalunya."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "De qui parlem?",
+      "config": {
+        "eina": "compara",
+        "llocs": [
+          {
+            "nom": "Rosario",
+            "aspectes": {
+              "D'on i cap a on?": "D'Andalusia a Terrassa, l'any 1960.",
+              "Per què?": "Al poble no hi havia feina.",
+              "Què va deixar?": "Els pares i el camp.",
+              "Què hi va aportar?": "Va treballar a una fàbrica de teixits."
+            }
+          },
+          {
+            "nom": "Enric",
+            "aspectes": {
+              "D'on i cap a on?": "De Girona a Mèxic, l'any 1939.",
+              "Per què?": "Fugia de la guerra i la dictadura.",
+              "Què va deixar?": "La casa i l'escola on feia classe.",
+              "Què hi va aportar?": "Va fer de mestre a Mèxic."
+            }
+          },
+          {
+            "nom": "Awa",
+            "aspectes": {
+              "D'on i cap a on?": "Del Senegal a Salt, fa deu anys.",
+              "Per què?": "Volia una vida millor per a la família.",
+              "Què va deixar?": "Les germanes i el mar.",
+              "Què hi va aportar?": "Cuida persones grans i parla quatre llengües."
+            }
+          },
+          {
+            "nom": "Jordi",
+            "aspectes": {
+              "D'on i cap a on?": "De Vic a Alemanya, fa tres anys.",
+              "Per què?": "Hi va trobar feina d'enginyer.",
+              "Què va deixar?": "Les amistats i la colla castellera.",
+              "Què hi va aportar?": "Dissenya trens."
+            }
+          }
+        ],
+        "casos": [
+          {
+            "text": "Si es quedava, corria perill.",
+            "lloc": 1,
+            "retro": "Fugia de la guerra. Era un refugiat."
+          },
+          {
+            "text": "Al seu poble d'Andalusia no trobava feina.",
+            "lloc": 0,
+            "retro": "Va anar a Terrassa a treballar al tèxtil."
+          },
+          {
+            "text": "Va marxar de Catalunya per fer trens.",
+            "lloc": 3,
+            "retro": "També hi ha gent que marxa d'aquí."
+          },
+          {
+            "text": "Va venir d'Àfrica i cuida persones grans.",
+            "lloc": 2,
+            "retro": "Va venir del Senegal."
+          }
+        ],
+        "retro": "Cada persona té una història i uns motius."
+      },
+      "pistes": [
+        "Mira el lloc i el motiu."
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Marxa obligada o perquè ho ha triat?",
+      "calaixos": [
+        "Gairebé no pot triar",
+        "Pot triar"
+      ],
+      "elements": [
+        {
+          "text": "Hi ha una guerra",
+          "calaix": 0,
+          "retro": "Marxar és salvar la vida."
+        },
+        {
+          "text": "Vol estudiar un any a fora",
+          "calaix": 1,
+          "retro": "És una decisió pròpia."
+        },
+        {
+          "text": "Una sequera s'ha endut les collites",
+          "calaix": 0,
+          "retro": "Sense menjar, no es pot quedar."
+        },
+        {
+          "text": "Li agrada una altra ciutat",
+          "calaix": 1,
+          "retro": "Ho ha triat."
+        }
+      ],
+      "retro": {
+        "be": "No tothom que marxa ho vol fer.",
+        "revisa": "Què passaria si es quedés?"
+      },
+      "pistes": [
+        "Hi ha perill?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Arriba una companya nova que encara no parla català. Què l'ajuda més?",
+      "opcions": [
+        {
+          "text": "Seure amb ella i ensenyar-li paraules jugant",
+          "be": true,
+          "retro": "Aprèn més de pressa si se sent acompanyada."
+        },
+        {
+          "text": "Esperar que l'aprengui per parlar-hi",
+          "retro": "Sola és molt més difícil aprendre'l."
+        },
+        {
+          "text": "Parlar-li molt fort",
+          "retro": "Hi sent bé. El que li falta són paraules."
+        }
+      ],
+      "pistes": [
+        "Què t'ajudaria a tu?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Algú diu: «Que se'n vagi al seu país». Què fas?",
+      "opcions": [
+        {
+          "text": "Dic que això fa mal i que té els mateixos drets",
+          "be": true,
+          "retro": "Defensar algú també et toca a tu."
+        },
+        {
+          "text": "Callo perquè no va amb mi",
+          "retro": "El silenci deixa sola la persona."
+        },
+        {
+          "text": "L'insulto",
+          "retro": "Un altre insult no arregla el primer."
+        }
+      ],
+      "pistes": [
+        "Com es defensa algú sense fer més mal?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "La maleta de records.",
+    "text": "Algú ha barrejat els objectes. De qui és cada un?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Rosario",
+          "aspectes": {
+            "D'on i cap a on?": "D'Andalusia a Terrassa, l'any 1960.",
+            "Per què?": "Al poble no hi havia feina.",
+            "Què va deixar?": "Els pares i el camp.",
+            "Què hi va aportar?": "Va treballar a una fàbrica de teixits."
+          }
+        },
+        {
+          "nom": "Enric",
+          "aspectes": {
+            "D'on i cap a on?": "De Girona a Mèxic, l'any 1939.",
+            "Per què?": "Fugia de la guerra i la dictadura.",
+            "Què va deixar?": "La casa i l'escola on feia classe.",
+            "Què hi va aportar?": "Va fer de mestre a Mèxic."
+          }
+        },
+        {
+          "nom": "Awa",
+          "aspectes": {
+            "D'on i cap a on?": "Del Senegal a Salt, fa deu anys.",
+            "Per què?": "Volia una vida millor per a la família.",
+            "Què va deixar?": "Les germanes i el mar.",
+            "Què hi va aportar?": "Cuida persones grans i parla quatre llengües."
+          }
+        },
+        {
+          "nom": "Jordi",
+          "aspectes": {
+            "D'on i cap a on?": "De Vic a Alemanya, fa tres anys.",
+            "Per què?": "Hi va trobar feina d'enginyer.",
+            "Què va deixar?": "Les amistats i la colla castellera.",
+            "Què hi va aportar?": "Dissenya trens."
+          }
+        }
+      ],
+      "casos": [
+        {
+          "text": "Un llibre de lectura amb què va ensenyar a Mèxic.",
+          "lloc": 1,
+          "retro": "Era mestre i va anar a Mèxic."
+        },
+        {
+          "text": "Un bitllet de tren d'Andalusia a Terrassa.",
+          "lloc": 0,
+          "retro": "Va fer aquell viatge el 1960."
+        },
+        {
+          "text": "Una samarreta de la colla i un plànol d'un tren.",
+          "lloc": 3,
+          "retro": "Era casteller i és enginyer."
+        },
+        {
+          "text": "Una foto de les germanes a la platja de Dakar.",
+          "lloc": 2,
+          "retro": "Dakar és la capital del Senegal."
+        }
+      ],
+      "retro": "Quatre maletes, quatre vides. A la teva família n'hi ha alguna?"
+    },
+    "pistes": [
+      "Quin ofici tenia cadascú?",
+      "D'on venia cada persona?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

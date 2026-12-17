@@ -1,0 +1,340 @@
+{
+  "id": "el-got-que-no-es-refreda",
+  "titol": "El got que no es refreda",
+  "resum": "Prova materials i tapes per guardar la calor del brou.",
+  "paraules": "calor temperatura aïllant conductor experiment termòmetre",
+  "motor": "laboratori",
+  "icona": "laboratori",
+  "area": "medi",
+  "cicle": 2,
+  "criteris": [
+    "medi.2.c2.1",
+    "medi.2.c2.3",
+    "medi.2.c2.4"
+  ],
+  "sabers": [
+    "medi.2.b1.1",
+    "medi.2.b1.2",
+    "medi.2.b3.1"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "Les temperatures són simulades i orientatives. A l'aula, feu-ho amb aigua tèbia, mai bullent, i un termòmetre. Una idea habitual que cal discutir: la llana no fa calor, sinó que frena la calor que marxa; per això també pot conservar fred un gel.",
+  "explora": {
+    "consigna": "Guarda la calor del brou.",
+    "text": "Els dos gots comencen a 80 °C i l'habitació és a 20 °C. Digues què creus que passarà.",
+    "config": {
+      "dibuix": "got",
+      "nomTest": "Got",
+      "variables": [
+        {
+          "id": "got",
+          "nom": "Material del got",
+          "defecte": "metall",
+          "opcions": {
+            "metall": {
+              "nom": "Metall",
+              "efecte": {
+                "graus": 0.7
+              }
+            },
+            "fusta": {
+              "nom": "Fusta",
+              "efecte": {
+                "graus": 0.9
+              }
+            }
+          }
+        },
+        {
+          "id": "roba",
+          "nom": "Embolcall",
+          "defecte": "res",
+          "opcions": {
+            "res": {
+              "nom": "Cap",
+              "efecte": {
+                "graus": 0.6
+              }
+            },
+            "coto": {
+              "nom": "Cotó",
+              "efecte": {
+                "graus": 0.75
+              }
+            },
+            "llana": {
+              "nom": "Llana",
+              "efecte": {
+                "graus": 0.9
+              }
+            }
+          }
+        },
+        {
+          "id": "tapa",
+          "nom": "Tapa",
+          "defecte": "no",
+          "opcions": {
+            "no": {
+              "nom": "Sense",
+              "efecte": {
+                "graus": 0.7
+              }
+            },
+            "si": {
+              "nom": "Amb tapa",
+              "efecte": {
+                "graus": 0.95
+              }
+            }
+          }
+        }
+      ],
+      "mesures": {
+        "graus": {
+          "nom": "Temperatura",
+          "unitat": " °C",
+          "inici": 20,
+          "base": 60
+        }
+      },
+      "compara": "graus",
+      "prediccio": "Quin got estarà més calent?",
+      "accio": "Deixa passar 30 minuts",
+      "inicials": [
+        {},
+        {
+          "got": "fusta"
+        }
+      ]
+    },
+    "pistes": [
+      "Canvia només una cosa i deixa les altres iguals.",
+      "Apunta quin canvi guarda més la calor."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "Per què l'olla és de metall i el mànec de fusta?",
+      "opcions": [
+        {
+          "text": "El metall deixa passar la calor i la fusta la frena",
+          "be": true,
+          "retro": "Així s'escalfa el menjar i no et cremes la mà."
+        },
+        {
+          "text": "Perquè la fusta pesa menys",
+          "retro": "El pes no és el motiu. Pensa què passaria si toquessis metall calent."
+        },
+        {
+          "text": "Perquè la fusta fa fred",
+          "retro": "La fusta no fa fred. Frena la calor."
+        }
+      ],
+      "pistes": [
+        "Què notes si toques una cullera dins la sopa?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Condueix bé la calor o la frena?",
+      "calaixos": [
+        "Condueix bé",
+        "Frena la calor"
+      ],
+      "elements": [
+        {
+          "text": "Cullera d'acer",
+          "calaix": 0,
+          "retro": "Els metalls condueixen bé la calor."
+        },
+        {
+          "text": "Jersei de llana",
+          "calaix": 1,
+          "retro": "L'aire que hi ha entre els fils frena la calor."
+        },
+        {
+          "text": "Paella de ferro",
+          "calaix": 0,
+          "retro": "El ferro és un metall."
+        },
+        {
+          "text": "Suro",
+          "calaix": 1,
+          "retro": "El suro té moltes bombolles d'aire."
+        }
+      ],
+      "retro": {
+        "be": "Els aïllants acostumen a tenir aire atrapat.",
+        "revisa": "Busca quins són metalls."
+      },
+      "pistes": [
+        "Quins notes freds quan els toques?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "En Jan embolica un gelat amb llana. Què passarà?",
+      "opcions": [
+        {
+          "text": "Es fondrà més a poc a poc",
+          "be": true,
+          "retro": "La llana frena la calor que ve de fora."
+        },
+        {
+          "text": "Es fondrà de seguida perquè la llana escalfa",
+          "retro": "La llana no fa calor. Només frena el pas de la calor."
+        },
+        {
+          "text": "Es tornarà més fred",
+          "retro": "Cap embolcall refreda: només pot conservar."
+        }
+      ],
+      "pistes": [
+        "D'on ve la calor que fon el gelat?"
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "El brou era a 80 °C i ara és a 56 °C. Quants graus ha baixat?",
+      "resposta": 24,
+      "retro": {
+        "be": "80 - 56 = 24 graus.",
+        "revisa": "Busca la diferència entre les dues temperatures."
+      },
+      "despres": "°C",
+      "errors": {
+        "136": "Has sumat. La temperatura ha baixat: cal restar.",
+        "34": "Revisa la resta: 80 - 50 són 30, i encara en treus 6."
+      },
+      "pistes": [
+        "Compta del 56 al 80."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Brou per a l'excursió.",
+    "text": "L'Aina creu que la llana guarda la calor. Dissenya una prova justa per comprovar-ho.",
+    "config": {
+      "dibuix": "got",
+      "nomTest": "Got",
+      "variables": [
+        {
+          "id": "got",
+          "nom": "Material del got",
+          "defecte": "metall",
+          "opcions": {
+            "metall": {
+              "nom": "Metall",
+              "efecte": {
+                "graus": 0.7
+              }
+            },
+            "fusta": {
+              "nom": "Fusta",
+              "efecte": {
+                "graus": 0.9
+              }
+            }
+          }
+        },
+        {
+          "id": "roba",
+          "nom": "Embolcall",
+          "defecte": "res",
+          "opcions": {
+            "res": {
+              "nom": "Cap",
+              "efecte": {
+                "graus": 0.6
+              }
+            },
+            "coto": {
+              "nom": "Cotó",
+              "efecte": {
+                "graus": 0.75
+              }
+            },
+            "llana": {
+              "nom": "Llana",
+              "efecte": {
+                "graus": 0.9
+              }
+            }
+          }
+        },
+        {
+          "id": "tapa",
+          "nom": "Tapa",
+          "defecte": "no",
+          "opcions": {
+            "no": {
+              "nom": "Sense",
+              "efecte": {
+                "graus": 0.7
+              }
+            },
+            "si": {
+              "nom": "Amb tapa",
+              "efecte": {
+                "graus": 0.95
+              }
+            }
+          }
+        }
+      ],
+      "mesures": {
+        "graus": {
+          "nom": "Temperatura",
+          "unitat": " °C",
+          "inici": 20,
+          "base": 60
+        }
+      },
+      "compara": "graus",
+      "prediccio": "Quin got estarà més calent?",
+      "accio": "Deixa passar 30 minuts",
+      "inicials": [
+        {
+          "roba": "llana",
+          "tapa": "si"
+        },
+        {
+          "got": "fusta"
+        }
+      ],
+      "objectiu": {
+        "variable": "roba",
+        "calComparar": "llana",
+        "pregunta": "Què pot dir l'Aina?",
+        "retroProva": "Encara no és una prova justa. Canvia només l'embolcall i fes que un got porti llana.",
+        "conclusions": [
+          {
+            "text": "Amb llana, el brou es refreda més a poc a poc.",
+            "be": true,
+            "retro": "Ho saps perquè només has canviat l'embolcall."
+          },
+          {
+            "text": "La llana ha escalfat el brou.",
+            "retro": "Ara és a menys de 80 °C. S'ha refredat, però més a poc a poc."
+          },
+          {
+            "text": "L'embolcall no canvia res.",
+            "retro": "Compara les dues temperatures al quadern."
+          }
+        ]
+      }
+    },
+    "pistes": [
+      "El got i la tapa han de ser iguals.",
+      "Compara un got amb llana i un sense embolcall."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "id": "el-grup-de-la-classe",
+  "titol": "El grup de la classe",
+  "resum": "Decideix què fas quan un grup de missatges es complica.",
+  "paraules": "xarxes mòbil ciberassetjament emocions captura privacitat ajuda",
+  "motor": "entorn",
+  "icona": "conversa",
+  "area": "medi",
+  "cicle": 3,
+  "criteris": [
+    "medi.3.c4.3",
+    "medi.3.c10.2"
+  ],
+  "sabers": [
+    "medi.3.b2.4",
+    "medi.3.b4.5",
+    "medi.3.b8.2"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "El ciberassetjament és un tema seriós. Abans de començar, digueu a qui poden acudir al centre i recordeu el telèfon gratuït 116 111 d'atenció a la infància. Si detecteu un cas, activeu el protocol del centre i no el treballeu en públic.",
+  "explora": {
+    "consigna": "Arriba un missatge.",
+    "text": "Prova els camins i mira com acaba cadascun.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "Algú penja al grup una foto ridícula de la Laia. Tothom hi posa rialles.",
+          "opcions": [
+            {
+              "text": "Escric que esborrin la foto.",
+              "va": "demano"
+            },
+            {
+              "text": "Hi poso una rialla, com els altres.",
+              "va": "rialla"
+            },
+            {
+              "text": "Surto del grup i no dic res.",
+              "va": "surto"
+            }
+          ]
+        },
+        "demano": {
+          "text": "Un noi contesta: «Només és una broma».",
+          "opcions": [
+            {
+              "text": "Parlo amb la Laia i avisem una persona adulta.",
+              "va": "aviso"
+            },
+            {
+              "text": "Penjo una foto ridícula del noi.",
+              "va": "venjo"
+            }
+          ]
+        },
+        "rialla": {
+          "text": "La Laia veu 23 rialles i l'endemà no ve a l'escola.",
+          "final": "revisa",
+          "retro": "Cada rialla sembla petita. Juntes pesen molt."
+        },
+        "surto": {
+          "text": "La foto arriba a dos grups més.",
+          "final": "revisa",
+          "retro": "Protegir-te està bé, però la Laia continua sola."
+        },
+        "aviso": {
+          "text": "La foto s'esborra i la Laia sap que no està sola.",
+          "final": "be",
+          "retro": "Avisar no és acusar: és protegir."
+        },
+        "venjo": {
+          "text": "Ara hi ha dues persones humiliades.",
+          "final": "revisa",
+          "retro": "Respondre igual fa créixer el problema."
+        }
+      }
+    },
+    "pistes": [
+      "Com se sent la Laia en cada final?",
+      "Que sigui broma ho decideix qui la rep."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "T'han enviat una captura d'una conversa privada. Què fas?",
+      "opcions": [
+        {
+          "text": "No la reenvio i aviso qui surt a la captura",
+          "be": true,
+          "retro": "Reenviar-la multiplica el dany."
+        },
+        {
+          "text": "La reenvio només a una amiga",
+          "retro": "Així és com s'escampa."
+        },
+        {
+          "text": "La guardo per si de cas",
+          "retro": "Primer pensa en qui hi surt i què voldria."
+        }
+      ],
+      "pistes": [
+        "De qui és aquella conversa?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "És un conflicte o és assetjament?",
+      "calaixos": [
+        "Conflicte puntual",
+        "Pot ser assetjament"
+      ],
+      "elements": [
+        {
+          "text": "Dues amigues discuteixen per un joc",
+          "calaix": 0,
+          "retro": "Estan en igualtat i ho poden parlar."
+        },
+        {
+          "text": "Cada dia insulten el mateix noi",
+          "calaix": 1,
+          "retro": "Es repeteix i sempre contra la mateixa persona."
+        },
+        {
+          "text": "Creen un grup per riure's d'algú",
+          "calaix": 1,
+          "retro": "Són molts contra una persona."
+        },
+        {
+          "text": "Un company s'enfada perquè has arribat tard",
+          "calaix": 0,
+          "retro": "És un fet concret que es pot aclarir."
+        }
+      ],
+      "retro": {
+        "be": "Si es repeteix i hi ha desigualtat, cal demanar ajuda adulta.",
+        "revisa": "Es repeteix? Són molts contra un?"
+      },
+      "pistes": [
+        "Les dues parts es poden defensar igual?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Sents molta ràbia per un missatge. Què t'ajuda més?",
+      "opcions": [
+        {
+          "text": "Deixar el mòbil, respirar i contestar més tard",
+          "be": true,
+          "retro": "Sentir ràbia és normal. Esperar t'ajuda a triar què fas."
+        },
+        {
+          "text": "Contestar de seguida amb majúscules",
+          "retro": "Un missatge enviat amb ràbia costa d'arreglar."
+        },
+        {
+          "text": "Fer veure que no sents res",
+          "retro": "Amagar l'emoció no la fa marxar."
+        }
+      ],
+      "pistes": [
+        "Què diries demà, amb calma?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Què poses en un perfil?",
+      "calaixos": [
+        "Ho puc posar",
+        "Millor que no"
+      ],
+      "elements": [
+        {
+          "text": "Un dibuix com a imatge",
+          "calaix": 0,
+          "retro": "No mostra qui ets."
+        },
+        {
+          "text": "El nom de l'escola i l'horari",
+          "calaix": 1,
+          "retro": "Diu on ets i quan."
+        },
+        {
+          "text": "Que t'agrada el bàsquet",
+          "calaix": 0,
+          "retro": "És una afició i no et localitza."
+        },
+        {
+          "text": "La contrasenya, per si l'oblides",
+          "calaix": 1,
+          "retro": "Una contrasenya no es comparteix mai."
+        }
+      ],
+      "retro": {
+        "be": "Com menys dades personals, més segur.",
+        "revisa": "Algú et podria trobar o entrar al teu compte?"
+      },
+      "pistes": [
+        "Ho diries a un desconegut pel carrer?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Un amic sempre connectat.",
+    "text": "En Youssef juga cada nit fins molt tard i ja no queda amb ningú. Ajuda'l bé.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "A classe s'adorm i s'enfada per tot. Què fas?",
+          "opcions": [
+            {
+              "text": "Li dic, a soles, que em preocupa.",
+              "va": "soles"
+            },
+            {
+              "text": "Faig broma davant de tothom.",
+              "va": "broma"
+            },
+            {
+              "text": "Li demano que em deixi jugar amb ell.",
+              "va": "jugo"
+            }
+          ]
+        },
+        "soles": {
+          "text": "Diu: «Si no hi soc, em fan fora de l'equip».",
+          "opcions": [
+            {
+              "text": "Li dic que ho entenc i pensem un horari junts.",
+              "va": "horari"
+            },
+            {
+              "text": "Li dic que deixi el joc per sempre.",
+              "va": "deixa"
+            }
+          ]
+        },
+        "broma": {
+          "text": "En Youssef se'n va enfadat.",
+          "final": "revisa",
+          "retro": "Davant de tothom, un consell sembla una burla."
+        },
+        "jugo": {
+          "text": "Ara sou dos que dormiu poc.",
+          "final": "revisa",
+          "retro": "Fer-li companyia està bé, però no a la una de la matinada."
+        },
+        "horari": {
+          "text": "Ho proveu uns dies, però li costa molt.",
+          "opcions": [
+            {
+              "text": "L'acompanyo a parlar-ne amb la família o la tutora.",
+              "va": "acompanyo"
+            },
+            {
+              "text": "Li dic que no té força de voluntat.",
+              "va": "culpa"
+            }
+          ]
+        },
+        "deixa": {
+          "text": "Et diu que sí i no canvia res.",
+          "final": "revisa",
+          "retro": "Les solucions de tot o res gairebé mai duren."
+        },
+        "acompanyo": {
+          "text": "Acorden un horari i dissabte aneu a la piscina.",
+          "final": "be",
+          "retro": "Has escoltat, has proposat i has buscat ajuda quan calia."
+        },
+        "culpa": {
+          "text": "Se sent pitjor i s'amaga per jugar.",
+          "final": "revisa",
+          "retro": "La culpa aïlla. Demanar ajuda no és ser feble."
+        }
+      }
+    },
+    "pistes": [
+      "Què li fa por de perdre?",
+      "Hi ha coses que els amics sols no podem arreglar."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

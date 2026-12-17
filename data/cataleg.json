@@ -14,6 +14,324 @@
  },
  "activitats": [
   {
+   "id": "a-qui-ho-pregunto",
+   "titol": "A qui ho pregunto?",
+   "resum": "Busca qui sap la resposta: un llibre, una web o una persona.",
+   "paraules": "informació llibre web preguntar fiable cercar",
+   "motor": "entorn",
+   "icona": "fonts",
+   "area": "medi",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.1.c1.1",
+     "text": "Fer ús, de forma responsable i guiada, de diferents fonts digitals per a la cerca d’informació, tant en grup com individualment.",
+     "infant": "Sé buscar informació amb l'ordinador o la tauleta.",
+     "rubrica": [
+      "Mira amb un adult la font digital que se li obre i n'assenyala una informació.",
+      "Troba una informació senzilla en una font digital triada pel docent, seguint-ne els passos.",
+      "Busca informació en dues fonts digitals proposades i respecta els acords d'ús.",
+      "Fa cerques senzilles en diferents fonts digitals, sol o en grup, i en fa un ús responsable."
+     ]
+    },
+    {
+     "id": "medi.1.c2.2",
+     "text": "Buscar informació de fonts digitals i analògiques, segures i fiables, seleccionades de manera pautada per utilitzar-la en investigacions relacionades amb el coneixement del medi.",
+     "infant": "Sé trobar informació del medi en llibres i pantalles.",
+     "rubrica": [
+      "Troba una imatge o una paraula clau en una font preparada pel docent.",
+      "Extreu una dada senzilla d'una font donada amb l'ajuda de preguntes.",
+      "Busca informació en fonts digitals i analògiques seguint una pauta.",
+      "Selecciona, amb una pauta, informació útil de fonts segures per a la investigació."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.1.b4.1",
+     "text": "Ús de les funcionalitats dels dispositius i recursos digitals d’aprenentatge d’acord amb les necessitats del context educatiu (cerca d’informació, representació del coneixement, creació de continguts digitals…)."
+    },
+    {
+     "id": "medi.1.b1.4",
+     "text": "Valoració dels coneixements científics com a mitjà per entendre els fets i fenòmens de l’entorn natural i de la vida quotidiana"
+    }
+   ]
+  },
+  {
+   "id": "a-quin-contenidor-va",
+   "titol": "A quin contenidor va?",
+   "resum": "Separa els residus i pensa com fer-ne menys.",
+   "paraules": "reciclar residus contenidors reutilitzar planeta",
+   "motor": "entorn",
+   "icona": "recicla",
+   "area": "medi",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.1.c7.1",
+     "text": "Participar en activitats que permeten avançar cap als objectius de desenvolupament sostenible de manera conscient i contextualitzada.",
+     "infant": "Faig accions per cuidar el planeta.",
+     "rubrica": [
+      "Participa en una acció de cura de l'entorn amb acompanyament.",
+      "Fa la part que li toca en accions com reciclar o estalviar aigua.",
+      "Participa en accions sostenibles de l'aula i en diu la finalitat.",
+      "Participa de manera conscient en accions sostenibles i les relaciona amb el seu entorn."
+     ]
+    },
+    {
+     "id": "medi.1.c6.1",
+     "text": "Mostrar actituds de respecte cap al patrimoni natural i cultural reconeixent-lo com un bé comú.",
+     "infant": "Cuido les coses que són de tots.",
+     "rubrica": [
+      "Respecta l'espai o l'objecte quan l'adult li recorda com fer-ho.",
+      "Segueix les normes de respecte en visites i sortides.",
+      "Cuida els espais naturals i culturals propers i diu que són de tothom.",
+      "Mostra respecte pel patrimoni natural i cultural i el reconeix com un bé comú."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.1.b9.3",
+     "text": "Reconeixement d’actuacions responsables orientades a la reducció, reutilització i reciclatge de residus en l’entorn proper."
+    },
+    {
+     "id": "medi.1.b9.2",
+     "text": "Comprensió de la relació del cicle natural i humà de l’aigua, per aconseguir un ús sostenible del recurs."
+    }
+   ]
+  },
+  {
+   "id": "abans-i-ara",
+   "titol": "Abans i ara",
+   "resum": "Compara com es vivia abans i com vivim ara.",
+   "paraules": "temps abans ara àvia família canvis història",
+   "motor": "entorn",
+   "icona": "temps",
+   "area": "medi",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.1.c7.2",
+     "text": "Detectar i contextualitzar temporalment esdeveniments propis i propers emprant nocions de mesura i successió bàsiques.",
+     "infant": "Sé ordenar el que m'ha passat.",
+     "rubrica": [
+      "Diu si un fet proper ha passat abans o ara amb ajuda.",
+      "Ordena dues o tres imatges de fets propis.",
+      "Situa fets propis i propers amb paraules com abans, ara, després, ahir o demà.",
+      "Ordena esdeveniments propis i propers amb mesures de temps bàsiques."
+     ]
+    },
+    {
+     "id": "medi.1.c8.1",
+     "text": "Observar i detectar canvis i continuïtats del medi en l’entorn proper en el pas del temps.",
+     "infant": "Veig què canvia i què continua igual.",
+     "rubrica": [
+      "Assenyala un canvi visible entre dues imatges del mateix lloc.",
+      "Diu què ha canviat en un espai o persona propers.",
+      "Observa i descriu canvis de l'entorn proper al llarg del temps.",
+      "Detecta què ha canviat i què es manté en l'entorn proper."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.1.b7.1",
+     "text": "Reflexió sobre el pas del temps i la mesura del temps en el cicle vital i les relacions intergeneracionals des del present cap al passat per entendre els canvis en els fets i esdeveniments quotidians."
+    },
+    {
+     "id": "medi.1.b7.2",
+     "text": "Iniciació a la investigació i als mètodes de treball per a la realització projectes que analitzin fets, esdeveniments i temes de rellevància personal per explicar la seva història."
+    }
+   ]
+  },
+  {
+   "id": "al-pati-passa-una-cosa",
+   "titol": "Al pati passa una cosa",
+   "resum": "Tria què fas i mira com se sent tothom.",
+   "paraules": "emocions pati conflicte paraules amics sentir",
+   "motor": "entorn",
+   "icona": "quadern",
+   "area": "medi",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.1.c5.1",
+     "text": "Diferenciar accions que afavoreixin el benestar i equilibri emocional i social, reconeixent les emocions pròpies i alienes per generar relacions de respecte.",
+     "infant": "Sé com em sento i com se senten els altres.",
+     "rubrica": [
+      "Posa nom a una emoció pròpia amb suport d'imatges.",
+      "Identifica emocions pròpies i alguna dels altres en situacions viscudes.",
+      "Diferencia accions que fan sentir bé de les que fan sentir malament.",
+      "Reconeix emocions pròpies i alienes i tria accions que afavoreixen el respecte i el benestar."
+     ]
+    },
+    {
+     "id": "medi.1.c9.2",
+     "text": "Participar en l’entorn social i en la comunitat escolar, de manera assertiva i constructiva, amb responsabilitat i utilitzant un llenguatge inclusiu i no violent.",
+     "infant": "Dic el que penso amb bones paraules.",
+     "rubrica": [
+      "Participa en activitats de grup quan se l'hi convida.",
+      "Compleix l'encàrrec que té i demana les coses amb respecte.",
+      "Participa a l'aula amb responsabilitat i parla sense ferir ningú.",
+      "Participa a l'escola de manera assertiva i constructiva amb un llenguatge inclusiu i no violent."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.1.b2.4",
+     "text": "Identificació i ús d’hàbits saludables relacionats amb el benestar emocional i social: estratègies d’identificació de les pròpies emocions per respectar i acceptar la diversitat present a l’aula i a l’entorn proper."
+    },
+    {
+     "id": "medi.1.b8.3",
+     "text": "Adquisició de compromisos de participació i acceptació de normes en l’entorn familiar, veïnal i escolar, per a la prevenció, gestió i resolució dialogada de conflictes."
+    }
+   ]
+  },
+  {
+   "id": "berenars-de-la-setmana",
+   "titol": "Berenars de la setmana",
+   "resum": "Prepara berenars variats i descobreix hàbits per estar bé.",
+   "paraules": "menjar fruita berenar salut higiene dormir",
+   "motor": "entorn",
+   "icona": "plat",
+   "area": "medi",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.1.c4.2",
+     "text": "Reconèixer i adoptar hàbits de vida saludable seguint pautes donades sobre higiene, alimentació variada i equilibrada, exercici físic i descans.",
+     "infant": "Sé què em va bé per estar sa i ho faig.",
+     "rubrica": [
+      "Segueix un hàbit saludable quan se li recorda.",
+      "Reconeix hàbits saludables en imatges o situacions i en practica algun.",
+      "Practica hàbits d'higiene, alimentació i descans seguint les pautes donades.",
+      "Reconeix i adopta els hàbits saludables treballats i diu per què són bons."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.1.b2.1",
+     "text": "Comprensió dels aspectes bàsics de les funcions vitals dels éssers vius des d’una perspectiva integrada: obtenció d’energia, relació amb l’entorn i perpetuació de l’espècie, per distingir-los dels objectes inerts."
+    }
+   ]
+  },
+  {
+   "id": "de-que-esta-fet",
+   "titol": "De què està fet?",
+   "resum": "Descobreix d'on surten la fusta, la llana, el vidre i el metall.",
+   "paraules": "materials fusta llana vidre metall objectes natura",
+   "motor": "entorn",
+   "icona": "laboratori",
+   "area": "medi",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.1.c6.2",
+     "text": "Identificar la relació de l’ésser humà amb el món que l’envolta en l’ús i aprofitament dels elements i recursos de l’entorn.",
+     "infant": "Sé d'on surten les coses que fem servir.",
+     "rubrica": [
+      "Relaciona una cosa quotidiana amb el seu origen amb ajuda d'imatges.",
+      "Diu algun recurs natural que fem servir cada dia.",
+      "Explica d'on ve un recurs de l'entorn i per a què el fem servir.",
+      "Identifica com les persones aprofiten elements i recursos de l'entorn."
+     ]
+    },
+    {
+     "id": "medi.1.c5.2",
+     "text": "Reconèixer les característiques, propietats i l’organització dels elements del medi natural, social i cultural a través de metodologies d’indagació i utilitzant les eines i processos adequats de manera pautada.",
+     "infant": "Sé observar com són les coses de l'entorn.",
+     "rubrica": [
+      "Observa un element del medi i en diu una característica visible.",
+      "Descriu característiques d'un element amb preguntes guia.",
+      "Agrupa elements del medi segons les característiques observades.",
+      "Reconeix característiques, propietats i organització dels elements amb eines i pautes donades."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.1.b3.2",
+     "text": "Distinció dels materials, les seves característiques, propietats i procedència en objectes de la vida quotidiana per justificar-ne l’ús."
+    },
+    {
+     "id": "medi.1.b1.3",
+     "text": "Construcció i ús del vocabulari científic relacionat amb les diferents investigacions i temàtiques plantejades."
+    }
+   ]
+  },
+  {
+   "id": "dues-plantes",
+   "titol": "Dues plantes",
+   "resum": "Cuida dues plantes i apunta què passa amb l'aigua i la llum.",
+   "paraules": "plantes aigua llum experiment observar apuntar",
+   "motor": "laboratori",
+   "icona": "laboratori",
+   "area": "medi",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.1.c2.1",
+     "text": "Demostrar curiositat, formulant-se preguntes i realitzant prediccions possibles per conèixer objectes, fets i fenòmens",
+     "infant": "Em faig preguntes i penso què pot passar.",
+     "rubrica": [
+      "Observa amb interès objectes i fets i en fa algun comentari.",
+      "Fa preguntes sobre el que observa quan se l'hi convida.",
+      "Es fa preguntes pròpies i diu què creu que passarà.",
+      "Formula preguntes i prediccions possibles sobre objectes, fets i fenòmens i les comprova."
+     ]
+    },
+    {
+     "id": "medi.1.c2.3",
+     "text": "Planificar experiments amb ajuda, usant tècniques d’indagació, i fer servir instruments simples de forma segura per registrar les observacions i les dades per respondre la pregunta plantejada.",
+     "infant": "Sé fer un experiment amb cura i apuntar què passa.",
+     "rubrica": [
+      "Participa en l'experiment fent una acció concreta i diu què veu.",
+      "Segueix els passos d'un experiment i registra l'observació amb un dibuix.",
+      "Fa servir instruments simples de manera segura i anota les dades en una graella donada.",
+      "Planifica amb ajuda un experiment senzill, en registra les dades i respon la pregunta."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.1.b1.1",
+     "text": "Selecció de tècniques d’indagació adequades (observació, formulació de preguntes i prediccions, planificació i realització d’experiments, cerca d’informació, mesura, cerca de patrons, comunicació…) a les necessitats de la investigació"
+    },
+    {
+     "id": "medi.1.b1.2",
+     "text": "Utilització d’instruments i dispositius apropiats per a l’observació i la mesura d’acord amb les necessitats de les diferents preguntes, problemes i investigacions plantejades."
+    },
+    {
+     "id": "medi.1.b2.1",
+     "text": "Comprensió dels aspectes bàsics de les funcions vitals dels éssers vius des d’una perspectiva integrada: obtenció d’energia, relació amb l’entorn i perpetuació de l’espècie, per distingir-los dels objectes inerts."
+    }
+   ]
+  },
+  {
    "id": "el-mirall-magic",
    "titol": "El mirall màgic",
    "resum": "Pinta caselles i descobreix com es reflecteixen al mirall.",
@@ -156,6 +474,57 @@
     {
      "id": "mates.1.b4.2",
      "text": "Comparació i ordenació dels nombres naturals en contextos de la vida quotidiana."
+    }
+   ]
+  },
+  {
+   "id": "lombra-que-es-mou",
+   "titol": "L'ombra que es mou",
+   "resum": "Mou el sol i descobreix com canvia l'ombra d'un arbre.",
+   "paraules": "sol ombra dia hora llum cel",
+   "motor": "entorn",
+   "icona": "ombra",
+   "area": "medi",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.1.c2.1",
+     "text": "Demostrar curiositat, formulant-se preguntes i realitzant prediccions possibles per conèixer objectes, fets i fenòmens",
+     "infant": "Em faig preguntes i penso què pot passar.",
+     "rubrica": [
+      "Observa amb interès objectes i fets i en fa algun comentari.",
+      "Fa preguntes sobre el que observa quan se l'hi convida.",
+      "Es fa preguntes pròpies i diu què creu que passarà.",
+      "Formula preguntes i prediccions possibles sobre objectes, fets i fenòmens i les comprova."
+     ]
+    },
+    {
+     "id": "medi.1.c5.2",
+     "text": "Reconèixer les característiques, propietats i l’organització dels elements del medi natural, social i cultural a través de metodologies d’indagació i utilitzant les eines i processos adequats de manera pautada.",
+     "infant": "Sé observar com són les coses de l'entorn.",
+     "rubrica": [
+      "Observa un element del medi i en diu una característica visible.",
+      "Descriu característiques d'un element amb preguntes guia.",
+      "Agrupa elements del medi segons les característiques observades.",
+      "Reconeix característiques, propietats i organització dels elements amb eines i pautes donades."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.1.b1.1",
+     "text": "Selecció de tècniques d’indagació adequades (observació, formulació de preguntes i prediccions, planificació i realització d’experiments, cerca d’informació, mesura, cerca de patrons, comunicació…) a les necessitats de la investigació"
+    },
+    {
+     "id": "medi.1.b3.1",
+     "text": "Reconeixement de la llum i el so com a formes d’energia que es poden percebre i de les seves propietats descobrint i experimentant el seu funcionament i ús en situacions de la vida quotidiana."
+    },
+    {
+     "id": "medi.1.b6.1",
+     "text": "Percepció dels elements, moviments i dinàmiques de la Terra a l’univers, recollint dades per interpretar les seqüències temporals i els canvis estacionals en la vida diària i en l’entorn"
     }
    ]
   },
@@ -385,6 +754,104 @@
    ]
   },
   {
+   "id": "on-viu-cada-animal",
+   "titol": "On viu cada animal?",
+   "resum": "Compara el bosc, la bassa, el mar i la muntanya.",
+   "paraules": "animals bosc mar bassa muntanya hàbitat natura",
+   "motor": "entorn",
+   "icona": "habitat",
+   "area": "medi",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.1.c5.2",
+     "text": "Reconèixer les característiques, propietats i l’organització dels elements del medi natural, social i cultural a través de metodologies d’indagació i utilitzant les eines i processos adequats de manera pautada.",
+     "infant": "Sé observar com són les coses de l'entorn.",
+     "rubrica": [
+      "Observa un element del medi i en diu una característica visible.",
+      "Descriu característiques d'un element amb preguntes guia.",
+      "Agrupa elements del medi segons les característiques observades.",
+      "Reconeix característiques, propietats i organització dels elements amb eines i pautes donades."
+     ]
+    },
+    {
+     "id": "medi.1.c6.1",
+     "text": "Mostrar actituds de respecte cap al patrimoni natural i cultural reconeixent-lo com un bé comú.",
+     "infant": "Cuido les coses que són de tots.",
+     "rubrica": [
+      "Respecta l'espai o l'objecte quan l'adult li recorda com fer-ho.",
+      "Segueix les normes de respecte en visites i sortides.",
+      "Cuida els espais naturals i culturals propers i diu que són de tothom.",
+      "Mostra respecte pel patrimoni natural i cultural i el reconeix com un bé comú."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.1.b2.2",
+     "text": "Anàlisi de les adaptacions dels éssers vius a l’hàbitat per tal de classificar-los segons les característiques observables."
+    },
+    {
+     "id": "medi.1.b2.3",
+     "text": "Valoració de les relacions entre els éssers humans, els animals i les plantes per aplicar normes de cura i respecte als éssers vius i a l’entorn en què viuen."
+    },
+    {
+     "id": "medi.1.b9.1",
+     "text": "Coneixement de l’entorn, dels paisatges naturals, dels humanitzats i dels seus elements, i estudi de les accions per a la conservació, millora i sostenibilitat dels béns comuns."
+    }
+   ]
+  },
+  {
+   "id": "qui-ens-ajuda",
+   "titol": "Qui ens ajuda?",
+   "resum": "Coneix qui ens ajuda al poble o al barri, i els teus drets.",
+   "paraules": "ajuntament metge biblioteca bombers drets deures 112",
+   "motor": "entorn",
+   "icona": "institucio",
+   "area": "medi",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.1.c10.2",
+     "text": "Identificar institucions properes, assenyalant i valorant les funcions desenvolupades que promouen una bona convivència.",
+     "infant": "Sé qui ens ajuda al poble o al barri.",
+     "rubrica": [
+      "Reconeix en una imatge un servei proper, com el CAP o l'escola.",
+      "Diu el nom d'alguna institució propera i qui hi treballa.",
+      "Relaciona institucions properes amb la seva funció.",
+      "Identifica institucions de l'entorn i explica com ajuden a la convivència."
+     ]
+    },
+    {
+     "id": "medi.1.c10.3",
+     "text": "Conèixer els propis drets i deures per promoure la cohesió social i els valors de la cultura de la pau.",
+     "infant": "Sé quins drets i deures tinc.",
+     "rubrica": [
+      "Escolta els drets dels infants i en reconeix un en una imatge.",
+      "Diu un dret i un deure propis amb ajuda.",
+      "Explica drets i deures que té a l'aula i a casa.",
+      "Coneix els propis drets i deures i els relaciona amb la bona convivència."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.1.b8.2",
+     "text": "Identificació de les principals activitats professionals i laborals d’homes i dones del seu entorn, valorant l’ocupació i el treball per entendre els agents econòmics i els drets laborals des d’una perspectiva de gènere."
+    },
+    {
+     "id": "medi.1.b8.3",
+     "text": "Adquisició de compromisos de participació i acceptació de normes en l’entorn familiar, veïnal i escolar, per a la prevenció, gestió i resolució dialogada de conflictes."
+    }
+   ]
+  },
+  {
    "id": "que-berenem",
    "titol": "Què berenem?",
    "resum": "Pregunta a la classe, fes un gràfic i descobreix què agrada més.",
@@ -499,6 +966,184 @@
    ]
   },
   {
+   "id": "tothom-hi-juga",
+   "titol": "Tothom hi juga",
+   "resum": "Ajuda la colla perquè tothom pugui jugar i triar.",
+   "paraules": "igualtat nens nenes jocs diversitat respecte professions",
+   "motor": "entorn",
+   "icona": "quadern",
+   "area": "medi",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.1.c8.2",
+     "text": "Mostrar actituds que fomenten l’equitat, la igualtat de gènere i les conductes no sexistes reconeixent models positius en l’entorn pròxim.",
+     "infant": "Tothom pot fer de tot, nens i nenes.",
+     "rubrica": [
+      "Juga i treballa amb qualsevol company quan l'adult ho proposa.",
+      "Accepta que nens i nenes facin les mateixes activitats.",
+      "Tracta igual nens i nenes i diu un exemple positiu proper.",
+      "Mostra actituds d'igualtat en el dia a dia i reconeix models positius de l'entorn."
+     ]
+    },
+    {
+     "id": "medi.1.c9.1",
+     "text": "Promoure actituds d’equitat, igualtat de gènere i conductes no sexistes, detectant i contrastant diferents models en l’entorn pròxim.",
+     "infant": "Ajudo que tothom sigui tractat igual.",
+     "rubrica": [
+      "Escolta exemples de situacions justes i injustes i hi reacciona.",
+      "Diu si una situació propera és justa o no amb preguntes de suport.",
+      "Compara dues maneres d'actuar i tria la més igualitària.",
+      "Detecta models diferents en l'entorn i promou tractes igualitaris al grup."
+     ]
+    },
+    {
+     "id": "medi.1.c10.1",
+     "text": "Respectar les persones, valorant la seva diversitat i riquesa, i apreciant-la com a font d’aprenentatge.",
+     "infant": "Tots som diferents i en puc aprendre.",
+     "rubrica": [
+      "Es relaciona amb els companys amb respecte quan se l'acompanya.",
+      "Reconeix diferències entre els companys i les accepta.",
+      "Respecta tothom i diu una cosa que ha après d'un altre.",
+      "Valora la diversitat del grup i l'aprecia com una manera d'aprendre."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.1.b6.4",
+     "text": "Identificació i anàlisi dels rols de gènere en l’entorn proper per fomentar conductes no sexistes."
+    },
+    {
+     "id": "medi.1.b8.4",
+     "text": "Reconeixement d’identitat i diversitat cultural: l’existència de realitats diferents i aproximació a les diferents ètnies i cultures presents en l’entorn, per afavorir la integració, rebutjar les actituds discriminatòries tot afavorint la cultura de la pau i noviolència."
+    },
+    {
+     "id": "medi.1.b8.1",
+     "text": "Valoració de la diversitat familiar com a element on aprofundir en els drets de les persones i els valors dels drets humans."
+    }
+   ]
+  },
+  {
+   "id": "un-pont-que-aguanti",
+   "titol": "Un pont que aguanti",
+   "resum": "En equip, feu un pont de paper, proveu-lo i milloreu-lo.",
+   "paraules": "pont construir paper equip provar millorar",
+   "motor": "quadern",
+   "icona": "quadern",
+   "area": "medi",
+   "cicle": 1,
+   "cobertura": "suport",
+   "durada": 45,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.1.c3.2",
+     "text": "Reconèixer necessitats o identificar reptes concrets de l’entorn proper i participar en projectes interdisciplinaris cooperatius, de manera guiada, per a la creació de prototips que els resolguin.",
+     "infant": "Ajudo el grup a pensar què cal arreglar.",
+     "rubrica": [
+      "Assenyala una necessitat propera quan l'adult li mostra la situació.",
+      "Diu un problema de l'entorn i fa la tasca que li toca al projecte.",
+      "Identifica un repte concret i aporta idees al prototip del grup.",
+      "Reconeix necessitats de l'entorn i coopera en la creació d'un prototip que hi dona resposta."
+     ]
+    },
+    {
+     "id": "medi.1.c3.3",
+     "text": "Construir un producte final senzill que solucioni un repte o necessitat d’acord amb diferents formes de raonament, com el pensament de disseny o el pensament computacional i provant, en equip, els diferents prototips fent ús de forma segura de les eines i els materials adequats",
+     "infant": "Construïm una solució, la provem i la millorem.",
+     "rubrica": [
+      "Manipula materials i eines amb seguretat i munta una part senzilla amb ajuda.",
+      "Construeix part del producte seguint els passos indicats.",
+      "Construeix amb l'equip un producte senzill i comprova si funciona.",
+      "Construeix un producte que resol el repte, prova els prototips en equip i fa servir bé les eines."
+     ]
+    },
+    {
+     "id": "medi.1.c4.1",
+     "text": "Mostrar, de forma oral o gràfica, el producte final explicant el procés seguit, amb ajuda d’un guió.",
+     "infant": "Sé ensenyar el que hem fet i dir els passos.",
+     "rubrica": [
+      "Mostra el producte i en diu el nom o la funció.",
+      "Explica per a què serveix el producte amb preguntes de suport.",
+      "Explica el producte i alguns passos amb el guió.",
+      "Presenta el producte final i explica en ordre el procés seguit amb un guió."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.1.b3.3",
+     "text": "Comprensió de l’efecte de les forces de càrrega sobre estructures construïdes amb materials d’ús comú amb diferents seccions i geometria, per construir estructures resistents, estables i útils"
+    },
+    {
+     "id": "medi.1.b5.2",
+     "text": "Aplicació de manera guiada i col·laborativa de les fases del projecte de disseny: empatitza, defineix, idea, prototipa i avalua."
+    }
+   ]
+  },
+  {
+   "id": "una-fitxa-digital",
+   "titol": "Una fitxa digital",
+   "resum": "Feu una fitxa amb foto i text per explicar què heu après.",
+   "paraules": "tauleta foto text explicar digital compartir",
+   "motor": "quadern",
+   "icona": "fonts",
+   "area": "medi",
+   "cicle": 1,
+   "cobertura": "suport",
+   "durada": 45,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.1.c1.2",
+     "text": "Utilitzar dispositius i recursos digitals per comunicar-se amb els altres i com a suport per donar a conèixer els propis aprenentatges.",
+     "infant": "Sé fer servir aparells per explicar què he après.",
+     "rubrica": [
+      "Fa una foto o un àudio del que ha après amb l'ajuda d'un adult.",
+      "Comunica un aprenentatge amb una foto, un àudio o un dibuix digital seguint un model.",
+      "Fa servir un recurs digital conegut per explicar als companys què ha après.",
+      "Utilitza diferents recursos digitals per comunicar-se i donar a conèixer els seus aprenentatges."
+     ]
+    },
+    {
+     "id": "medi.1.c1.3",
+     "text": "Crear, de manera guiada, continguts digitals senzills per construir el coneixement segons la necessitat del context.",
+     "infant": "Sé fer un dibuix o un text digital senzill.",
+     "rubrica": [
+      "Afegeix un element (imatge, paraula o veu) a una producció digital començada.",
+      "Completa un contingut digital senzill a partir d'una plantilla.",
+      "Crea un contingut digital curt seguint les indicacions del docent.",
+      "Crea continguts digitals senzills que responen al que es treballa, amb poques indicacions."
+     ]
+    },
+    {
+     "id": "medi.1.c3.1",
+     "text": "Comunicar el resultat de les investigacions realitzades de manera oral, corporal i gràfica explicant el procés seguit amb ajuda d’un guió.",
+     "infant": "Sé explicar què hem investigat i com ho hem fet.",
+     "rubrica": [
+      "Mostra el resultat amb un dibuix o un gest i en diu alguna paraula.",
+      "Explica què ha descobert responent les preguntes del guió.",
+      "Explica el resultat i alguns passos del procés amb el guió al davant.",
+      "Comunica el resultat i el procés en ordre, de forma oral, corporal o gràfica, amb un guió."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.1.b4.1",
+     "text": "Ús de les funcionalitats dels dispositius i recursos digitals d’aprenentatge d’acord amb les necessitats del context educatiu (cerca d’informació, representació del coneixement, creació de continguts digitals…)."
+    },
+    {
+     "id": "medi.1.b1.3",
+     "text": "Construcció i ús del vocabulari científic relacionat amb les diferents investigacions i temàtiques plantejades."
+    }
+   ]
+  },
+  {
    "id": "anem-dexcursio",
    "titol": "Anem d'excursió",
    "resum": "Organitza una sortida sense passar-te del pressupost.",
@@ -601,6 +1246,224 @@
    ]
   },
   {
+   "id": "el-conflicte-del-projecte",
+   "titol": "El conflicte del projecte",
+   "resum": "Posa't al lloc dels altres i arriba a un acord just.",
+   "paraules": "emocions empatia conflicte acord diàleg assemblea",
+   "motor": "entorn",
+   "icona": "quadern",
+   "area": "medi",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.2.c4.3",
+     "text": "Mostrar actituds que fomenten el benestar i equilibri emocional i social, identificar les emocions pròpies i alienes, mostrant empatia i establint relacions afectives i saludables.",
+     "infant": "Em poso en el lloc dels altres.",
+     "rubrica": [
+      "Identifica com se sent amb ajuda.",
+      "Reconeix emocions pròpies i d'un company.",
+      "Mostra empatia i tracta bé els altres.",
+      "Fomenta el benestar, identifica emocions i estableix relacions saludables."
+     ]
+    },
+    {
+     "id": "medi.2.c9.1",
+     "text": "Participar en la comunitat escolar i la vida social realitzant activitats, assumint responsabilitats i establint acords de forma dialogada i democràtica, emprant un llenguatge inclusiu i no violent.",
+     "infant": "Assumeixo responsabilitats i pacto.",
+     "rubrica": [
+      "Participa en activitats comunes amb guia.",
+      "Compleix un encàrrec i escolta els acords.",
+      "Assumeix responsabilitats i accepta els acords del grup.",
+      "Participa dialogant i democràticament, amb llenguatge inclusiu i no violent."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.2.b2.5",
+     "text": "Identificació i ús d’hàbits saludables relacionats amb el benestar emocional i social: estratègies d’identificació i gestió de les pròpies emocions per respectar i acceptar la diversitat present a l’aula i a la societat."
+    },
+    {
+     "id": "medi.2.b8.1",
+     "text": "Aplicació de compromisos i normes per a la vida en societat per promoure una ciutadania que busqui una sortida als conflictes de forma pacífica i dialogada."
+    }
+   ]
+  },
+  {
+   "id": "el-got-que-no-es-refreda",
+   "titol": "El got que no es refreda",
+   "resum": "Prova materials i tapes per guardar la calor del brou.",
+   "paraules": "calor temperatura aïllant conductor experiment termòmetre",
+   "motor": "laboratori",
+   "icona": "laboratori",
+   "area": "medi",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 30,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.2.c2.1",
+     "text": "Demostrar curiositat, formulant-se preguntes investigables i fer prediccions raonades per conèixer objectes, fets i fenòmens.",
+     "infant": "Em faig preguntes que es poden investigar.",
+     "rubrica": [
+      "Fa preguntes sobre el que observa amb suport.",
+      "Formula una pregunta i una predicció amb una pauta.",
+      "Formula preguntes que es poden comprovar i en diu una predicció.",
+      "Formula preguntes investigables i prediccions raonades."
+     ]
+    },
+    {
+     "id": "medi.2.c2.3",
+     "text": "Dissenyar i realitzar experiments senzills, utilitzant diferents tècniques d’indagació, emprant de forma segura instruments i dispositius analògics i digitals, per realitzar observacions, fent mesuraments precisos i registres per respondre la pregunta plantejada",
+     "infant": "Dissenyo experiments i prenc mesures.",
+     "rubrica": [
+      "Segueix un experiment pautat i registra una dada.",
+      "Fa servir instruments amb ajuda i anota mesures.",
+      "Realitza l'experiment amb seguretat i registra les dades en una taula.",
+      "Dissenya i fa experiments senzills amb mesures precises i registres clars."
+     ]
+    },
+    {
+     "id": "medi.2.c2.4",
+     "text": "Comparar i interpretar la informació, les dades obtingudes en la investigació i les prediccions realitzades per proposar respostes possibles a les qüestions plantejades.",
+     "infant": "Comparo les dades amb el que pensava.",
+     "rubrica": [
+      "Llegeix una dada de la taula amb ajuda.",
+      "Compara dues dades i diu quina és més gran o diferent.",
+      "Compara els resultats amb la predicció.",
+      "Interpreta dades i prediccions i proposa respostes possibles."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.2.b1.1",
+     "text": "Selecció de tècniques d’indagació (observacions, identificació i classificació, formulació de preguntes i prediccions, planificació i realització d’experiments i recerques, cerca de patrons, creació de models, cerca d’informació i de dades, experiments amb control de variables, comunicació dels resultats…) adequades a les necessitats de la investigació."
+    },
+    {
+     "id": "medi.2.b1.2",
+     "text": "Utilització d’instruments i dispositius (analògics i digitals) apropiats per a l’observació i la mesura precises d’acord amb les necessitats de les diferents preguntes, problemes i investigacions."
+    },
+    {
+     "id": "medi.2.b3.1",
+     "text": "Reconeixement de les diferents fonts i formes de producció de calor, les interaccions amb diferents materials (conductors i aïllants) i la utilització d’instruments de mesura per aplicar aquests coneixements en la prevenció de riscos a la vida quotidiana"
+    }
+   ]
+  },
+  {
+   "id": "el-plat-equilibrat",
+   "titol": "El plat equilibrat",
+   "resum": "Omple un plat amb verdura, cereals i proteïna, i decideix amb criteri.",
+   "paraules": "alimentació menú plat salut verdura llegums higiene microbis",
+   "motor": "entorn",
+   "icona": "plat",
+   "area": "medi",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.2.c4.1",
+     "text": "Adoptar de forma autònoma hàbits de vida saludable valorant la importància de la higiene, l’alimentació variada i equilibrada, l’exercici físic i el descans.",
+     "infant": "Em cuido sense que m'ho recordin.",
+     "rubrica": [
+      "Segueix hàbits saludables amb recordatoris.",
+      "Practica hàbits a l'escola i en diu un benefici.",
+      "Manté la majoria d'hàbits saludables en el dia a dia.",
+      "Adopta de manera autònoma hàbits saludables i en valora la importància."
+     ]
+    },
+    {
+     "id": "medi.2.c4.2",
+     "text": "Prendre decisions personals i col·lectives sobre alimentació, higiene i salut a partir de coneixements i criteris científics, per a la prevenció i guariment de malalties en el context proper.",
+     "infant": "Decideixo amb criteri sobre la salut.",
+     "rubrica": [
+      "Diu una opció saludable entre dues.",
+      "Tria una opció saludable i dona un motiu senzill.",
+      "Explica com evitar una malaltia comuna amb el que ha après.",
+      "Pren decisions sobre alimentació, higiene i salut amb criteris científics."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.2.b2.4",
+     "text": "Aplicació de pautes per a una alimentació saludable: menús saludables i equilibrats amb productes de proximitat, importància del cistell de la compra i de l’etiquetatge dels productes alimentaris per conèixer els nutrients i el suport energètic i així prendre decisions raonades."
+    },
+    {
+     "id": "medi.2.b2.3",
+     "text": "Comprensió dels aspectes bàsics de les funcions vitals de l’ésser humà des d’una perspectiva integrada: obtenció d’energia, relació amb l’entorn i perpetuació de l’espècie."
+    }
+   ]
+  },
+  {
+   "id": "expliquem-la-recerca",
+   "titol": "Expliquem la recerca",
+   "resum": "Feu una presentació digital clara per explicar què heu investigat.",
+   "paraules": "presentació digital explicar recerca diapositives exposició",
+   "motor": "quadern",
+   "icona": "quadern",
+   "area": "medi",
+   "cicle": 2,
+   "cobertura": "suport",
+   "durada": 60,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.2.c1.2",
+     "text": "Utilitzar dispositius i recursos digitals per comunicar-se amb els altres i per donar a conèixer els propis aprenentatges.",
+     "infant": "Comunico el que aprenc amb recursos digitals.",
+     "rubrica": [
+      "Comunica un aprenentatge amb un recurs digital indicat.",
+      "Fa servir un recurs conegut amb una plantilla.",
+      "Utilitza recursos digitals per compartir el que ha après.",
+      "Utilitza dispositius i recursos per comunicar-se i difondre els seus aprenentatges."
+     ]
+    },
+    {
+     "id": "medi.2.c1.3",
+     "text": "Crear continguts digitals senzills per construir el coneixement segons la necessitat del context.",
+     "infant": "Creo continguts digitals per aprendre.",
+     "rubrica": [
+      "Completa un contingut digital amb guia.",
+      "Crea un contingut breu a partir d'un model.",
+      "Crea continguts digitals senzills amb informació treballada.",
+      "Crea continguts digitals que responen a la necessitat del context."
+     ]
+    },
+    {
+     "id": "medi.2.c2.5",
+     "text": "Presentar els resultats de les investigacions, utilitzar diferents tipus de formats, fent ús, també, de dispositius i recursos digitals i amb un llenguatge acurat per explicar els resultats i el procés de les investigacions realitzades",
+     "infant": "Presento el que he investigat.",
+     "rubrica": [
+      "Explica un resultat amb un suport donat.",
+      "Presenta resultats amb un guió i alguna imatge.",
+      "Explica resultats i passos amb un format conegut.",
+      "Presenta resultats i procés en diferents formats amb llenguatge acurat."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.2.b4.2",
+     "text": "Utilització de les funcionalitats dels dispositius i recursos digitals d’aprenentatge (cerca d’informació, representació del coneixement, creació de continguts digitals…)."
+    },
+    {
+     "id": "medi.2.b4.1",
+     "text": "Selecció i utilització de dispositius i recursos de digitals d’acord amb les necessitats del context educatiu."
+    },
+    {
+     "id": "medi.2.b1.3",
+     "text": "Construcció i ús del vocabulari científic relacionat amb les diferents investigacions i temàtiques estudiades."
+    }
+   ]
+  },
+  {
    "id": "fraccions-en-tires",
    "titol": "Fraccions en tires",
    "resum": "Parteix tires en parts iguals, pinta-les i compara fraccions.",
@@ -652,6 +1515,104 @@
    ]
   },
   {
+   "id": "hi-puc-confiar",
+   "titol": "Hi puc confiar?",
+   "resum": "Investiga qui ho diu, quan i per què abans de creure-t'ho.",
+   "paraules": "fonts fiables internet cercar web autor data privacitat",
+   "motor": "entorn",
+   "icona": "fonts",
+   "area": "medi",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.2.c1.1",
+     "text": "Fer ús, de forma responsable, de diferents fonts digitals per a la cerca d’informació, tant en grup com individualment.",
+     "infant": "Busco informació digital amb responsabilitat.",
+     "rubrica": [
+      "Busca en una font digital indicada seguint els acords d'ús.",
+      "Fa servir dues fonts digitals proposades i n'extreu informació.",
+      "Cerca en diferents fonts digitals i evita distreure's de l'objectiu.",
+      "Fa un ús responsable de fonts digitals diverses, sol i en grup."
+     ]
+    },
+    {
+     "id": "medi.2.c2.2",
+     "text": "Buscar i seleccionar de forma autònoma informació de diferents fonts digitals i analògiques segures i fiables per emprar-la en les investigacions relacionades amb el coneixement del medi.",
+     "infant": "Busco i trio informació fiable.",
+     "rubrica": [
+      "Extreu dades d'una font donada.",
+      "Selecciona informació útil amb una pauta de fiabilitat.",
+      "Busca en diverses fonts i descarta el que no serveix.",
+      "Busca i selecciona de manera autònoma informació de fonts segures i fiables."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.2.b4.3",
+     "text": "Aplicació guiada d’estratègies de cerca, fent valoració, discriminació, selecció i organització de les informacions més segures i eficients."
+    },
+    {
+     "id": "medi.2.b4.4",
+     "text": "Utilització de les normes bàsiques de seguretat, protecció i privacitat en navegar per Internet i per protegir l’entorn personal d’aprenentatge (contrasenyes segures, identitat digital...)."
+    }
+   ]
+  },
+  {
+   "id": "histories-de-maleta",
+   "titol": "Històries de maleta",
+   "resum": "Coneix quatre persones que van marxar i entén per què ho van fer.",
+   "paraules": "migracions marxar refugiats feina drets diversitat",
+   "motor": "entorn",
+   "icona": "camins",
+   "area": "medi",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 30,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.2.c9.2",
+     "text": "Contribuir al benestar individual i col·lectiu de la societat, analitzant la importància demogràfica, cultural i econòmica de les migracions en l'actualitat, valorant la diversitat i mostrant empatia i respecte per les cultures.",
+     "infant": "Entenc per què les persones migren.",
+     "rubrica": [
+      "Escolta una història de migració amb respecte.",
+      "Diu un motiu pel qual algú canvia de país.",
+      "Explica què aporten les persones migrades.",
+      "Analitza la importància de les migracions i mostra empatia i respecte."
+     ]
+    },
+    {
+     "id": "medi.2.c10.2",
+     "text": "Actuar en defensa dels drets i deures propis i dels altres per promoure la cohesió social i els valors de la cultura de la pau.",
+     "infant": "Defenso els drets de tothom.",
+     "rubrica": [
+      "Reconeix un dret i un deure.",
+      "Diu quan no es respecta un dret amb un exemple.",
+      "Actua segons els drets i deures de l'aula.",
+      "Actua en defensa dels drets i deures propis i aliens."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.2.b6.5",
+     "text": "L’organització territorial de Catalunya, Espanya i Europa, estudi de les variables que influeixen en l’ocupació i distribució de la població en l’espai fent representacions gràfiques i cartogràfiques que posin de manifest els principals problemes i reptes demogràfics."
+    },
+    {
+     "id": "medi.2.b8.2",
+     "text": "Identificació i valoració dels costums, tradicions i manifestacions etnicoculturals de l’entorn, mostrant respecte per la diversitat cultural que conviu entorn de la cohesió social per afavorir la cultura de pau i no-violència."
+    },
+    {
+     "id": "medi.2.b8.1",
+     "text": "Aplicació de compromisos i normes per a la vida en societat per promoure una ciutadania que busqui una sortida als conflictes de forma pacífica i dialogada."
+    }
+   ]
+  },
+  {
    "id": "inventem-problemes",
    "titol": "Inventem problemes",
    "resum": "Tria una història, uns nombres i una pregunta. Es podrà resoldre?",
@@ -699,6 +1660,68 @@
    ]
   },
   {
+   "id": "laigua-de-cada-dia",
+   "titol": "L'aigua de cada dia",
+   "resum": "Canvia els teus hàbits i mira quants litres d'aigua estalvies.",
+   "paraules": "aigua estalvi sequera hàbits sostenible litres",
+   "motor": "entorn",
+   "icona": "aigua",
+   "area": "medi",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 30,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.2.c6.1",
+     "text": "Identificar i analitzar la intervenció humana en el món, en problemes ecosocials, proposant solucions possibles a escala local.",
+     "infant": "Penso solucions a problemes ambientals.",
+     "rubrica": [
+      "Reconeix un problema ambiental en imatges.",
+      "Explica una causa humana d'un problema.",
+      "Analitza un problema proper i en diu causes i conseqüències.",
+      "Analitza la intervenció humana i proposa solucions a escala local."
+     ]
+    },
+    {
+     "id": "medi.2.c6.2",
+     "text": "Escollir i realitzar accions cooperatives que facilitin afrontar els reptes i desafiaments proposats en els objectius de desenvolupament sostenible de manera crítica i contextualitzada.",
+     "infant": "Col·laboro en accions per a un món millor.",
+     "rubrica": [
+      "Participa en una acció acordada.",
+      "Fa la seva part i explica per què es fa.",
+      "Ajuda a escollir una acció per a l'aula o l'escola.",
+      "Escull i fa accions cooperatives relacionades amb els ODS de manera crítica."
+     ]
+    },
+    {
+     "id": "medi.2.c6.3",
+     "text": "Adquirir hàbits de vida sostenible i conseqüents amb el respecte, la cura i la protecció de les persones i del planeta.",
+     "infant": "Tinc hàbits sostenibles.",
+     "rubrica": [
+      "Segueix un hàbit sostenible amb recordatoris.",
+      "Practica alguns hàbits i en diu la utilitat.",
+      "Manté hàbits sostenibles a l'escola.",
+      "Adquireix hàbits coherents amb la cura de les persones i el planeta."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.2.b9.2",
+     "text": "Coneixement de com l’activitat humana actua en la transformació i la degradació dels ecosistemes naturals per aportar mesures de conservació i protecció presents i futures."
+    },
+    {
+     "id": "medi.2.b9.3",
+     "text": "Desenvolupament d’actituds de consum responsable dels recursos naturals i de les fonts d’energia, en diverses facetes de la vida."
+    },
+    {
+     "id": "medi.2.b3.2",
+     "text": "Identificació i anàlisi de les propietats de l’aigua a partir de l’experimentació per entendre el seu paper vital en el medi i la necessitat de fer-ne un ús responsable."
+    }
+   ]
+  },
+  {
    "id": "la-bossa-de-boles",
    "titol": "La bossa de boles",
    "resum": "Omple una bossa, treu boles i descobreix què és més probable.",
@@ -742,6 +1765,42 @@
     {
      "id": "mates.2.b20.2",
      "text": "Comparació de la probabilitat de dos successos de forma intuïtiva."
+    }
+   ]
+  },
+  {
+   "id": "la-cabana-de-pedra",
+   "titol": "La cabana de pedra",
+   "resum": "Has trobat un tresor del patrimoni. Què en fas?",
+   "paraules": "patrimoni pedra seca cabana natura protegir visitar",
+   "motor": "entorn",
+   "icona": "institucio",
+   "area": "medi",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.2.c5.3",
+     "text": "Valorar i protegir el patrimoni natural i cultural considerant-lo com un bé comú, adoptant conductes respectuoses per al seu gaudiment i proposant accions per a la seva conservació i millora.",
+     "infant": "Protegeixo el patrimoni.",
+     "rubrica": [
+      "Respecta l'entorn i el patrimoni seguint normes.",
+      "Explica per què un lloc és important per a tothom.",
+      "Té conductes respectuoses i proposa una acció amb ajuda.",
+      "Valora i protegeix el patrimoni i proposa accions per conservar-lo."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.2.b7.4",
+     "text": "Coneixement del patrimoni natural i cultural per valorar-lo i preservar-lo."
+    },
+    {
+     "id": "medi.2.b7.6",
+     "text": "Coneixement de les expressions culturals i artístiques de l’entorn per comprendre l’època en què va ser creat com a resultat d’una manera d’entendre el món en el seu context temporal."
     }
    ]
   },
@@ -914,6 +1973,162 @@
    ]
   },
   {
+   "id": "qui-ho-va-crear",
+   "titol": "Qui ho va crear?",
+   "resum": "Descobreix qui hi ha darrere de quatre obres i per què algunes autores s'amagaven.",
+   "paraules": "cultura autores obres igualtat art dones cultures",
+   "motor": "entorn",
+   "icona": "art",
+   "area": "medi",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 30,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.2.c8.1",
+     "text": "Promoure actituds d’equitat, igualtat de gènere i conductes no sexistes, analitzant i contrastant diferents models en la nostra societat.",
+     "infant": "Defenso la igualtat.",
+     "rubrica": [
+      "Identifica una situació desigual amb ajuda.",
+      "Explica per què una situació no és igualitària.",
+      "Compara models de dones i homes en contes, anuncis o oficis.",
+      "Promou la igualtat analitzant i contrastant models de la societat."
+     ]
+    },
+    {
+     "id": "medi.2.c8.2",
+     "text": "Contribuir al benestar individual i col·lectiu de la societat, amb accions que fomenten l’equitat, la igualtat de gènere i les conductes no sexistes, reconeixent models positius al llarg de la història.",
+     "infant": "Ajudo que tothom estigui bé.",
+     "rubrica": [
+      "Participa en una acció d'igualtat proposada.",
+      "Reconeix una persona que ha estat un model positiu.",
+      "Fa accions que afavoreixen la igualtat al grup.",
+      "Contribueix al benestar amb accions igualitàries i reconeix models de la història."
+     ]
+    },
+    {
+     "id": "medi.2.c8.3",
+     "text": "Valorar les manifestacions i la diversitat cultural i relacionar-les amb qui les ha creat des d’una perspectiva de gènere.",
+     "infant": "Valoro obres de dones i homes de cultures diverses.",
+     "rubrica": [
+      "Observa una obra i en diu l'autoria amb ajuda.",
+      "Relaciona una obra amb la persona que l'ha creada.",
+      "Explica què aporta una obra i qui la va fer.",
+      "Valora la diversitat cultural i la relaciona amb qui la crea, amb perspectiva de gènere."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.2.b7.6",
+     "text": "Coneixement de les expressions culturals i artístiques de l’entorn per comprendre l’època en què va ser creat com a resultat d’una manera d’entendre el món en el seu context temporal."
+    },
+    {
+     "id": "medi.2.b8.2",
+     "text": "Identificació i valoració dels costums, tradicions i manifestacions etnicoculturals de l’entorn, mostrant respecte per la diversitat cultural que conviu entorn de la cohesió social per afavorir la cultura de pau i no-violència."
+    },
+    {
+     "id": "medi.2.b6.7",
+     "text": "Identificació dels rols i els estereotips relacionats amb el gènere en diferents contextos com la publicitat, pel·lícules, etc., i fer actuacions per eliminar conductes sexistes i tendir a la igualtat de gènere"
+    }
+   ]
+  },
+  {
+   "id": "qui-mana-a-lajuntament",
+   "titol": "Qui mana a l'ajuntament?",
+   "resum": "Descobreix qui decideix què i com hi pots dir la teva.",
+   "paraules": "ajuntament alcaldessa ple regidor votar participar democràcia",
+   "motor": "entorn",
+   "icona": "institucio",
+   "area": "medi",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.2.c10.1",
+     "text": "Conèixer els òrgans de govern de diferents institucions municipals i valorar els seus mecanismes de funcionament per a la participació ciutadana i democràtica.",
+     "infant": "Sé com funciona l'ajuntament.",
+     "rubrica": [
+      "Diu què és l'ajuntament amb ajuda.",
+      "Identifica l'alcaldia i algun servei municipal.",
+      "Explica funcions de l'ajuntament amb exemples.",
+      "Coneix òrgans municipals i valora com permeten participar."
+     ]
+    },
+    {
+     "id": "medi.2.c9.1",
+     "text": "Participar en la comunitat escolar i la vida social realitzant activitats, assumint responsabilitats i establint acords de forma dialogada i democràtica, emprant un llenguatge inclusiu i no violent.",
+     "infant": "Assumeixo responsabilitats i pacto.",
+     "rubrica": [
+      "Participa en activitats comunes amb guia.",
+      "Compleix un encàrrec i escolta els acords.",
+      "Assumeix responsabilitats i accepta els acords del grup.",
+      "Participa dialogant i democràticament, amb llenguatge inclusiu i no violent."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.2.b8.3",
+     "text": "Identificació de l’estructura administrativa de l’Estat a partir de l’anàlisi de les principals institucions i entitats de l’entorn local, regional i nacional i els serveis que presten per entendre l’organització social."
+    },
+    {
+     "id": "medi.2.b8.1",
+     "text": "Aplicació de compromisos i normes per a la vida en societat per promoure una ciutadania que busqui una sortida als conflictes de forma pacífica i dialogada."
+    }
+   ]
+  },
+  {
+   "id": "qui-menja-qui-al-bosc",
+   "titol": "Qui menja qui al bosc?",
+   "resum": "Treu un ésser viu de l'alzinar i prediu què passarà amb els altres.",
+   "paraules": "ecosistema bosc alzinar cadena alimentària animals plantes",
+   "motor": "entorn",
+   "icona": "xarxa",
+   "area": "medi",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.2.c5.1",
+     "text": "Identificar les característiques, propietats i l’organització dels elements del medi natural, social i cultural a través de metodologies d’indagació i utilitzant les eines i processos adequats.",
+     "infant": "Investigo com són els elements del medi.",
+     "rubrica": [
+      "Descriu un element amb una fitxa guia.",
+      "Identifica característiques observant i mesurant amb ajuda.",
+      "Classifica elements segons criteris donats.",
+      "Identifica característiques, propietats i organització amb eines i processos d'indagació."
+     ]
+    },
+    {
+     "id": "medi.2.c5.2",
+     "text": "Reconèixer connexions entre diferents elements del medi natural social i cultural, comprenent les relacions que s'estableixen i fent prediccions dels possibles efectes",
+     "infant": "Veig com es connecten les coses del medi.",
+     "rubrica": [
+      "Relaciona dos elements del medi amb ajuda.",
+      "Explica una relació senzilla, com qui menja què.",
+      "Explica relacions i què passa si un element canvia.",
+      "Reconeix connexions entre elements del medi i en prediu possibles efectes."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.2.b2.1",
+     "text": "Estudi i anàlisi de les característiques dels diferents ecosistemes com espais, on els factors abiòtics i biòtics es mantenen en equilibri per tal d’entendre i prendre bones decisions respecte a l’ús dels recursos naturals del planeta."
+    },
+    {
+     "id": "medi.2.b2.2",
+     "text": "Identificació de les característiques pròpies de les plantes i els animals que permeten la classificació i diferenciació en subgrups relacionats amb la capacitat adaptativa al medi: obtenció d’energia, relació amb l’entorn i perpetuació de l’espècie, i varietats autòctones."
+    }
+   ]
+  },
+  {
    "id": "quin-taller-fem",
    "titol": "Quin taller fem?",
    "resum": "Recull opinions, llegeix gràfics i pren una decisió amb dades.",
@@ -1081,6 +2296,111 @@
    ]
   },
   {
+   "id": "ruta-segura-a-lescola",
+   "titol": "Ruta segura a l'escola",
+   "resum": "Decideix com anar a escola a peu o en bici amb seguretat.",
+   "paraules": "trànsit vianants senyals bici semàfor mobilitat segura",
+   "motor": "entorn",
+   "icona": "camins",
+   "area": "medi",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.2.c9.3",
+     "text": "Prendre decisions responsables com a vianants i usuaris dels mitjans de locomoció, de la importància de la mobilitat sostenible de les persones, coneixent les normes i els senyals de trànsit fent-ne un bon ús.",
+     "infant": "Em moc amb seguretat i de manera sostenible.",
+     "rubrica": [
+      "Segueix les normes com a vianant amb acompanyament.",
+      "Reconeix senyals bàsics i en diu el significat.",
+      "Compleix les normes en un recorregut conegut.",
+      "Pren decisions responsables com a vianant i usuari i valora la mobilitat sostenible."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.2.b8.4",
+     "text": "Identificació de les normes de circulació, senyals i marques viàries, per afavorir una mobilitat segura com a vianants i usuaris dels mitjans de transport col·lectius o personals."
+    }
+   ]
+  },
+  {
+   "id": "un-filtre-per-a-laigua",
+   "titol": "Un filtre per a l'aigua",
+   "resum": "Dissenyeu, construïu i proveu un filtre per separar la terra de l'aigua.",
+   "paraules": "filtre aigua mescla prototip disseny equip sorra",
+   "motor": "quadern",
+   "icona": "aigua",
+   "area": "medi",
+   "cicle": 2,
+   "cobertura": "suport",
+   "durada": 75,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.2.c3.1",
+     "text": "Identificar i analitzar necessitats o reptes de l’entorn proper i establir objectius senzills per a la creació de prototips o solucions digitals que els resolguin.",
+     "infant": "Detecto reptes i em marco objectius.",
+     "rubrica": [
+      "Reconeix una necessitat propera presentada pel docent.",
+      "Descriu el repte i a qui afecta amb ajuda.",
+      "Identifica un repte i hi associa un objectiu.",
+      "Analitza necessitats properes i estableix objectius senzills per a un prototip."
+     ]
+    },
+    {
+     "id": "medi.2.c3.2",
+     "text": "Proposar possibles solucions que puguin donar resposta a un problema o necessitat d’acord amb diferents formes de raonament, com el pensament de disseny o el pensament computacional, compartint-les a través de descripcions orals, representacions i models i establir cooperativament criteris per avaluar el projecte i la gestió del treball conjunt.",
+     "infant": "Proposo solucions i criteris per valorar-les.",
+     "rubrica": [
+      "Aporta una idea a partir d'exemples.",
+      "Explica una solució amb un dibuix.",
+      "Compara solucions i n'explica una amb un model.",
+      "Proposa solucions amb dibuixos o models i acorda criteris per avaluar el projecte."
+     ]
+    },
+    {
+     "id": "medi.2.c3.3",
+     "text": "Elaborar un producte final senzill que solucioni un repte o necessitat d’acord amb diferents formes de raonament, com el pensament de disseny o el pensament computacional, i provant, en equip, els diferents prototips o solucions digitals fent ús de forma segura dels dispositius, les eines i els materials adequats.",
+     "infant": "Construeixo i provo prototips amb seguretat.",
+     "rubrica": [
+      "Construeix una part del producte amb supervisió.",
+      "Fa el producte seguint un pla i usa bé les eines.",
+      "Construeix el producte amb l'equip i el prova.",
+      "Elabora un producte que resol el repte, prova prototips i treballa amb seguretat."
+     ]
+    },
+    {
+     "id": "medi.2.c3.4",
+     "text": "Presentar els resultats obtinguts explicant el procés seguit i justificant per què el prototip o solució digital compleix amb els requisits del projecte.",
+     "infant": "Explico per què funciona el que hem fet.",
+     "rubrica": [
+      "Mostra el producte i diu per a què serveix.",
+      "Explica alguns passos amb guió.",
+      "Explica el procés i el funcionament del producte.",
+      "Presenta el resultat i justifica que compleix els requisits."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.2.b3.3",
+     "text": "Separació, mitjançant diferents mètodes, de mescles heterogènies distingint aquestes de les mescles homogènies i de substàncies pures identificant-les en el medi ambient."
+    },
+    {
+     "id": "medi.2.b5.2",
+     "text": "Identificació i aplicació de les fases del projecte de disseny: empatitza, defineix, idea, prototipa i avalua per donar resposta a una necessitat concreta."
+    },
+    {
+     "id": "medi.2.b5.3",
+     "text": "Aplicació de tècniques cooperatives per al treball en equip i estratègies per a la gestió de conflictes i promoció de conductes empàtiques i inclusives també en entorns digitals."
+    }
+   ]
+  },
+  {
    "id": "un-problema-molts-camins",
    "titol": "Un problema, molts camins",
    "resum": "Resol el mateix càlcul de maneres diferents i compara-les.",
@@ -1128,6 +2448,68 @@
     {
      "id": "mates.2.b3.6",
      "text": "Maneig de la suma, resta, multiplicació i divisió de nombres naturals resoltes amb flexibilitat i sentit, mentalment, de manera escrita o amb calculadora en situacions contextualitzades, usant estratègies i eines de resolució i propietats."
+    }
+   ]
+  },
+  {
+   "id": "una-finestra-al-passat",
+   "titol": "Una finestra al passat",
+   "resum": "Compara com vivia la gent en èpoques diferents i descobreix què en queda.",
+   "paraules": "història prehistòria romans edat mitjana temps fonts",
+   "motor": "entorn",
+   "icona": "temps",
+   "area": "medi",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 30,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.2.c7.1",
+     "text": "Identificar i contextualitzar temporalment, esdeveniments de l’entorn proper per poder interpretar el present com a producte del passat i comprendre la incidència de les decisions actuals en el futur.",
+     "infant": "Entenc que el present ve del passat.",
+     "rubrica": [
+      "Ordena fets propers en una línia del temps amb ajuda.",
+      "Situa un fet en el temps i en diu una conseqüència.",
+      "Relaciona un fet passat amb un aspecte del present.",
+      "Contextualitza esdeveniments i entén com el passat i les decisions influeixen en el futur."
+     ]
+    },
+    {
+     "id": "medi.2.c7.2",
+     "text": "Interpretar canvis i continuïtats del medi establint relacions de causalitat en diferents moments històrics.",
+     "infant": "Explico per què canvien les coses.",
+     "rubrica": [
+      "Identifica un canvi entre dues èpoques amb imatges.",
+      "Diu un canvi i una continuïtat.",
+      "Explica una causa d'un canvi històric.",
+      "Interpreta canvis i continuïtats amb relacions de causa en diferents moments."
+     ]
+    },
+    {
+     "id": "medi.2.c7.3",
+     "text": "Conèixer els trets de les diferents societats al llarg del temps i el paper que les persones han desenvolupat en la història.",
+     "infant": "Sé com vivien altres societats.",
+     "rubrica": [
+      "Reconeix un tret d'una societat del passat.",
+      "Descriu com vivien amb suport d'imatges.",
+      "Compara la vida quotidiana de dues èpoques.",
+      "Coneix trets de societats diverses i el paper de les persones en la història."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.2.b7.1",
+     "text": "Ubicació i relació de fets i esdeveniments de l’entorn proper en eixos cronològics, digitals i analògics, per entendre el temps històric."
+    },
+    {
+     "id": "medi.2.b7.2",
+     "text": "Classificació i ús de les fonts històriques: orals, escrites i patrimonials, com a via per a l’anàlisi dels canvis i les continuïtats a la localitat al llarg de la història."
+    },
+    {
+     "id": "medi.2.b7.5",
+     "text": "Interpretació de les accions de les persones com a subjectes en la història, dels diferents grups socials, relacions, conflictes, creences i condicionants per entendre que el present és el resultat de les accions del passat."
     }
    ]
   },
@@ -1238,6 +2620,279 @@
    ]
   },
   {
+   "id": "el-fil-de-la-historia",
+   "titol": "El fil de la història",
+   "resum": "Relaciona èpoques, causes i conseqüències fins arribar a avui.",
+   "paraules": "història edat antiga mitjana moderna contemporània causes conseqüències vot",
+   "motor": "entorn",
+   "icona": "temps",
+   "area": "medi",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 40,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.3.c7.1",
+     "text": "Relacionar i contextualitzar temporalment, esdeveniments rellevants per poder interpretar els canvis en el present com a producte del passat i comprendre la incidència de les decisions actuals en el futur.",
+     "infant": "Relaciono passat, present i futur.",
+     "rubrica": [
+      "Situa esdeveniments en una línia del temps.",
+      "Explica una conseqüència d'un fet històric.",
+      "Relaciona fets amb canvis actuals.",
+      "Contextualitza fets i interpreta el present i la incidència de les decisions en el futur."
+     ]
+    },
+    {
+     "id": "medi.3.c7.2",
+     "text": "Analitzar els canvis i les continuïtats a partir de les relacions de causalitat, simultaneïtat i successió de diferents moments històrics, culturals, socials i en el medi natural on les societats es desenvolupen.",
+     "infant": "Analitzo canvis històrics.",
+     "rubrica": [
+      "Identifica canvis i continuïtats.",
+      "Explica una causa i una conseqüència.",
+      "Diferencia successió i simultaneïtat.",
+      "Analitza canvis i continuïtats amb causalitat, simultaneïtat i successió."
+     ]
+    },
+    {
+     "id": "medi.3.c7.3",
+     "text": "Relacionar les diferents èpoques de la història i identificar les accions i fets humans més destacats valorant els canvis que han provocat.",
+     "infant": "Connecto èpoques i fets importants.",
+     "rubrica": [
+      "Reconeix èpoques per alguns trets.",
+      "Relaciona un fet amb la seva època.",
+      "Explica fets destacats i els canvis.",
+      "Relaciona èpoques i identifica accions humanes i els canvis que van provocar."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.3.b7.1",
+     "text": "Ubicació i relació de fets i esdeveniments de les grans etapes històriques en eixos cronològics, digitals i analògics, per entendre el temps històric"
+    },
+    {
+     "id": "medi.3.b7.5",
+     "text": "Reflexió sobre el paper dels invisibles (dones, infants, pobres...) en la història per entendre els principals moviments en defensa dels seus drets, la situació actual i els reptes de futur."
+    },
+    {
+     "id": "medi.3.b7.7",
+     "text": "Anàlisi multicausal del procés d’instauració de la democràcia de l’Estat espanyol, amb l’aprovació de la Constitució de 1978, per entendre les fórmules per a la participació de la ciutadania en la vida pública"
+    }
+   ]
+  },
+  {
+   "id": "el-grup-de-la-classe",
+   "titol": "El grup de la classe",
+   "resum": "Decideix què fas quan un grup de missatges es complica.",
+   "paraules": "xarxes mòbil ciberassetjament emocions captura privacitat ajuda",
+   "motor": "entorn",
+   "icona": "conversa",
+   "area": "medi",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.3.c4.3",
+     "text": "Promoure actituds que fomenten el benestar i equilibri emocional i social, validant les emocions que activen relacions afectives saludables i resoldre amb criteri situacions diverses també relacionades amb l’ús de la tecnologia i la gestió del temps lliure.",
+     "infant": "Gestiono emocions, pantalles i temps lliure.",
+     "rubrica": [
+      "Identifica una emoció i què l'ha provocat.",
+      "Reconeix situacions que afecten el benestar i proposa una resposta.",
+      "Valida les emocions dels altres i busca solucions.",
+      "Promou el benestar i resol amb criteri situacions, també amb tecnologia i temps lliure."
+     ]
+    },
+    {
+     "id": "medi.3.c10.2",
+     "text": "Actuar per protegir els drets i deures propis i dels altres, reconèixer conductes no favorables i reaccionar en conseqüència per promoure la cohesió social i els valors de cultura de la pau.",
+     "infant": "Reacciono davant les injustícies.",
+     "rubrica": [
+      "Reconeix una vulneració de drets.",
+      "Explica què es pot fer davant d'una injustícia.",
+      "Actua segons drets i deures.",
+      "Protegeix drets i deures, reconeix conductes desfavorables i reacciona."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.3.b2.4",
+     "text": "Aplicació de pautes que fomenten una salut emocional i social adequada: higiene del son, gestió de l’oci del lleure, ús adequat de dispositius digitals i estratègies per al foment de relacions socials saludables."
+    },
+    {
+     "id": "medi.3.b4.5",
+     "text": "Compliment de les regles bàsiques de seguretat, protecció de privadesa per navegar per Internet i per protegir l’entorn personal d’aprenentatge (contrasenyes segures, identitat digital...) i integració de les eines bàsiques d’etiqueta digital, cortesia i respecte en establir comunicació digital amb altres persones."
+    },
+    {
+     "id": "medi.3.b8.2",
+     "text": "Aplicació de la cultura de pau i no-violència i ús del pensament crític com a eina per a l’anàlisi dels conflictes d’interessos."
+    }
+   ]
+  },
+  {
+   "id": "el-paracaigudes",
+   "titol": "El paracaigudes",
+   "resum": "Planifiqueu, construïu i milloreu un paracaigudes que aterri a poc a poc.",
+   "paraules": "projecte prototip aire aerodinàmica paracaigudes disseny equip",
+   "motor": "quadern",
+   "icona": "quadern",
+   "area": "medi",
+   "cicle": 3,
+   "cobertura": "suport",
+   "durada": 90,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.3.c3.1",
+     "text": "Avaluar les necessitats de l’entorn i establir objectius concrets per a la creació de prototips o solucions digitals que les resolguin.",
+     "infant": "Avaluo necessitats i concreto objectius.",
+     "rubrica": [
+      "Descriu una necessitat i un objectiu amb ajuda.",
+      "Formula objectius a partir d'una necessitat.",
+      "Compara necessitats i concreta objectius.",
+      "Avalua necessitats i estableix objectius concrets per a prototips o solucions."
+     ]
+    },
+    {
+     "id": "medi.3.c3.2",
+     "text": "Dissenyar possibles solucions a problemes plantejats d’acord amb diferents formes de raonament, com el pensament de disseny o el pensament computacional, mitjançant estratègies bàsiques de gestió de projectes cooperatius, tenint en compte els recursos necessaris, les fases d’execució i establint criteris concrets per avaluar la seva viabilitat.",
+     "infant": "Planifico projectes i en valoro la viabilitat.",
+     "rubrica": [
+      "Aporta idees i recursos a un pla donat.",
+      "Ordena fases i materials amb l'equip.",
+      "Dissenya una solució amb fases i recursos.",
+      "Dissenya solucions amb gestió cooperativa, fases, recursos i criteris de viabilitat."
+     ]
+    },
+    {
+     "id": "medi.3.c3.3",
+     "text": "Elaborar i desenvolupar un producte final que solucioni un repte o necessitat d’acord amb diferents formes de raonament, com el pensament de disseny o el pensament computacional, i provant, en equip, els diferents prototips o solucions digitals fent ús de forma segura i responsable dels dispositius, eines, tècniques i materials adequats.",
+     "infant": "Construeixo, provo i milloro.",
+     "rubrica": [
+      "Construeix una part amb supervisió.",
+      "Elabora el producte seguint el pla.",
+      "Construeix i prova amb l'equip i hi fa un ajust.",
+      "Desenvolupa un producte que resol el repte, prova prototips i usa bé eines i tècniques."
+     ]
+    },
+    {
+     "id": "medi.3.c3.4",
+     "text": "Comunicar els resultats obtinguts i el procés seguit adaptant el missatge i el format a l’audiència, justificant per què el prototip o solució digital compleix amb els requisits del projecte i suggerir possibles reptes per futurs projectes.",
+     "infant": "Comunico el projecte i proposo nous reptes.",
+     "rubrica": [
+      "Explica el resultat amb guió.",
+      "Explica procés i requisits bàsics.",
+      "Justifica com funciona la solució.",
+      "Comunica adaptant-se a l'audiència, justifica els requisits i suggereix nous reptes."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.3.b3.5",
+     "text": "Identificació dels principis bàsics de l’aerodinàmica, indagant sobre les propietats de l’aire i la interacció amb objectes de diferents formes mides i materials per entendre les forces implicades en el vol."
+    },
+    {
+     "id": "medi.3.b5.1",
+     "text": "Aplicació de les fases del pensament computacional en reptes complexos: descomposició del repte en parts més senzilles, reconeixement de patrons i elaboració de seqüències per a la resolució del problema o la creació d’un producte."
+    },
+    {
+     "id": "medi.3.b5.2",
+     "text": "Planificació i aplicació de les fases del projecte de disseny: empatitza, defineix, idea, prototipa i avalua per donar resposta a una necessitat concreta."
+    },
+    {
+     "id": "medi.3.b5.3",
+     "text": "Utilització d’estratègies de resolució de problemes en situacions d’incertesa: adaptació i canvi d’estratègia quan calgui, valoració de l’error propi i dels altres com a oportunitat d’aprenentatge en el desenvolupament cooperatiu del projecte."
+    }
+   ]
+  },
+  {
+   "id": "en-bici-per-la-comarca",
+   "titol": "En bici per la comarca",
+   "resum": "Planifica una sortida en bici i decideix davant dels riscos.",
+   "paraules": "bicicleta seguretat risc casc trànsit carretera mobilitat",
+   "motor": "entorn",
+   "icona": "camins",
+   "area": "medi",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.3.c9.3",
+     "text": "Contribuir activament a la mobilitat segura pròpia i de les altres persones durant els desplaçaments i valorant-ne els riscos.",
+     "infant": "Em desplaço amb seguretat.",
+     "rubrica": [
+      "Segueix normes i senyals coneguts.",
+      "Identifica riscos d'un recorregut.",
+      "Valora riscos i tria un camí segur.",
+      "Contribueix a la mobilitat segura pròpia i dels altres i en valora els riscos."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.3.b1.5",
+     "text": "Valoració de l’ús de la ciència, la tecnologia, les matemàtiques i l’enginyeria per comprendre les causes de les accions pròpies i col·lectives i prendre decisions raonades"
+    }
+   ]
+  },
+  {
+   "id": "energia-per-a-un-poble",
+   "titol": "Energia per a un poble",
+   "resum": "Combina fonts d'energia i busca l'equilibri entre emissions, cost i espai.",
+   "paraules": "energia renovables solar eòlica gas emissions canvi climàtic",
+   "motor": "entorn",
+   "icona": "energia",
+   "area": "medi",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 35,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.3.c6.1",
+     "text": "Analitzar la intervenció humana en el món i aportar opinions fonamentades per fer front a problemes ecosocials i involucrar-se en la seva resolució.",
+     "infant": "Opino amb fonament sobre problemes ambientals.",
+     "rubrica": [
+      "Descriu un problema i una causa.",
+      "Explica conseqüències amb informació donada.",
+      "Dona una opinió amb alguna evidència.",
+      "Analitza la intervenció humana, aporta opinions fonamentades i s'implica en la solució."
+     ]
+    },
+    {
+     "id": "medi.3.c6.2",
+     "text": "Dissenyar propostes o activitats, cooperativament, per avançar cap a la consecució dels objectius de desenvolupament sostenible de manera crítica i contextualitzada.",
+     "infant": "Dissenyem propostes per als ODS.",
+     "rubrica": [
+      "Relaciona una activitat amb un ODS.",
+      "Aporta idees a una proposta.",
+      "Concreta una proposta amb el grup.",
+      "Dissenya cooperativament propostes crítiques per avançar en els ODS."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.3.b3.4",
+     "text": "Anàlisi de les diferents fonts d’energia i la seva influència en la contribució al desenvolupament sostenible de la societat."
+    },
+    {
+     "id": "medi.3.b9.1",
+     "text": "Identificació i anàlisi de les causes i conseqüències del canvi climàtic, a escala local i global proposant mesures de mitigació i adaptació."
+    },
+    {
+     "id": "medi.3.b9.3",
+     "text": "Coneixement dels recursos limitats que ofereix el planeta, l’explotació que se’n fa i l’esgotament d’aquests."
+    }
+   ]
+  },
+  {
    "id": "fabrica-de-problemes",
    "titol": "Fàbrica de problemes",
    "resum": "Crea problemes de dues operacions i comprova si es poden resoldre.",
@@ -1281,6 +2936,53 @@
     {
      "id": "mates.3.b15.1",
      "text": "Modelització de problemes de la vida quotidiana usant representacions matemàtiques."
+    }
+   ]
+  },
+  {
+   "id": "lanunci-de-joguines",
+   "titol": "L'anunci de joguines",
+   "resum": "Detecta estereotips en un anunci i proposa'n un de millor.",
+   "paraules": "estereotips gènere publicitat igualtat anunci professions",
+   "motor": "entorn",
+   "icona": "conversa",
+   "area": "medi",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.3.c8.1",
+     "text": "Posicionar-se críticament a favor actituds d’equitat, igualtat de gènere i conductes no sexistes, analitzant i contrastant diferents models en la nostra societat.",
+     "infant": "Prenc posició per la igualtat.",
+     "rubrica": [
+      "Identifica una desigualtat.",
+      "Explica per què una situació és sexista.",
+      "Compara models i dona la seva opinió.",
+      "Es posiciona críticament per la igualtat contrastant models."
+     ]
+    },
+    {
+     "id": "medi.3.c8.2",
+     "text": "Actuar per la igualtat efectiva de les persones i desmuntar estereotips i rols en tots els àmbits.",
+     "infant": "Desmunto estereotips.",
+     "rubrica": [
+      "Reconeix un estereotip en un exemple.",
+      "Explica com afecta un estereotip.",
+      "Actua amb igualtat i assenyala estereotips.",
+      "Actua per la igualtat efectiva i desmunta estereotips i rols."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.3.b6.7",
+     "text": "Anàlisi crítica dels estereotips i rols en els àmbits acadèmic, professional, social i cultural actuant per la igualtat efectiva de gènere i l’eliminació de conductes sexistes."
+    },
+    {
+     "id": "medi.3.b7.5",
+     "text": "Reflexió sobre el paper dels invisibles (dones, infants, pobres...) en la història per entendre els principals moviments en defensa dels seus drets, la situació actual i els reptes de futur."
     }
    ]
   },
@@ -1500,6 +3202,104 @@
    ]
   },
   {
+   "id": "la-xarxa-del-litoral",
+   "titol": "La xarxa del litoral",
+   "resum": "Prediu què passa al mar quan una espècie desapareix o es pesca massa.",
+   "paraules": "mar ecosistema xarxa tròfica pesca reserva marina sard garota",
+   "motor": "entorn",
+   "icona": "xarxa",
+   "area": "medi",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 30,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.3.c5.1",
+     "text": "Identificar i analitzar les característiques, propietats i l’organització dels elements del medi natural, social i cultural a través de metodologies d’indagació i utilitzant les eines i processos adequats.",
+     "infant": "Investigo i analitzo el medi.",
+     "rubrica": [
+      "Descriu característiques amb guia.",
+      "Classifica elements i n'explica propietats.",
+      "Analitza elements amb dades recollides.",
+      "Identifica i analitza característiques, propietats i organització amb indagació."
+     ]
+    },
+    {
+     "id": "medi.3.c5.2",
+     "text": "Establir connexions entre diferents elements del medi natural social i cultural, analitzant les relacions que s’hi estableixen i fer prediccions dels possibles efectes.",
+     "infant": "Connecto fenòmens i en prediu efectes.",
+     "rubrica": [
+      "Relaciona dos elements del medi.",
+      "Explica relacions de causa i efecte.",
+      "Analitza relacions i fa una predicció.",
+      "Estableix connexions, analitza relacions i prediu possibles efectes."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.3.b2.1",
+     "text": "Estudi del cicle de la matèria i del flux d’energia en els ecosistemes, reconeixement de les xarxes de relacions entre productors, herbívors, carnívors i descomponedors, per comprendre les dinàmiques de les poblacions."
+    },
+    {
+     "id": "medi.3.b6.2",
+     "text": "Anàlisi de la Terra com a sistema, relacionant els elements que la conformen, les interaccions entre aquests i els canvis que provoquen en la vida quotidiana i en l’entorn."
+    }
+   ]
+  },
+  {
+   "id": "les-dunes-de-la-platja",
+   "titol": "Les dunes de la platja",
+   "resum": "Decideix com protegir unes dunes que visita molta gent.",
+   "paraules": "patrimoni natural dunes platja protegir turisme compromís",
+   "motor": "entorn",
+   "icona": "habitat",
+   "area": "medi",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.3.c5.3",
+     "text": "Valorar i proposar accions de conservació, protecció i millora del patrimoni natural i cultural, a través de compromisos i conductes a favor de la sostenibilitat.",
+     "infant": "Em comprometo a cuidar el patrimoni.",
+     "rubrica": [
+      "Explica per què cal conservar un element.",
+      "Proposa una acció amb ajuda.",
+      "Valora el patrimoni i compleix compromisos.",
+      "Valora i proposa accions de conservació i millora amb conductes sostenibles."
+     ]
+    },
+    {
+     "id": "medi.3.c6.3",
+     "text": "Participar en la construcció de models de convivència sostenibles en el temps basats en la cooperació, la cura i protecció de l’entorn i el respecte a les persones i al planeta.",
+     "infant": "Construïm una convivència sostenible.",
+     "rubrica": [
+      "Compleix acords de cura i cooperació.",
+      "Proposa un acord de convivència.",
+      "Participa en accions de cooperació i cura.",
+      "Participa en la construcció de models de convivència sostenibles i respectuosos."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.3.b7.4",
+     "text": "Valoració del patrimoni natural i cultural com un bé i un recurs per fer-ne ús des de la cura i la seva conservació."
+    },
+    {
+     "id": "medi.3.b9.6",
+     "text": "Valoració d’actuacions que contribueixen a la consecució dels objectius de desenvolupament sostenible en l’orientació que donem al nostre estil de vida."
+    },
+    {
+     "id": "medi.3.b6.2",
+     "text": "Anàlisi de la Terra com a sistema, relacionant els elements que la conformen, les interaccions entre aquests i els canvis que provoquen en la vida quotidiana i en l’entorn."
+    }
+   ]
+  },
+  {
    "id": "mateixa-area-altra-tanca",
    "titol": "Mateixa àrea, una altra tanca",
    "resum": "Investiga si dues figures iguals d'àrea tenen el mateix perímetre.",
@@ -1547,6 +3347,148 @@
     {
      "id": "mates.3.b13.2",
      "text": "Posada en pràctica de models geomètrics en la resolució de problemes relacionats amb els altres sentits matemàtics."
+    }
+   ]
+  },
+  {
+   "id": "noticia-o-engany",
+   "titol": "Notícia o engany?",
+   "resum": "Verifica autoria, data i proves abans de compartir una notícia.",
+   "paraules": "fake news fonts verificar notícia autoria data contrastar",
+   "motor": "entorn",
+   "icona": "fonts",
+   "area": "medi",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 30,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.3.c1.1",
+     "text": "Fer ús de diferents fonts digitals, tant en grup com individualment, per identificar i seleccionar la informació adient, verificant la fiabilitat de la font en funció de l’autoria i de la data d’actualització.",
+     "infant": "Trio informació fiable i sé per què ho és.",
+     "rubrica": [
+      "Troba informació en fonts proposades i en mira l'autoria.",
+      "Selecciona informació amb una pauta d'autoria i data.",
+      "Compara fonts i descarta les poc fiables.",
+      "Identifica i selecciona la informació adient i en verifica la fiabilitat per autoria i data."
+     ]
+    },
+    {
+     "id": "medi.3.c2.1",
+     "text": "Demostrar i mantenir la curiositat, formulant-se preguntes investigables i fer prediccions raonades sobre temes d’actualitat relacionats amb el medi.",
+     "infant": "Investigo preguntes d'actualitat.",
+     "rubrica": [
+      "Formula una pregunta sobre un tema donat.",
+      "Converteix una curiositat en pregunta investigable amb ajuda.",
+      "Formula preguntes i prediccions sobre temes actuals.",
+      "Manté la curiositat i formula preguntes investigables amb prediccions raonades."
+     ]
+    },
+    {
+     "id": "medi.3.c2.2",
+     "text": "Buscar, seleccionar i contrastar informació, de fonts digitals i analògiques segures i fiables per usar-la en investigacions relacionades amb el coneixement del medi.",
+     "infant": "Contrasto fonts per investigar.",
+     "rubrica": [
+      "Extreu informació de dues fonts donades.",
+      "Selecciona dades rellevants amb criteris donats.",
+      "Contrasta informació i assenyala diferències.",
+      "Busca, selecciona i contrasta informació de fonts segures i fiables."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.3.b4.2",
+     "text": "Aplicació d’estratègies avançades per a la planificació i la cerca d’informació (processos de millora de cerca, operadors lògics...) fent valoració, discriminació, selecció i organització de les informacions més segures, eficients i respectuoses amb la propietat intel·lectual"
+    },
+    {
+     "id": "medi.3.b4.4",
+     "text": "Utilització de les normes bàsiques de seguretat, protecció i privacitat en navegar per Internet i per protegir l’entorn personal d’aprenentatge (contrasenyes segures, identitat digital...)."
+    },
+    {
+     "id": "medi.3.b1.5",
+     "text": "Valoració de l’ús de la ciència, la tecnologia, les matemàtiques i l’enginyeria per comprendre les causes de les accions pròpies i col·lectives i prendre decisions raonades"
+    }
+   ]
+  },
+  {
+   "id": "obres-amb-missatge",
+   "titol": "Obres amb missatge",
+   "resum": "Relaciona cada obra amb la seva època i amb el que volia dir.",
+   "paraules": "art romànic modernisme Guernica mural cultura època",
+   "motor": "entorn",
+   "icona": "art",
+   "area": "medi",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 30,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.3.c8.3",
+     "text": "Valorar les manifestacions culturals i relacionar-les amb qui les ha creat i la seva època, per interpretar les diverses cosmovisions i la seva finalitat.",
+     "infant": "Interpreto la cultura segons l'època.",
+     "rubrica": [
+      "Relaciona una obra amb la seva època.",
+      "Explica qui la va crear i per a què.",
+      "Interpreta una manifestació segons el context.",
+      "Valora manifestacions i les relaciona amb autoria, època i visió del món."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.3.b7.6",
+     "text": "Interpretació i anàlisi de les expressions artístiques i culturals contemporànies i de la seva evolució per valorar la funció de l’art i la cultura al món actua"
+    },
+    {
+     "id": "medi.3.b7.4",
+     "text": "Valoració del patrimoni natural i cultural com un bé i un recurs per fer-ne ús des de la cura i la seva conservació."
+    }
+   ]
+  },
+  {
+   "id": "qui-decideix-que",
+   "titol": "Qui decideix què?",
+   "resum": "Relaciona cada servei amb el govern que se n'ocupa i descobreix qui el paga.",
+   "paraules": "governs Parlament Generalitat Estat Unió Europea impostos serveis",
+   "motor": "entorn",
+   "icona": "institucio",
+   "area": "medi",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 30,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.3.c10.1",
+     "text": "Identificar i analitzar el funcionament dels òrgans de govern de les comunitats autònomes, de l’Estat espanyol i de la Unió Europea, valorant les seves accions en la gestió dels serveis públics per a la ciutadania.",
+     "infant": "Entenc els governs i els serveis públics.",
+     "rubrica": [
+      "Reconeix institucions autonòmiques, estatals i europees.",
+      "Relaciona una institució amb una funció.",
+      "Explica qui gestiona alguns serveis.",
+      "Analitza els òrgans de govern i valora la seva gestió dels serveis públics."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.3.b8.4",
+     "text": "Reconeixement de l’organització política, les principals entitats polítiques i administratives de l’entorn local, autonòmic i nacional a l’Estat espanyol i els sistemes de representació i de participació política, per promoure i protegir els drets civils i polítics."
+    },
+    {
+     "id": "medi.3.b8.5",
+     "text": "Distinció de les principals institucions de l’Estat espanyol i de la Unió Europea, dels seus valors i de les seves funcions, els seus àmbits d’acció i la seva repercussió en l’entorn, en la cohesió social i en els valors de cultura de la pau"
+    },
+    {
+     "id": "medi.3.b9.7",
+     "text": "Coneixement del valor social dels impostos en relació amb els drets i deures de la ciutadania."
+    },
+    {
+     "id": "medi.3.b6.4",
+     "text": "Identificació dels fonaments i principis per a l’organització política i gestió del territori de l’Estat espanyol adequats, per afavorir la participació social i ciutadana i la possibilitat de l’exercici d’una ciutadania activa."
     }
    ]
   },
@@ -1634,6 +3576,57 @@
     {
      "id": "mates.3.b17.1",
      "text": "Aplicació d’estratègies quan s’interpreten, modifiquen o creen algorismes de programació per blocs que incorporen diferenciació entre processos seqüencials i paral·lels, comprensió de les instruccions de bucle i condicionals, comprensió de la gestió de dades amb variables i l’ús d’operadors lògics i d’esdeveniments."
+    }
+   ]
+  },
+  {
+   "id": "sura-o-senfonsa",
+   "titol": "Sura o s'enfonsa?",
+   "resum": "Canvia la massa, el volum i la forma i descobreix què fa surar un objecte.",
+   "paraules": "flotabilitat densitat massa volum aigua experiment",
+   "motor": "laboratori",
+   "icona": "laboratori",
+   "area": "medi",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 35,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.3.c2.3",
+     "text": "Dissenyar i realitzar experiments fent ús de la indagació, seleccionant els instruments i dispositius analògics i digitals necessaris per fer observacions, prendre mesures precises i decidint el tipus de registre a utilitzar per respondre la pregunta plantejada.",
+     "infant": "Dissenyo experiments i trio com registrar-los.",
+     "rubrica": [
+      "Segueix un disseny i pren mesures amb guia.",
+      "Proposa part del disseny i registra en una taula.",
+      "Dissenya l'experiment i tria instruments amb alguna orientació.",
+      "Dissenya i fa experiments, tria instruments i tipus de registre i mesura amb precisió."
+     ]
+    },
+    {
+     "id": "medi.3.c2.4",
+     "text": "Analitzar i interpretar la informació, les dades obtingudes en la investigació i les prediccions realitzades per valorar la coherència de possibles solucions a les qüestions plantejades.",
+     "infant": "Analitzo dades i valoro la resposta.",
+     "rubrica": [
+      "Llegeix dades d'un gràfic o taula.",
+      "Explica una tendència i la compara amb la predicció.",
+      "Interpreta dades i en treu una conclusió.",
+      "Analitza dades i prediccions per valorar la coherència de les solucions."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.3.b1.1",
+     "text": "Selecció de tècniques d’indagació (observacions, identificació i classificació, formulació de preguntes i prediccions, planificació i realització d’experiments i recerques, cerca de patrons, creació de models, cerca d’informació i de dades, experiments amb control de variables, comunicació dels resultats…) adequades a les necessitats de la investigació."
+    },
+    {
+     "id": "medi.3.b1.2",
+     "text": "Utilització d’instruments i dispositius (analògics i digitals) apropiats per a l’observació i la mesura precises d’acord amb les necessitats de les diferents preguntes, problemes i investigacions."
+    },
+    {
+     "id": "medi.3.b3.1",
+     "text": "Experimentació amb la flotabilitat dels objectes, investigant la relació entre massa i volum utilitzant instruments de mesura per construir el concepte de densitat i aplicar-lo a situacions quotidianes."
     }
    ]
   },
@@ -1736,6 +3729,239 @@
     {
      "id": "mates.3.b4.5",
      "text": "Ús de les relacions i propietats de les operacions per ajudar a comprendre-les i per agilitzar el càlcul, mental o escrit."
+    }
+   ]
+  },
+  {
+   "id": "un-dia-de-24-hores",
+   "titol": "Un dia de 24 hores",
+   "resum": "Reparteix les hores del dia i pren decisions de salut amb criteri científic.",
+   "paraules": "son pantalles exercici hàbits salut vacunes antibiòtics",
+   "motor": "entorn",
+   "icona": "equilibri",
+   "area": "medi",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 30,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.3.c4.1",
+     "text": "Analitzar i fer propostes de millora justificades dels hàbits personals i col·lectius de vida saludables valorant la importància d’una alimentació variada i equilibrada, l’exercici físic, el descans i la higiene.",
+     "infant": "Milloro els meus hàbits.",
+     "rubrica": [
+      "Identifica un hàbit propi que pot millorar.",
+      "Analitza hàbits amb un registre i proposa un canvi.",
+      "Compara hàbits personals i del grup.",
+      "Analitza hàbits i proposa millores justificades d'alimentació, exercici, descans i higiene."
+     ]
+    },
+    {
+     "id": "medi.3.c4.2",
+     "text": "Prendre decisions personals i col·lectives sobre alimentació, higiene i salut relacionant diferents coneixements i criteris científics, per a la prevenció i guariment de malalties en l’àmbit global.",
+     "infant": "Decideixo sobre salut amb ciència.",
+     "rubrica": [
+      "Diu una mesura per prevenir malalties.",
+      "Explica una decisió de salut amb un motiu científic.",
+      "Relaciona coneixements per decidir.",
+      "Pren decisions de salut amb diferents criteris científics i visió global."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.3.b2.4",
+     "text": "Aplicació de pautes que fomenten una salut emocional i social adequada: higiene del son, gestió de l’oci del lleure, ús adequat de dispositius digitals i estratègies per al foment de relacions socials saludables."
+    },
+    {
+     "id": "medi.3.b2.2",
+     "text": "Entesa dels aspectes bàsics de les funcions vitals de l’ésser humà des d’una perspectiva integrada: obtenció d’energia, relació amb l’entorn i perpetuació de l’espècie."
+    }
+   ]
+  },
+  {
+   "id": "una-infografia-entre-tots",
+   "titol": "Una infografia entre tots",
+   "resum": "Organitzeu dades, feu una infografia compartida i adapteu-la al públic.",
+   "paraules": "infografia digital col·laboratiu document compartit públic dades",
+   "motor": "quadern",
+   "icona": "dades",
+   "area": "medi",
+   "cicle": 3,
+   "cobertura": "suport",
+   "durada": 90,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.3.c1.2",
+     "text": "Utilitzar dispositius i recursos digitals de forma responsable i eficient, per contrastar, organitzar i comunicar la informació i per donar a conèixer els propis aprenentatges.",
+     "infant": "Organitzo i comunico informació amb recursos digitals.",
+     "rubrica": [
+      "Usa un recurs digital indicat per comunicar el que ha après.",
+      "Organitza informació amb una eina coneguda.",
+      "Contrasta i organitza informació abans de comunicar-la.",
+      "Utilitza recursos digitals de manera responsable i eficient per contrastar, organitzar i comunicar."
+     ]
+    },
+    {
+     "id": "medi.3.c1.3",
+     "text": "Crear continguts digitals per construir el coneixement seleccionant i utilitzant dispositius i recursos digitals, segons la necessitat del context.",
+     "infant": "Creo continguts digitals amb el recurs adequat.",
+     "rubrica": [
+      "Crea un contingut digital amb plantilla.",
+      "Adapta un model al que necessita.",
+      "Tria el recurs i crea un contingut ben organitzat.",
+      "Crea continguts seleccionant dispositius i recursos segons el context."
+     ]
+    },
+    {
+     "id": "medi.3.c1.4",
+     "text": "Participar en la realització de tasques col·laboratives fent ús de recursos digitals en entorns de treball col·laboratiu dins i fora del centre.",
+     "infant": "Col·laboro en línia amb els companys.",
+     "rubrica": [
+      "Fa la seva part en un document compartit.",
+      "Comenta o edita seguint les normes del grup.",
+      "Col·labora en línia i respon els companys.",
+      "Participa en tasques col·laboratives amb recursos digitals dins i fora del centre."
+     ]
+    },
+    {
+     "id": "medi.3.c2.5",
+     "text": "Adaptar el missatge i el format a l’audiència a què va dirigit, fent ús, també, de dispositius i recursos digitals fent servir un llenguatge acurat i precís per justificar els resultats aconseguits i el procés de les investigacions realitzades.",
+     "infant": "Adapto l'explicació al públic.",
+     "rubrica": [
+      "Explica resultats amb guió i suports.",
+      "Organitza l'explicació i usa alguns termes precisos.",
+      "Presenta resultats i procés amb un format adequat.",
+      "Adapta missatge i format a l'audiència i justifica els resultats amb precisió."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.3.b4.1",
+     "text": "Selecció i utilització de dispositius i de recursos digitals d’acord amb les necessitats del context educatiu."
+    },
+    {
+     "id": "medi.3.b4.3",
+     "text": "Domini de les regles bàsiques de recollida, emmagatzematge, organització i representació de dades per facilitar la comprensió i anàlisi."
+    },
+    {
+     "id": "medi.3.b4.4",
+     "text": "Utilització de les normes bàsiques de seguretat, protecció i privacitat en navegar per Internet i per protegir l’entorn personal d’aprenentatge (contrasenyes segures, identitat digital...)."
+    }
+   ]
+  },
+  {
+   "id": "una-proposta-per-a-lescola",
+   "titol": "Una proposta per a l'escola",
+   "resum": "Prepareu una proposta sostenible i porteu-la al consell de delegats.",
+   "paraules": "participar proposta ODS escola delegats sostenible acord",
+   "motor": "quadern",
+   "icona": "institucio",
+   "area": "medi",
+   "cicle": 3,
+   "cobertura": "suport",
+   "durada": 90,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.3.c6.2",
+     "text": "Dissenyar propostes o activitats, cooperativament, per avançar cap a la consecució dels objectius de desenvolupament sostenible de manera crítica i contextualitzada.",
+     "infant": "Dissenyem propostes per als ODS.",
+     "rubrica": [
+      "Relaciona una activitat amb un ODS.",
+      "Aporta idees a una proposta.",
+      "Concreta una proposta amb el grup.",
+      "Dissenya cooperativament propostes crítiques per avançar en els ODS."
+     ]
+    },
+    {
+     "id": "medi.3.c6.3",
+     "text": "Participar en la construcció de models de convivència sostenibles en el temps basats en la cooperació, la cura i protecció de l’entorn i el respecte a les persones i al planeta.",
+     "infant": "Construïm una convivència sostenible.",
+     "rubrica": [
+      "Compleix acords de cura i cooperació.",
+      "Proposa un acord de convivència.",
+      "Participa en accions de cooperació i cura.",
+      "Participa en la construcció de models de convivència sostenibles i respectuosos."
+     ]
+    },
+    {
+     "id": "medi.3.c9.1",
+     "text": "Participar activament en la comunitat escolar, la vida social i l’entorn assumint responsabilitats, establint acords i presentant propostes de millora de la vida al centre, des de l’exercici dels principis democràtics, que emanen dels drets humans i dels infants i de les minories.",
+     "infant": "Participo i faig propostes a l'escola.",
+     "rubrica": [
+      "Compleix una responsabilitat.",
+      "Participa en una assemblea i respecta els acords.",
+      "Fa una proposta de millora.",
+      "Participa activament, assumeix responsabilitats i proposa millores democràtiques."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.3.b9.6",
+     "text": "Valoració d’actuacions que contribueixen a la consecució dels objectius de desenvolupament sostenible en l’orientació que donem al nostre estil de vida."
+    },
+    {
+     "id": "medi.3.b8.1",
+     "text": "Identificació dels principis i valors dels drets humans i de l’infant i l’ordenament jurídic establert, els drets i deures de la ciutadania, per valorar la contribució de l’Estat i les seves institucions a la pau, la seguretat i la cooperació internacional per al desenvolupament."
+    },
+    {
+     "id": "medi.3.b9.2",
+     "text": "Anàlisi de la petjada ecològica en diferents parts el món i interpretació de les interrelacions entre les persones, l’economia i la natura amb criteri d’ecodependència."
+    }
+   ]
+  },
+  {
+   "id": "veins-deuropa",
+   "titol": "Veïns d'Europa",
+   "resum": "Compara quatre territoris i entén com el lloc influeix en la vida.",
+   "paraules": "Europa clima població llengües geografia diversitat unió",
+   "motor": "entorn",
+   "icona": "mapa",
+   "area": "medi",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 30,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "medi.3.c9.2",
+     "text": "Contribuir al benestar individual i col·lectiu i a l’assoliment dels valors de la integració europea a través del coneixement dels processos geogràfics, històrics i culturals que han conformat la societat actual, valorant la diversitat cultural i mostrant empatia i respecte per les minories.",
+     "infant": "Entenc la diversitat d'Europa.",
+     "rubrica": [
+      "Identifica trets culturals d'Europa.",
+      "Explica un procés que ha configurat la societat.",
+      "Relaciona processos històrics i diversitat.",
+      "Contribueix als valors europeus coneixent-ne els processos i respectant les minories."
+     ]
+    },
+    {
+     "id": "medi.3.c5.1",
+     "text": "Identificar i analitzar les característiques, propietats i l’organització dels elements del medi natural, social i cultural a través de metodologies d’indagació i utilitzant les eines i processos adequats.",
+     "infant": "Investigo i analitzo el medi.",
+     "rubrica": [
+      "Descriu característiques amb guia.",
+      "Classifica elements i n'explica propietats.",
+      "Analitza elements amb dades recollides.",
+      "Identifica i analitza característiques, propietats i organització amb indagació."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "medi.3.b6.8",
+     "text": "Coneixement de la diversitat geogràfica de Catalunya, d’Espanya i d’Europa. Representació gràfica, visual i cartogràfica a través de mitjans i recursos analògics i digitals usant les tecnologies de la informació geogràfica."
+    },
+    {
+     "id": "medi.3.b6.5",
+     "text": "Utilització de les principals variables demogràfiques i la seva representació gràfica que permeten analitzar els comportaments de la població i la seva evolució, els moviments migratoris, l’apreciació de la diversitat cultural i el contrast entre zones urbanes i despoblació rural."
+    },
+    {
+     "id": "medi.3.b6.3",
+     "text": "Introducció a la dinàmica atmosfèrica i les grans àrees climàtiques per relacionar la distribució dels ecosistemes i paisatges."
     }
    ]
   },

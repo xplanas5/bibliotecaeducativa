@@ -1,0 +1,265 @@
+{
+  "id": "en-bici-per-la-comarca",
+  "titol": "En bici per la comarca",
+  "resum": "Planifica una sortida en bici i decideix davant dels riscos.",
+  "paraules": "bicicleta seguretat risc casc trànsit carretera mobilitat",
+  "motor": "entorn",
+  "icona": "camins",
+  "area": "medi",
+  "cicle": 3,
+  "criteris": [
+    "medi.3.c9.3"
+  ],
+  "sabers": [
+    "medi.3.b1.5"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "El casc és obligatori per als menors de 16 anys a totes les vies. Reviseu la normativa vigent i l'ordenança municipal abans d'una sortida. Enllaceu-ho amb un taller de revisió de bicicletes i una ruta real amb un plànol.",
+  "explora": {
+    "consigna": "Sortida amb la colla.",
+    "text": "Aneu amb una monitora. Pren decisions pel camí.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "Hi ha dues rutes fins a l'ermita. Quina proposes?",
+          "opcions": [
+            {
+              "text": "La via verda: 12 km sense cotxes.",
+              "va": "verda"
+            },
+            {
+              "text": "La carretera: 8 km amb camions.",
+              "va": "carretera"
+            }
+          ]
+        },
+        "verda": {
+          "text": "Al quilòmetre 5 el cel es torna negre i trona.",
+          "opcions": [
+            {
+              "text": "Parem i ens refugiem en un edifici.",
+              "va": "refugi"
+            },
+            {
+              "text": "Ens posem sota un arbre sol.",
+              "va": "arbre"
+            },
+            {
+              "text": "Accelerem, que ja hi som.",
+              "va": "accelerem"
+            }
+          ]
+        },
+        "carretera": {
+          "text": "Un camió us passa molt a prop i la monitora decideix tornar.",
+          "final": "revisa",
+          "retro": "El camí més curt no sempre és el millor: cal valorar el risc."
+        },
+        "refugi": {
+          "text": "La tempesta passa i arribeu una hora més tard.",
+          "final": "be",
+          "retro": "Canviar el pla a temps és saber valorar el risc."
+        },
+        "arbre": {
+          "text": "Un llamp cau a prop.",
+          "final": "revisa",
+          "retro": "Un arbre aïllat atrau els llamps. Millor un edifici o un cotxe."
+        },
+        "accelerem": {
+          "text": "Amb el terra moll, dues bicis rellisquen.",
+          "final": "revisa",
+          "retro": "Amb pluja, les rodes frenen pitjor."
+        }
+      }
+    },
+    "pistes": [
+      "Compara distància i perill.",
+      "Què faries si sentissis trons?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "ordena",
+      "consigna": "Què fas abans de sortir?",
+      "elements": [
+        "Miro la previsió del temps",
+        "Reviso frens, rodes i llums",
+        "Dic a casa per on aniré",
+        "Em cordo el casc i surto"
+      ],
+      "retro": {
+        "be": "Preparar-se redueix molts riscos.",
+        "revisa": "El casc va just abans de pujar-hi."
+      },
+      "pistes": [
+        "Si plou molt, caldrà revisar la resta?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Vas a 15 km/h i frenes amb el terra moll. Què passa?",
+      "opcions": [
+        {
+          "text": "Necessites més metres per aturar-te",
+          "be": true,
+          "retro": "L'aigua fa que la roda s'agafi menys."
+        },
+        {
+          "text": "T'atures abans",
+          "retro": "Amb aigua la roda rellisca més."
+        },
+        {
+          "text": "És igual que en sec",
+          "retro": "El terra moll canvia molt la frenada."
+        }
+      ],
+      "pistes": [
+        "Què passa quan corres amb el terra moll?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Què redueix el risc i què l'augmenta?",
+      "calaixos": [
+        "El redueix",
+        "L'augmenta"
+      ],
+      "elements": [
+        {
+          "text": "Roba clara i reflectors",
+          "calaix": 0,
+          "retro": "Et veuen de més lluny."
+        },
+        {
+          "text": "Auriculars posats",
+          "calaix": 1,
+          "retro": "No sents què ve per darrere."
+        },
+        {
+          "text": "Indicar el gir amb el braç",
+          "calaix": 0,
+          "retro": "Els altres saben què faràs."
+        },
+        {
+          "text": "Circular pel costat d'un camió que gira",
+          "calaix": 1,
+          "retro": "Hi ha un angle mort: no et veu."
+        }
+      ],
+      "retro": {
+        "be": "Veure i ser vist és la regla principal.",
+        "revisa": "T'ajuda a veure, sentir o ser vist?"
+      },
+      "pistes": [
+        "Et pot veure qui condueix?"
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "La ruta fa 12 km i aneu a 10 km per hora. Quants minuts trigareu?",
+      "resposta": 72,
+      "retro": {
+        "be": "10 km són 60 minuts i els 2 km restants, 12 minuts.",
+        "revisa": "Busca quants minuts trigueu a fer un quilòmetre."
+      },
+      "despres": "minuts",
+      "errors": {
+        "120": "Has multiplicat 12 per 10. Pensa quants minuts costa cada quilòmetre.",
+        "62": "Els 2 km de més no es fan en 2 minuts."
+      },
+      "pistes": [
+        "Si feu 10 km en 60 minuts, quants en calen per a un?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Has vist un accident.",
+    "text": "Un noi ha caigut de la bici i no es pot aixecar.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "Què fas primer?",
+          "opcions": [
+            {
+              "text": "Miro que no vinguin cotxes i faig que ens vegin.",
+              "va": "protegeixo"
+            },
+            {
+              "text": "Corro a aixecar-lo.",
+              "va": "aixeco"
+            },
+            {
+              "text": "Ho gravo amb el mòbil.",
+              "va": "gravo"
+            }
+          ]
+        },
+        "protegeixo": {
+          "text": "El lloc ja és segur. I ara?",
+          "opcions": [
+            {
+              "text": "Truco al 112 i dic on som i què ha passat.",
+              "va": "truco"
+            },
+            {
+              "text": "El porto a casa a coll.",
+              "va": "coll"
+            }
+          ]
+        },
+        "aixeco": {
+          "text": "Crida de dolor: pot tenir una fractura.",
+          "final": "revisa",
+          "retro": "Moure una persona ferida pot empitjorar la lesió."
+        },
+        "gravo": {
+          "text": "El vídeo s'escampa i ningú l'ha ajudat.",
+          "final": "revisa",
+          "retro": "Cal ajudar i respectar-ne la intimitat."
+        },
+        "truco": {
+          "text": "L'ambulància ve de camí. Què fas mentrestant?",
+          "opcions": [
+            {
+              "text": "Li parlo, l'abrigo i no li trec el casc.",
+              "va": "socorro"
+            },
+            {
+              "text": "Li dono menjar i li trec el casc.",
+              "va": "trec"
+            }
+          ]
+        },
+        "coll": {
+          "text": "Pel camí es mareja i fa més mal.",
+          "final": "revisa",
+          "retro": "El trasllat l'han de fer professionals."
+        },
+        "socorro": {
+          "text": "Quan arriba l'ambulància, està tranquil i acompanyat.",
+          "final": "be",
+          "retro": "Protegir, avisar i socórrer: i per aquest ordre."
+        },
+        "trec": {
+          "text": "Els sanitaris diuen que el casc no es toca.",
+          "final": "revisa",
+          "retro": "Treure el casc pot fer mal al coll. Només ho fan professionals."
+        }
+      }
+    },
+    "pistes": [
+      "Si hi ha perill per a tu, no podràs ajudar.",
+      "Recorda l'ordre: protegir, avisar, socórrer."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

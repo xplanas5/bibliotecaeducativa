@@ -1,0 +1,303 @@
+{
+  "id": "a-quin-contenidor-va",
+  "titol": "A quin contenidor va?",
+  "resum": "Separa els residus i pensa com fer-ne menys.",
+  "paraules": "reciclar residus contenidors reutilitzar planeta",
+  "motor": "entorn",
+  "icona": "recicla",
+  "area": "medi",
+  "cicle": 1,
+  "criteris": [
+    "medi.1.c7.1",
+    "medi.1.c6.1"
+  ],
+  "sabers": [
+    "medi.1.b9.3",
+    "medi.1.b9.2"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "Comproveu com es recullen els residus al vostre municipi: en alguns llocs és porta a porta i els colors poden variar. Insistiu que reduir i reutilitzar van abans que reciclar.",
+  "explora": {
+    "consigna": "Què va a cada contenidor?",
+    "text": "Què se'n fa després?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Blau",
+          "aspectes": {
+            "Què hi va?": "Paper i cartró.",
+            "Què se'n fa?": "Paper nou."
+          }
+        },
+        {
+          "nom": "Groc",
+          "aspectes": {
+            "Què hi va?": "Envasos de plàstic, llaunes i brics.",
+            "Què se'n fa?": "Objectes nous de plàstic i metall."
+          }
+        },
+        {
+          "nom": "Verd",
+          "aspectes": {
+            "Què hi va?": "Ampolles i pots de vidre.",
+            "Què se'n fa?": "Vidre nou."
+          }
+        },
+        {
+          "nom": "Marró",
+          "aspectes": {
+            "Què hi va?": "Restes de menjar.",
+            "Què se'n fa?": "Adob per a les plantes."
+          }
+        },
+        {
+          "nom": "Gris",
+          "aspectes": {
+            "Què hi va?": "El que no es pot reciclar.",
+            "Què se'n fa?": "Res de nou. Per això n'hi volem poc."
+          }
+        }
+      ]
+    },
+    "pistes": [
+      "Mira què surt del marró.",
+      "Compara el blau i el verd."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "On ho llences?",
+      "config": {
+        "eina": "compara",
+        "llocs": [
+          {
+            "nom": "Blau",
+            "aspectes": {
+              "Què hi va?": "Paper i cartró.",
+              "Què se'n fa?": "Paper nou."
+            }
+          },
+          {
+            "nom": "Groc",
+            "aspectes": {
+              "Què hi va?": "Envasos de plàstic, llaunes i brics.",
+              "Què se'n fa?": "Objectes nous de plàstic i metall."
+            }
+          },
+          {
+            "nom": "Verd",
+            "aspectes": {
+              "Què hi va?": "Ampolles i pots de vidre.",
+              "Què se'n fa?": "Vidre nou."
+            }
+          },
+          {
+            "nom": "Marró",
+            "aspectes": {
+              "Què hi va?": "Restes de menjar.",
+              "Què se'n fa?": "Adob per a les plantes."
+            }
+          },
+          {
+            "nom": "Gris",
+            "aspectes": {
+              "Què hi va?": "El que no es pot reciclar.",
+              "Què se'n fa?": "Res de nou. Per això n'hi volem poc."
+            }
+          }
+        ],
+        "casos": [
+          {
+            "text": "Una pell de plàtan",
+            "lloc": 3,
+            "retro": "És una resta de menjar."
+          },
+          {
+            "text": "Una llauna buida",
+            "lloc": 1,
+            "retro": "Les llaunes són envasos."
+          },
+          {
+            "text": "Un pot de vidre",
+            "lloc": 2,
+            "retro": "El vidre té el seu contenidor."
+          },
+          {
+            "text": "Una capsa de cartró",
+            "lloc": 0,
+            "retro": "El cartró va amb el paper."
+          }
+        ],
+        "retro": "Ben separat, se'n poden fer coses noves."
+      },
+      "pistes": [
+        "De què està fet?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Tinc un full escrit per una cara. Què faig primer?",
+      "opcions": [
+        {
+          "text": "Dibuixo a l'altra cara",
+          "be": true,
+          "retro": "Reutilitzar-lo és encara millor que reciclar."
+        },
+        {
+          "text": "El llenço al gris",
+          "retro": "El paper es pot reciclar."
+        },
+        {
+          "text": "El llenço a terra",
+          "retro": "El terra és de tothom i el cuidem."
+        }
+      ],
+      "pistes": [
+        "Encara pot servir?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Cuida l'aigua o la malgasta?",
+      "calaixos": [
+        "Cuida l'aigua",
+        "Malgasta l'aigua"
+      ],
+      "elements": [
+        {
+          "text": "Tancar l'aixeta mentre em raspallo",
+          "calaix": 0,
+          "retro": "Estalvies molts gots d'aigua."
+        },
+        {
+          "text": "Una banyera cada dia",
+          "calaix": 1,
+          "retro": "La dutxa curta gasta menys."
+        },
+        {
+          "text": "Regar amb aigua de pluja",
+          "calaix": 0,
+          "retro": "Aprofites aigua que cau del cel."
+        },
+        {
+          "text": "Una aixeta que goteja",
+          "calaix": 1,
+          "retro": "Gota a gota, se'n perd molta."
+        }
+      ],
+      "retro": {
+        "be": "L'aigua neta és un tresor.",
+        "revisa": "Pensa si se'n perd."
+      },
+      "pistes": [
+        "Cau aigua sense que ningú la faci servir?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Com fem menys brossa per esmorzar?",
+      "opcions": [
+        {
+          "text": "Amb una carmanyola",
+          "be": true,
+          "retro": "La rentes i la tornes a fer servir."
+        },
+        {
+          "text": "Amb paper d'alumini cada dia",
+          "retro": "Cada dia en llençaries un tros."
+        },
+        {
+          "text": "Amb una bossa nova cada dia",
+          "retro": "En un mes serien moltes bosses."
+        }
+      ],
+      "pistes": [
+        "Què pots fer servir moltes vegades?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Després de la festa.",
+    "text": "Hem fet una festa a la classe. Ajuda a recollir!",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Blau",
+          "aspectes": {
+            "Què hi va?": "Paper i cartró.",
+            "Què se'n fa?": "Paper nou."
+          }
+        },
+        {
+          "nom": "Groc",
+          "aspectes": {
+            "Què hi va?": "Envasos de plàstic, llaunes i brics.",
+            "Què se'n fa?": "Objectes nous de plàstic i metall."
+          }
+        },
+        {
+          "nom": "Verd",
+          "aspectes": {
+            "Què hi va?": "Ampolles i pots de vidre.",
+            "Què se'n fa?": "Vidre nou."
+          }
+        },
+        {
+          "nom": "Marró",
+          "aspectes": {
+            "Què hi va?": "Restes de menjar.",
+            "Què se'n fa?": "Adob per a les plantes."
+          }
+        },
+        {
+          "nom": "Gris",
+          "aspectes": {
+            "Què hi va?": "El que no es pot reciclar.",
+            "Què se'n fa?": "Res de nou. Per això n'hi volem poc."
+          }
+        }
+      ],
+      "casos": [
+        {
+          "text": "Ampolles de plàstic buides",
+          "lloc": 1,
+          "retro": "Són envasos de plàstic."
+        },
+        {
+          "text": "Trossos de poma",
+          "lloc": 3,
+          "retro": "Són restes de menjar."
+        },
+        {
+          "text": "Garlandes de paper",
+          "lloc": 0,
+          "retro": "Estan fetes de paper."
+        },
+        {
+          "text": "Un xiclet mastegat",
+          "lloc": 4,
+          "retro": "El xiclet no es pot reciclar."
+        },
+        {
+          "text": "Un pot de melmelada buit",
+          "lloc": 2,
+          "retro": "És de vidre."
+        }
+      ],
+      "retro": "Tot al seu lloc! I la pròxima festa, gots que es rentin."
+    },
+    "pistes": [
+      "Mira de què està fet cada residu.",
+      "Només una cosa va al gris."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

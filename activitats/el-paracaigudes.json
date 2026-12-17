@@ -1,0 +1,209 @@
+{
+  "id": "el-paracaigudes",
+  "titol": "El paracaigudes",
+  "resum": "Planifiqueu, construïu i milloreu un paracaigudes que aterri a poc a poc.",
+  "paraules": "projecte prototip aire aerodinàmica paracaigudes disseny equip",
+  "motor": "quadern",
+  "icona": "quadern",
+  "area": "medi",
+  "cicle": 3,
+  "criteris": [
+    "medi.3.c3.1",
+    "medi.3.c3.2",
+    "medi.3.c3.3",
+    "medi.3.c3.4"
+  ],
+  "sabers": [
+    "medi.3.b3.5",
+    "medi.3.b5.1",
+    "medi.3.b5.2",
+    "medi.3.b5.3"
+  ],
+  "cobertura": "suport",
+  "durada": 90,
+  "estat": "esborrany",
+  "docent": "Deixeu-lo anar sempre des de la mateixa alçada, uns 2 metres, amb una persona adulta si cal enfilar-se. Com més superfície, més frena l'aire; un forat petit al mig l'estabilitza. Feu tres caigudes per prototip i quedeu-vos amb el valor del mig, perquè cronometrar caigudes curtes és imprecís.",
+  "explora": {
+    "consigna": "Repartiu-vos els papers.",
+    "text": "Cal fer arribar material fràgil a un refugi de muntanya aïllat per la neu.",
+    "config": {
+      "joc": "rols",
+      "material": "una bossa o paper de seda, fil, cinta, regle, un pes petit i un cronòmetre.",
+      "rols": [
+        {
+          "nom": "Qui coordina",
+          "fa": [
+            "Fa la llista de tasques i el temps.",
+            "Vigila que tothom opini."
+          ]
+        },
+        {
+          "nom": "Qui construeix",
+          "fa": [
+            "Talla la tela segons les mides.",
+            "Lliga els fils iguals de llargs."
+          ]
+        },
+        {
+          "nom": "Qui mesura",
+          "fa": [
+            "Cronometra tres caigudes.",
+            "Comprova que l'alçada sigui la mateixa."
+          ]
+        },
+        {
+          "nom": "Qui documenta",
+          "fa": [
+            "Dibuixa cada versió.",
+            "Escriu què s'ha canviat i per què."
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Què ha de complir el paracaigudes per ser útil?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "classifica",
+      "consigna": "És un requisit o una idea de solució?",
+      "calaixos": [
+        "Requisit",
+        "Solució"
+      ],
+      "elements": [
+        {
+          "text": "Ha de trigar més de 2 segons a caure",
+          "calaix": 0,
+          "retro": "Diu què ha de complir."
+        },
+        {
+          "text": "Farem una tela quadrada de 40 cm",
+          "calaix": 1,
+          "retro": "Diu com ho fareu."
+        },
+        {
+          "text": "El pes ha d'arribar sencer",
+          "calaix": 0,
+          "retro": "És una condició que es pot comprovar."
+        },
+        {
+          "text": "Hi posarem vuit fils",
+          "calaix": 1,
+          "retro": "És una manera de fer-ho."
+        }
+      ],
+      "retro": {
+        "be": "Primer, què ha de complir. Després, com es fa.",
+        "revisa": "Diu què cal aconseguir o com es farà?"
+      },
+      "pistes": [
+        "Hi podria haver una altra manera de fer-ho?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Teniu una hora, paper i fil. Quin pla és viable?",
+      "opcions": [
+        {
+          "text": "Dos prototips petits i tres proves de cadascun",
+          "be": true,
+          "retro": "S'adapta al temps i als materials."
+        },
+        {
+          "text": "Un paracaigudes per a una persona",
+          "retro": "És perillós i no teniu ni temps ni materials."
+        },
+        {
+          "text": "Deu prototips diferents",
+          "retro": "No hi hauria temps de provar-los bé."
+        }
+      ],
+      "pistes": [
+        "Quant es triga a fer-ne un?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Per què un paracaigudes cau més a poc a poc?",
+      "opcions": [
+        {
+          "text": "L'aire frena la tela, que té molta superfície",
+          "be": true,
+          "retro": "És la resistència de l'aire."
+        },
+        {
+          "text": "Perquè la tela no pesa",
+          "retro": "Pesa una mica. El que compta és l'aire que frena."
+        },
+        {
+          "text": "Perquè a dalt no hi ha gravetat",
+          "retro": "La gravetat hi és sempre."
+        }
+      ],
+      "pistes": [
+        "Què notes si corres amb un paraigua obert?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Com justifiqueu que el prototip compleix l'objectiu?",
+      "opcions": [
+        {
+          "text": "«Ha trigat 2,4 segons de mitjana i el requisit era passar de 2.»",
+          "be": true,
+          "retro": "Compara una dada amb el requisit."
+        },
+        {
+          "text": "«Ens ha quedat molt bé.»",
+          "retro": "És una opinió. Falten dades."
+        },
+        {
+          "text": "«Hi hem treballat molt.»",
+          "retro": "L'esforç compta, però no demostra que funcioni."
+        }
+      ],
+      "pistes": [
+        "Quina frase porta una mesura?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Dos prototips i una millora.",
+    "text": "Canvieu una sola variable entre l'un i l'altre.",
+    "config": {
+      "joc": "passos",
+      "passos": [
+        "Escriviu els requisits i repartiu-vos les tasques.",
+        "Construïu el primer i feu tres caigudes.",
+        "Trieu una sola variable per canviar.",
+        "Feu el segon i repetiu les tres caigudes.",
+        "Expliqueu quin compleix millor i quin repte nou us surt."
+      ],
+      "registre": {
+        "titol": "El quadern del projecte",
+        "files": [
+          "Primer prototip",
+          "Segon prototip"
+        ],
+        "columnes": [
+          "Costat de la tela (cm)",
+          "Temps de caiguda (dècimes de segon)"
+        ]
+      },
+      "retro": {
+        "iguals": "Triguen el mateix. La variable que heu canviat influeix poc, o cal mesurar millor?",
+        "diferents": "El temps ha canviat. Ho podeu atribuir a la variable que heu modificat?"
+      }
+    },
+    "pistes": [
+      "Deixeu-los anar sempre des de la mateixa alçada.",
+      "2,4 segons són 24 dècimes."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

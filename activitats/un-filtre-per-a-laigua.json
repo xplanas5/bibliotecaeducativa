@@ -1,0 +1,203 @@
+{
+  "id": "un-filtre-per-a-laigua",
+  "titol": "Un filtre per a l'aigua",
+  "resum": "Dissenyeu, construïu i proveu un filtre per separar la terra de l'aigua.",
+  "paraules": "filtre aigua mescla prototip disseny equip sorra",
+  "motor": "quadern",
+  "icona": "aigua",
+  "area": "medi",
+  "cicle": 2,
+  "criteris": [
+    "medi.2.c3.1",
+    "medi.2.c3.2",
+    "medi.2.c3.3",
+    "medi.2.c3.4"
+  ],
+  "sabers": [
+    "medi.2.b3.3",
+    "medi.2.b5.2",
+    "medi.2.b5.3"
+  ],
+  "cobertura": "suport",
+  "durada": 75,
+  "estat": "esborrany",
+  "docent": "Avís important: l'aigua filtrada no es pot beure, perquè el filtre no elimina microbis. Talleu abans les ampolles i cobriu les vores amb cinta. Per comparar, mireu un dibuix a través del got i compteu quants dits de fondària es veu, o cronometreu. La sal dissolta no es pot separar filtrant.",
+  "explora": {
+    "consigna": "Repartiu-vos els papers.",
+    "text": "L'hort necessita aigua sense terra ni fulles, perquè no s'embussi la regadora.",
+    "config": {
+      "joc": "rols",
+      "material": "mitja ampolla de plàstic, grava, sorra neta, un tros de roba, dos gots i aigua amb terra.",
+      "rols": [
+        {
+          "nom": "Qui construeix",
+          "fa": [
+            "Posa els materials per capes.",
+            "Demana ajuda per tallar."
+          ]
+        },
+        {
+          "nom": "Qui prova",
+          "fa": [
+            "Aboca l'aigua a poc a poc.",
+            "Compta els segons."
+          ]
+        },
+        {
+          "nom": "Qui apunta",
+          "fa": [
+            "Dibuixa les capes.",
+            "Escriu què ha passat."
+          ]
+        },
+        {
+          "nom": "Qui coordina",
+          "fa": [
+            "Vigila que ningú tasti l'aigua.",
+            "Fa que tothom hi digui la seva."
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Penseu quina capa ha d'aturar els trossos grans."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "Quin objectiu és més clar?",
+      "opcions": [
+        {
+          "text": "Que l'aigua surti sense fulles ni terra visible",
+          "be": true,
+          "retro": "Es pot comprovar mirant el got."
+        },
+        {
+          "text": "Fer un filtre bonic",
+          "retro": "No diu què ha de fer el filtre."
+        },
+        {
+          "text": "Arreglar l'aigua del món",
+          "retro": "És massa gran per a un sol prototip."
+        }
+      ],
+      "pistes": [
+        "Com sabreu si ho heu aconseguit?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Es pot separar amb un colador o un filtre?",
+      "calaixos": [
+        "Sí, es veu la barreja",
+        "No, està dissolt"
+      ],
+      "elements": [
+        {
+          "text": "Aigua i sorra",
+          "calaix": 0,
+          "retro": "La sorra queda al filtre."
+        },
+        {
+          "text": "Aigua i sal dissolta",
+          "calaix": 1,
+          "retro": "La sal passa amb l'aigua. Caldria evaporar-la."
+        },
+        {
+          "text": "Aigua i fulles",
+          "calaix": 0,
+          "retro": "Les fulles són grans i queden a dalt."
+        },
+        {
+          "text": "Aigua i sucre dissolt",
+          "calaix": 1,
+          "retro": "El sucre dissolt passa pel filtre."
+        }
+      ],
+      "retro": {
+        "be": "Filtrar només separa el que no s'ha dissolt.",
+        "revisa": "Pensa si encara hi veus els trossets."
+      },
+      "pistes": [
+        "Què passa amb el sucre quan remenes?"
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena el projecte.",
+      "elements": [
+        "Entenem què necessita l'hort",
+        "Proposem idees i en triem una",
+        "Construïm el prototip",
+        "El provem i el millorem"
+      ],
+      "retro": {
+        "be": "Entendre el problema va abans de construir.",
+        "revisa": "Què cal saber abans de tenir idees?"
+      },
+      "pistes": [
+        "Pensa en qui farà servir el filtre."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "L'aigua surt transparent. Es pot beure?",
+      "opcions": [
+        {
+          "text": "No, hi pot haver microbis que no es veuen",
+          "be": true,
+          "retro": "Transparent no vol dir potable."
+        },
+        {
+          "text": "Sí, perquè ja no té terra",
+          "retro": "Els microbis són tan petits que travessen el filtre."
+        },
+        {
+          "text": "Sí, però només una mica",
+          "retro": "Un glop també et pot posar malalt."
+        }
+      ],
+      "pistes": [
+        "Es veuen els microbis a ull nu?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Feu dos prototips.",
+    "text": "Canvieu una sola cosa entre l'un i l'altre. Recordeu: no es beu.",
+    "config": {
+      "joc": "passos",
+      "passos": [
+        "Acordeu com sabreu si funciona.",
+        "Dibuixeu les capes i construïu el primer.",
+        "Proveu-lo i apunteu el resultat.",
+        "Canvieu una capa i torneu-ho a provar.",
+        "Expliqueu per què el millor compleix l'objectiu."
+      ],
+      "registre": {
+        "titol": "El quadern del filtre",
+        "files": [
+          "Primer prototip",
+          "Segon prototip"
+        ],
+        "columnes": [
+          "Capes",
+          "Segons que triga"
+        ]
+      },
+      "retro": {
+        "iguals": "Triguen el mateix. I l'aigua, surt igual de neta?",
+        "diferents": "Un va més ràpid. Surt també més neta, l'aigua?"
+      }
+    },
+    "pistes": [
+      "Un filtre molt ràpid pot deixar passar més terra.",
+      "Proveu més sorra o una altra roba."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

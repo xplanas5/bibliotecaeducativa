@@ -1,0 +1,245 @@
+{
+  "id": "noticia-o-engany",
+  "titol": "Notícia o engany?",
+  "resum": "Verifica autoria, data i proves abans de compartir una notícia.",
+  "paraules": "fake news fonts verificar notícia autoria data contrastar",
+  "motor": "entorn",
+  "icona": "fonts",
+  "area": "medi",
+  "cicle": 3,
+  "criteris": [
+    "medi.3.c1.1",
+    "medi.3.c2.1",
+    "medi.3.c2.2"
+  ],
+  "sabers": [
+    "medi.3.b4.2",
+    "medi.3.b4.4",
+    "medi.3.b1.5"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "Totes les fonts són inventades. Porteu després una notícia real i feu-hi les mateixes preguntes: qui, quan, amb quines proves i amb quin interès. Remarqueu que una font pot ser honesta i estar desfasada.",
+  "explora": {
+    "consigna": "Investiga qui ho diu i amb quines proves.",
+    "text": "Compte: una font pot semblar bona i no ser-ho.",
+    "config": {
+      "eina": "fonts",
+      "pregunta": "El mar Mediterrani s'escalfa?",
+      "fonts": [
+        {
+          "titol": "Institut de ciències del mar",
+          "tros": "La temperatura de l'aigua puja des que en tenim mesures.",
+          "dades": {
+            "Autoria": "Un equip de recerca, amb noms.",
+            "Data": "D'aquest any.",
+            "Proves": "Mesures diàries durant dècades."
+          },
+          "fiable": true,
+          "motiu": "Té autoria, és recent i ensenya les dades."
+        },
+        {
+          "titol": "Publicació viral",
+          "tros": "Avui l'aigua era gelada. El canvi climàtic és mentida!",
+          "dades": {
+            "Autoria": "Un perfil amb un dibuix i sense nom.",
+            "Data": "D'ahir.",
+            "Proves": "Un bany a la platja."
+          },
+          "fiable": false,
+          "motiu": "Un sol dia no diu res sobre una tendència de molts anys."
+        },
+        {
+          "titol": "Enciclopèdia de 1975",
+          "tros": "La temperatura del mar és estable.",
+          "dades": {
+            "Autoria": "Una editorial coneguda.",
+            "Data": "De 1975.",
+            "Proves": "Les que hi havia llavors."
+          },
+          "fiable": false,
+          "motiu": "L'editorial és seriosa, però la dada és massa antiga per a aquesta pregunta."
+        },
+        {
+          "titol": "Diari digital",
+          "tros": "Els pescadors troben espècies d'aigües càlides.",
+          "dades": {
+            "Autoria": "Una periodista que signa.",
+            "Data": "D'aquest mes.",
+            "Proves": "Entrevistes i un estudi amb enllaç."
+          },
+          "fiable": true,
+          "motiu": "Signa, cita les fonts i hi posa l'enllaç."
+        }
+      ]
+    },
+    "pistes": [
+      "Que sigui recent no vol dir que sigui certa.",
+      "Quines proves dona cada font?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "Vols webs sobre el llop ibèric, però no sobre el joc «Llop». Què escrius?",
+      "opcions": [
+        {
+          "text": "\"llop ibèric\" -joc",
+          "be": true,
+          "retro": "Les cometes busquen l'expressió exacta i el signe menys exclou una paraula."
+        },
+        {
+          "text": "llop joc ibèric",
+          "retro": "Així el cercador també buscarà el joc."
+        },
+        {
+          "text": "tot sobre el llop",
+          "retro": "És massa general."
+        }
+      ],
+      "pistes": [
+        "Quin signe serveix per treure resultats?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "És una pregunta que es pot investigar?",
+      "calaixos": [
+        "Sí, amb dades",
+        "No, és una opinió"
+      ],
+      "elements": [
+        {
+          "text": "Ha plogut menys aquest any que l'anterior?",
+          "calaix": 0,
+          "retro": "Es pot mesurar i comparar."
+        },
+        {
+          "text": "És més bonica la pluja o la neu?",
+          "calaix": 1,
+          "retro": "Cadascú té el seu gust."
+        },
+        {
+          "text": "Quants cotxes passen davant de l'escola en una hora?",
+          "calaix": 0,
+          "retro": "Es pot comptar."
+        },
+        {
+          "text": "Haurien d'agradar-nos més els boscos?",
+          "calaix": 1,
+          "retro": "Parla de gustos. No es respon mesurant."
+        }
+      ],
+      "retro": {
+        "be": "Una bona pregunta diu què cal observar, comptar o mesurar.",
+        "revisa": "Pensa quines dades recolliries."
+      },
+      "pistes": [
+        "Amb quin instrument ho sabries?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Una foto mostra un tauró a l'autopista inundada. Com ho comproves?",
+      "opcions": [
+        {
+          "text": "Busco la imatge original i si algun mitjà seriós en parla",
+          "be": true,
+          "retro": "Moltes imatges es retoquen o són d'un altre lloc."
+        },
+        {
+          "text": "Miro quants m'agrada té",
+          "retro": "La popularitat no és cap prova."
+        },
+        {
+          "text": "Si es veu bé, és certa",
+          "retro": "Avui es poden crear imatges falses molt reals."
+        }
+      ],
+      "pistes": [
+        "D'on surt la foto?"
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Què fas abans de compartir una notícia?",
+      "elements": [
+        "M'aturo i llegeixo tot el text",
+        "Miro qui la signa i de quan és",
+        "La contrasto amb altres fonts",
+        "Decideixo si la comparteixo"
+      ],
+      "retro": {
+        "be": "Aturar-se uns segons talla moltes mentides.",
+        "revisa": "La decisió de compartir va al final."
+      },
+      "pistes": [
+        "Un titular no és tota la notícia."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "La verificació.",
+    "text": "La revista de l'escola vol publicar un article sobre mòbils i son. Quines fonts faries servir?",
+    "config": {
+      "eina": "fonts",
+      "pregunta": "Mirar pantalles abans de dormir afecta el son?",
+      "fonts": [
+        {
+          "titol": "Guia d'un hospital infantil",
+          "tros": "Recomanem apagar les pantalles una hora abans d'anar a dormir.",
+          "dades": {
+            "Autoria": "La unitat del son de l'hospital.",
+            "Data": "De fa un any.",
+            "Proves": "Cita diversos estudis."
+          },
+          "fiable": true,
+          "motiu": "Són especialistes, és actual i cita estudis."
+        },
+        {
+          "titol": "Web d'una marca de tauletes",
+          "tros": "La nostra pantalla t'ajuda a dormir millor!",
+          "dades": {
+            "Autoria": "El departament de vendes.",
+            "Data": "D'aquesta setmana.",
+            "Proves": "No en dona cap."
+          },
+          "fiable": false,
+          "motiu": "Té interès a vendre i no dona proves."
+        },
+        {
+          "titol": "Estudi d'una universitat",
+          "tros": "L'alumnat que en feia servir de nit va dormir menys estona.",
+          "dades": {
+            "Autoria": "Tres investigadores, amb noms.",
+            "Data": "De fa dos anys.",
+            "Proves": "Dades de 900 infants."
+          },
+          "fiable": true,
+          "motiu": "Té autoria i una mostra gran, i explica com ho ha fet."
+        },
+        {
+          "titol": "Fòrum de videojocs",
+          "tros": "Jo jugo fins a la una i estic perfecte.",
+          "dades": {
+            "Autoria": "Un sobrenom.",
+            "Data": "De fa tres dies.",
+            "Proves": "La seva experiència."
+          },
+          "fiable": false,
+          "motiu": "Un sol cas no serveix per a tothom."
+        }
+      ],
+      "retro": "Has contrastat dues fonts independents que arriben a la mateixa idea."
+    },
+    "pistes": [
+      "Qui hi té un interès econòmic?",
+      "Compara quantes persones hi ha darrere de cada dada."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

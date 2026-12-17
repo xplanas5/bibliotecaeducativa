@@ -1,0 +1,194 @@
+{
+  "id": "una-fitxa-digital",
+  "titol": "Una fitxa digital",
+  "resum": "Feu una fitxa amb foto i text per explicar què heu après.",
+  "paraules": "tauleta foto text explicar digital compartir",
+  "motor": "quadern",
+  "icona": "fonts",
+  "area": "medi",
+  "cicle": 1,
+  "criteris": [
+    "medi.1.c1.2",
+    "medi.1.c1.3",
+    "medi.1.c3.1"
+  ],
+  "sabers": [
+    "medi.1.b4.1",
+    "medi.1.b1.3"
+  ],
+  "cobertura": "suport",
+  "durada": 45,
+  "estat": "esborrany",
+  "docent": "Serveix qualsevol editor senzill de la tauleta del centre. Fotografieu plantes, objectes o dibuixos, no cares. La fitxa es queda al dispositiu o a l'espai del centre: aquesta web no en guarda res.",
+  "explora": {
+    "consigna": "Qui fa cada feina?",
+    "text": "Trieu una planta o un objecte i expliqueu-lo.",
+    "config": {
+      "joc": "rols",
+      "material": "una tauleta i una cosa per explicar.",
+      "rols": [
+        {
+          "nom": "Qui fa la foto",
+          "fa": [
+            "Agafa la tauleta amb dues mans.",
+            "Mira que es vegi bé."
+          ]
+        },
+        {
+          "nom": "Qui escriu",
+          "fa": [
+            "Escriu el nom i una frase.",
+            "Demana ajuda si cal."
+          ]
+        },
+        {
+          "nom": "Qui explica",
+          "fa": [
+            "Pensa què dirà.",
+            "Ho assaja amb el grup."
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Trieu una cosa que conegueu bé."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "Quina foto va millor per a la fitxa?",
+      "opcions": [
+        {
+          "text": "Una on es vegi bé la fulla",
+          "be": true,
+          "retro": "Qui la miri entendrà què expliques."
+        },
+        {
+          "text": "Una de moguda",
+          "retro": "No es veu com és la fulla."
+        },
+        {
+          "text": "Una del sostre",
+          "retro": "No parla de la fulla."
+        }
+      ],
+      "pistes": [
+        "Què vols ensenyar?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quina frase explica més?",
+      "opcions": [
+        {
+          "text": "«La fulla d'alzina és petita i dura.»",
+          "be": true,
+          "retro": "Diu com és, amb les paraules justes."
+        },
+        {
+          "text": "«És una fulla.»",
+          "retro": "És veritat, però explica poc."
+        },
+        {
+          "text": "«M'agraden els gelats.»",
+          "retro": "No parla de la fulla."
+        }
+      ],
+      "pistes": [
+        "Com és la fulla?"
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Com fem la fitxa?",
+      "elements": [
+        "Pensem què volem dir",
+        "Fem la foto",
+        "Escrivim la frase",
+        "La revisem junts"
+      ],
+      "retro": {
+        "be": "Revisar-la abans d'ensenyar-la la fa millor.",
+        "revisa": "Què cal saber abans de fer la foto?"
+      },
+      "pistes": [
+        "Primer es pensa."
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Com cuidem la tauleta?",
+      "calaixos": [
+        "La cuida",
+        "No la cuida"
+      ],
+      "elements": [
+        {
+          "text": "Agafar-la amb dues mans",
+          "calaix": 0,
+          "retro": "Així no cau."
+        },
+        {
+          "text": "Tocar-la amb les mans brutes",
+          "calaix": 1,
+          "retro": "La pantalla queda bruta."
+        },
+        {
+          "text": "Desar-la carregada",
+          "calaix": 0,
+          "retro": "Els següents la podran fer servir."
+        },
+        {
+          "text": "Deixar-la a terra",
+          "calaix": 1,
+          "retro": "Algú la pot trepitjar."
+        }
+      ],
+      "retro": {
+        "be": "És de tots i la deixem a punt.",
+        "revisa": "Pensa si es pot trencar."
+      },
+      "pistes": [
+        "Com l'agafes?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Feu la fitxa i milloreu-la.",
+    "text": "Compteu fotos i frases de cada versió.",
+    "config": {
+      "joc": "passos",
+      "passos": [
+        "Trieu què explicareu.",
+        "Feu la foto i escriviu el text.",
+        "Ensenyeu-la a un altre grup.",
+        "Pregunteu què no s'entén.",
+        "Canvieu una cosa per millorar-la."
+      ],
+      "registre": {
+        "titol": "La nostra fitxa",
+        "files": [
+          "Primera fitxa",
+          "Fitxa millorada"
+        ],
+        "columnes": [
+          "Fotos",
+          "Frases"
+        ]
+      },
+      "retro": {
+        "iguals": "Té les mateixes frases. Què heu canviat per millorar-la?",
+        "diferents": "Heu canviat el text. Ara s'entén millor?"
+      }
+    },
+    "pistes": [
+      "Una frase curta s'entén millor.",
+      "Escolteu què us diu l'altre grup."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

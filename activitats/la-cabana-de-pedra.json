@@ -1,0 +1,236 @@
+{
+  "id": "la-cabana-de-pedra",
+  "titol": "La cabana de pedra",
+  "resum": "Has trobat un tresor del patrimoni. Què en fas?",
+  "paraules": "patrimoni pedra seca cabana natura protegir visitar",
+  "motor": "entorn",
+  "icona": "institucio",
+  "area": "medi",
+  "cicle": 2,
+  "criteris": [
+    "medi.2.c5.3"
+  ],
+  "sabers": [
+    "medi.2.b7.4",
+    "medi.2.b7.6"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "La tècnica de la pedra seca és Patrimoni Immaterial de la Humanitat per la UNESCO des de 2018. Busqueu quin patrimoni teniu a prop: un safareig, una festa, un arbre vell o una cançó.",
+  "explora": {
+    "consigna": "Una troballa al camí.",
+    "text": "Decideix què fas i mira què passa.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "Veus una cabana de pedra amb el mur mig caigut.",
+          "opcions": [
+            {
+              "text": "En faig una foto i la miro sense tocar-la.",
+              "va": "foto"
+            },
+            {
+              "text": "M'emporto una pedra de record.",
+              "va": "pedra"
+            },
+            {
+              "text": "M'enfilo al sostre.",
+              "va": "sostre"
+            }
+          ]
+        },
+        "foto": {
+          "text": "A casa t'expliquen que hi dormien pastors. Què fas?",
+          "opcions": [
+            {
+              "text": "Aviso l'ajuntament que el mur cau.",
+              "va": "avis"
+            },
+            {
+              "text": "Penjo on és i dic que hi vagi tothom.",
+              "va": "penjo"
+            }
+          ]
+        },
+        "pedra": {
+          "text": "L'endemà, deu persones fan el mateix.",
+          "final": "revisa",
+          "retro": "Pedra a pedra, la cabana desapareix."
+        },
+        "sostre": {
+          "text": "El sostre cruix i cauen dues pedres.",
+          "final": "revisa",
+          "retro": "És perillós per a tu i per a la cabana."
+        },
+        "avis": {
+          "text": "Una colla de voluntaris refà el mur.",
+          "final": "be",
+          "retro": "Has ajudat a conservar una cosa de tots."
+        },
+        "penjo": {
+          "text": "Hi va molta gent i el camí s'omple de deixalles.",
+          "final": "revisa",
+          "retro": "Compartir està bé, però cal dir com cuidar-ho."
+        }
+      }
+    },
+    "pistes": [
+      "Pensa què passaria si tothom fes el mateix.",
+      "Torna enrere i prova un altre camí."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "classifica",
+      "consigna": "És patrimoni natural o cultural?",
+      "calaixos": [
+        "Natural",
+        "Cultural"
+      ],
+      "elements": [
+        {
+          "text": "La muntanya de Pedraforca",
+          "calaix": 0,
+          "retro": "L'ha feta la natura."
+        },
+        {
+          "text": "Un pont romànic",
+          "calaix": 1,
+          "retro": "El van construir persones."
+        },
+        {
+          "text": "Una roureda vella",
+          "calaix": 0,
+          "retro": "És un bosc amb molts anys."
+        },
+        {
+          "text": "Una festa major",
+          "calaix": 1,
+          "retro": "És una tradició que la gent manté viva."
+        }
+      ],
+      "retro": {
+        "be": "Una festa no es pot tocar, però també és patrimoni.",
+        "revisa": "Ho ha fet la natura o les persones?"
+      },
+      "pistes": [
+        "Hi era abans que hi visqués algú?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Per què una cançó antiga és patrimoni?",
+      "opcions": [
+        {
+          "text": "Perquè la gent la valora i la passa als altres",
+          "be": true,
+          "retro": "Si ningú la canta, es perd."
+        },
+        {
+          "text": "Perquè val molts diners",
+          "retro": "El patrimoni no es mesura només en diners."
+        },
+        {
+          "text": "No ho pot ser: no es toca",
+          "retro": "Hi ha patrimoni que no es toca: cançons, festes i oficis."
+        }
+      ],
+      "pistes": [
+        "Qui te l'ha ensenyada?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Què ajuda més a conservar una ermita?",
+      "opcions": [
+        {
+          "text": "Visitar-la amb respecte i explicar-ne la història",
+          "be": true,
+          "retro": "Es protegeix allò que es coneix i s'estima."
+        },
+        {
+          "text": "Escriure el nom a la paret",
+          "retro": "Les marques no se'n van mai del tot."
+        },
+        {
+          "text": "Tancar-la per sempre",
+          "retro": "Si ningú la coneix, ningú la defensarà."
+        }
+      ],
+      "pistes": [
+        "Què faries si fos teva?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "El pla del poble.",
+    "text": "L'antic safareig s'omple d'herbes. Ajuda a decidir què se'n fa.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "Per on comenceu?",
+          "opcions": [
+            {
+              "text": "Preguntem a la gent gran què s'hi feia.",
+              "va": "pregunten"
+            },
+            {
+              "text": "L'enderroquem i fem un aparcament.",
+              "va": "aparca"
+            },
+            {
+              "text": "El pintem de colors avui mateix.",
+              "va": "pintem"
+            }
+          ]
+        },
+        "pregunten": {
+          "text": "Les dones hi rentaven i s'hi explicaven notícies. I ara?",
+          "opcions": [
+            {
+              "text": "Hi fem una jornada de neteja i un plafó.",
+              "va": "neteja"
+            },
+            {
+              "text": "Ho escrivim en un paper i el guardem.",
+              "va": "paper"
+            }
+          ]
+        },
+        "aparca": {
+          "text": "Caben sis cotxes més. El safareig ja no hi és.",
+          "final": "revisa",
+          "retro": "El patrimoni que s'enderroca no torna."
+        },
+        "pintem": {
+          "text": "La pintura tapa la pedra antiga.",
+          "final": "revisa",
+          "retro": "Abans d'actuar cal demanar permís i consell."
+        },
+        "neteja": {
+          "text": "El safareig torna a ser un lloc de trobada.",
+          "final": "be",
+          "retro": "Heu recuperat el lloc i la memòria de qui hi treballava."
+        },
+        "paper": {
+          "text": "Les herbes continuen creixent.",
+          "final": "revisa",
+          "retro": "Saber-ho és el primer pas. Ara cal actuar."
+        }
+      }
+    },
+    "pistes": [
+      "Qui en coneix la història?",
+      "Busca un final que en conservi la pedra i la memòria."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

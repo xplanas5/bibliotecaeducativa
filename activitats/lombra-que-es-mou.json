@@ -1,0 +1,144 @@
+{
+  "id": "lombra-que-es-mou",
+  "titol": "L'ombra que es mou",
+  "resum": "Mou el sol i descobreix com canvia l'ombra d'un arbre.",
+  "paraules": "sol ombra dia hora llum cel",
+  "motor": "entorn",
+  "icona": "ombra",
+  "area": "medi",
+  "cicle": 1,
+  "criteris": [
+    "medi.1.c2.1",
+    "medi.1.c5.2"
+  ],
+  "sabers": [
+    "medi.1.b1.1",
+    "medi.1.b3.1",
+    "medi.1.b6.1"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "El dibuix és un model simplificat: les hores i les mides són orientatives i canvien amb l'estació. Marqueu al pati l'ombra d'un pal tres vegades el mateix dia i compareu-ho. Recordeu que no s'ha de mirar mai el sol directament.",
+  "explora": {
+    "consigna": "Mou el sol i mira l'ombra.",
+    "text": "Què creus que passarà a la tarda?",
+    "config": {
+      "eina": "ombra"
+    },
+    "pistes": [
+      "Comença pel matí i avança hora a hora.",
+      "Mira cap a on va l'ombra."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Fes l'ombra més curta.",
+      "config": {
+        "eina": "ombra",
+        "objectiu": {
+          "curta": true
+        }
+      },
+      "pistes": [
+        "Puja el sol tant com puguis."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "On és l'ombra?",
+      "opcions": [
+        {
+          "text": "A l'altra banda del sol",
+          "be": true,
+          "retro": "L'arbre tapa la llum. Darrere hi queda l'ombra."
+        },
+        {
+          "text": "Al costat del sol",
+          "retro": "Allà hi toca la llum."
+        },
+        {
+          "text": "Sempre al mateix lloc",
+          "retro": "El sol sembla que es mou, i l'ombra també."
+        }
+      ],
+      "pistes": [
+        "Torna a mirar el dibuix de l'arbre."
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena el dia.",
+      "elements": [
+        "Surt el sol",
+        "És migdia",
+        "Es pon el sol",
+        "És de nit"
+      ],
+      "retro": {
+        "be": "El dia i la nit es repeteixen sempre igual.",
+        "revisa": "Pensa quan et lleves i quan sopes."
+      },
+      "pistes": [
+        "Què passa primer al matí?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Què fa ombra?",
+      "calaixos": [
+        "Fa ombra fosca",
+        "Deixa passar la llum"
+      ],
+      "elements": [
+        {
+          "text": "Una paret",
+          "calaix": 0,
+          "retro": "La llum no travessa la paret."
+        },
+        {
+          "text": "Un vidre net",
+          "calaix": 1,
+          "retro": "La llum travessa el vidre."
+        },
+        {
+          "text": "Un llibre",
+          "calaix": 0,
+          "retro": "La llum no travessa el llibre."
+        },
+        {
+          "text": "L'aire",
+          "calaix": 1,
+          "retro": "La llum travessa l'aire."
+        }
+      ],
+      "retro": {
+        "be": "Sense un objecte que tapi la llum, no hi ha ombra.",
+        "revisa": "Pensa si hi pots veure a través."
+      },
+      "pistes": [
+        "Hi veus, a través d'un llibre?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "L'ombra del berenar.",
+    "text": "La Jana vol una ombra de 5 passes cap a la dreta. Ajuda-la!",
+    "config": {
+      "eina": "ombra",
+      "objectiu": {
+        "passes": 5,
+        "costat": "dreta"
+      }
+    },
+    "pistes": [
+      "Si va a la dreta, el sol és a l'esquerra.",
+      "L'ombra del matí va cap a la dreta."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

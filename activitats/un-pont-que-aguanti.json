@@ -1,0 +1,174 @@
+{
+  "id": "un-pont-que-aguanti",
+  "titol": "Un pont que aguanti",
+  "resum": "En equip, feu un pont de paper, proveu-lo i milloreu-lo.",
+  "paraules": "pont construir paper equip provar millorar",
+  "motor": "quadern",
+  "icona": "quadern",
+  "area": "medi",
+  "cicle": 1,
+  "criteris": [
+    "medi.1.c3.2",
+    "medi.1.c3.3",
+    "medi.1.c4.1"
+  ],
+  "sabers": [
+    "medi.1.b3.3",
+    "medi.1.b5.2"
+  ],
+  "cobertura": "suport",
+  "durada": 45,
+  "estat": "esborrany",
+  "docent": "Calen dues piles de llibres separades uns 20 cm i un full per pont. Un full pla s'enfonsa; plegat en acordió o fet un tub aguanta molt més. Deixeu que ho descobreixin i que ho expliquin amb les seves paraules.",
+  "explora": {
+    "consigna": "Qui fa cada feina?",
+    "text": "A cada pont, canvieu els papers.",
+    "config": {
+      "joc": "rols",
+      "material": "fulls usats, llibres i taps o monedes.",
+      "rols": [
+        {
+          "nom": "Qui construeix",
+          "fa": [
+            "Plega el paper.",
+            "Posa el pont damunt dels llibres."
+          ]
+        },
+        {
+          "nom": "Qui prova",
+          "fa": [
+            "Posa els taps d'un en un.",
+            "Compta en veu alta."
+          ]
+        },
+        {
+          "nom": "Qui explica",
+          "fa": [
+            "Recorda els passos.",
+            "Ensenya el pont a la classe."
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Parleu abans de plegar."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "Quin pont aguantarà més?",
+      "opcions": [
+        {
+          "text": "Un full plegat en acordió",
+          "be": true,
+          "retro": "Els plecs fan el paper més fort."
+        },
+        {
+          "text": "Un full pla",
+          "retro": "Es doblega de seguida."
+        },
+        {
+          "text": "Un full arrugat",
+          "retro": "No fa plecs drets que aguantin."
+        }
+      ],
+      "pistes": [
+        "Prova-ho amb un full de debò."
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Com fem el pont?",
+      "elements": [
+        "Pensem com ha de ser",
+        "El construïm",
+        "Posem taps per provar-lo",
+        "El millorem"
+      ],
+      "retro": {
+        "be": "Provar i millorar és part de la feina.",
+        "revisa": "Què cal fer abans de construir?"
+      },
+      "pistes": [
+        "Primer, una idea."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "El pont ha caigut. Què fem?",
+      "opcions": [
+        {
+          "text": "Mirem per on s'ha doblegat",
+          "be": true,
+          "retro": "L'error us diu què cal canviar."
+        },
+        {
+          "text": "Ho deixem estar",
+          "retro": "Els ponts bons s'han provat moltes vegades."
+        },
+        {
+          "text": "Busquem qui té la culpa",
+          "retro": "La culpa no arregla el pont."
+        }
+      ],
+      "pistes": [
+        "Què us pot ensenyar el pont caigut?"
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Com ho expliquem?",
+      "elements": [
+        "Volíem un pont fort",
+        "Hem plegat el paper",
+        "Ha aguantat 12 taps",
+        "Ara faríem més plecs"
+      ],
+      "retro": {
+        "be": "Heu dit el repte, els passos i una millora.",
+        "revisa": "Comenceu dient què volíeu."
+      },
+      "pistes": [
+        "La millora va al final."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Feu dos ponts.",
+    "text": "Proveu-los. Quin aguanta més taps?",
+    "config": {
+      "joc": "passos",
+      "passos": [
+        "Cadascú diu una idea.",
+        "Feu el primer pont i proveu-lo.",
+        "Parleu de què canviareu.",
+        "Canvieu els papers i feu el segon.",
+        "Expliqueu els passos a un altre grup."
+      ],
+      "registre": {
+        "titol": "Els nostres ponts",
+        "files": [
+          "Primer pont",
+          "Segon pont"
+        ],
+        "columnes": [
+          "Plecs",
+          "Taps que aguanta"
+        ]
+      },
+      "retro": {
+        "iguals": "Aguanten el mateix. Què més podeu canviar?",
+        "diferents": "Un aguanta més! Què té de diferent?"
+      }
+    },
+    "pistes": [
+      "Si no hi ha plecs, proveu de fer-n'hi.",
+      "Poseu els taps a poc a poc."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

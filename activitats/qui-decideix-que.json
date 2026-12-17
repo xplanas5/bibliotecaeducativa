@@ -1,0 +1,298 @@
+{
+  "id": "qui-decideix-que",
+  "titol": "Qui decideix què?",
+  "resum": "Relaciona cada servei amb el govern que se n'ocupa i descobreix qui el paga.",
+  "paraules": "governs Parlament Generalitat Estat Unió Europea impostos serveis",
+  "motor": "entorn",
+  "icona": "institucio",
+  "area": "medi",
+  "cicle": 3,
+  "criteris": [
+    "medi.3.c10.1"
+  ],
+  "sabers": [
+    "medi.3.b8.4",
+    "medi.3.b8.5",
+    "medi.3.b9.7",
+    "medi.3.b6.4"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "A la pràctica moltes competències són compartides: els exemples indiquen qui en té la gestió principal. Comproveu qui ocupa ara cada càrrec als webs oficials i afegiu-hi la diputació i el consell comarcal. A l'Aran hi ha també el Conselh Generau.",
+  "explora": {
+    "consigna": "Compara dos governs.",
+    "text": "Qui fa les normes i qui governa?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Ajuntament",
+          "aspectes": {
+            "Territori": "El municipi.",
+            "Qui fa les normes?": "El ple municipal.",
+            "Qui governa?": "L'alcaldessa o l'alcalde i el seu equip.",
+            "Exemple": "Recollida de residus i parcs."
+          }
+        },
+        {
+          "nom": "Generalitat",
+          "aspectes": {
+            "Territori": "Catalunya.",
+            "Qui fa les normes?": "El Parlament de Catalunya.",
+            "Qui governa?": "La presidència i el Govern.",
+            "Exemple": "Escoles, hospitals i mossos."
+          }
+        },
+        {
+          "nom": "Estat",
+          "aspectes": {
+            "Territori": "Tot l'Estat espanyol.",
+            "Qui fa les normes?": "El Congrés i el Senat.",
+            "Qui governa?": "La presidència del Govern i els ministeris.",
+            "Exemple": "Passaports, pensions i exèrcit."
+          }
+        },
+        {
+          "nom": "Unió Europea",
+          "aspectes": {
+            "Territori": "Els estats membres.",
+            "Qui fa les normes?": "El Parlament Europeu i el Consell.",
+            "Qui governa?": "La Comissió Europea.",
+            "Exemple": "Ajuts al camp i normes comunes."
+          }
+        }
+      ]
+    },
+    "pistes": [
+      "Compara la Generalitat i l'Estat.",
+      "Busca qui governa als quatre llocs."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Qui se n'ocupa principalment?",
+      "config": {
+        "eina": "compara",
+        "llocs": [
+          {
+            "nom": "Ajuntament",
+            "aspectes": {
+              "Territori": "El municipi.",
+              "Qui fa les normes?": "El ple municipal.",
+              "Qui governa?": "L'alcaldessa o l'alcalde i el seu equip.",
+              "Exemple": "Recollida de residus i parcs."
+            }
+          },
+          {
+            "nom": "Generalitat",
+            "aspectes": {
+              "Territori": "Catalunya.",
+              "Qui fa les normes?": "El Parlament de Catalunya.",
+              "Qui governa?": "La presidència i el Govern.",
+              "Exemple": "Escoles, hospitals i mossos."
+            }
+          },
+          {
+            "nom": "Estat",
+            "aspectes": {
+              "Territori": "Tot l'Estat espanyol.",
+              "Qui fa les normes?": "El Congrés i el Senat.",
+              "Qui governa?": "La presidència del Govern i els ministeris.",
+              "Exemple": "Passaports, pensions i exèrcit."
+            }
+          },
+          {
+            "nom": "Unió Europea",
+            "aspectes": {
+              "Territori": "Els estats membres.",
+              "Qui fa les normes?": "El Parlament Europeu i el Consell.",
+              "Qui governa?": "La Comissió Europea.",
+              "Exemple": "Ajuts al camp i normes comunes."
+            }
+          }
+        ],
+        "casos": [
+          {
+            "text": "Renovar el passaport",
+            "lloc": 2,
+            "retro": "Els documents d'identitat són de l'Estat."
+          },
+          {
+            "text": "Arreglar un banc del parc",
+            "lloc": 0,
+            "retro": "És un servei del municipi."
+          },
+          {
+            "text": "Un hospital públic de Catalunya",
+            "lloc": 1,
+            "retro": "Gestiona la sanitat a Catalunya."
+          },
+          {
+            "text": "Una norma igual per als carregadors de tots els estats membres",
+            "lloc": 3,
+            "retro": "És una norma comuna per a tots els estats membres."
+          }
+        ],
+        "retro": "Com més ampli és el tema, més gran és el territori que el decideix."
+      },
+      "pistes": [
+        "A quin territori afecta?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "De quin poder parlem?",
+      "calaixos": [
+        "Fa les lleis",
+        "Governa",
+        "Jutja"
+      ],
+      "elements": [
+        {
+          "text": "El Parlament",
+          "calaix": 0,
+          "retro": "Debat i aprova les lleis."
+        },
+        {
+          "text": "Una jutgessa",
+          "calaix": 2,
+          "retro": "Decideix si s'ha complert la llei."
+        },
+        {
+          "text": "El Govern",
+          "calaix": 1,
+          "retro": "Aplica les lleis i gestiona els serveis."
+        },
+        {
+          "text": "El Congrés",
+          "calaix": 0,
+          "retro": "És una cambra que aprova lleis."
+        }
+      ],
+      "retro": {
+        "be": "Separar els poders evita que algú mani massa.",
+        "revisa": "Què fa: aprovar, gestionar o decidir si és legal?"
+      },
+      "pistes": [
+        "Qui porta toga?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "D'on surten els diners d'una escola pública?",
+      "opcions": [
+        {
+          "text": "Dels impostos que paga la ciutadania",
+          "be": true,
+          "retro": "Tothom hi aporta segons el que té."
+        },
+        {
+          "text": "Dels diners del director o la directora",
+          "retro": "Dirigeix l'escola, però no la paga."
+        },
+        {
+          "text": "No costa diners",
+          "retro": "Cal pagar mestres, llum i llibres."
+        }
+      ],
+      "pistes": [
+        "Qui paga els serveis de tots?"
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Com es fa una llei?",
+      "elements": [
+        "Algú presenta la proposta",
+        "Es debat i es fan esmenes",
+        "Es vota al Parlament",
+        "Es publica i s'ha de complir"
+      ],
+      "retro": {
+        "be": "Debatre abans de votar permet millorar-la.",
+        "revisa": "Què passa abans de votar?"
+      },
+      "pistes": [
+        "Primer cal una proposta."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Les notícies d'avui.",
+    "text": "De quin govern parla cada notícia?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Ajuntament",
+          "aspectes": {
+            "Territori": "El municipi.",
+            "Qui fa les normes?": "El ple municipal.",
+            "Qui governa?": "L'alcaldessa o l'alcalde i el seu equip.",
+            "Exemple": "Recollida de residus i parcs."
+          }
+        },
+        {
+          "nom": "Generalitat",
+          "aspectes": {
+            "Territori": "Catalunya.",
+            "Qui fa les normes?": "El Parlament de Catalunya.",
+            "Qui governa?": "La presidència i el Govern.",
+            "Exemple": "Escoles, hospitals i mossos."
+          }
+        },
+        {
+          "nom": "Estat",
+          "aspectes": {
+            "Territori": "Tot l'Estat espanyol.",
+            "Qui fa les normes?": "El Congrés i el Senat.",
+            "Qui governa?": "La presidència del Govern i els ministeris.",
+            "Exemple": "Passaports, pensions i exèrcit."
+          }
+        },
+        {
+          "nom": "Unió Europea",
+          "aspectes": {
+            "Territori": "Els estats membres.",
+            "Qui fa les normes?": "El Parlament Europeu i el Consell.",
+            "Qui governa?": "La Comissió Europea.",
+            "Exemple": "Ajuts al camp i normes comunes."
+          }
+        }
+      ],
+      "casos": [
+        {
+          "text": "El ple aprova fer zona de vianants al carrer Major.",
+          "lloc": 0,
+          "retro": "El ple municipal decideix sobre els carrers."
+        },
+        {
+          "text": "El Parlament de Catalunya vota una llei sobre menjadors escolars.",
+          "lloc": 1,
+          "retro": "Quina institució té el Parlament de Catalunya?"
+        },
+        {
+          "text": "El Congrés debat una reforma de les pensions.",
+          "lloc": 2,
+          "retro": "El Congrés és una cambra de l'Estat."
+        },
+        {
+          "text": "La Comissió proposa reduir els envasos a tots els estats membres.",
+          "lloc": 3,
+          "retro": "La Comissió governa la Unió."
+        }
+      ],
+      "retro": "Ara pots llegir una notícia i saber a qui demanar comptes."
+    },
+    "pistes": [
+      "Busca el nom de la institució.",
+      "A quin territori afecta?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

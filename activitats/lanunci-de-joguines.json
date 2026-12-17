@@ -1,0 +1,270 @@
+{
+  "id": "lanunci-de-joguines",
+  "titol": "L'anunci de joguines",
+  "resum": "Detecta estereotips en un anunci i proposa'n un de millor.",
+  "paraules": "estereotips gènere publicitat igualtat anunci professions",
+  "motor": "entorn",
+  "icona": "conversa",
+  "area": "medi",
+  "cicle": 3,
+  "criteris": [
+    "medi.3.c8.1",
+    "medi.3.c8.2"
+  ],
+  "sabers": [
+    "medi.3.b6.7",
+    "medi.3.b7.5"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Porteu un catàleg real i compteu quantes nenes i nens surten a cada pàgina i què hi fan: les dades ajuden a discutir amb calma. Eviteu que el debat es converteixi en nens contra nenes.",
+  "explora": {
+    "consigna": "T'encarreguen un anunci.",
+    "text": "Ets de l'equip creatiu. Què decideixes?",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "El client ven un joc de ciències i vol «una capsa blava per a nens».",
+          "opcions": [
+            {
+              "text": "Proposo que hi surtin nenes i nens experimentant.",
+              "va": "tothom"
+            },
+            {
+              "text": "Ho faig tal com diu.",
+              "va": "igual"
+            },
+            {
+              "text": "Faig una altra capsa, rosa, per a nenes.",
+              "va": "rosa"
+            }
+          ]
+        },
+        "tothom": {
+          "text": "El client dubta: «Sempre ho hem fet així».",
+          "opcions": [
+            {
+              "text": "Li ensenyo dades: moltes nenes hi volen jugar.",
+              "va": "dades"
+            },
+            {
+              "text": "Callo i ho deixo córrer.",
+              "va": "callo"
+            }
+          ]
+        },
+        "igual": {
+          "text": "Moltes nenes pensen que la ciència no és per a elles.",
+          "final": "revisa",
+          "retro": "Un anunci també ensenya qui pot fer què."
+        },
+        "rosa": {
+          "text": "Les dues capses són iguals, però la rosa és més cara.",
+          "final": "revisa",
+          "retro": "Separar per colors manté l'estereotip i, a més, pot sortir més car."
+        },
+        "dades": {
+          "text": "La nova capsa agrada i es ven a tothom.",
+          "final": "be",
+          "retro": "Has qüestionat un costum amb dades i una proposta."
+        },
+        "callo": {
+          "text": "Surt la capsa de sempre.",
+          "final": "revisa",
+          "retro": "«Sempre s'ha fet així» no és un bon argument."
+        }
+      }
+    },
+    "pistes": [
+      "Què aprèn qui mira l'anunci?",
+      "Prova la capsa rosa. Què passa?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "classifica",
+      "consigna": "És un fet o un estereotip?",
+      "calaixos": [
+        "Fet comprovable",
+        "Estereotip"
+      ],
+      "elements": [
+        {
+          "text": "Marie Curie va guanyar dos premis Nobel",
+          "calaix": 0,
+          "retro": "És un fet documentat."
+        },
+        {
+          "text": "Les dones condueixen pitjor",
+          "calaix": 1,
+          "retro": "És un prejudici sobre tot un grup."
+        },
+        {
+          "text": "Els homes no saben cuidar nadons",
+          "calaix": 1,
+          "retro": "Cuidar s'aprèn. Molts homes ho fan molt bé."
+        },
+        {
+          "text": "Durant segles moltes dones no van poder estudiar a la universitat",
+          "calaix": 0,
+          "retro": "Està documentat i explica moltes desigualtats."
+        }
+      ],
+      "retro": {
+        "be": "Un estereotip converteix «alguns» en «tots».",
+        "revisa": "Parla d'un fet concret o de tothom?"
+      },
+      "pistes": [
+        "Es pot comprovar en un document?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "En un llibre, totes les persones científiques són homes. Quina explicació és més completa?",
+      "opcions": [
+        {
+          "text": "A les dones se'ls va posar traves i sovint no se n'ha explicat la feina",
+          "be": true,
+          "retro": "Hi ha desigualtat en el passat i també en com l'expliquem."
+        },
+        {
+          "text": "A les dones no els interessava la ciència",
+          "retro": "Moltes hi van treballar, sovint sense reconeixement."
+        },
+        {
+          "text": "És casualitat",
+          "retro": "Quan passa a molts llibres, hi ha una causa."
+        }
+      ],
+      "pistes": [
+        "Qui podia estudiar, fa dos-cents anys?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "En Max vol ser infermer i un company se'n riu. Què hi respons?",
+      "opcions": [
+        {
+          "text": "«És una feina important i la fa qui en té ganes i s'hi forma.»",
+          "be": true,
+          "retro": "Desmuntes la idea sense atacar ningú."
+        },
+        {
+          "text": "«Deixa'l, pobre.»",
+          "retro": "Sembla que hi hagi un problema, i no n'hi ha."
+        },
+        {
+          "text": "«I tu què, ximple?»",
+          "retro": "L'insult no desmunta l'estereotip."
+        }
+      ],
+      "pistes": [
+        "Com respondries a la idea, no a la persona?"
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "En un catàleg, 18 de les 24 persones que fan esport són nois. Quantes són noies?",
+      "resposta": 6,
+      "retro": {
+        "be": "24 - 18 = 6. Només una de cada quatre.",
+        "revisa": "Resta els nois del total."
+      },
+      "errors": {
+        "42": "Has sumat. 24 ja és el total."
+      },
+      "pistes": [
+        "Quantes en falten per arribar a 24?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "El cartell del torneig.",
+    "text": "Ets a la comissió d'esports de l'escola. Aconsegueix un torneig just.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "El cartell diu: «Futbol per als nois i animadores per a les noies».",
+          "opcions": [
+            {
+              "text": "Demano canviar-lo i explico per què.",
+              "va": "explico"
+            },
+            {
+              "text": "Estripo el cartell.",
+              "va": "estripo"
+            },
+            {
+              "text": "No m'hi apunto i ja està.",
+              "va": "noapunto"
+            }
+          ]
+        },
+        "explico": {
+          "text": "La comissió et dona la raó. Com ho fem?",
+          "opcions": [
+            {
+              "text": "Equips mixtos i cadascú tria l'activitat.",
+              "va": "mixtos"
+            },
+            {
+              "text": "Obliguem les noies a jugar a futbol.",
+              "va": "obliguem"
+            }
+          ]
+        },
+        "estripo": {
+          "text": "En pengen un altre d'igual.",
+          "final": "revisa",
+          "retro": "Tenies raó, però ningú ha sentit el motiu."
+        },
+        "noapunto": {
+          "text": "El torneig es fa com sempre.",
+          "final": "revisa",
+          "retro": "Pots no anar-hi, però així res canvia."
+        },
+        "mixtos": {
+          "text": "Alguns nois no passen la pilota a les noies.",
+          "opcions": [
+            {
+              "text": "Parem i acordem normes de joc entre tots.",
+              "va": "normes"
+            },
+            {
+              "text": "Que s'espavilin.",
+              "va": "espavilin"
+            }
+          ]
+        },
+        "obliguem": {
+          "text": "Algunes volien fer escacs.",
+          "final": "revisa",
+          "retro": "La igualtat és poder triar, no fer tots el mateix."
+        },
+        "normes": {
+          "text": "Tothom toca pilota i hi ha nois a l'equip d'animació.",
+          "final": "be",
+          "retro": "Canviar el cartell no era prou: calia canviar també el joc."
+        },
+        "espavilin": {
+          "text": "A la mitja part, tres noies pleguen.",
+          "final": "revisa",
+          "retro": "Deixar-les entrar no és el mateix que deixar-les participar."
+        }
+      }
+    },
+    "pistes": [
+      "Igualtat vol dir poder triar.",
+      "N'hi ha prou de canviar el cartell?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

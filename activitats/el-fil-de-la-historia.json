@@ -1,0 +1,311 @@
+{
+  "id": "el-fil-de-la-historia",
+  "titol": "El fil de la història",
+  "resum": "Relaciona èpoques, causes i conseqüències fins arribar a avui.",
+  "paraules": "història edat antiga mitjana moderna contemporània causes conseqüències vot",
+  "motor": "entorn",
+  "icona": "temps",
+  "area": "medi",
+  "cicle": 3,
+  "criteris": [
+    "medi.3.c7.1",
+    "medi.3.c7.2",
+    "medi.3.c7.3"
+  ],
+  "sabers": [
+    "medi.3.b7.1",
+    "medi.3.b7.5",
+    "medi.3.b7.7"
+  ],
+  "cobertura": "parcial",
+  "durada": 40,
+  "estat": "esborrany",
+  "docent": "Les dates que separen les edats són una convenció pensada des d'Europa. Les dones van votar per primera vegada en unes eleccions generals a l'Estat espanyol el 1933, després que el dret s'aprovés el 1931. Amplieu cada època amb un fet local.",
+  "explora": {
+    "consigna": "Compara dues edats.",
+    "text": "Qui mana? Qui no té veu? Què en queda?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Edat antiga",
+          "quan": "del 3000 aC al 476",
+          "aspectes": {
+            "Qui mana?": "Emperadors i famílies poderoses.",
+            "De què es viu?": "Del camp i el comerç pel Mediterrani.",
+            "Qui no té veu?": "Persones esclavitzades i dones.",
+            "Què en queda?": "El dret, les vies i la llengua."
+          }
+        },
+        {
+          "nom": "Edat mitjana",
+          "quan": "del 476 al 1492",
+          "aspectes": {
+            "Qui mana?": "Reis, nobles i Església.",
+            "De què es viu?": "Del camp. Les ciutats creixen amb els oficis.",
+            "Qui no té veu?": "La pagesia serva, lligada a la terra.",
+            "Què en queda?": "Les Corts, les masies i els pobles."
+          }
+        },
+        {
+          "nom": "Edat moderna",
+          "quan": "del 1492 al 1789",
+          "aspectes": {
+            "Qui mana?": "Reis amb cada cop més poder.",
+            "De què es viu?": "Del camp i del comerç amb Amèrica.",
+            "Qui no té veu?": "Pobles conquerits i persones esclavitzades.",
+            "Què en queda?": "Aliments com el tomàquet i la patata."
+          }
+        },
+        {
+          "nom": "Edat contemporània",
+          "quan": "del 1789 fins avui",
+          "aspectes": {
+            "Qui mana?": "Parlaments elegits, i també dictadures.",
+            "De què es viu?": "De la indústria i, després, dels serveis.",
+            "Qui no té veu?": "Primer, dones i classe obrera. Van lluitar per tenir-ne.",
+            "Què en queda?": "El vot, l'escola per a tothom i les fàbriques."
+          }
+        }
+      ]
+    },
+    "pistes": [
+      "Compara l'edat mitjana i la contemporània.",
+      "Segueix la fila «Qui no té veu?»."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena els fets.",
+      "elements": [
+        "Els romans funden Tàrraco",
+        "Es construeixen castells a la frontera",
+        "Arriba el tomàquet d'Amèrica",
+        "S'obren fàbriques amb màquina de vapor",
+        "Les dones voten per primera vegada"
+      ],
+      "retro": {
+        "be": "Cada fet pertany a una època i prepara la següent.",
+        "revisa": "Situa primer el més antic i el més nou."
+      },
+      "pistes": [
+        "El tomàquet va venir després de 1492."
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "És causa o conseqüència de la industrialització?",
+      "calaixos": [
+        "Causa",
+        "Conseqüència"
+      ],
+      "elements": [
+        {
+          "text": "S'inventa la màquina de vapor",
+          "calaix": 0,
+          "retro": "Sense aquesta màquina no hi hauria hagut aquelles fàbriques."
+        },
+        {
+          "text": "Molta gent deixa el camp per la ciutat",
+          "calaix": 1,
+          "retro": "Hi anaven a buscar feina."
+        },
+        {
+          "text": "Hi ha diners per invertir en màquines",
+          "calaix": 0,
+          "retro": "Calien diners per obrir fàbriques."
+        },
+        {
+          "text": "Neixen moviments obrers",
+          "calaix": 1,
+          "retro": "S'uneixen per demanar millors condicions."
+        }
+      ],
+      "retro": {
+        "be": "Un canvi gran gairebé mai té una sola causa.",
+        "revisa": "Va passar abans o després d'obrir les fàbriques?"
+      },
+      "pistes": [
+        "Pregunta't: això ho provoca o en resulta?"
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "A quina edat pertany?",
+      "config": {
+        "eina": "compara",
+        "llocs": [
+          {
+            "nom": "Edat antiga",
+            "quan": "del 3000 aC al 476",
+            "aspectes": {
+              "Qui mana?": "Emperadors i famílies poderoses.",
+              "De què es viu?": "Del camp i el comerç pel Mediterrani.",
+              "Qui no té veu?": "Persones esclavitzades i dones.",
+              "Què en queda?": "El dret, les vies i la llengua."
+            }
+          },
+          {
+            "nom": "Edat mitjana",
+            "quan": "del 476 al 1492",
+            "aspectes": {
+              "Qui mana?": "Reis, nobles i Església.",
+              "De què es viu?": "Del camp. Les ciutats creixen amb els oficis.",
+              "Qui no té veu?": "La pagesia serva, lligada a la terra.",
+              "Què en queda?": "Les Corts, les masies i els pobles."
+            }
+          },
+          {
+            "nom": "Edat moderna",
+            "quan": "del 1492 al 1789",
+            "aspectes": {
+              "Qui mana?": "Reis amb cada cop més poder.",
+              "De què es viu?": "Del camp i del comerç amb Amèrica.",
+              "Qui no té veu?": "Pobles conquerits i persones esclavitzades.",
+              "Què en queda?": "Aliments com el tomàquet i la patata."
+            }
+          },
+          {
+            "nom": "Edat contemporània",
+            "quan": "del 1789 fins avui",
+            "aspectes": {
+              "Qui mana?": "Parlaments elegits, i també dictadures.",
+              "De què es viu?": "De la indústria i, després, dels serveis.",
+              "Qui no té veu?": "Primer, dones i classe obrera. Van lluitar per tenir-ne.",
+              "Què en queda?": "El vot, l'escola per a tothom i les fàbriques."
+            }
+          }
+        ],
+        "casos": [
+          {
+            "text": "Un serf no pot marxar de les terres del senyor.",
+            "lloc": 1,
+            "retro": "La pagesia serva estava lligada a la terra."
+          },
+          {
+            "text": "Nenes i nens treballen a la fàbrica tèxtil.",
+            "lloc": 3,
+            "retro": "Les fàbriques són de la industrialització."
+          },
+          {
+            "text": "Un vaixell torna d'Amèrica amb plantes noves.",
+            "lloc": 2,
+            "retro": "Els viatges van començar el 1492."
+          },
+          {
+            "text": "Es construeix un amfiteatre a Tàrraco.",
+            "lloc": 0,
+            "retro": "Tàrraco era una ciutat romana."
+          }
+        ],
+        "retro": "Has fet servir pistes per situar cada fet."
+      },
+      "pistes": [
+        "Busca una paraula clau a cada frase."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "L'any 1978 es va aprovar la Constitució. Què havia passat abans?",
+      "opcions": [
+        {
+          "text": "Una dictadura de gairebé quaranta anys",
+          "be": true,
+          "retro": "Hi va haver pressions socials i pactes per tornar a la democràcia."
+        },
+        {
+          "text": "Sempre hi havia hagut eleccions lliures",
+          "retro": "Durant la dictadura no n'hi va haver."
+        },
+        {
+          "text": "Res d'important",
+          "retro": "Cada canvi té causes. Busca'n alguna."
+        }
+      ],
+      "pistes": [
+        "Qui governava fins al 1975?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Coses d'avui que venen de lluny.",
+    "text": "Quina època explica millor cada cosa?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Edat antiga",
+          "quan": "del 3000 aC al 476",
+          "aspectes": {
+            "Qui mana?": "Emperadors i famílies poderoses.",
+            "De què es viu?": "Del camp i el comerç pel Mediterrani.",
+            "Qui no té veu?": "Persones esclavitzades i dones.",
+            "Què en queda?": "El dret, les vies i la llengua."
+          }
+        },
+        {
+          "nom": "Edat mitjana",
+          "quan": "del 476 al 1492",
+          "aspectes": {
+            "Qui mana?": "Reis, nobles i Església.",
+            "De què es viu?": "Del camp. Les ciutats creixen amb els oficis.",
+            "Qui no té veu?": "La pagesia serva, lligada a la terra.",
+            "Què en queda?": "Les Corts, les masies i els pobles."
+          }
+        },
+        {
+          "nom": "Edat moderna",
+          "quan": "del 1492 al 1789",
+          "aspectes": {
+            "Qui mana?": "Reis amb cada cop més poder.",
+            "De què es viu?": "Del camp i del comerç amb Amèrica.",
+            "Qui no té veu?": "Pobles conquerits i persones esclavitzades.",
+            "Què en queda?": "Aliments com el tomàquet i la patata."
+          }
+        },
+        {
+          "nom": "Edat contemporània",
+          "quan": "del 1789 fins avui",
+          "aspectes": {
+            "Qui mana?": "Parlaments elegits, i també dictadures.",
+            "De què es viu?": "De la indústria i, després, dels serveis.",
+            "Qui no té veu?": "Primer, dones i classe obrera. Van lluitar per tenir-ne.",
+            "Què en queda?": "El vot, l'escola per a tothom i les fàbriques."
+          }
+        }
+      ],
+      "casos": [
+        {
+          "text": "Totes les persones adultes poden votar, també les dones.",
+          "lloc": 3,
+          "retro": "El vot de les dones és del segle XX."
+        },
+        {
+          "text": "Fem pa amb tomàquet.",
+          "lloc": 2,
+          "retro": "El tomàquet va arribar d'Amèrica després de 1492."
+        },
+        {
+          "text": "El català ve del llatí.",
+          "lloc": 0,
+          "retro": "El llatí va arribar amb els romans."
+        },
+        {
+          "text": "El poble va créixer al voltant d'un castell i una església romànica.",
+          "lloc": 1,
+          "retro": "Els castells i el romànic són d'aquesta edat."
+        }
+      ],
+      "retro": "Res del que tens al voltant ha sortit del no-res. I el que decidim avui, què deixarà?"
+    },
+    "pistes": [
+      "Quan va arribar cada cosa?",
+      "Torna a pensar en la fila «Què en queda?»."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

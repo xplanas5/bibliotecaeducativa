@@ -1,0 +1,286 @@
+{
+  "id": "tothom-hi-juga",
+  "titol": "Tothom hi juga",
+  "resum": "Ajuda la colla perquè tothom pugui jugar i triar.",
+  "paraules": "igualtat nens nenes jocs diversitat respecte professions",
+  "motor": "entorn",
+  "icona": "quadern",
+  "area": "medi",
+  "cicle": 1,
+  "criteris": [
+    "medi.1.c8.2",
+    "medi.1.c9.1",
+    "medi.1.c10.1"
+  ],
+  "sabers": [
+    "medi.1.b6.4",
+    "medi.1.b8.4",
+    "medi.1.b8.1"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Pregunteu «qui ho ha dit, que això és de nens o de nenes?». Porteu models reals de l'entorn: una conductora, un infermer, un pare que cuina. Eviteu fer parlar un alumne en nom de la seva cultura.",
+  "explora": {
+    "consigna": "Qui pot jugar?",
+    "text": "Prova què passa amb cada resposta.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "La Vera vol jugar a futbol. Algú diu: «Les nenes, no».",
+          "opcions": [
+            {
+              "text": "Dic: hi pot jugar tothom.",
+              "va": "tothom"
+            },
+            {
+              "text": "No dic res.",
+              "va": "callo"
+            },
+            {
+              "text": "Dic que jugui a una altra cosa.",
+              "va": "altra"
+            }
+          ]
+        },
+        "tothom": {
+          "text": "La Vera entra a l'equip. En Nil vol ballar. Algú riu.",
+          "opcions": [
+            {
+              "text": "Dic: ballar és per a tothom.",
+              "va": "balla"
+            },
+            {
+              "text": "Ric també.",
+              "va": "ric"
+            }
+          ]
+        },
+        "callo": {
+          "text": "La Vera marxa trista.",
+          "final": "revisa",
+          "retro": "Si callem, sembla que ens sembli bé."
+        },
+        "altra": {
+          "text": "La Vera no pot fer el que li agrada.",
+          "final": "revisa",
+          "retro": "Ser nena no és cap motiu per no jugar."
+        },
+        "balla": {
+          "text": "Hi ha futbol, ball i moltes rialles.",
+          "final": "be",
+          "retro": "Cadascú tria el que li agrada."
+        },
+        "ric": {
+          "text": "En Nil deixa de ballar.",
+          "final": "revisa",
+          "retro": "Riure's d'algú li treu les ganes."
+        }
+      }
+    },
+    "pistes": [
+      "Pensa com se sent la Vera.",
+      "Torna enrere i prova una altra resposta."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "classifica",
+      "consigna": "Qui ho pot fer?",
+      "calaixos": [
+        "Només nens",
+        "Només nenes",
+        "Tothom"
+      ],
+      "elements": [
+        {
+          "text": "Cuinar",
+          "calaix": 2,
+          "retro": "Tothom menja i tothom pot cuinar."
+        },
+        {
+          "text": "Conduir un camió",
+          "calaix": 2,
+          "retro": "Cal aprendre'n. Ser home o dona no hi fa res."
+        },
+        {
+          "text": "Plorar",
+          "calaix": 2,
+          "retro": "Tothom té emocions."
+        },
+        {
+          "text": "Jugar a nines",
+          "calaix": 2,
+          "retro": "Les joguines són per a tothom."
+        }
+      ],
+      "retro": {
+        "be": "Tot és per a tothom! Els altres calaixos queden buits.",
+        "revisa": "Hi ha algun motiu per no poder-ho fer?"
+      },
+      "pistes": [
+        "Pot ser que un calaix quedi buit?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "En Iu du ulleres noves. Què li dius?",
+      "opcions": [
+        {
+          "text": "«Hola, Iu! Juguem?»",
+          "be": true,
+          "retro": "Continua sent l'Iu. El tractes com sempre."
+        },
+        {
+          "text": "«Quatre ulls!»",
+          "retro": "Els malnoms fan mal."
+        },
+        {
+          "text": "No li dic res en tot el dia",
+          "retro": "Es pot sentir sol."
+        }
+      ],
+      "pistes": [
+        "Què t'agradaria que et diguessin a tu?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "L'Aya parla àrab amb la seva mare. Què penses?",
+      "opcions": [
+        {
+          "text": "Que sap més d'una llengua",
+          "be": true,
+          "retro": "És una riquesa. Li pots demanar una paraula!"
+        },
+        {
+          "text": "Que no sap parlar català",
+          "retro": "Es poden saber dues llengües o més."
+        },
+        {
+          "text": "Que és estrany",
+          "retro": "Al món es parlen milers de llengües."
+        }
+      ],
+      "pistes": [
+        "Quantes llengües se senten a la teva classe?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "És just o no és just?",
+      "calaixos": [
+        "És just",
+        "No és just"
+      ],
+      "elements": [
+        {
+          "text": "Tothom té torn per parlar",
+          "calaix": 0,
+          "retro": "Així se senten totes les veus."
+        },
+        {
+          "text": "Només recullen les nenes",
+          "calaix": 1,
+          "retro": "Recollir és feina de tothom."
+        },
+        {
+          "text": "Expliquem el joc a qui és nou",
+          "calaix": 0,
+          "retro": "Així pot jugar com els altres."
+        },
+        {
+          "text": "No volem qui corre poc",
+          "calaix": 1,
+          "retro": "Es pot canviar el joc perquè hi càpiga."
+        }
+      ],
+      "retro": {
+        "be": "Ser justos és pensar en tothom.",
+        "revisa": "Hi ha algú que hi surt perdent?"
+      },
+      "pistes": [
+        "Imagina que ets aquella persona."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Un joc per a tothom.",
+    "text": "La Nora va amb cadira de rodes i vol jugar a atrapar.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "Què li dieu a la Nora?",
+          "opcions": [
+            {
+              "text": "Li preguntem com vol jugar.",
+              "va": "pregunten"
+            },
+            {
+              "text": "Que miri des del banc.",
+              "va": "banc"
+            },
+            {
+              "text": "Que no hi pot jugar.",
+              "va": "no"
+            }
+          ]
+        },
+        "pregunten": {
+          "text": "Diu que a la sorra la cadira s'encalla.",
+          "opcions": [
+            {
+              "text": "Juguem a la part llisa del pati.",
+              "va": "llisa"
+            },
+            {
+              "text": "Que empenyi més fort.",
+              "va": "fort"
+            },
+            {
+              "text": "Li deixem fer d'àrbitra sempre.",
+              "va": "arbitra"
+            }
+          ]
+        },
+        "banc": {
+          "text": "La Nora mira, però no juga.",
+          "final": "revisa",
+          "retro": "Mirar no és jugar."
+        },
+        "no": {
+          "text": "La Nora marxa.",
+          "final": "revisa",
+          "retro": "Ningú li ha preguntat com ho podia fer."
+        },
+        "llisa": {
+          "text": "Tothom corre i atrapa. La Nora és molt ràpida!",
+          "final": "be",
+          "retro": "Heu canviat el lloc, no la persona."
+        },
+        "fort": {
+          "text": "La cadira s'encalla i la Nora es cansa.",
+          "final": "revisa",
+          "retro": "El problema és la sorra, no la Nora."
+        },
+        "arbitra": {
+          "text": "Està bé un dia, però ella vol atrapar.",
+          "final": "revisa",
+          "retro": "Cal escoltar què vol ella."
+        }
+      }
+    },
+    "pistes": [
+      "La Nora sap millor que ningú què necessita.",
+      "Què es pot canviar: el joc o el lloc?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

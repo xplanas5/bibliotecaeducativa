@@ -1,0 +1,272 @@
+{
+  "id": "el-conflicte-del-projecte",
+  "titol": "El conflicte del projecte",
+  "resum": "Posa't al lloc dels altres i arriba a un acord just.",
+  "paraules": "emocions empatia conflicte acord diàleg assemblea",
+  "motor": "entorn",
+  "icona": "quadern",
+  "area": "medi",
+  "cicle": 2,
+  "criteris": [
+    "medi.2.c4.3",
+    "medi.2.c9.1"
+  ],
+  "sabers": [
+    "medi.2.b2.5",
+    "medi.2.b8.1"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Proveu també els finals que no funcionen i pregunteu què sentia cada personatge. Recolliu els acords de classe en un cartell amb frases positives. Si surt un cas real, tracteu-lo a part.",
+  "explora": {
+    "consigna": "Què fas amb l'equip?",
+    "text": "En Bru no ha portat la seva part del mural.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "L'equip està enfadat amb en Bru. Què fas?",
+          "opcions": [
+            {
+              "text": "Li pregunto què ha passat.",
+              "va": "pregunto"
+            },
+            {
+              "text": "Li dic que és un gandul.",
+              "va": "gandul"
+            },
+            {
+              "text": "Ho faig jo tot i callo.",
+              "va": "callo"
+            }
+          ]
+        },
+        "pregunto": {
+          "text": "Diu que el seu germà petit ha estat a l'hospital.",
+          "opcions": [
+            {
+              "text": "Li dic que ho sento i li oferim ajuda.",
+              "va": "ajuda"
+            },
+            {
+              "text": "Li dic que això no és excusa.",
+              "va": "excusa"
+            }
+          ]
+        },
+        "gandul": {
+          "text": "En Bru marxa sense dir res.",
+          "final": "revisa",
+          "retro": "Has jutjat abans de saber què passava."
+        },
+        "callo": {
+          "text": "Acabes el mural, però estàs enfadat i cansat.",
+          "final": "revisa",
+          "retro": "Si no dius què et molesta, l'equip no ho pot arreglar."
+        },
+        "ajuda": {
+          "text": "En Bru respira. Entre tots ho acabeu.",
+          "final": "be",
+          "retro": "T'has posat al seu lloc i la feina també ha sortit."
+        },
+        "excusa": {
+          "text": "En Bru plora.",
+          "final": "revisa",
+          "retro": "Pots necessitar la feina i alhora entendre com està."
+        }
+      }
+    },
+    "pistes": [
+      "Què no sabem d'en Bru?",
+      "Prova tots els finals i compara'ls."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "Quina frase diu el que sents sense atacar?",
+      "opcions": [
+        {
+          "text": "«M'ha molestat que no m'esperéssiu.»",
+          "be": true,
+          "retro": "Parles de tu i expliques què ha passat."
+        },
+        {
+          "text": "«Sempre feu el mateix!»",
+          "retro": "«Sempre» acusa i no explica què ha passat."
+        },
+        {
+          "text": "«Sou uns egoistes.»",
+          "retro": "Posa una etiqueta a les persones."
+        }
+      ],
+      "pistes": [
+        "Busca la frase que comença parlant de tu."
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "És una norma o una etiqueta?",
+      "calaixos": [
+        "Norma que ajuda",
+        "Etiqueta que fa mal"
+      ],
+      "elements": [
+        {
+          "text": "Parlem per torns",
+          "calaix": 0,
+          "retro": "Diu què cal fer."
+        },
+        {
+          "text": "En Lluc és un xerraire",
+          "calaix": 1,
+          "retro": "Parla de la persona, no del que cal fer."
+        },
+        {
+          "text": "Demanem ajuda quan cal",
+          "calaix": 0,
+          "retro": "És clara i serveix per a tothom."
+        },
+        {
+          "text": "Les de davant són avorrides",
+          "calaix": 1,
+          "retro": "Jutja un grup sencer."
+        }
+      ],
+      "retro": {
+        "be": "Les normes diuen què fem, no com és algú.",
+        "revisa": "Parla d'una acció o d'una persona?"
+      },
+      "pistes": [
+        "Qui es pot sentir malament?"
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena l'assemblea.",
+      "elements": [
+        "Diem quin és el problema",
+        "Escoltem totes les parts",
+        "Proposem solucions",
+        "Votem i apuntem l'acord"
+      ],
+      "retro": {
+        "be": "Abans de votar cal haver escoltat.",
+        "revisa": "Què cal saber abans de proposar?"
+      },
+      "pistes": [
+        "Votar és l'últim pas."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Heu votat i ha perdut la teva idea. Què fas?",
+      "opcions": [
+        {
+          "text": "Respecto l'acord i, si no funciona, ho torno a parlar",
+          "be": true,
+          "retro": "Acceptar i poder revisar-ho és democràcia."
+        },
+        {
+          "text": "No faig res del que s'ha acordat",
+          "retro": "Així els acords no serveixen per a ningú."
+        },
+        {
+          "text": "Insisteixo fins que canviïn",
+          "retro": "Cansar els altres no és convèncer-los."
+        }
+      ],
+      "pistes": [
+        "I si hagués guanyat la teva?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Qui es queda el pati gran?",
+    "text": "Els de tercer i els de quart volen la pista a la mateixa hora.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "Ets delegada o delegat. Per on comences?",
+          "opcions": [
+            {
+              "text": "Escolto els dos grups.",
+              "va": "escolto"
+            },
+            {
+              "text": "La pista és per als grans.",
+              "va": "grans"
+            },
+            {
+              "text": "Ho decideixo jo.",
+              "va": "jo"
+            }
+          ]
+        },
+        "escolto": {
+          "text": "Tercer vol jugar a bàsquet. Quart vol assajar una dansa.",
+          "opcions": [
+            {
+              "text": "Busquem junts un repartiment.",
+              "va": "busquem"
+            },
+            {
+              "text": "Votem ara mateix qui es queda la pista.",
+              "va": "votem"
+            }
+          ]
+        },
+        "busquem": {
+          "text": "Surten dues idees. Quina portes a l'assemblea?",
+          "opcions": [
+            {
+              "text": "Dies alterns, i ho revisem d'aquí a un mes.",
+              "va": "alterns"
+            },
+            {
+              "text": "Que quart pagui un berenar a tercer.",
+              "va": "berenar"
+            }
+          ]
+        },
+        "grans": {
+          "text": "Tercer protesta: sempre perden ells.",
+          "final": "revisa",
+          "retro": "Ser més gran no dona més drets sobre l'espai comú."
+        },
+        "jo": {
+          "text": "Ningú respecta la decisió.",
+          "final": "revisa",
+          "retro": "Representar vol dir escoltar, no manar."
+        },
+        "votem": {
+          "text": "Guanya el grup que té més alumnes.",
+          "final": "revisa",
+          "retro": "Si només votem, el grup petit perd sempre."
+        },
+        "alterns": {
+          "text": "Tothom té pista i una data per parlar-ne.",
+          "final": "be",
+          "retro": "És un acord just, clar i es pot revisar."
+        },
+        "berenar": {
+          "text": "Hi ha qui no pot portar berenar.",
+          "final": "revisa",
+          "retro": "Un acord no ha de deixar ningú fora."
+        }
+      }
+    },
+    "pistes": [
+      "Què necessita cada grup?",
+      "Un bon acord es pot revisar."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

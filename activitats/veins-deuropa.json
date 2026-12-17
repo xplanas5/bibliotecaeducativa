@@ -1,0 +1,297 @@
+{
+  "id": "veins-deuropa",
+  "titol": "Veïns d'Europa",
+  "resum": "Compara quatre territoris i entén com el lloc influeix en la vida.",
+  "paraules": "Europa clima població llengües geografia diversitat unió",
+  "motor": "entorn",
+  "icona": "mapa",
+  "area": "medi",
+  "cicle": 3,
+  "criteris": [
+    "medi.3.c9.2",
+    "medi.3.c5.1"
+  ],
+  "sabers": [
+    "medi.3.b6.8",
+    "medi.3.b6.5",
+    "medi.3.b6.3"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "Són trets generals i cap territori és només això. Situeu-los en un mapa físic i climàtic. Es compara Catalunya amb tres estats perquè l'alumnat tingui una referència coneguda: expliqueu-ne la diferència. A Catalunya l'occità, aranès a l'Aran, és llengua oficial.",
+  "explora": {
+    "consigna": "Compara dos territoris.",
+    "text": "Com influeix el paisatge en la gent i l'economia?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Finlàndia",
+          "aspectes": {
+            "Paisatge i clima": "Boscos i milers de llacs. Hiverns molt freds.",
+            "Població": "Poca gent i molt repartida.",
+            "Llengües": "Finès i suec. Al nord, llengües samis.",
+            "Economia": "Fusta, tecnologia i educació."
+          }
+        },
+        {
+          "nom": "Països Baixos",
+          "aspectes": {
+            "Paisatge i clima": "Terra plana, en part sota el nivell del mar.",
+            "Població": "Molta gent en poc espai.",
+            "Llengües": "Neerlandès i frisó.",
+            "Economia": "Ports, flors i comerç."
+          }
+        },
+        {
+          "nom": "Grècia",
+          "aspectes": {
+            "Paisatge i clima": "Muntanyes i moltes illes. Clima mediterrani.",
+            "Població": "Molta gent viu a Atenes.",
+            "Llengües": "Grec, amb un alfabet propi.",
+            "Economia": "Turisme, vaixells i oli."
+          }
+        },
+        {
+          "nom": "Catalunya",
+          "aspectes": {
+            "Paisatge i clima": "Pirineu, plana i costa. Clima sobretot mediterrani.",
+            "Població": "Molta gent a la costa i poca a muntanya.",
+            "Llengües": "Català, castellà i occità de l'Aran.",
+            "Economia": "Serveis, indústria i turisme."
+          }
+        }
+      ]
+    },
+    "pistes": [
+      "Compara Finlàndia i Grècia.",
+      "Busca què tenen en comú amb Catalunya."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "On passa?",
+      "config": {
+        "eina": "compara",
+        "llocs": [
+          {
+            "nom": "Finlàndia",
+            "aspectes": {
+              "Paisatge i clima": "Boscos i milers de llacs. Hiverns molt freds.",
+              "Població": "Poca gent i molt repartida.",
+              "Llengües": "Finès i suec. Al nord, llengües samis.",
+              "Economia": "Fusta, tecnologia i educació."
+            }
+          },
+          {
+            "nom": "Països Baixos",
+            "aspectes": {
+              "Paisatge i clima": "Terra plana, en part sota el nivell del mar.",
+              "Població": "Molta gent en poc espai.",
+              "Llengües": "Neerlandès i frisó.",
+              "Economia": "Ports, flors i comerç."
+            }
+          },
+          {
+            "nom": "Grècia",
+            "aspectes": {
+              "Paisatge i clima": "Muntanyes i moltes illes. Clima mediterrani.",
+              "Població": "Molta gent viu a Atenes.",
+              "Llengües": "Grec, amb un alfabet propi.",
+              "Economia": "Turisme, vaixells i oli."
+            }
+          },
+          {
+            "nom": "Catalunya",
+            "aspectes": {
+              "Paisatge i clima": "Pirineu, plana i costa. Clima sobretot mediterrani.",
+              "Població": "Molta gent a la costa i poca a muntanya.",
+              "Llengües": "Català, castellà i occità de l'Aran.",
+              "Economia": "Serveis, indústria i turisme."
+            }
+          }
+        ],
+        "casos": [
+          {
+            "text": "Els dics protegeixen els camps del mar.",
+            "lloc": 1,
+            "retro": "Part del país és sota el nivell del mar."
+          },
+          {
+            "text": "A l'hivern, molts llacs es glacen.",
+            "lloc": 0,
+            "retro": "És al nord i té milers de llacs."
+          },
+          {
+            "text": "Els rètols porten lletres com α i β.",
+            "lloc": 2,
+            "retro": "El grec té un alfabet propi."
+          },
+          {
+            "text": "Es pot esquiar i banyar-se al mar el mateix mes.",
+            "lloc": 3,
+            "retro": "El Pirineu i la costa són a prop."
+          }
+        ],
+        "retro": "Has relacionat el lloc amb la manera de viure."
+      },
+      "pistes": [
+        "Fixa't en el paisatge."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Per què viu més gent a la costa que a l'alta muntanya?",
+      "opcions": [
+        {
+          "text": "Hi ha terreny pla, feina i bones comunicacions",
+          "be": true,
+          "retro": "El relleu i l'economia hi influeixen."
+        },
+        {
+          "text": "Perquè a la muntanya està prohibit viure-hi",
+          "retro": "No està prohibit, però hi ha menys serveis i feina."
+        },
+        {
+          "text": "Perquè al mar no hi fa mai fred",
+          "retro": "El clima hi ajuda, però no és l'únic motiu."
+        }
+      ],
+      "pistes": [
+        "Què busca una família quan tria on viure?"
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "Una comarca té 4000 habitants i 800 km². Quants habitants hi ha per km²?",
+      "resposta": 5,
+      "retro": {
+        "be": "4000 : 800 = 5 habitants per km². És molt poc poblada.",
+        "revisa": "Reparteix els habitants entre els quilòmetres quadrats."
+      },
+      "despres": "hab./km²",
+      "errors": {
+        "3200": "Has restat. La densitat és un repartiment.",
+        "50": "Revisa els zeros de la divisió."
+      },
+      "pistes": [
+        "Pensa en 40 : 8."
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Què comparteixen els estats de la Unió Europea?",
+      "calaixos": [
+        "Ho comparteixen",
+        "És propi de cada estat"
+      ],
+      "elements": [
+        {
+          "text": "Triar el Parlament Europeu",
+          "calaix": 0,
+          "retro": "La ciutadania de tots els estats hi vota."
+        },
+        {
+          "text": "La llengua",
+          "calaix": 1,
+          "retro": "La Unió té més de vint llengües oficials."
+        },
+        {
+          "text": "Poder viure i treballar en un altre estat",
+          "calaix": 0,
+          "retro": "És un dret de la ciutadania europea."
+        },
+        {
+          "text": "La festa nacional",
+          "calaix": 1,
+          "retro": "Cada estat té la seva."
+        }
+      ],
+      "retro": {
+        "be": "Units en la diversitat és el lema de la Unió.",
+        "revisa": "És igual a tots els estats?"
+      },
+      "pistes": [
+        "Pensa què canvia quan travesses una frontera."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Quatre cartes europees.",
+    "text": "Quatre classes t'escriuen. D'on és cada carta?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Finlàndia",
+          "aspectes": {
+            "Paisatge i clima": "Boscos i milers de llacs. Hiverns molt freds.",
+            "Població": "Poca gent i molt repartida.",
+            "Llengües": "Finès i suec. Al nord, llengües samis.",
+            "Economia": "Fusta, tecnologia i educació."
+          }
+        },
+        {
+          "nom": "Països Baixos",
+          "aspectes": {
+            "Paisatge i clima": "Terra plana, en part sota el nivell del mar.",
+            "Població": "Molta gent en poc espai.",
+            "Llengües": "Neerlandès i frisó.",
+            "Economia": "Ports, flors i comerç."
+          }
+        },
+        {
+          "nom": "Grècia",
+          "aspectes": {
+            "Paisatge i clima": "Muntanyes i moltes illes. Clima mediterrani.",
+            "Població": "Molta gent viu a Atenes.",
+            "Llengües": "Grec, amb un alfabet propi.",
+            "Economia": "Turisme, vaixells i oli."
+          }
+        },
+        {
+          "nom": "Catalunya",
+          "aspectes": {
+            "Paisatge i clima": "Pirineu, plana i costa. Clima sobretot mediterrani.",
+            "Població": "Molta gent a la costa i poca a muntanya.",
+            "Llengües": "Català, castellà i occità de l'Aran.",
+            "Economia": "Serveis, indústria i turisme."
+          }
+        }
+      ],
+      "casos": [
+        {
+          "text": "«Hem estudiat la ruta de les olives i els vaixells que van a les illes.»",
+          "lloc": 2,
+          "retro": "Oli i moltes illes: quin dels quatre és?"
+        },
+        {
+          "text": "«Vivim sis metres per sota del mar, i anem a l'escola en bici!»",
+          "lloc": 1,
+          "retro": "Un terreny pla i per sota del mar."
+        },
+        {
+          "text": "«Al desembre fosqueja molt d'hora. El veí més proper és a tres quilòmetres.»",
+          "lloc": 0,
+          "retro": "Dies curts i població molt repartida."
+        },
+        {
+          "text": "«A la meva classe parlem català, i la meva cosina estudia en aranès.»",
+          "lloc": 3,
+          "retro": "L'aranès és l'occità de l'Aran."
+        }
+      ],
+      "retro": "El lloc on vivim explica una part de com vivim."
+    },
+    "pistes": [
+      "Busca una pista de paisatge a cada carta.",
+      "Quina llengua o producte hi surt?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

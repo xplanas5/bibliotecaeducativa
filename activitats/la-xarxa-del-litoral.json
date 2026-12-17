@@ -1,0 +1,345 @@
+{
+  "id": "la-xarxa-del-litoral",
+  "titol": "La xarxa del litoral",
+  "resum": "Prediu què passa al mar quan una espècie desapareix o es pesca massa.",
+  "paraules": "mar ecosistema xarxa tròfica pesca reserva marina sard garota",
+  "motor": "entorn",
+  "icona": "xarxa",
+  "area": "medi",
+  "cicle": 3,
+  "criteris": [
+    "medi.3.c5.1",
+    "medi.3.c5.2"
+  ],
+  "sabers": [
+    "medi.3.b2.1",
+    "medi.3.b6.2"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "Xarxa molt simplificada. L'efecte dels sards sobre les garotes i de les garotes sobre les algues s'ha estudiat a la reserva de les illes Medes, on la pesca està prohibida des de 1983. En un mar real hi ha moltes més relacions i els canvis no són tan nets. Remarqueu també el paper dels descomponedors, que aquí no surten.",
+  "explora": {
+    "consigna": "Treu una espècie.",
+    "text": "Segueix l'efecte més enllà del primer pas.",
+    "config": {
+      "eina": "xarxa",
+      "especies": [
+        {
+          "nom": "Algues",
+          "x": 130,
+          "y": 310
+        },
+        {
+          "nom": "Plàncton",
+          "x": 420,
+          "y": 310
+        },
+        {
+          "nom": "Garota",
+          "x": 130,
+          "y": 190,
+          "menja": [
+            "Algues"
+          ]
+        },
+        {
+          "nom": "Sardina",
+          "x": 420,
+          "y": 190,
+          "menja": [
+            "Plàncton"
+          ]
+        },
+        {
+          "nom": "Sard",
+          "x": 130,
+          "y": 65,
+          "menja": [
+            "Garota"
+          ]
+        },
+        {
+          "nom": "Tonyina",
+          "x": 420,
+          "y": 65,
+          "menja": [
+            "Sardina"
+          ]
+        }
+      ],
+      "efectes": {
+        "Plàncton": {
+          "Sardina": [
+            "-",
+            "Es queda sense aliment."
+          ],
+          "Tonyina": [
+            "-",
+            "Si hi ha menys sardines, també troba menys menjar."
+          ],
+          "Garota": [
+            "=",
+            "Menja algues, no plàncton."
+          ]
+        },
+        "Garota": {
+          "Algues": [
+            "+",
+            "Ningú se les menja tant i tornen a créixer."
+          ],
+          "Sard": [
+            "-",
+            "Perd un dels seus aliments."
+          ],
+          "Sardina": [
+            "=",
+            "Forma part d'una altra cadena."
+          ]
+        }
+      }
+    },
+    "pistes": [
+      "Les fletxes van de l'aliment cap a qui se'l menja.",
+      "Mira quines espècies no es toquen."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "classifica",
+      "consigna": "Quin paper fa?",
+      "calaixos": [
+        "Productor",
+        "Consumidor",
+        "Descomponedor"
+      ],
+      "elements": [
+        {
+          "text": "Algues",
+          "calaix": 0,
+          "retro": "Fabriquen l'aliment amb la llum."
+        },
+        {
+          "text": "Sardina",
+          "calaix": 1,
+          "retro": "Menja plàncton."
+        },
+        {
+          "text": "Bacteris del fons",
+          "calaix": 2,
+          "retro": "Descomponen les restes i en tornen els nutrients."
+        },
+        {
+          "text": "Posidònia",
+          "calaix": 0,
+          "retro": "És una planta marina."
+        },
+        {
+          "text": "Garota",
+          "calaix": 1,
+          "retro": "Menja algues."
+        }
+      ],
+      "retro": {
+        "be": "Els descomponedors tanquen el cicle de la matèria.",
+        "revisa": "Pregunta't d'on treu l'energia."
+      },
+      "pistes": [
+        "Qui aprofita les restes?"
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Es pesquen massa sards. Què passarà?",
+      "config": {
+        "eina": "xarxa",
+        "especies": [
+          {
+            "nom": "Algues",
+            "x": 130,
+            "y": 310
+          },
+          {
+            "nom": "Plàncton",
+            "x": 420,
+            "y": 310
+          },
+          {
+            "nom": "Garota",
+            "x": 130,
+            "y": 190,
+            "menja": [
+              "Algues"
+            ]
+          },
+          {
+            "nom": "Sardina",
+            "x": 420,
+            "y": 190,
+            "menja": [
+              "Plàncton"
+            ]
+          },
+          {
+            "nom": "Sard",
+            "x": 130,
+            "y": 65,
+            "menja": [
+              "Garota"
+            ]
+          },
+          {
+            "nom": "Tonyina",
+            "x": 420,
+            "y": 65,
+            "menja": [
+              "Sardina"
+            ]
+          }
+        ],
+        "efectes": {
+          "Sard": {
+            "Garota": [
+              "+",
+              "Té menys depredadors."
+            ],
+            "Algues": [
+              "-",
+              "Si hi ha més garotes, es mengen més algues."
+            ],
+            "Tonyina": [
+              "=",
+              "No depèn del sard ni de la garota."
+            ]
+          }
+        },
+        "treu": "Sard",
+        "retro": "L'efecte ha baixat dos esglaons. D'això se'n diu cascada."
+      },
+      "pistes": [
+        "Qui es menjava el sard? I què menja ella?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Per què hi ha menys tonyines que sardines?",
+      "opcions": [
+        {
+          "text": "A cada pas de la cadena es perd energia",
+          "be": true,
+          "retro": "Calen moltes sardines per mantenir una sola tonyina."
+        },
+        {
+          "text": "Perquè les tonyines són grans i no hi caben",
+          "retro": "Al mar hi ha espai. El límit és l'aliment."
+        },
+        {
+          "text": "Perquè les sardines s'amaguen millor",
+          "retro": "No és una qüestió d'amagar-se."
+        }
+      ],
+      "pistes": [
+        "Quantes sardines es menja una tonyina?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Què demostraria que una reserva marina funciona?",
+      "opcions": [
+        {
+          "text": "Comparar les mateixes espècies a dins i a fora durant anys",
+          "be": true,
+          "retro": "Comparar i repetir dona dades fiables."
+        },
+        {
+          "text": "Veure-hi un peix molt gros",
+          "retro": "Un sol cas no és prou."
+        },
+        {
+          "text": "Que hi vagin molts turistes",
+          "retro": "Diu si agrada, no si protegeix."
+        }
+      ],
+      "pistes": [
+        "Amb què ho compararies?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Massa xarxes de sardina.",
+    "text": "Durant anys s'ha pescat gairebé tota la sardina. Prediu els efectes.",
+    "config": {
+      "eina": "xarxa",
+      "especies": [
+        {
+          "nom": "Algues",
+          "x": 130,
+          "y": 310
+        },
+        {
+          "nom": "Plàncton",
+          "x": 420,
+          "y": 310
+        },
+        {
+          "nom": "Garota",
+          "x": 130,
+          "y": 190,
+          "menja": [
+            "Algues"
+          ]
+        },
+        {
+          "nom": "Sardina",
+          "x": 420,
+          "y": 190,
+          "menja": [
+            "Plàncton"
+          ]
+        },
+        {
+          "nom": "Sard",
+          "x": 130,
+          "y": 65,
+          "menja": [
+            "Garota"
+          ]
+        },
+        {
+          "nom": "Tonyina",
+          "x": 420,
+          "y": 65,
+          "menja": [
+            "Sardina"
+          ]
+        }
+      ],
+      "efectes": {
+        "Sardina": {
+          "Plàncton": [
+            "+",
+            "Se'n menja menys."
+          ],
+          "Tonyina": [
+            "-",
+            "Es queda sense un aliment important."
+          ],
+          "Algues": [
+            "=",
+            "Són a l'altra cadena: les menja la garota."
+          ]
+        }
+      },
+      "treu": "Sardina",
+      "retro": "Pescar una espècie afecta també les que no es pesquen."
+    },
+    "pistes": [
+      "Busca qui té fletxes amb la sardina.",
+      "Les algues depenen de la sardina?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "id": "les-dunes-de-la-platja",
+  "titol": "Les dunes de la platja",
+  "resum": "Decideix com protegir unes dunes que visita molta gent.",
+  "paraules": "patrimoni natural dunes platja protegir turisme compromís",
+  "motor": "entorn",
+  "icona": "habitat",
+  "area": "medi",
+  "cicle": 3,
+  "criteris": [
+    "medi.3.c5.3",
+    "medi.3.c6.3"
+  ],
+  "sabers": [
+    "medi.3.b7.4",
+    "medi.3.b9.6",
+    "medi.3.b6.2"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Les dunes frenen l'erosió i protegeixen la platja dels temporals, i la seva vegetació és molt fràgil. Traslladeu-ho a un espai proper: una font, un bosc de ribera o un camí. Acabeu amb un compromís concret de la classe, amb data per revisar-lo.",
+  "explora": {
+    "consigna": "Ets a l'equip del parc natural.",
+    "text": "Cada estiu passen milers de persones per damunt de les dunes.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "Les plantes es moren i la sorra se'n va. Per on comences?",
+          "opcions": [
+            {
+              "text": "Observo per on passa la gent i ho apunto.",
+              "va": "observo"
+            },
+            {
+              "text": "Tanco la platja per sempre.",
+              "va": "tanco"
+            },
+            {
+              "text": "Hi poso més papereres i prou.",
+              "va": "papereres"
+            }
+          ]
+        },
+        "observo": {
+          "text": "Gairebé tothom agafa el camí més curt cap a l'aigua.",
+          "opcions": [
+            {
+              "text": "Faig una passarel·la per sobre i explico per què.",
+              "va": "passarella"
+            },
+            {
+              "text": "Hi poso multes sense avisar.",
+              "va": "multes"
+            }
+          ]
+        },
+        "tanco": {
+          "text": "La gent salta la tanca i el poble hi està en contra.",
+          "final": "revisa",
+          "retro": "Protegir sense la gent és molt difícil."
+        },
+        "papereres": {
+          "text": "Hi ha menys brossa, però les plantes continuen trepitjades.",
+          "final": "revisa",
+          "retro": "Era una bona acció, però no atacava la causa."
+        },
+        "passarella": {
+          "text": "En tres anys les plantes tornen a créixer.",
+          "final": "be",
+          "retro": "Has buscat la causa i has fet fàcil el bon camí."
+        },
+        "multes": {
+          "text": "Hi ha queixes i ningú entén el motiu.",
+          "final": "revisa",
+          "retro": "Sense explicació, costa que una norma es respecti."
+        }
+      }
+    },
+    "pistes": [
+      "Quina és la causa del problema?",
+      "Prova les papereres. Per què no n'hi ha prou?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "Per què són importants les dunes?",
+      "opcions": [
+        {
+          "text": "Guarden sorra i frenen l'efecte dels temporals",
+          "be": true,
+          "retro": "Són una reserva natural de sorra per a la platja."
+        },
+        {
+          "text": "Perquè fan bonic a les fotos",
+          "retro": "El paisatge també compta, però fan molt més."
+        },
+        {
+          "text": "Perquè s'hi pot lliscar",
+          "retro": "Justament això les desfà."
+        }
+      ],
+      "pistes": [
+        "Què passa quan hi ha onades molt fortes?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "És un compromís concret?",
+      "calaixos": [
+        "Concret",
+        "Massa vague"
+      ],
+      "elements": [
+        {
+          "text": "Cada divendres revisarem l'hort",
+          "calaix": 0,
+          "retro": "Diu què i quan."
+        },
+        {
+          "text": "Serem més ecològics",
+          "calaix": 1,
+          "retro": "No diu què fareu."
+        },
+        {
+          "text": "Durem l'esmorzar en carmanyola",
+          "calaix": 0,
+          "retro": "Es pot comprovar cada dia."
+        },
+        {
+          "text": "Cuidarem el planeta",
+          "calaix": 1,
+          "retro": "És un bon desig, però cal dir com."
+        }
+      ],
+      "retro": {
+        "be": "Un compromís es pot comprovar.",
+        "revisa": "Sabries dir si s'ha complert?"
+      },
+      "pistes": [
+        "Diu què, qui i quan?"
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena els passos d'un pla de protecció.",
+      "elements": [
+        "Observar què passa",
+        "Trobar-ne la causa",
+        "Actuar amb la gent del lloc",
+        "Comprovar si ha millorat"
+      ],
+      "retro": {
+        "be": "Comprovar el resultat permet corregir el pla.",
+        "revisa": "Què cal saber abans d'actuar?"
+      },
+      "pistes": [
+        "Primer, les dades."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Un influenciador vol anunciar una cala secreta i fràgil. Què li proposes?",
+      "opcions": [
+        {
+          "text": "Que no en digui el lloc exacte i n'expliqui la fragilitat",
+          "be": true,
+          "retro": "Es pot compartir la bellesa sense posar-la en perill."
+        },
+        {
+          "text": "Que la comparteixi: com més gent, millor",
+          "retro": "Una cala petita no pot rebre tothom."
+        },
+        {
+          "text": "Que hi vagi de nit",
+          "retro": "El problema continua sent el mateix."
+        }
+      ],
+      "pistes": [
+        "Què va passar a les dunes amb molta gent?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "L'arbre més vell del poble.",
+    "text": "El roure té 400 anys i la festa major s'hi fa a sota. Les arrels pateixen.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "Què proposes a l'assemblea?",
+          "opcions": [
+            {
+              "text": "Demanar a una experta què li passa.",
+              "va": "experta"
+            },
+            {
+              "text": "Tallar-lo abans que caigui.",
+              "va": "tallar"
+            },
+            {
+              "text": "Deixar-ho tot igual: és la tradició.",
+              "va": "igual"
+            }
+          ]
+        },
+        "experta": {
+          "text": "Diu que el terra està massa trepitjat. I la festa?",
+          "opcions": [
+            {
+              "text": "La movem a la plaça i fem un ball al voltant, lluny de les arrels.",
+              "va": "movem"
+            },
+            {
+              "text": "Aquest any no hi ha festa.",
+              "va": "nofesta"
+            }
+          ]
+        },
+        "tallar": {
+          "text": "Tallen l'arbre. Estava viu i era sa per dins.",
+          "final": "revisa",
+          "retro": "Sense dades s'ha perdut un patrimoni de 400 anys."
+        },
+        "igual": {
+          "text": "Al cap de cinc anys, el roure s'asseca.",
+          "final": "revisa",
+          "retro": "Una tradició també es pot adaptar per durar."
+        },
+        "movem": {
+          "text": "La gent ho accepta. Com us assegureu que funciona?",
+          "opcions": [
+            {
+              "text": "Posem una tanca baixa i el revisem cada any.",
+              "va": "revisem"
+            },
+            {
+              "text": "Res més, ja està fet.",
+              "va": "res"
+            }
+          ]
+        },
+        "nofesta": {
+          "text": "El poble s'enfada amb l'arbre!",
+          "final": "revisa",
+          "retro": "La festa també és patrimoni. Es pot cuidar tot alhora."
+        },
+        "revisem": {
+          "text": "El roure treu fulles noves i la festa té un lloc nou.",
+          "final": "be",
+          "retro": "Heu cuidat alhora el patrimoni natural i el cultural."
+        },
+        "res": {
+          "text": "L'any següent tornen a aparcar-hi a sota.",
+          "final": "revisa",
+          "retro": "Sense seguiment, els acords s'obliden."
+        }
+      }
+    },
+    "pistes": [
+      "Hi ha dos patrimonis: quins?",
+      "Un bon pla té seguiment."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

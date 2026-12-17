@@ -1,0 +1,289 @@
+{
+  "id": "qui-mana-a-lajuntament",
+  "titol": "Qui mana a l'ajuntament?",
+  "resum": "Descobreix qui decideix què i com hi pots dir la teva.",
+  "paraules": "ajuntament alcaldessa ple regidor votar participar democràcia",
+  "motor": "entorn",
+  "icona": "institucio",
+  "area": "medi",
+  "cicle": 2,
+  "criteris": [
+    "medi.2.c10.1",
+    "medi.2.c9.1"
+  ],
+  "sabers": [
+    "medi.2.b8.3",
+    "medi.2.b8.1"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "En municipis molt petits l'organització pot ser diferent, com el consell obert. Mireu el web del vostre ajuntament: qui hi ha, quan es fa el ple i si hi ha consell d'infants.",
+  "explora": {
+    "consigna": "Qui fa què?",
+    "text": "Compara dues parts de l'ajuntament.",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Ple municipal",
+          "aspectes": {
+            "Qui hi ha?": "Totes les regidores i regidors.",
+            "Què fa?": "Debat i vota les decisions importants.",
+            "Com s'hi arriba?": "La gent del municipi els tria en eleccions."
+          }
+        },
+        {
+          "nom": "Alcaldia",
+          "aspectes": {
+            "Qui hi ha?": "L'alcaldessa o l'alcalde.",
+            "Què fa?": "Dirigeix l'ajuntament i el representa.",
+            "Com s'hi arriba?": "La trien les regidores i els regidors."
+          }
+        },
+        {
+          "nom": "Regidoria",
+          "aspectes": {
+            "Qui hi ha?": "Una regidora o un regidor amb el seu equip.",
+            "Què fa?": "S'ocupa d'un tema, com l'esport o la cultura.",
+            "Com s'hi arriba?": "L'encàrrec ve de l'alcaldia."
+          }
+        },
+        {
+          "nom": "Veïnat",
+          "aspectes": {
+            "Qui hi ha?": "Totes les persones que hi viuen.",
+            "Què fa?": "Vota, proposa, es queixa i participa.",
+            "Com s'hi arriba?": "Només cal viure-hi."
+          }
+        }
+      ]
+    },
+    "pistes": [
+      "Compara el ple i l'alcaldia.",
+      "Què pot fer el veïnat?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Qui ho fa?",
+      "config": {
+        "eina": "compara",
+        "llocs": [
+          {
+            "nom": "Ple municipal",
+            "aspectes": {
+              "Qui hi ha?": "Totes les regidores i regidors.",
+              "Què fa?": "Debat i vota les decisions importants.",
+              "Com s'hi arriba?": "La gent del municipi els tria en eleccions."
+            }
+          },
+          {
+            "nom": "Alcaldia",
+            "aspectes": {
+              "Qui hi ha?": "L'alcaldessa o l'alcalde.",
+              "Què fa?": "Dirigeix l'ajuntament i el representa.",
+              "Com s'hi arriba?": "La trien les regidores i els regidors."
+            }
+          },
+          {
+            "nom": "Regidoria",
+            "aspectes": {
+              "Qui hi ha?": "Una regidora o un regidor amb el seu equip.",
+              "Què fa?": "S'ocupa d'un tema, com l'esport o la cultura.",
+              "Com s'hi arriba?": "L'encàrrec ve de l'alcaldia."
+            }
+          },
+          {
+            "nom": "Veïnat",
+            "aspectes": {
+              "Qui hi ha?": "Totes les persones que hi viuen.",
+              "Què fa?": "Vota, proposa, es queixa i participa.",
+              "Com s'hi arriba?": "Només cal viure-hi."
+            }
+          }
+        ],
+        "casos": [
+          {
+            "text": "Es vota el pressupost de l'any.",
+            "lloc": 0,
+            "retro": "Les decisions importants es voten al ple."
+          },
+          {
+            "text": "Una família recull signatures per un parc.",
+            "lloc": 3,
+            "retro": "Tothom pot fer propostes."
+          },
+          {
+            "text": "Algú rep en nom del poble una visita important.",
+            "lloc": 1,
+            "retro": "L'alcaldia representa el municipi."
+          },
+          {
+            "text": "S'organitzen les activitats d'esports.",
+            "lloc": 2,
+            "retro": "Cada regidoria s'ocupa d'un tema."
+          }
+        ],
+        "retro": "Cada part té una feina i es controlen entre elles."
+      },
+      "pistes": [
+        "És un tema concret o una gran decisió?"
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena com es tria l'alcaldia.",
+      "elements": [
+        "Hi ha eleccions municipals",
+        "Es compten els vots",
+        "Es forma el ple",
+        "El ple tria l'alcaldessa o l'alcalde"
+      ],
+      "retro": {
+        "be": "El veïnat tria el ple, i el ple tria l'alcaldia.",
+        "revisa": "Qui vota primer?"
+      },
+      "pistes": [
+        "Tot comença amb el vot de la gent."
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Se n'ocupa l'ajuntament?",
+      "calaixos": [
+        "Sí",
+        "No"
+      ],
+      "elements": [
+        {
+          "text": "Recollir les escombraries",
+          "calaix": 0,
+          "retro": "És un servei municipal."
+        },
+        {
+          "text": "Els fanals dels carrers",
+          "calaix": 0,
+          "retro": "L'enllumenat és municipal."
+        },
+        {
+          "text": "Decidir el temps que farà",
+          "calaix": 1,
+          "retro": "Això no ho decideix ningú!"
+        },
+        {
+          "text": "Triar què sopes avui",
+          "calaix": 1,
+          "retro": "Es decideix a casa."
+        },
+        {
+          "text": "La biblioteca del poble",
+          "calaix": 0,
+          "retro": "Moltes biblioteques són municipals."
+        }
+      ],
+      "retro": {
+        "be": "Els serveis de tots es paguen entre tots.",
+        "revisa": "És una cosa de tothom o de cada casa?"
+      },
+      "pistes": [
+        "Qui ho paga?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Vols que el parc tingui una font. Què és més útil?",
+      "opcions": [
+        {
+          "text": "Escriure una proposta amb motius i portar-la a l'ajuntament",
+          "be": true,
+          "retro": "Una proposta clara es pot estudiar i votar."
+        },
+        {
+          "text": "Queixar-te a casa",
+          "retro": "A l'ajuntament no ho sabran."
+        },
+        {
+          "text": "Trencar la font vella perquè en posin una de nova",
+          "retro": "Fer mal a les coses de tots no és participar."
+        }
+      ],
+      "pistes": [
+        "Com ho sabrà l'ajuntament?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Un carril bici per al poble.",
+    "text": "Segueix la proposta. Qui hi intervé a cada pas?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Ple municipal",
+          "aspectes": {
+            "Qui hi ha?": "Totes les regidores i regidors.",
+            "Què fa?": "Debat i vota les decisions importants.",
+            "Com s'hi arriba?": "La gent del municipi els tria en eleccions."
+          }
+        },
+        {
+          "nom": "Alcaldia",
+          "aspectes": {
+            "Qui hi ha?": "L'alcaldessa o l'alcalde.",
+            "Què fa?": "Dirigeix l'ajuntament i el representa.",
+            "Com s'hi arriba?": "La trien les regidores i els regidors."
+          }
+        },
+        {
+          "nom": "Regidoria",
+          "aspectes": {
+            "Qui hi ha?": "Una regidora o un regidor amb el seu equip.",
+            "Què fa?": "S'ocupa d'un tema, com l'esport o la cultura.",
+            "Com s'hi arriba?": "L'encàrrec ve de l'alcaldia."
+          }
+        },
+        {
+          "nom": "Veïnat",
+          "aspectes": {
+            "Qui hi ha?": "Totes les persones que hi viuen.",
+            "Què fa?": "Vota, proposa, es queixa i participa.",
+            "Com s'hi arriba?": "Només cal viure-hi."
+          }
+        }
+      ],
+      "casos": [
+        {
+          "text": "En Blai i la Nor, de quart, escriuen la proposta.",
+          "lloc": 3,
+          "retro": "Els infants també són veïnat."
+        },
+        {
+          "text": "L'equip de mobilitat estudia per on passaria.",
+          "lloc": 2,
+          "retro": "És un tema concret: la mobilitat."
+        },
+        {
+          "text": "Es debat i surten 9 vots a favor i 4 en contra.",
+          "lloc": 0,
+          "retro": "On es debaten i es voten les decisions importants?"
+        },
+        {
+          "text": "Es firma l'acord en nom de l'ajuntament.",
+          "lloc": 1,
+          "retro": "Qui representa l'ajuntament?"
+        }
+      ],
+      "retro": "De la idea a la firma, hi ha participat molta gent."
+    },
+    "pistes": [
+      "On es vota?",
+      "Comença per qui té la idea."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

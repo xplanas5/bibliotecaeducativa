@@ -4,7 +4,7 @@ Fitxer generat per `scripts/genera.py`. No l'editis a mà.
 
 | Àrea | Cicle 1 | Cicle 2 | Cicle 3 |
 |---|---:|---:|---:|
-| Coneixement del medi natural, social i cultural | 0 / 24 | 3 / 32 | 0 / 33 |
+| Coneixement del medi natural, social i cultural | 24 / 24 | 32 / 32 | 33 / 33 |
 | Educació artística | 0 / 8 | 0 / 11 | 0 / 11 |
 | Educació física | 0 / 15 | 0 / 15 | 0 / 15 |
 | Llengua catalana, castellana i aranès | 0 / 23 | 0 / 23 | 0 / 23 |
@@ -16,104 +16,9 @@ Fitxer generat per `scripts/genera.py`. No l'editis a mà.
 | Competència emprenedora | 0 / 7 | 0 / 9 | 0 / 9 |
 | Competència personal, social i d'aprendre a aprendre | 0 / 10 | 0 / 14 | 0 / 14 |
 
-Total: 58 de 503 criteris.
+Total: 144 de 503 criteris.
 
 ## Criteris pendents
-
-### Coneixement del medi natural, social i cultural, cicle 1
-
-- `medi.1.c1.1` Fer ús, de forma responsable i guiada, de diferents fonts digitals per a la cerca d’informació, tant en grup com individualment.
-- `medi.1.c1.2` Utilitzar dispositius i recursos digitals per comunicar-se amb els altres i com a suport per donar a conèixer els propis aprenentatges.
-- `medi.1.c1.3` Crear, de manera guiada, continguts digitals senzills per construir el coneixement segons la necessitat del context.
-- `medi.1.c2.1` Demostrar curiositat, formulant-se preguntes i realitzant prediccions possibles per conèixer objectes, fets i fenòmens
-- `medi.1.c2.2` Buscar informació de fonts digitals i analògiques, segures i fiables, seleccionades de manera pautada per utilitzar-la en investigacions relacionades amb el coneixement del medi.
-- `medi.1.c2.3` Planificar experiments amb ajuda, usant tècniques d’indagació, i fer servir instruments simples de forma segura per registrar les observacions i les dades per respondre la pregunta plantejada.
-- `medi.1.c3.1` Comunicar el resultat de les investigacions realitzades de manera oral, corporal i gràfica explicant el procés seguit amb ajuda d’un guió.
-- `medi.1.c3.2` Reconèixer necessitats o identificar reptes concrets de l’entorn proper i participar en projectes interdisciplinaris cooperatius, de manera guiada, per a la creació de prototips que els resolguin.
-- `medi.1.c3.3` Construir un producte final senzill que solucioni un repte o necessitat d’acord amb diferents formes de raonament, com el pensament de disseny o el pensament computacional i provant, en equip, els diferents prototips fent ús de forma segura de les eines i els materials adequats
-- `medi.1.c4.1` Mostrar, de forma oral o gràfica, el producte final explicant el procés seguit, amb ajuda d’un guió.
-- `medi.1.c4.2` Reconèixer i adoptar hàbits de vida saludable seguint pautes donades sobre higiene, alimentació variada i equilibrada, exercici físic i descans.
-- `medi.1.c5.1` Diferenciar accions que afavoreixin el benestar i equilibri emocional i social, reconeixent les emocions pròpies i alienes per generar relacions de respecte.
-- `medi.1.c5.2` Reconèixer les característiques, propietats i l’organització dels elements del medi natural, social i cultural a través de metodologies d’indagació i utilitzant les eines i processos adequats de manera pautada.
-- `medi.1.c6.1` Mostrar actituds de respecte cap al patrimoni natural i cultural reconeixent-lo com un bé comú.
-- `medi.1.c6.2` Identificar la relació de l’ésser humà amb el món que l’envolta en l’ús i aprofitament dels elements i recursos de l’entorn.
-- `medi.1.c7.1` Participar en activitats que permeten avançar cap als objectius de desenvolupament sostenible de manera conscient i contextualitzada.
-- `medi.1.c7.2` Detectar i contextualitzar temporalment esdeveniments propis i propers emprant nocions de mesura i successió bàsiques.
-- `medi.1.c8.1` Observar i detectar canvis i continuïtats del medi en l’entorn proper en el pas del temps.
-- `medi.1.c8.2` Mostrar actituds que fomenten l’equitat, la igualtat de gènere i les conductes no sexistes reconeixent models positius en l’entorn pròxim.
-- `medi.1.c9.1` Promoure actituds d’equitat, igualtat de gènere i conductes no sexistes, detectant i contrastant diferents models en l’entorn pròxim.
-- `medi.1.c9.2` Participar en l’entorn social i en la comunitat escolar, de manera assertiva i constructiva, amb responsabilitat i utilitzant un llenguatge inclusiu i no violent.
-- `medi.1.c10.1` Respectar les persones, valorant la seva diversitat i riquesa, i apreciant-la com a font d’aprenentatge.
-- `medi.1.c10.2` Identificar institucions properes, assenyalant i valorant les funcions desenvolupades que promouen una bona convivència.
-- `medi.1.c10.3` Conèixer els propis drets i deures per promoure la cohesió social i els valors de la cultura de la pau.
-
-### Coneixement del medi natural, social i cultural, cicle 2
-
-- `medi.2.c1.1` Fer ús, de forma responsable, de diferents fonts digitals per a la cerca d’informació, tant en grup com individualment.
-- `medi.2.c1.2` Utilitzar dispositius i recursos digitals per comunicar-se amb els altres i per donar a conèixer els propis aprenentatges.
-- `medi.2.c1.3` Crear continguts digitals senzills per construir el coneixement segons la necessitat del context.
-- `medi.2.c2.2` Buscar i seleccionar de forma autònoma informació de diferents fonts digitals i analògiques segures i fiables per emprar-la en les investigacions relacionades amb el coneixement del medi.
-- `medi.2.c2.5` Presentar els resultats de les investigacions, utilitzar diferents tipus de formats, fent ús, també, de dispositius i recursos digitals i amb un llenguatge acurat per explicar els resultats i el procés de les investigacions realitzades
-- `medi.2.c3.1` Identificar i analitzar necessitats o reptes de l’entorn proper i establir objectius senzills per a la creació de prototips o solucions digitals que els resolguin.
-- `medi.2.c3.2` Proposar possibles solucions que puguin donar resposta a un problema o necessitat d’acord amb diferents formes de raonament, com el pensament de disseny o el pensament computacional, compartint-les a través de descripcions orals, representacions i models i establir cooperativament criteris per avaluar el projecte i la gestió del treball conjunt.
-- `medi.2.c3.3` Elaborar un producte final senzill que solucioni un repte o necessitat d’acord amb diferents formes de raonament, com el pensament de disseny o el pensament computacional, i provant, en equip, els diferents prototips o solucions digitals fent ús de forma segura dels dispositius, les eines i els materials adequats.
-- `medi.2.c3.4` Presentar els resultats obtinguts explicant el procés seguit i justificant per què el prototip o solució digital compleix amb els requisits del projecte.
-- `medi.2.c4.1` Adoptar de forma autònoma hàbits de vida saludable valorant la importància de la higiene, l’alimentació variada i equilibrada, l’exercici físic i el descans.
-- `medi.2.c4.2` Prendre decisions personals i col·lectives sobre alimentació, higiene i salut a partir de coneixements i criteris científics, per a la prevenció i guariment de malalties en el context proper.
-- `medi.2.c4.3` Mostrar actituds que fomenten el benestar i equilibri emocional i social, identificar les emocions pròpies i alienes, mostrant empatia i establint relacions afectives i saludables.
-- `medi.2.c5.1` Identificar les característiques, propietats i l’organització dels elements del medi natural, social i cultural a través de metodologies d’indagació i utilitzant les eines i processos adequats.
-- `medi.2.c5.2` Reconèixer connexions entre diferents elements del medi natural social i cultural, comprenent les relacions que s'estableixen i fent prediccions dels possibles efectes
-- `medi.2.c5.3` Valorar i protegir el patrimoni natural i cultural considerant-lo com un bé comú, adoptant conductes respectuoses per al seu gaudiment i proposant accions per a la seva conservació i millora.
-- `medi.2.c6.1` Identificar i analitzar la intervenció humana en el món, en problemes ecosocials, proposant solucions possibles a escala local.
-- `medi.2.c6.2` Escollir i realitzar accions cooperatives que facilitin afrontar els reptes i desafiaments proposats en els objectius de desenvolupament sostenible de manera crítica i contextualitzada.
-- `medi.2.c6.3` Adquirir hàbits de vida sostenible i conseqüents amb el respecte, la cura i la protecció de les persones i del planeta.
-- `medi.2.c7.1` Identificar i contextualitzar temporalment, esdeveniments de l’entorn proper per poder interpretar el present com a producte del passat i comprendre la incidència de les decisions actuals en el futur.
-- `medi.2.c7.2` Interpretar canvis i continuïtats del medi establint relacions de causalitat en diferents moments històrics.
-- `medi.2.c7.3` Conèixer els trets de les diferents societats al llarg del temps i el paper que les persones han desenvolupat en la història.
-- `medi.2.c8.1` Promoure actituds d’equitat, igualtat de gènere i conductes no sexistes, analitzant i contrastant diferents models en la nostra societat.
-- `medi.2.c8.2` Contribuir al benestar individual i col·lectiu de la societat, amb accions que fomenten l’equitat, la igualtat de gènere i les conductes no sexistes, reconeixent models positius al llarg de la història.
-- `medi.2.c8.3` Valorar les manifestacions i la diversitat cultural i relacionar-les amb qui les ha creat des d’una perspectiva de gènere.
-- `medi.2.c9.1` Participar en la comunitat escolar i la vida social realitzant activitats, assumint responsabilitats i establint acords de forma dialogada i democràtica, emprant un llenguatge inclusiu i no violent.
-- `medi.2.c9.2` Contribuir al benestar individual i col·lectiu de la societat, analitzant la importància demogràfica, cultural i econòmica de les migracions en l'actualitat, valorant la diversitat i mostrant empatia i respecte per les cultures.
-- `medi.2.c9.3` Prendre decisions responsables com a vianants i usuaris dels mitjans de locomoció, de la importància de la mobilitat sostenible de les persones, coneixent les normes i els senyals de trànsit fent-ne un bon ús.
-- `medi.2.c10.1` Conèixer els òrgans de govern de diferents institucions municipals i valorar els seus mecanismes de funcionament per a la participació ciutadana i democràtica.
-- `medi.2.c10.2` Actuar en defensa dels drets i deures propis i dels altres per promoure la cohesió social i els valors de la cultura de la pau.
-
-### Coneixement del medi natural, social i cultural, cicle 3
-
-- `medi.3.c1.1` Fer ús de diferents fonts digitals, tant en grup com individualment, per identificar i seleccionar la informació adient, verificant la fiabilitat de la font en funció de l’autoria i de la data d’actualització.
-- `medi.3.c1.2` Utilitzar dispositius i recursos digitals de forma responsable i eficient, per contrastar, organitzar i comunicar la informació i per donar a conèixer els propis aprenentatges.
-- `medi.3.c1.3` Crear continguts digitals per construir el coneixement seleccionant i utilitzant dispositius i recursos digitals, segons la necessitat del context.
-- `medi.3.c1.4` Participar en la realització de tasques col·laboratives fent ús de recursos digitals en entorns de treball col·laboratiu dins i fora del centre.
-- `medi.3.c2.1` Demostrar i mantenir la curiositat, formulant-se preguntes investigables i fer prediccions raonades sobre temes d’actualitat relacionats amb el medi.
-- `medi.3.c2.2` Buscar, seleccionar i contrastar informació, de fonts digitals i analògiques segures i fiables per usar-la en investigacions relacionades amb el coneixement del medi.
-- `medi.3.c2.3` Dissenyar i realitzar experiments fent ús de la indagació, seleccionant els instruments i dispositius analògics i digitals necessaris per fer observacions, prendre mesures precises i decidint el tipus de registre a utilitzar per respondre la pregunta plantejada.
-- `medi.3.c2.4` Analitzar i interpretar la informació, les dades obtingudes en la investigació i les prediccions realitzades per valorar la coherència de possibles solucions a les qüestions plantejades.
-- `medi.3.c2.5` Adaptar el missatge i el format a l’audiència a què va dirigit, fent ús, també, de dispositius i recursos digitals fent servir un llenguatge acurat i precís per justificar els resultats aconseguits i el procés de les investigacions realitzades.
-- `medi.3.c3.1` Avaluar les necessitats de l’entorn i establir objectius concrets per a la creació de prototips o solucions digitals que les resolguin.
-- `medi.3.c3.2` Dissenyar possibles solucions a problemes plantejats d’acord amb diferents formes de raonament, com el pensament de disseny o el pensament computacional, mitjançant estratègies bàsiques de gestió de projectes cooperatius, tenint en compte els recursos necessaris, les fases d’execució i establint criteris concrets per avaluar la seva viabilitat.
-- `medi.3.c3.3` Elaborar i desenvolupar un producte final que solucioni un repte o necessitat d’acord amb diferents formes de raonament, com el pensament de disseny o el pensament computacional, i provant, en equip, els diferents prototips o solucions digitals fent ús de forma segura i responsable dels dispositius, eines, tècniques i materials adequats.
-- `medi.3.c3.4` Comunicar els resultats obtinguts i el procés seguit adaptant el missatge i el format a l’audiència, justificant per què el prototip o solució digital compleix amb els requisits del projecte i suggerir possibles reptes per futurs projectes.
-- `medi.3.c4.1` Analitzar i fer propostes de millora justificades dels hàbits personals i col·lectius de vida saludables valorant la importància d’una alimentació variada i equilibrada, l’exercici físic, el descans i la higiene.
-- `medi.3.c4.2` Prendre decisions personals i col·lectives sobre alimentació, higiene i salut relacionant diferents coneixements i criteris científics, per a la prevenció i guariment de malalties en l’àmbit global.
-- `medi.3.c4.3` Promoure actituds que fomenten el benestar i equilibri emocional i social, validant les emocions que activen relacions afectives saludables i resoldre amb criteri situacions diverses també relacionades amb l’ús de la tecnologia i la gestió del temps lliure.
-- `medi.3.c5.1` Identificar i analitzar les característiques, propietats i l’organització dels elements del medi natural, social i cultural a través de metodologies d’indagació i utilitzant les eines i processos adequats.
-- `medi.3.c5.2` Establir connexions entre diferents elements del medi natural social i cultural, analitzant les relacions que s’hi estableixen i fer prediccions dels possibles efectes.
-- `medi.3.c5.3` Valorar i proposar accions de conservació, protecció i millora del patrimoni natural i cultural, a través de compromisos i conductes a favor de la sostenibilitat.
-- `medi.3.c6.1` Analitzar la intervenció humana en el món i aportar opinions fonamentades per fer front a problemes ecosocials i involucrar-se en la seva resolució.
-- `medi.3.c6.2` Dissenyar propostes o activitats, cooperativament, per avançar cap a la consecució dels objectius de desenvolupament sostenible de manera crítica i contextualitzada.
-- `medi.3.c6.3` Participar en la construcció de models de convivència sostenibles en el temps basats en la cooperació, la cura i protecció de l’entorn i el respecte a les persones i al planeta.
-- `medi.3.c7.1` Relacionar i contextualitzar temporalment, esdeveniments rellevants per poder interpretar els canvis en el present com a producte del passat i comprendre la incidència de les decisions actuals en el futur.
-- `medi.3.c7.2` Analitzar els canvis i les continuïtats a partir de les relacions de causalitat, simultaneïtat i successió de diferents moments històrics, culturals, socials i en el medi natural on les societats es desenvolupen.
-- `medi.3.c7.3` Relacionar les diferents èpoques de la història i identificar les accions i fets humans més destacats valorant els canvis que han provocat.
-- `medi.3.c8.1` Posicionar-se críticament a favor actituds d’equitat, igualtat de gènere i conductes no sexistes, analitzant i contrastant diferents models en la nostra societat.
-- `medi.3.c8.2` Actuar per la igualtat efectiva de les persones i desmuntar estereotips i rols en tots els àmbits.
-- `medi.3.c8.3` Valorar les manifestacions culturals i relacionar-les amb qui les ha creat i la seva època, per interpretar les diverses cosmovisions i la seva finalitat.
-- `medi.3.c9.1` Participar activament en la comunitat escolar, la vida social i l’entorn assumint responsabilitats, establint acords i presentant propostes de millora de la vida al centre, des de l’exercici dels principis democràtics, que emanen dels drets humans i dels infants i de les minories.
-- `medi.3.c9.2` Contribuir al benestar individual i col·lectiu i a l’assoliment dels valors de la integració europea a través del coneixement dels processos geogràfics, històrics i culturals que han conformat la societat actual, valorant la diversitat cultural i mostrant empatia i respecte per les minories.
-- `medi.3.c9.3` Contribuir activament a la mobilitat segura pròpia i de les altres persones durant els desplaçaments i valorant-ne els riscos.
-- `medi.3.c10.1` Identificar i analitzar el funcionament dels òrgans de govern de les comunitats autònomes, de l’Estat espanyol i de la Unió Europea, valorant les seves accions en la gestió dels serveis públics per a la ciutadania.
-- `medi.3.c10.2` Actuar per protegir els drets i deures propis i dels altres, reconèixer conductes no favorables i reaccionar en conseqüència per promoure la cohesió social i els valors de cultura de la pau.
 
 ### Educació artística, cicle 1
 

@@ -114,6 +114,7 @@ Totes segueixen els mateixos quatre moments:
 | `mapa-temps` | Mapes, itineraris i línies del temps | Medi, Ciutadana |
 | `estudi` | So, ritme, imatge i color | Artística |
 | `quadern` | Guia i registre d'una tasca presencial | EF, Personal, treball en equip |
+| `entorn` | Ombres, equilibris, xarxes tròfiques, comparacions, fonts i històries amb decisions | Medi, Valors, Ciutadana |
 
 El moment Practica comparteix un mateix joc d'exercicis: triar, ordenar, relacionar, classificar,
 omplir i situar. Formen part del nucli, no de cada motor.

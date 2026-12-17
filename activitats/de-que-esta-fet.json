@@ -1,0 +1,284 @@
+{
+  "id": "de-que-esta-fet",
+  "titol": "De què està fet?",
+  "resum": "Descobreix d'on surten la fusta, la llana, el vidre i el metall.",
+  "paraules": "materials fusta llana vidre metall objectes natura",
+  "motor": "entorn",
+  "icona": "laboratori",
+  "area": "medi",
+  "cicle": 1,
+  "criteris": [
+    "medi.1.c6.2",
+    "medi.1.c5.2"
+  ],
+  "sabers": [
+    "medi.1.b3.2",
+    "medi.1.b1.3"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "Porteu objectes reals i deixeu-los tocar abans de mirar la pantalla. Feu-los dir per què una finestra no és de fusta o una sabata no és de vidre. La idea clau és que tot ve, d'una manera o altra, de la natura.",
+  "explora": {
+    "consigna": "Compara dos materials.",
+    "text": "D'on ve cada un?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Fusta",
+          "aspectes": {
+            "D'on ve?": "Dels arbres.",
+            "Com és?": "Dura. Sura a l'aigua.",
+            "Què en fem?": "Taules, cadires i llapis."
+          }
+        },
+        {
+          "nom": "Llana",
+          "aspectes": {
+            "D'on ve?": "Del pèl de les ovelles.",
+            "Com és?": "Tova i calenta.",
+            "Què en fem?": "Jerseis, mitjons i mantes."
+          }
+        },
+        {
+          "nom": "Vidre",
+          "aspectes": {
+            "D'on ve?": "De sorra molt escalfada.",
+            "Com és?": "Transparent. Es trenca si cau.",
+            "Què en fem?": "Finestres, gots i ampolles."
+          }
+        },
+        {
+          "nom": "Metall",
+          "aspectes": {
+            "D'on ve?": "De roques de sota terra.",
+            "Com és?": "Dur, brillant i fred al tacte.",
+            "Què en fem?": "Claus, culleres i bicicletes."
+          }
+        }
+      ]
+    },
+    "pistes": [
+      "Compara la llana i el metall.",
+      "Busca un objecte de fusta a la classe."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "De què està fet?",
+      "config": {
+        "eina": "compara",
+        "llocs": [
+          {
+            "nom": "Fusta",
+            "aspectes": {
+              "D'on ve?": "Dels arbres.",
+              "Com és?": "Dura. Sura a l'aigua.",
+              "Què en fem?": "Taules, cadires i llapis."
+            }
+          },
+          {
+            "nom": "Llana",
+            "aspectes": {
+              "D'on ve?": "Del pèl de les ovelles.",
+              "Com és?": "Tova i calenta.",
+              "Què en fem?": "Jerseis, mitjons i mantes."
+            }
+          },
+          {
+            "nom": "Vidre",
+            "aspectes": {
+              "D'on ve?": "De sorra molt escalfada.",
+              "Com és?": "Transparent. Es trenca si cau.",
+              "Què en fem?": "Finestres, gots i ampolles."
+            }
+          },
+          {
+            "nom": "Metall",
+            "aspectes": {
+              "D'on ve?": "De roques de sota terra.",
+              "Com és?": "Dur, brillant i fred al tacte.",
+              "Què en fem?": "Claus, culleres i bicicletes."
+            }
+          }
+        ],
+        "casos": [
+          {
+            "text": "Una clau",
+            "lloc": 3,
+            "retro": "Ha de ser dura i no trencar-se."
+          },
+          {
+            "text": "Una manta",
+            "lloc": 1,
+            "retro": "Ha de ser tova i calenta."
+          },
+          {
+            "text": "Una finestra",
+            "lloc": 2,
+            "retro": "Hem de veure-hi a través."
+          },
+          {
+            "text": "Un llapis",
+            "lloc": 0,
+            "retro": "La part de fora surt d'un arbre."
+          }
+        ],
+        "retro": "Triem el material segons què necessitem."
+      },
+      "pistes": [
+        "Pensa com és quan el toques."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Per què no fem sabates de vidre?",
+      "opcions": [
+        {
+          "text": "Perquè es trencarien",
+          "be": true,
+          "retro": "El vidre és dur, però fràgil."
+        },
+        {
+          "text": "Perquè és massa tou",
+          "retro": "El vidre és ben dur."
+        },
+        {
+          "text": "Perquè no és bonic",
+          "retro": "Ho pot ser, però no podries caminar."
+        }
+      ],
+      "pistes": [
+        "Què passa si cau un got?"
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Com arriba el jersei?",
+      "elements": [
+        "L'ovella té llana",
+        "Li tallen la llana",
+        "En fan fil",
+        "Teixeixen el jersei"
+      ],
+      "retro": {
+        "be": "A l'ovella li torna a créixer la llana.",
+        "revisa": "Què hi ha abans del fil?"
+      },
+      "pistes": [
+        "Comença per l'animal."
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "D'on ve?",
+      "calaixos": [
+        "D'un animal",
+        "D'una planta"
+      ],
+      "elements": [
+        {
+          "text": "La llana",
+          "calaix": 0,
+          "retro": "Ve de l'ovella."
+        },
+        {
+          "text": "El cotó",
+          "calaix": 1,
+          "retro": "Ve d'una planta, el cotoner."
+        },
+        {
+          "text": "La mel",
+          "calaix": 0,
+          "retro": "La fan les abelles."
+        },
+        {
+          "text": "El paper",
+          "calaix": 1,
+          "retro": "Es fa amb fusta dels arbres."
+        }
+      ],
+      "retro": {
+        "be": "Vivim gràcies a les plantes i als animals.",
+        "revisa": "Pensa qui ho fa o on creix."
+      },
+      "pistes": [
+        "Qui vola de flor en flor?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Construïm una caseta.",
+    "text": "Quin material va millor a cada part?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Fusta",
+          "aspectes": {
+            "D'on ve?": "Dels arbres.",
+            "Com és?": "Dura. Sura a l'aigua.",
+            "Què en fem?": "Taules, cadires i llapis."
+          }
+        },
+        {
+          "nom": "Llana",
+          "aspectes": {
+            "D'on ve?": "Del pèl de les ovelles.",
+            "Com és?": "Tova i calenta.",
+            "Què en fem?": "Jerseis, mitjons i mantes."
+          }
+        },
+        {
+          "nom": "Vidre",
+          "aspectes": {
+            "D'on ve?": "De sorra molt escalfada.",
+            "Com és?": "Transparent. Es trenca si cau.",
+            "Què en fem?": "Finestres, gots i ampolles."
+          }
+        },
+        {
+          "nom": "Metall",
+          "aspectes": {
+            "D'on ve?": "De roques de sota terra.",
+            "Com és?": "Dur, brillant i fred al tacte.",
+            "Què en fem?": "Claus, culleres i bicicletes."
+          }
+        }
+      ],
+      "casos": [
+        {
+          "text": "Vull una finestra per mirar fora.",
+          "lloc": 2,
+          "retro": "Ha de ser transparent."
+        },
+        {
+          "text": "Vull una manta per al fred.",
+          "lloc": 1,
+          "retro": "Ha de ser tova i calenta."
+        },
+        {
+          "text": "Vull parets que surin si plou molt.",
+          "lloc": 0,
+          "retro": "Busca un material dur que suri."
+        },
+        {
+          "text": "Vull un pany ben fort.",
+          "lloc": 3,
+          "retro": "Ha de ser dur i no trencar-se."
+        }
+      ],
+      "retro": "Cada material té la seva feina."
+    },
+    "pistes": [
+      "Recorda quin material sura.",
+      "Què necessita cada part?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

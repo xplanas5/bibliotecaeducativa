@@ -1,0 +1,300 @@
+{
+  "id": "obres-amb-missatge",
+  "titol": "Obres amb missatge",
+  "resum": "Relaciona cada obra amb la seva època i amb el que volia dir.",
+  "paraules": "art romànic modernisme Guernica mural cultura època",
+  "motor": "entorn",
+  "icona": "art",
+  "area": "medi",
+  "cicle": 3,
+  "criteris": [
+    "medi.3.c8.3"
+  ],
+  "sabers": [
+    "medi.3.b7.6",
+    "medi.3.b7.4"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "Projecteu imatges de les obres abans de començar; aquí no s'hi inclouen per drets d'autor. El 1123 és l'any de consagració de l'església de Sant Climent de Taüll. Busqueu un mural, un monument o una cançó del vostre entorn i feu-hi les mateixes preguntes.",
+  "explora": {
+    "consigna": "Compara dues obres.",
+    "text": "Què volien dir? A qui parlaven?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Pintures de Taüll",
+          "aspectes": {
+            "Quan?": "Pels volts de 1123.",
+            "Qui?": "Un mestre de qui no sabem el nom.",
+            "Per a què?": "Per ensenyar la religió a qui no sabia llegir.",
+            "Com ho mostra?": "La figura més gran és la més important."
+          }
+        },
+        {
+          "nom": "Palau de la Música",
+          "aspectes": {
+            "Quan?": "Entre 1905 i 1908.",
+            "Qui?": "Lluís Domènech i Montaner i molts artesans.",
+            "Per a què?": "Per donar una casa a l'Orfeó Català.",
+            "Com ho mostra?": "Vidre, flors i llum per tot arreu."
+          }
+        },
+        {
+          "nom": "Guernica",
+          "aspectes": {
+            "Quan?": "L'any 1937.",
+            "Qui?": "Pablo Picasso.",
+            "Per a què?": "Per denunciar un bombardeig contra la població.",
+            "Com ho mostra?": "Cossos trencats, en blanc, negre i gris."
+          }
+        },
+        {
+          "nom": "Un mural de barri",
+          "aspectes": {
+            "Quan?": "Avui.",
+            "Qui?": "Una artista amb el veïnat.",
+            "Per a què?": "Per explicar què preocupa al barri.",
+            "Com ho mostra?": "Cares conegudes i colors vius al carrer."
+          }
+        }
+      ]
+    },
+    "pistes": [
+      "Compara Taüll i el Guernica.",
+      "Fixa't en la fila «Per a què?»."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "A Taüll, la figura central és enorme. Per què?",
+      "opcions": [
+        {
+          "text": "Perquè la mida indica importància",
+          "be": true,
+          "retro": "En el romànic, més gran vol dir més important."
+        },
+        {
+          "text": "Perquè és més a prop",
+          "retro": "La perspectiva no es feia servir així."
+        },
+        {
+          "text": "Perquè no en sabien més",
+          "retro": "Era una manera de pintar amb un sentit clar."
+        }
+      ],
+      "pistes": [
+        "Qui és el personatge?"
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "De quina obra parlem?",
+      "config": {
+        "eina": "compara",
+        "llocs": [
+          {
+            "nom": "Pintures de Taüll",
+            "aspectes": {
+              "Quan?": "Pels volts de 1123.",
+              "Qui?": "Un mestre de qui no sabem el nom.",
+              "Per a què?": "Per ensenyar la religió a qui no sabia llegir.",
+              "Com ho mostra?": "La figura més gran és la més important."
+            }
+          },
+          {
+            "nom": "Palau de la Música",
+            "aspectes": {
+              "Quan?": "Entre 1905 i 1908.",
+              "Qui?": "Lluís Domènech i Montaner i molts artesans.",
+              "Per a què?": "Per donar una casa a l'Orfeó Català.",
+              "Com ho mostra?": "Vidre, flors i llum per tot arreu."
+            }
+          },
+          {
+            "nom": "Guernica",
+            "aspectes": {
+              "Quan?": "L'any 1937.",
+              "Qui?": "Pablo Picasso.",
+              "Per a què?": "Per denunciar un bombardeig contra la població.",
+              "Com ho mostra?": "Cossos trencats, en blanc, negre i gris."
+            }
+          },
+          {
+            "nom": "Un mural de barri",
+            "aspectes": {
+              "Quan?": "Avui.",
+              "Qui?": "Una artista amb el veïnat.",
+              "Per a què?": "Per explicar què preocupa al barri.",
+              "Com ho mostra?": "Cares conegudes i colors vius al carrer."
+            }
+          }
+        ],
+        "casos": [
+          {
+            "text": "Serveix per escoltar-hi concerts.",
+            "lloc": 1,
+            "retro": "Es va fer per a un cor, l'Orfeó Català."
+          },
+          {
+            "text": "No té colors, com una foto de diari.",
+            "lloc": 2,
+            "retro": "És en blanc, negre i gris."
+          },
+          {
+            "text": "Era com un llibre per a qui no llegia.",
+            "lloc": 0,
+            "retro": "Ensenyava la religió amb imatges."
+          },
+          {
+            "text": "S'ha decidit en una reunió de veïnes i veïns.",
+            "lloc": 3,
+            "retro": "El veïnat hi ha participat."
+          }
+        ],
+        "retro": "Conèixer l'època ajuda a entendre l'obra."
+      },
+      "pistes": [
+        "Per a què es va fer?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Què volia fer l'artista?",
+      "calaixos": [
+        "Denunciar",
+        "Celebrar"
+      ],
+      "elements": [
+        {
+          "text": "Una cançó contra la guerra",
+          "calaix": 0,
+          "retro": "Vol que no oblidem el mal que fa."
+        },
+        {
+          "text": "Una dansa de festa major",
+          "calaix": 1,
+          "retro": "Uneix el poble en un dia alegre."
+        },
+        {
+          "text": "Fotos d'un riu contaminat",
+          "calaix": 0,
+          "retro": "Mostren un problema perquè es resolgui."
+        },
+        {
+          "text": "Una escultura per als 100 anys d'una escola",
+          "calaix": 1,
+          "retro": "Recorda un fet feliç."
+        }
+      ],
+      "retro": {
+        "be": "L'art pot servir per a coses molt diferents.",
+        "revisa": "Quina emoció vol provocar?"
+      },
+      "pistes": [
+        "Vol canviar alguna cosa?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Dues persones entenen el mateix quadre de manera diferent. Què en penses?",
+      "opcions": [
+        {
+          "text": "És possible, si cadascuna ho justifica amb el que veu",
+          "be": true,
+          "retro": "Una obra admet més d'una lectura raonada."
+        },
+        {
+          "text": "Una s'equivoca segur",
+          "retro": "No sempre hi ha una única interpretació."
+        },
+        {
+          "text": "Tot s'hi val",
+          "retro": "Cal basar-se en l'obra i la seva època."
+        }
+      ],
+      "pistes": [
+        "Què veus al quadre que ho demostri?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "El catàleg perdut.",
+    "text": "Posa cada fitxa amb la seva obra.",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Pintures de Taüll",
+          "aspectes": {
+            "Quan?": "Pels volts de 1123.",
+            "Qui?": "Un mestre de qui no sabem el nom.",
+            "Per a què?": "Per ensenyar la religió a qui no sabia llegir.",
+            "Com ho mostra?": "La figura més gran és la més important."
+          }
+        },
+        {
+          "nom": "Palau de la Música",
+          "aspectes": {
+            "Quan?": "Entre 1905 i 1908.",
+            "Qui?": "Lluís Domènech i Montaner i molts artesans.",
+            "Per a què?": "Per donar una casa a l'Orfeó Català.",
+            "Com ho mostra?": "Vidre, flors i llum per tot arreu."
+          }
+        },
+        {
+          "nom": "Guernica",
+          "aspectes": {
+            "Quan?": "L'any 1937.",
+            "Qui?": "Pablo Picasso.",
+            "Per a què?": "Per denunciar un bombardeig contra la població.",
+            "Com ho mostra?": "Cossos trencats, en blanc, negre i gris."
+          }
+        },
+        {
+          "nom": "Un mural de barri",
+          "aspectes": {
+            "Quan?": "Avui.",
+            "Qui?": "Una artista amb el veïnat.",
+            "Per a què?": "Per explicar què preocupa al barri.",
+            "Com ho mostra?": "Cares conegudes i colors vius al carrer."
+          }
+        }
+      ],
+      "casos": [
+        {
+          "text": "Pintada a l'absis d'una església del Pirineu.",
+          "lloc": 0,
+          "retro": "Taüll és a la vall de Boí, al Pirineu."
+        },
+        {
+          "text": "Feta durant una guerra, el mateix any del bombardeig.",
+          "lloc": 2,
+          "retro": "El bombardeig de Gernika va ser el 1937."
+        },
+        {
+          "text": "Arquitectura modernista, inspirada en la natura.",
+          "lloc": 1,
+          "retro": "Les flors i el vidre són propis del modernisme."
+        },
+        {
+          "text": "Es pot veure de franc, des de la vorera.",
+          "lloc": 3,
+          "retro": "És al carrer."
+        }
+      ],
+      "retro": "Quatre èpoques, quatre maneres de mirar el món."
+    },
+    "pistes": [
+      "On és cada obra?",
+      "Quina paraula et dona la pista de l'època?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

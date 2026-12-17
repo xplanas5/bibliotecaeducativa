@@ -1,0 +1,264 @@
+{
+  "id": "al-pati-passa-una-cosa",
+  "titol": "Al pati passa una cosa",
+  "resum": "Tria què fas i mira com se sent tothom.",
+  "paraules": "emocions pati conflicte paraules amics sentir",
+  "motor": "entorn",
+  "icona": "quadern",
+  "area": "medi",
+  "cicle": 1,
+  "criteris": [
+    "medi.1.c5.1",
+    "medi.1.c9.2"
+  ],
+  "sabers": [
+    "medi.1.b2.4",
+    "medi.1.b8.3"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "No hi ha un sol final bo. Deixeu que provin els finals que no van bé: allà hi ha la conversa. Si una història s'assembla a un fet real del grup, parleu-ne a part i amb calma.",
+  "explora": {
+    "consigna": "Què fas al pati?",
+    "text": "Prova camins diferents. Què canvia?",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "En Roc plora en un banc. Què fas?",
+          "opcions": [
+            {
+              "text": "M'hi acosto i li pregunto què té.",
+              "va": "pregunto"
+            },
+            {
+              "text": "Ric amb els altres.",
+              "va": "ric"
+            },
+            {
+              "text": "Passo de llarg.",
+              "va": "passo"
+            }
+          ]
+        },
+        "pregunto": {
+          "text": "Diu que ningú hi juga. Què fas?",
+          "opcions": [
+            {
+              "text": "Li dic si vol jugar amb mi.",
+              "va": "jugo"
+            },
+            {
+              "text": "Li dic que no plori.",
+              "va": "noplori"
+            }
+          ]
+        },
+        "ric": {
+          "text": "En Roc plora més fort.",
+          "final": "revisa",
+          "retro": "Riure fa més mal. Com et sentiries tu?"
+        },
+        "passo": {
+          "text": "En Roc es queda sol tot el pati.",
+          "final": "revisa",
+          "retro": "Potser no ho sabies, però necessitava algú."
+        },
+        "jugo": {
+          "text": "En Roc somriu i jugueu junts.",
+          "final": "be",
+          "retro": "Has vist que estava trist i l'has ajudat."
+        },
+        "noplori": {
+          "text": "En Roc calla, però continua trist.",
+          "final": "revisa",
+          "retro": "Plorar no és dolent. El que ajuda és fer-li companyia."
+        }
+      }
+    },
+    "pistes": [
+      "Mira la cara d'en Roc.",
+      "Pots tornar enrere sempre que vulguis."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "classifica",
+      "consigna": "Com et sents?",
+      "calaixos": [
+        "Content",
+        "Enfadat",
+        "Espantat"
+      ],
+      "elements": [
+        {
+          "text": "M'han regalat un dibuix",
+          "calaix": 0,
+          "retro": "Un regal ens alegra."
+        },
+        {
+          "text": "M'han pres la pilota",
+          "calaix": 1,
+          "retro": "És normal enfadar-se. Digues-ho amb paraules."
+        },
+        {
+          "text": "He sentit un tro fort",
+          "calaix": 2,
+          "retro": "Un soroll fort pot espantar."
+        },
+        {
+          "text": "Avui ve la meva tieta",
+          "calaix": 0,
+          "retro": "Veure qui estimem ens alegra."
+        }
+      ],
+      "retro": {
+        "be": "Potser tu ho sents diferent, i també està bé.",
+        "revisa": "Imagina que et passa a tu."
+      },
+      "pistes": [
+        "Quina cara faries?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "T'han empès a la fila. Què dius?",
+      "opcions": [
+        {
+          "text": "«No m'ha agradat. No m'empenyis.»",
+          "be": true,
+          "retro": "Dius què sents i què vols, sense fer mal."
+        },
+        {
+          "text": "«Ets un pesat!»",
+          "retro": "Les paraules que insulten fan mal."
+        },
+        {
+          "text": "No dic res i empenyo",
+          "retro": "Així hi haurà dues persones enfadades."
+        }
+      ],
+      "pistes": [
+        "Pots dir què sents sense insultar?"
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Quan m'enfado molt...",
+      "elements": [
+        "Paro",
+        "Respiro a poc a poc",
+        "Dic què em passa",
+        "Busquem una solució"
+      ],
+      "retro": {
+        "be": "Amb calma es pensa millor.",
+        "revisa": "Què et cal abans de parlar?"
+      },
+      "pistes": [
+        "Primer atura el cos."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Una nena està sola i seriosa. Què pot ser?",
+      "opcions": [
+        {
+          "text": "No ho sé. Li ho pregunto",
+          "be": true,
+          "retro": "Només ella sap com se sent."
+        },
+        {
+          "text": "Segur que està enfadada",
+          "retro": "Potser està trista, cansada o pensant."
+        },
+        {
+          "text": "Segur que no vol amics",
+          "retro": "No ho pots saber sense preguntar-ho."
+        }
+      ],
+      "pistes": [
+        "Pots saber què pensa algú només mirant?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Només hi ha una pilota.",
+    "text": "La Ona i en Said volen la mateixa pilota. Arriba a un bon final.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "Tots dos estiren la pilota. Què els dius?",
+          "opcions": [
+            {
+              "text": "Pareu i expliqueu què voleu.",
+              "va": "parlen"
+            },
+            {
+              "text": "La pilota per a qui estiri més.",
+              "va": "estiren"
+            },
+            {
+              "text": "Agafo la pilota i marxo.",
+              "va": "marxo"
+            }
+          ]
+        },
+        "parlen": {
+          "text": "La Ona vol fer gols. En Said vol botar-la. I ara?",
+          "opcions": [
+            {
+              "text": "Una estona cadascú.",
+              "va": "torns"
+            },
+            {
+              "text": "Que triï la Ona, que crida més.",
+              "va": "crida"
+            },
+            {
+              "text": "Inventem un joc amb bots i gols.",
+              "va": "joc"
+            }
+          ]
+        },
+        "estiren": {
+          "text": "En Said cau i es fa mal.",
+          "final": "revisa",
+          "retro": "Guanya la força, però algú es fa mal."
+        },
+        "marxo": {
+          "text": "Ara hi ha tres persones enfadades.",
+          "final": "revisa",
+          "retro": "El problema encara hi és."
+        },
+        "torns": {
+          "text": "Juguen tots dos, primer l'un i després l'altra.",
+          "final": "be",
+          "retro": "Fer torns és just per a tothom."
+        },
+        "crida": {
+          "text": "En Said diu que no és just.",
+          "final": "revisa",
+          "retro": "Cridar més no vol dir tenir raó."
+        },
+        "joc": {
+          "text": "El joc nou agrada a tothom!",
+          "final": "be",
+          "retro": "Parlant heu trobat una idea nova."
+        }
+      }
+    },
+    "pistes": [
+      "Què vol cadascú? Cal preguntar-ho.",
+      "Busca un final just per a tots dos."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

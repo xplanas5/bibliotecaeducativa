@@ -1,0 +1,282 @@
+{
+  "id": "ruta-segura-a-lescola",
+  "titol": "Ruta segura a l'escola",
+  "resum": "Decideix com anar a escola a peu o en bici amb seguretat.",
+  "paraules": "trànsit vianants senyals bici semàfor mobilitat segura",
+  "motor": "entorn",
+  "icona": "camins",
+  "area": "medi",
+  "cicle": 2,
+  "criteris": [
+    "medi.2.c9.3"
+  ],
+  "sabers": [
+    "medi.2.b8.4"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "Feu una volta pels voltants de l'escola i marqueu en un plànol els passos segurs i els punts perillosos. El casc de bicicleta és obligatori per als menors de 16 anys a totes les vies. La norma d'anar per l'esquerra és per a vianants en carreteres sense vorera.",
+  "explora": {
+    "consigna": "Surts de casa a peu.",
+    "text": "Decideix què fas a cada lloc.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "Arribes a un pas de vianants sense semàfor. Ve un cotxe.",
+          "opcions": [
+            {
+              "text": "M'aturo, miro i espero que pari.",
+              "va": "espero"
+            },
+            {
+              "text": "Passo corrent. Tinc preferència!",
+              "va": "corro"
+            },
+            {
+              "text": "Passo mirant el mòbil.",
+              "va": "mobil"
+            }
+          ]
+        },
+        "espero": {
+          "text": "Has passat bé. Ara hi ha obres i la vorera està tallada.",
+          "opcions": [
+            {
+              "text": "Segueixo el pas marcat per a vianants.",
+              "va": "marcat"
+            },
+            {
+              "text": "Camino per la calçada, és més curt.",
+              "va": "calcada"
+            }
+          ]
+        },
+        "corro": {
+          "text": "El cotxe frena molt a prop teu.",
+          "final": "revisa",
+          "retro": "Tens preferència, però qui condueix pot no haver-te vist."
+        },
+        "mobil": {
+          "text": "No has sentit la bicicleta i gairebé xoqueu.",
+          "final": "revisa",
+          "retro": "Per travessar calen els ulls i les orelles."
+        },
+        "marcat": {
+          "text": "Arribes a l'escola amb temps de jugar.",
+          "final": "be",
+          "retro": "Has mirat, has esperat i has seguit els senyals."
+        },
+        "calcada": {
+          "text": "Una furgoneta t'ha d'esquivar.",
+          "final": "revisa",
+          "retro": "Si la vorera està tallada, busca el pas marcat o canvia de vorera."
+        }
+      }
+    },
+    "pistes": [
+      "Qui condueix et pot veure?",
+      "Prova també el camí que no faries mai."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "classifica",
+      "consigna": "Què vol dir cada senyal?",
+      "calaixos": [
+        "Obliga o prohibeix",
+        "Avisa d'un perill",
+        "Informa"
+      ],
+      "elements": [
+        {
+          "text": "Rodó amb la vora vermella",
+          "calaix": 0,
+          "retro": "Els rodons amb vora vermella prohibeixen."
+        },
+        {
+          "text": "Triangle amb la vora vermella",
+          "calaix": 1,
+          "retro": "Els triangles avisen."
+        },
+        {
+          "text": "Quadrat blau de pas de vianants",
+          "calaix": 2,
+          "retro": "Els quadrats blaus informen."
+        },
+        {
+          "text": "Rodó blau amb una bicicleta",
+          "calaix": 0,
+          "retro": "Els rodons blaus obliguen."
+        }
+      ],
+      "retro": {
+        "be": "La forma ja et dona una pista.",
+        "revisa": "Fixa't en la forma."
+      },
+      "pistes": [
+        "Quina forma té el de «perill»?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Camines per una carretera sense vorera. Per on vas?",
+      "opcions": [
+        {
+          "text": "Per l'esquerra, veient els cotxes de cara",
+          "be": true,
+          "retro": "Així els veus venir i et pots apartar."
+        },
+        {
+          "text": "Per la dreta, d'esquena als cotxes",
+          "retro": "No els veuries arribar."
+        },
+        {
+          "text": "Pel mig",
+          "retro": "És molt perillós."
+        }
+      ],
+      "pistes": [
+        "Com els veus venir?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Què et cal per anar en bici?",
+      "calaixos": [
+        "Sí",
+        "No"
+      ],
+      "elements": [
+        {
+          "text": "Casc ben cordat",
+          "calaix": 0,
+          "retro": "És obligatori per als menors de 16 anys."
+        },
+        {
+          "text": "Llums si és fosc",
+          "calaix": 0,
+          "retro": "Per veure-hi i perquè et vegin."
+        },
+        {
+          "text": "Auriculars amb música",
+          "calaix": 1,
+          "retro": "No sentiries els cotxes."
+        },
+        {
+          "text": "Frens revisats",
+          "calaix": 0,
+          "retro": "Sense frens no et pots aturar."
+        }
+      ],
+      "retro": {
+        "be": "Abans de sortir, revisa't tu i revisa la bici.",
+        "revisa": "Et protegeix o et distreu?"
+      },
+      "pistes": [
+        "Necessites les orelles?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "L'escola és a deu minuts a peu. Per què és bona idea caminar?",
+      "opcions": [
+        {
+          "text": "Et mous, no contamines i hi ha menys cotxes a la porta",
+          "be": true,
+          "retro": "És bo per a tu i per a tothom."
+        },
+        {
+          "text": "Perquè els cotxes estan prohibits",
+          "retro": "No ho estan, però sovint es pot triar."
+        },
+        {
+          "text": "No ho és mai",
+          "retro": "Amb una ruta segura, és molt bona opció."
+        }
+      ],
+      "pistes": [
+        "Què passa quan tothom hi va en cotxe?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Avui hi vas en bici.",
+    "text": "Vas amb la teva tieta. Arribeu bé a l'escola!",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "Abans de sortir, què fas?",
+          "opcions": [
+            {
+              "text": "Reviso els frens i em cordo el casc.",
+              "va": "reviso"
+            },
+            {
+              "text": "Surto de seguida, que fem tard.",
+              "va": "surto"
+            }
+          ]
+        },
+        "reviso": {
+          "text": "Hi ha carril bici, però hi camina una senyora.",
+          "opcions": [
+            {
+              "text": "Freno i toco el timbre amb suavitat.",
+              "va": "freno"
+            },
+            {
+              "text": "L'avanço de pressa per la vorera.",
+              "va": "avanco"
+            }
+          ]
+        },
+        "surto": {
+          "text": "A la baixada, els frens no van.",
+          "final": "revisa",
+          "retro": "Mig minut de revisió t'ho hauria estalviat."
+        },
+        "freno": {
+          "text": "S'aparta i us dona les gràcies. A la vorera hi ha molta gent.",
+          "opcions": [
+            {
+              "text": "Baixo i porto la bici a peu.",
+              "va": "baixo"
+            },
+            {
+              "text": "Faig ziga-zaga entre la gent.",
+              "va": "ziga"
+            }
+          ]
+        },
+        "avanco": {
+          "text": "Un nen surt d'una porta i xoqueu.",
+          "final": "revisa",
+          "retro": "La vorera és per a qui va a peu."
+        },
+        "baixo": {
+          "text": "Arribeu tranquils i deixeu la bici ben lligada.",
+          "final": "be",
+          "retro": "Has protegit a tothom, també els que van a peu."
+        },
+        "ziga": {
+          "text": "Una persona gran s'espanta i cau.",
+          "final": "revisa",
+          "retro": "Amb gent al voltant, la bici es porta a peu."
+        }
+      }
+    },
+    "pistes": [
+      "Què cal fer abans de pujar a la bici?",
+      "Qui és més fràgil en cada lloc?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

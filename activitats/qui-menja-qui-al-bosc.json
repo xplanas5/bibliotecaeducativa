@@ -1,0 +1,352 @@
+{
+  "id": "qui-menja-qui-al-bosc",
+  "titol": "Qui menja qui al bosc?",
+  "resum": "Treu un ésser viu de l'alzinar i prediu què passarà amb els altres.",
+  "paraules": "ecosistema bosc alzinar cadena alimentària animals plantes",
+  "motor": "entorn",
+  "icona": "xarxa",
+  "area": "medi",
+  "cicle": 2,
+  "criteris": [
+    "medi.2.c5.1",
+    "medi.2.c5.2"
+  ],
+  "sabers": [
+    "medi.2.b2.1",
+    "medi.2.b2.2"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "És una xarxa molt simplificada: en un alzinar real hi ha centenars d'espècies i els efectes són menys clars. La fletxa vol dir «serveix d'aliment a». Remarqueu que «gairebé igual» també és una bona predicció si se sap justificar.",
+  "explora": {
+    "consigna": "Treu un animal de l'alzinar.",
+    "text": "Pensa què passarà abans de tocar el botó.",
+    "config": {
+      "eina": "xarxa",
+      "especies": [
+        {
+          "nom": "Alzina",
+          "x": 280,
+          "y": 310
+        },
+        {
+          "nom": "Eruga",
+          "x": 130,
+          "y": 205,
+          "menja": [
+            "Alzina"
+          ]
+        },
+        {
+          "nom": "Ratolí",
+          "x": 410,
+          "y": 205,
+          "menja": [
+            "Alzina"
+          ]
+        },
+        {
+          "nom": "Mallerenga",
+          "x": 90,
+          "y": 100,
+          "menja": [
+            "Eruga"
+          ]
+        },
+        {
+          "nom": "Geneta",
+          "x": 280,
+          "y": 45,
+          "menja": [
+            "Mallerenga",
+            "Ratolí"
+          ]
+        },
+        {
+          "nom": "Òliba",
+          "x": 480,
+          "y": 75,
+          "menja": [
+            "Ratolí"
+          ]
+        }
+      ],
+      "efectes": {
+        "Eruga": {
+          "Alzina": [
+            "+",
+            "Conserva més fulles i creix millor."
+          ],
+          "Mallerenga": [
+            "-",
+            "Perd un dels seus aliments principals."
+          ],
+          "Ratolí": [
+            "=",
+            "No menja erugues ni fulles."
+          ]
+        },
+        "Òliba": {
+          "Ratolí": [
+            "+",
+            "Té un caçador menys."
+          ],
+          "Alzina": [
+            "-",
+            "Més ratolins es mengen més glans i neixen menys arbres."
+          ],
+          "Geneta": [
+            "+",
+            "Troba més ratolins per menjar."
+          ]
+        }
+      }
+    },
+    "pistes": [
+      "Segueix les fletxes amb el dit.",
+      "Qui es queda sense menjar?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "classifica",
+      "consigna": "Què fa cada ésser viu?",
+      "calaixos": [
+        "Fabrica el seu aliment",
+        "Menja plantes",
+        "Menja animals"
+      ],
+      "elements": [
+        {
+          "text": "L'alzina",
+          "calaix": 0,
+          "retro": "Les plantes fabriquen l'aliment amb la llum del sol."
+        },
+        {
+          "text": "L'eruga",
+          "calaix": 1,
+          "retro": "Menja fulles."
+        },
+        {
+          "text": "L'òliba",
+          "calaix": 2,
+          "retro": "Caça ratolins."
+        },
+        {
+          "text": "El romaní",
+          "calaix": 0,
+          "retro": "També és una planta."
+        },
+        {
+          "text": "El conill",
+          "calaix": 1,
+          "retro": "Menja herba."
+        }
+      ],
+      "retro": {
+        "be": "Sense plantes, ningú més podria menjar.",
+        "revisa": "Pensa d'on treu l'energia."
+      },
+      "pistes": [
+        "Qui no necessita menjar ningú?"
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Desapareix la mallerenga. Què passarà?",
+      "config": {
+        "eina": "xarxa",
+        "especies": [
+          {
+            "nom": "Alzina",
+            "x": 280,
+            "y": 310
+          },
+          {
+            "nom": "Eruga",
+            "x": 130,
+            "y": 205,
+            "menja": [
+              "Alzina"
+            ]
+          },
+          {
+            "nom": "Ratolí",
+            "x": 410,
+            "y": 205,
+            "menja": [
+              "Alzina"
+            ]
+          },
+          {
+            "nom": "Mallerenga",
+            "x": 90,
+            "y": 100,
+            "menja": [
+              "Eruga"
+            ]
+          },
+          {
+            "nom": "Geneta",
+            "x": 280,
+            "y": 45,
+            "menja": [
+              "Mallerenga",
+              "Ratolí"
+            ]
+          },
+          {
+            "nom": "Òliba",
+            "x": 480,
+            "y": 75,
+            "menja": [
+              "Ratolí"
+            ]
+          }
+        ],
+        "efectes": {
+          "Mallerenga": {
+            "Eruga": [
+              "+",
+              "Ningú més se la menja en aquesta xarxa."
+            ],
+            "Alzina": [
+              "-",
+              "Si hi ha més erugues, es mengen més fulles."
+            ]
+          }
+        },
+        "treu": "Mallerenga",
+        "retro": "Treure un ocell ha arribat a afectar els arbres."
+      },
+      "pistes": [
+        "Qui es menjava la mallerenga? Què menjava ella?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Com sabem que la geneta és un mamífer?",
+      "opcions": [
+        {
+          "text": "Té pèl i alleta les cries",
+          "be": true,
+          "retro": "Són dues característiques dels mamífers."
+        },
+        {
+          "text": "Té quatre potes",
+          "retro": "La granota també en té quatre i no és un mamífer."
+        },
+        {
+          "text": "Viu al bosc",
+          "retro": "Al bosc hi viuen animals de molts grups."
+        }
+      ],
+      "pistes": [
+        "Què tenen en comú tots els mamífers?"
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena la cadena, des de qui fabrica l'aliment.",
+      "elements": [
+        "Alzina",
+        "Eruga",
+        "Mallerenga",
+        "Geneta"
+      ],
+      "retro": {
+        "be": "L'energia del sol passa d'un ésser viu a l'altre.",
+        "revisa": "Comença per la planta."
+      },
+      "pistes": [
+        "Qui es menja l'eruga?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Un verí al bosc.",
+    "text": "Algú ha posat verí i desapareixen els ratolins. Què passarà amb els altres?",
+    "config": {
+      "eina": "xarxa",
+      "especies": [
+        {
+          "nom": "Alzina",
+          "x": 280,
+          "y": 310
+        },
+        {
+          "nom": "Eruga",
+          "x": 130,
+          "y": 205,
+          "menja": [
+            "Alzina"
+          ]
+        },
+        {
+          "nom": "Ratolí",
+          "x": 410,
+          "y": 205,
+          "menja": [
+            "Alzina"
+          ]
+        },
+        {
+          "nom": "Mallerenga",
+          "x": 90,
+          "y": 100,
+          "menja": [
+            "Eruga"
+          ]
+        },
+        {
+          "nom": "Geneta",
+          "x": 280,
+          "y": 45,
+          "menja": [
+            "Mallerenga",
+            "Ratolí"
+          ]
+        },
+        {
+          "nom": "Òliba",
+          "x": 480,
+          "y": 75,
+          "menja": [
+            "Ratolí"
+          ]
+        }
+      ],
+      "efectes": {
+        "Ratolí": {
+          "Òliba": [
+            "-",
+            "Es queda sense l'animal que més caça."
+          ],
+          "Geneta": [
+            "-",
+            "Perd una part important del seu aliment."
+          ],
+          "Alzina": [
+            "+",
+            "Es mengen menys glans i en poden néixer més arbres."
+          ],
+          "Eruga": [
+            "=",
+            "Menja fulles, i el ratolí menja glans. Gairebé no es molesten."
+          ]
+        }
+      },
+      "treu": "Ratolí",
+      "retro": "El verí anava contra un animal i n'ha afectat molts més."
+    },
+    "pistes": [
+      "Mira qui té una fletxa que surt del ratolí.",
+      "Què menjava el ratolí?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

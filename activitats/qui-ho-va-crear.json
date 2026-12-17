@@ -1,0 +1,303 @@
+{
+  "id": "qui-ho-va-crear",
+  "titol": "Qui ho va crear?",
+  "resum": "Descobreix qui hi ha darrere de quatre obres i per què algunes autores s'amagaven.",
+  "paraules": "cultura autores obres igualtat art dones cultures",
+  "motor": "entorn",
+  "icona": "art",
+  "area": "medi",
+  "cicle": 2,
+  "criteris": [
+    "medi.2.c8.1",
+    "medi.2.c8.2",
+    "medi.2.c8.3"
+  ],
+  "sabers": [
+    "medi.2.b7.6",
+    "medi.2.b8.2",
+    "medi.2.b6.7"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "Caterina Albert va adoptar el pseudònim Víctor Català després de l'enrenou dels Jocs Florals d'Olot de 1898, quan es va saber que l'autora del monòleg premiat era una dona. Les dones van entrar a les colles castelleres de manera general a partir dels anys vuitanta. El cuscús és patrimoni immaterial de la UNESCO des de 2020.",
+  "explora": {
+    "consigna": "Compara dues obres.",
+    "text": "Qui les va fer? Sempre ho sabem?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Solitud",
+          "aspectes": {
+            "Què és?": "Una novel·la.",
+            "Qui l'ha feta?": "Caterina Albert. Signava Víctor Català.",
+            "De quan és?": "De 1905.",
+            "Què ens diu?": "Com se sent una dona sola a la muntanya."
+          }
+        },
+        {
+          "nom": "La Sagrada Família",
+          "aspectes": {
+            "Què és?": "Una església molt alta de Barcelona.",
+            "Qui l'ha feta?": "La va projectar Antoni Gaudí i hi ha treballat molta gent.",
+            "De quan és?": "Es va començar el 1882.",
+            "Què ens diu?": "Que es pot imitar la natura amb pedra."
+          }
+        },
+        {
+          "nom": "Els castells",
+          "aspectes": {
+            "Què és?": "Torres humanes.",
+            "Qui l'ha feta?": "Les colles: gent de totes les edats.",
+            "De quan és?": "De fa més de 200 anys.",
+            "Què ens diu?": "Que junts arribem més amunt."
+          }
+        },
+        {
+          "nom": "El cuscús",
+          "aspectes": {
+            "Què és?": "Un plat i una manera de compartir-lo.",
+            "Qui l'ha feta?": "Pobles del nord d'Àfrica, sovint mans de dones.",
+            "De quan és?": "De fa molts segles.",
+            "Què ens diu?": "Que cuinar també és cultura."
+          }
+        }
+      ]
+    },
+    "pistes": [
+      "Fixa't en la firma de «Solitud».",
+      "Quines obres són de moltes persones?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "Per què Caterina Albert firmava amb un nom d'home?",
+      "opcions": [
+        {
+          "text": "Perquè a moltes persones no els semblava bé que una dona escrivís allò",
+          "be": true,
+          "retro": "Amb un nom d'home la jutjaven d'una altra manera."
+        },
+        {
+          "text": "Perquè no li agradava el seu nom",
+          "retro": "El motiu era com tractaven les escriptores."
+        },
+        {
+          "text": "Perquè ho feien totes les persones que escrivien",
+          "retro": "Els homes no ho necessitaven per ser acceptats."
+        }
+      ],
+      "pistes": [
+        "Com tractaven les dones que escrivien?"
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "De quina obra parlem?",
+      "config": {
+        "eina": "compara",
+        "llocs": [
+          {
+            "nom": "Solitud",
+            "aspectes": {
+              "Què és?": "Una novel·la.",
+              "Qui l'ha feta?": "Caterina Albert. Signava Víctor Català.",
+              "De quan és?": "De 1905.",
+              "Què ens diu?": "Com se sent una dona sola a la muntanya."
+            }
+          },
+          {
+            "nom": "La Sagrada Família",
+            "aspectes": {
+              "Què és?": "Una església molt alta de Barcelona.",
+              "Qui l'ha feta?": "La va projectar Antoni Gaudí i hi ha treballat molta gent.",
+              "De quan és?": "Es va començar el 1882.",
+              "Què ens diu?": "Que es pot imitar la natura amb pedra."
+            }
+          },
+          {
+            "nom": "Els castells",
+            "aspectes": {
+              "Què és?": "Torres humanes.",
+              "Qui l'ha feta?": "Les colles: gent de totes les edats.",
+              "De quan és?": "De fa més de 200 anys.",
+              "Què ens diu?": "Que junts arribem més amunt."
+            }
+          },
+          {
+            "nom": "El cuscús",
+            "aspectes": {
+              "Què és?": "Un plat i una manera de compartir-lo.",
+              "Qui l'ha feta?": "Pobles del nord d'Àfrica, sovint mans de dones.",
+              "De quan és?": "De fa molts segles.",
+              "Què ens diu?": "Que cuinar també és cultura."
+            }
+          }
+        ],
+        "casos": [
+          {
+            "text": "Fa falta una colla sencera.",
+            "lloc": 2,
+            "retro": "Una persona sola no en pot fer."
+          },
+          {
+            "text": "L'autora hi va amagar el seu nom.",
+            "lloc": 0,
+            "retro": "Caterina Albert signava Víctor Català."
+          },
+          {
+            "text": "Fa més d'un segle que s'hi treballa.",
+            "lloc": 1,
+            "retro": "Es va començar el 1882."
+          },
+          {
+            "text": "S'aprèn a la cuina, de mans de la família.",
+            "lloc": 3,
+            "retro": "Moltes receptes passen de mares i pares a fills i filles."
+          }
+        ],
+        "retro": "Hi ha obres d'una persona i obres de tot un poble."
+      },
+      "pistes": [
+        "Torna a pensar en la taula."
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "És un estereotip o un fet?",
+      "calaixos": [
+        "Estereotip",
+        "Fet"
+      ],
+      "elements": [
+        {
+          "text": "Les nenes dibuixen millor que els nens",
+          "calaix": 0,
+          "retro": "Dibuixar s'aprèn. No depèn de ser nena o nen."
+        },
+        {
+          "text": "Hi ha dones que dirigeixen orquestres",
+          "calaix": 1,
+          "retro": "Es pot comprovar."
+        },
+        {
+          "text": "Els nens no ballen",
+          "calaix": 0,
+          "retro": "Molts nens ballen i ballen molt bé."
+        },
+        {
+          "text": "Hi ha homes que cusen vestits",
+          "calaix": 1,
+          "retro": "Es pot comprovar: hi ha molts modistes."
+        }
+      ],
+      "retro": {
+        "be": "Un fet es pot comprovar. Un estereotip posa tothom al mateix sac.",
+        "revisa": "Es pot comprovar o és una idea sobre un grup?"
+      },
+      "pistes": [
+        "Coneixes algun cas que ho desmenteixi?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Feu una exposició d'artistes i tots són homes. Què proposes?",
+      "opcions": [
+        {
+          "text": "Busquem també dones que hi van treballar",
+          "be": true,
+          "retro": "N'hi ha moltes que no surten als llibres."
+        },
+        {
+          "text": "La deixem així, deu ser que no n'hi havia",
+          "retro": "Sí que n'hi havia, però se n'ha parlat poc."
+        },
+        {
+          "text": "Traiem tots els homes",
+          "retro": "No es tracta de treure'n, sinó d'explicar-ho tot."
+        }
+      ],
+      "pistes": [
+        "Qui hi falta?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Les etiquetes del museu.",
+    "text": "S'han barrejat les etiquetes. Posa cada una amb la seva obra.",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Solitud",
+          "aspectes": {
+            "Què és?": "Una novel·la.",
+            "Qui l'ha feta?": "Caterina Albert. Signava Víctor Català.",
+            "De quan és?": "De 1905.",
+            "Què ens diu?": "Com se sent una dona sola a la muntanya."
+          }
+        },
+        {
+          "nom": "La Sagrada Família",
+          "aspectes": {
+            "Què és?": "Una església molt alta de Barcelona.",
+            "Qui l'ha feta?": "La va projectar Antoni Gaudí i hi ha treballat molta gent.",
+            "De quan és?": "Es va començar el 1882.",
+            "Què ens diu?": "Que es pot imitar la natura amb pedra."
+          }
+        },
+        {
+          "nom": "Els castells",
+          "aspectes": {
+            "Què és?": "Torres humanes.",
+            "Qui l'ha feta?": "Les colles: gent de totes les edats.",
+            "De quan és?": "De fa més de 200 anys.",
+            "Què ens diu?": "Que junts arribem més amunt."
+          }
+        },
+        {
+          "nom": "El cuscús",
+          "aspectes": {
+            "Què és?": "Un plat i una manera de compartir-lo.",
+            "Qui l'ha feta?": "Pobles del nord d'Àfrica, sovint mans de dones.",
+            "De quan és?": "De fa molts segles.",
+            "Què ens diu?": "Que cuinar també és cultura."
+          }
+        }
+      ],
+      "casos": [
+        {
+          "text": "Amb aquest plat celebrem i compartim taula.",
+          "lloc": 3,
+          "retro": "És un plat per compartir."
+        },
+        {
+          "text": "Avui hi pugen nenes i nens, dones i homes.",
+          "lloc": 2,
+          "retro": "Les colles són obertes a tothom."
+        },
+        {
+          "text": "Avui ja hi podem posar el nom real de l'autora.",
+          "lloc": 0,
+          "retro": "És l'obra que firmava Víctor Català."
+        },
+        {
+          "text": "Les columnes semblen arbres.",
+          "lloc": 1,
+          "retro": "Gaudí es va inspirar en la natura."
+        }
+      ],
+      "retro": "Dir qui ha fet cada cosa també és justícia."
+    },
+    "pistes": [
+      "Quina obra es menja?",
+      "Quina obra té columnes?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

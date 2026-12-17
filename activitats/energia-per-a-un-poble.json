@@ -1,0 +1,299 @@
+{
+  "id": "energia-per-a-un-poble",
+  "titol": "Energia per a un poble",
+  "resum": "Combina fonts d'energia i busca l'equilibri entre emissions, cost i espai.",
+  "paraules": "energia renovables solar eòlica gas emissions canvi climàtic",
+  "motor": "entorn",
+  "icona": "energia",
+  "area": "medi",
+  "cicle": 3,
+  "criteris": [
+    "medi.3.c6.1",
+    "medi.3.c6.2"
+  ],
+  "sabers": [
+    "medi.3.b3.4",
+    "medi.3.b9.1",
+    "medi.3.b9.3"
+  ],
+  "cobertura": "parcial",
+  "durada": 35,
+  "estat": "esborrany",
+  "docent": "Les unitats són inventades i serveixen per comparar, no com a dades reals. El model no té en compte que el sol i el vent no són constants: pregunteu què passa de nit o sense vent, i com es pot emmagatzemar energia. «Aïllar edificis» es compta com l'energia que es deixa de gastar.",
+  "explora": {
+    "consigna": "Dona energia al poble.",
+    "text": "El poble necessita 30 unitats. Què guanyes i què perds amb cada font?",
+    "config": {
+      "eina": "combina",
+      "parts": [
+        {
+          "nom": "Plaques solars",
+          "inici": 0,
+          "max": 6,
+          "valors": [
+            4,
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "nom": "Aerogeneradors",
+          "inici": 0,
+          "max": 3,
+          "valors": [
+            6,
+            0,
+            4,
+            1
+          ]
+        },
+        {
+          "nom": "Motors de gas",
+          "inici": 3,
+          "max": 4,
+          "valors": [
+            10,
+            8,
+            3,
+            1
+          ]
+        },
+        {
+          "nom": "Aïllar edificis",
+          "inici": 0,
+          "max": 2,
+          "valors": [
+            3,
+            0,
+            2,
+            0
+          ]
+        }
+      ],
+      "indicadors": [
+        {
+          "nom": "Energia",
+          "unitat": "unitats",
+          "min": 30,
+          "avis": "Falta energia."
+        },
+        {
+          "nom": "Emissions",
+          "unitat": "unitats",
+          "max": 16,
+          "avis": "Hi ha massa emissions."
+        },
+        {
+          "nom": "Cost",
+          "unitat": "unitats",
+          "max": 22,
+          "avis": "Surt massa car."
+        },
+        {
+          "nom": "Espai",
+          "unitat": "unitats",
+          "max": 12,
+          "avis": "Ocupa massa espai."
+        }
+      ]
+    },
+    "pistes": [
+      "Treu motors de gas d'un en un.",
+      "Què ocupa més espai?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "classifica",
+      "consigna": "És una font renovable?",
+      "calaixos": [
+        "Renovable",
+        "No renovable"
+      ],
+      "elements": [
+        {
+          "text": "El vent",
+          "calaix": 0,
+          "retro": "No s'acaba per fer-lo servir."
+        },
+        {
+          "text": "El petroli",
+          "calaix": 1,
+          "retro": "Triga milions d'anys a formar-se."
+        },
+        {
+          "text": "La calor de la Terra",
+          "calaix": 0,
+          "retro": "L'interior de la Terra és calent de manera contínua."
+        },
+        {
+          "text": "El gas natural",
+          "calaix": 1,
+          "retro": "És un combustible fòssil."
+        },
+        {
+          "text": "L'aigua d'un riu",
+          "calaix": 0,
+          "retro": "El cicle de l'aigua la renova."
+        }
+      ],
+      "retro": {
+        "be": "Renovable vol dir que es renova al ritme que es gasta.",
+        "revisa": "Pensa quant triga a formar-se."
+      },
+      "pistes": [
+        "Quines surten de sota terra i es cremen?"
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Com arriba la llum a casa des d'un aerogenerador?",
+      "elements": [
+        "El vent fa girar les pales",
+        "El generador produeix electricitat",
+        "Les línies la transporten",
+        "La bombeta la transforma en llum"
+      ],
+      "retro": {
+        "be": "L'energia no desapareix: es transforma.",
+        "revisa": "Segueix l'energia des del vent."
+      },
+      "pistes": [
+        "Què es mou primer?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Un veí diu: «Els molins de vent espatllen el paisatge». Què és més raonable?",
+      "opcions": [
+        {
+          "text": "Escoltar-lo i buscar el lloc on facin menys impacte",
+          "be": true,
+          "retro": "Totes les fonts tenen impacte. Cal decidir amb criteri."
+        },
+        {
+          "text": "Dir-li que no en sap res",
+          "retro": "La seva preocupació també compta."
+        },
+        {
+          "text": "No posar-ne mai enlloc",
+          "retro": "Així caldrien altres fonts, que també en tenen."
+        }
+      ],
+      "pistes": [
+        "Hi ha alguna font sense cap impacte?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Què escalfa més el planeta?",
+      "opcions": [
+        {
+          "text": "Els gasos que s'acumulen a l'atmosfera quan cremem combustibles",
+          "be": true,
+          "retro": "Atrapen part de la calor de la Terra."
+        },
+        {
+          "text": "La calor de les bombetes",
+          "retro": "És molt poca comparada amb l'efecte dels gasos."
+        },
+        {
+          "text": "El forat de la capa d'ozó",
+          "retro": "És un altre problema, i sovint es confon."
+        }
+      ],
+      "pistes": [
+        "Què surt del tub d'escapament?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "El poble vol reduir emissions.",
+    "text": "Ara només s'accepten 5 unitats d'emissions. Troba una combinació que compleixi totes les condicions.",
+    "config": {
+      "eina": "combina",
+      "parts": [
+        {
+          "nom": "Plaques solars",
+          "inici": 0,
+          "max": 6,
+          "valors": [
+            4,
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "nom": "Aerogeneradors",
+          "inici": 0,
+          "max": 3,
+          "valors": [
+            6,
+            0,
+            4,
+            1
+          ]
+        },
+        {
+          "nom": "Motors de gas",
+          "inici": 3,
+          "max": 4,
+          "valors": [
+            10,
+            8,
+            3,
+            1
+          ]
+        },
+        {
+          "nom": "Aïllar edificis",
+          "inici": 0,
+          "max": 2,
+          "valors": [
+            3,
+            0,
+            2,
+            0
+          ]
+        }
+      ],
+      "indicadors": [
+        {
+          "nom": "Energia",
+          "unitat": "unitats",
+          "min": 30,
+          "avis": "Encara falta energia per a tothom."
+        },
+        {
+          "nom": "Emissions",
+          "unitat": "unitats",
+          "max": 5,
+          "avis": "Encara hi ha massa emissions. D'on venen?"
+        },
+        {
+          "nom": "Cost",
+          "unitat": "unitats",
+          "max": 20,
+          "avis": "Passa del pressupost."
+        },
+        {
+          "nom": "Espai",
+          "unitat": "unitats",
+          "max": 12,
+          "avis": "No hi ha prou espai. Què n'ocupa menys?"
+        }
+      ],
+      "retro": "Cap font ho resol tot sola: cal combinar-les. Gastar menys també hi ajuda."
+    },
+    "pistes": [
+      "Un sol motor de gas ja passa de 5, i només hi caben tres aerogeneradors.",
+      "Aïllar edificis no ocupa espai."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

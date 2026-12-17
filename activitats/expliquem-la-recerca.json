@@ -1,0 +1,195 @@
+{
+  "id": "expliquem-la-recerca",
+  "titol": "Expliquem la recerca",
+  "resum": "Feu una presentació digital clara per explicar què heu investigat.",
+  "paraules": "presentació digital explicar recerca diapositives exposició",
+  "motor": "quadern",
+  "icona": "quadern",
+  "area": "medi",
+  "cicle": 2,
+  "criteris": [
+    "medi.2.c1.2",
+    "medi.2.c1.3",
+    "medi.2.c2.5"
+  ],
+  "sabers": [
+    "medi.2.b4.2",
+    "medi.2.b4.1",
+    "medi.2.b1.3"
+  ],
+  "cobertura": "suport",
+  "durada": 60,
+  "estat": "esborrany",
+  "docent": "Feu servir l'editor de presentacions del centre. Aquesta web només guia el procés: no desa cap treball. Reserveu temps per al segon assaig, que és on més s'aprèn. Busqueu imatges lliures i citeu-ne l'origen.",
+  "explora": {
+    "consigna": "Repartiu-vos els papers.",
+    "text": "Canvieu-los a cada assaig.",
+    "config": {
+      "joc": "rols",
+      "material": "un ordinador o tauleta i les notes de la vostra recerca.",
+      "rols": [
+        {
+          "nom": "Qui dissenya",
+          "fa": [
+            "Posa una idea a cada pantalla.",
+            "Tria lletra gran i bon contrast."
+          ]
+        },
+        {
+          "nom": "Qui comprova",
+          "fa": [
+            "Mira que les dades siguin correctes.",
+            "Apunta d'on surt cada imatge."
+          ]
+        },
+        {
+          "nom": "Qui assaja",
+          "fa": [
+            "Explica-ho sense llegir.",
+            "Compta quants minuts dura."
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Penseu primer què voleu que recordi el públic."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena la presentació.",
+      "elements": [
+        "La pregunta que teníem",
+        "Com ho hem investigat",
+        "Què hem descobert",
+        "Què ens preguntem ara"
+      ],
+      "retro": {
+        "be": "El públic entén el camí que heu seguit.",
+        "revisa": "Què necessita saber primer el públic?"
+      },
+      "pistes": [
+        "Comenceu per la pregunta."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quina pantalla s'entén millor?",
+      "opcions": [
+        {
+          "text": "Una foto gran i una frase curta",
+          "be": true,
+          "retro": "El públic mira, llegeix poc i t'escolta."
+        },
+        {
+          "text": "Tot el text que diràs",
+          "retro": "La gent llegirà i no t'escoltarà."
+        },
+        {
+          "text": "Deu fotos petites",
+          "retro": "No es veuran bé des del fons."
+        }
+      ],
+      "pistes": [
+        "Què veurà qui seu a l'última fila?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Què hi va bé i què no?",
+      "calaixos": [
+        "Hi va bé",
+        "Millor treure-ho"
+      ],
+      "elements": [
+        {
+          "text": "Un gràfic amb títol",
+          "calaix": 0,
+          "retro": "Ensenya les dades d'un cop d'ull."
+        },
+        {
+          "text": "Lletra groga sobre blanc",
+          "calaix": 1,
+          "retro": "Té poc contrast i no es llegeix."
+        },
+        {
+          "text": "L'origen de les fotos",
+          "calaix": 0,
+          "retro": "Cal dir qui les ha fet."
+        },
+        {
+          "text": "Un so a cada clic",
+          "calaix": 1,
+          "retro": "Distreu del que expliques."
+        }
+      ],
+      "retro": {
+        "be": "Cada cosa ha d'ajudar a entendre la idea.",
+        "revisa": "Pregunta't si ajuda el públic."
+      },
+      "pistes": [
+        "Es llegeix bé des de lluny?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quina frase és més precisa?",
+      "opcions": [
+        {
+          "text": "«La planta amb llum ha fet 9 fulles; a les fosques, 2.»",
+          "be": true,
+          "retro": "Dona dades i diu què es compara."
+        },
+        {
+          "text": "«La planta ha anat molt bé.»",
+          "retro": "Què vol dir bé? Hi falten dades."
+        },
+        {
+          "text": "«Ha sortit el que volíem.»",
+          "retro": "No diu què ha passat."
+        }
+      ],
+      "pistes": [
+        "Quina frase porta nombres?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Feu dos assajos.",
+    "text": "Entre l'un i l'altre, escolteu el públic.",
+    "config": {
+      "joc": "passos",
+      "passos": [
+        "Escriviu la idea principal en una frase.",
+        "Feu una pantalla per a cada part.",
+        "Assageu davant d'un altre grup.",
+        "Pregunteu què no s'ha entès i canvieu-ho.",
+        "Feu el segon assaig."
+      ],
+      "registre": {
+        "titol": "El quadern d'assajos",
+        "files": [
+          "Primer assaig",
+          "Segon assaig"
+        ],
+        "columnes": [
+          "Pantalles",
+          "Minuts"
+        ]
+      },
+      "retro": {
+        "iguals": "Dura el mateix. S'entén millor que abans?",
+        "diferents": "La durada ha canviat. Què heu tret o afegit?"
+      }
+    },
+    "pistes": [
+      "Demaneu un consell concret, no només si agrada.",
+      "Si us passeu de temps, traieu una idea."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

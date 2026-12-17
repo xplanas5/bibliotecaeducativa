@@ -1,0 +1,289 @@
+{
+  "id": "qui-ens-ajuda",
+  "titol": "Qui ens ajuda?",
+  "resum": "Coneix qui ens ajuda al poble o al barri, i els teus drets.",
+  "paraules": "ajuntament metge biblioteca bombers drets deures 112",
+  "motor": "entorn",
+  "icona": "institucio",
+  "area": "medi",
+  "cicle": 1,
+  "criteris": [
+    "medi.1.c10.2",
+    "medi.1.c10.3"
+  ],
+  "sabers": [
+    "medi.1.b8.2",
+    "medi.1.b8.3"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Feu un passeig i situeu aquests llocs al vostre poble o barri; si no hi són, mireu on és el més proper. Practiqueu què cal dir al 112 sense trucar-hi.",
+  "explora": {
+    "consigna": "Què fan en cada lloc?",
+    "text": "Quins has visitat tu?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Ajuntament",
+          "aspectes": {
+            "Què hi fan?": "Decideixen coses del poble o ciutat.",
+            "Qui hi treballa?": "L'alcaldessa o l'alcalde i més gent.",
+            "Quan hi vaig?": "Si vull proposar una millora."
+          }
+        },
+        {
+          "nom": "Centre de salut",
+          "aspectes": {
+            "Què hi fan?": "Curen i posen vacunes.",
+            "Qui hi treballa?": "Metgesses, infermers i més gent.",
+            "Quan hi vaig?": "Si estic malalt."
+          }
+        },
+        {
+          "nom": "Biblioteca",
+          "aspectes": {
+            "Què hi fan?": "Deixen llibres i expliquen contes.",
+            "Qui hi treballa?": "Bibliotecàries i bibliotecaris.",
+            "Quan hi vaig?": "Si vull llegir."
+          }
+        },
+        {
+          "nom": "Parc de bombers",
+          "aspectes": {
+            "Què hi fan?": "Apaguen focs i fan rescats.",
+            "Qui hi treballa?": "Bomberes i bombers.",
+            "Quan hi vaig?": "Si hi ha perill, truquem al 112."
+          }
+        }
+      ]
+    },
+    "pistes": [
+      "Compara la biblioteca i els bombers.",
+      "Busca el número 112."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "A on vas?",
+      "config": {
+        "eina": "compara",
+        "llocs": [
+          {
+            "nom": "Ajuntament",
+            "aspectes": {
+              "Què hi fan?": "Decideixen coses del poble o ciutat.",
+              "Qui hi treballa?": "L'alcaldessa o l'alcalde i més gent.",
+              "Quan hi vaig?": "Si vull proposar una millora."
+            }
+          },
+          {
+            "nom": "Centre de salut",
+            "aspectes": {
+              "Què hi fan?": "Curen i posen vacunes.",
+              "Qui hi treballa?": "Metgesses, infermers i més gent.",
+              "Quan hi vaig?": "Si estic malalt."
+            }
+          },
+          {
+            "nom": "Biblioteca",
+            "aspectes": {
+              "Què hi fan?": "Deixen llibres i expliquen contes.",
+              "Qui hi treballa?": "Bibliotecàries i bibliotecaris.",
+              "Quan hi vaig?": "Si vull llegir."
+            }
+          },
+          {
+            "nom": "Parc de bombers",
+            "aspectes": {
+              "Què hi fan?": "Apaguen focs i fan rescats.",
+              "Qui hi treballa?": "Bomberes i bombers.",
+              "Quan hi vaig?": "Si hi ha perill, truquem al 112."
+            }
+          }
+        ],
+        "casos": [
+          {
+            "text": "Vull un llibre de dinosaures.",
+            "lloc": 2,
+            "retro": "Allà hi ha molts llibres."
+          },
+          {
+            "text": "Em cal una vacuna.",
+            "lloc": 1,
+            "retro": "Les vacunes les posa una infermera o un infermer."
+          },
+          {
+            "text": "El gronxador del parc està trencat.",
+            "lloc": 0,
+            "retro": "L'ajuntament cuida els parcs."
+          },
+          {
+            "text": "Un gat no pot baixar de la teulada.",
+            "lloc": 3,
+            "retro": "Tenen escales llargues per fer rescats."
+          }
+        ],
+        "retro": "Cada lloc té una feina i ens ajuda a viure junts."
+      },
+      "pistes": [
+        "Què necessites?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Veus foc al bosc amb la teva família. Què feu?",
+      "opcions": [
+        {
+          "text": "Marxem lluny i truquem al 112",
+          "be": true,
+          "retro": "El 112 avisa els bombers de seguida."
+        },
+        {
+          "text": "Ens acostem a mirar",
+          "retro": "És molt perillós. Cal allunyar-se'n."
+        },
+        {
+          "text": "No diem res",
+          "retro": "Si ningú avisa, el foc creix."
+        }
+      ],
+      "pistes": [
+        "Quin número és per a emergències?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "És un dret o un deure?",
+      "calaixos": [
+        "És un dret",
+        "És un deure"
+      ],
+      "elements": [
+        {
+          "text": "Anar a l'escola i aprendre",
+          "calaix": 0,
+          "retro": "Tots els infants teniu dret a aprendre."
+        },
+        {
+          "text": "Respectar el torn de paraula",
+          "calaix": 1,
+          "retro": "Així tothom pot parlar."
+        },
+        {
+          "text": "Jugar i descansar",
+          "calaix": 0,
+          "retro": "Jugar és un dret dels infants!"
+        },
+        {
+          "text": "Cuidar els llibres de tots",
+          "calaix": 1,
+          "retro": "Així els podran llegir altres nens i nenes."
+        }
+      ],
+      "retro": {
+        "be": "Els drets ens protegeixen. Els deures protegeixen els altres.",
+        "revisa": "És una cosa que et toca rebre o fer?"
+      },
+      "pistes": [
+        "Els drets són per a tots els infants."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Un nen diu que no vol que li facin fotos. Què fem?",
+      "opcions": [
+        {
+          "text": "No n'hi fem",
+          "be": true,
+          "retro": "Té dret a dir que no."
+        },
+        {
+          "text": "N'hi fem d'amagat",
+          "retro": "Cal respectar el que ha dit."
+        },
+        {
+          "text": "Riem d'ell",
+          "retro": "Dir que no és el seu dret."
+        }
+      ],
+      "pistes": [
+        "De qui és la seva imatge?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Un dia amb molta feina.",
+    "text": "Qui pot ajudar cada persona?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Ajuntament",
+          "aspectes": {
+            "Què hi fan?": "Decideixen coses del poble o ciutat.",
+            "Qui hi treballa?": "L'alcaldessa o l'alcalde i més gent.",
+            "Quan hi vaig?": "Si vull proposar una millora."
+          }
+        },
+        {
+          "nom": "Centre de salut",
+          "aspectes": {
+            "Què hi fan?": "Curen i posen vacunes.",
+            "Qui hi treballa?": "Metgesses, infermers i més gent.",
+            "Quan hi vaig?": "Si estic malalt."
+          }
+        },
+        {
+          "nom": "Biblioteca",
+          "aspectes": {
+            "Què hi fan?": "Deixen llibres i expliquen contes.",
+            "Qui hi treballa?": "Bibliotecàries i bibliotecaris.",
+            "Quan hi vaig?": "Si vull llegir."
+          }
+        },
+        {
+          "nom": "Parc de bombers",
+          "aspectes": {
+            "Què hi fan?": "Apaguen focs i fan rescats.",
+            "Qui hi treballa?": "Bomberes i bombers.",
+            "Quan hi vaig?": "Si hi ha perill, truquem al 112."
+          }
+        }
+      ],
+      "casos": [
+        {
+          "text": "En Martí vol un carril per a bicis.",
+          "lloc": 0,
+          "retro": "És una millora per al poble."
+        },
+        {
+          "text": "La Fàtima té febre des d'ahir.",
+          "lloc": 1,
+          "retro": "Cal que la visiti una metgessa o un metge."
+        },
+        {
+          "text": "La Joana vol sentir un conte.",
+          "lloc": 2,
+          "retro": "Hi fan l'hora del conte."
+        },
+        {
+          "text": "El riu ha deixat un cotxe atrapat.",
+          "lloc": 3,
+          "retro": "Cal fer un rescat."
+        }
+      ],
+      "retro": "Entre tots fem un poble on ens cuidem."
+    },
+    "pistes": [
+      "Hi ha perill? Pensa en el 112.",
+      "Recorda què fan en cada lloc."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}
