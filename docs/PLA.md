@@ -123,8 +123,8 @@ omplir i situar. Formen part del nucli, no de cada motor.
 - **Caràcter**: net, càlid i tranquil. Una sola tasca per pantalla i cap animació decorativa.
 - **Estructura fixa**: capçalera amb títol i àrea, barra dels quatre moments, zona de treball i peu
   amb Escolta, Pista i Continua. Sempre al mateix lloc.
-- **Tipografia**: Atkinson Hyperlegible, allotjada al mateix web. Cos mínim de 18 px, o 22 px al cicle 1.
-  Opció de lletra de pal per a primer.
+- **Tipografia i lectura**: Lexend, amb Atkinson Hyperlegible com a alternativa, i ajustos de lectura a tot
+  el web. Criteris per a dislèxia a `docs/DISLEXIA.md`.
 - **Formes**: cantonades de 12 px, botons de 48 px com a mínim, il·lustració SVG de traç pla.
 - **Colors base**: fons `#FBF9F4`, text `#1F2933`, acció `#0B5C8A`, encert `#1E6B3A`, revisa `#8A4B00`.
 - **Error**: "Revisa-ho" en ocre i amb icona, mai una creu vermella.

@@ -1,6 +1,7 @@
 // Exercicis comuns del moment Practica. Cada funció munta l'exercici a `el` i retorna
 // comprova() -> { be: boolean|null, text }. `be: null` vol dir que encara falta resposta.
 import { h, icona } from "./comu.js";
+import { llegible, botoEscolta } from "./veu.js";
 
 let comptador = 0;
 const barreja = (a) => {
@@ -9,11 +10,18 @@ const barreja = (a) => {
   return b;
 };
 
+/** Llista de respostes d'opció única. Cada text té el seu botó d'escolta. */
+export function respostes(nom, llegenda, opcions) {
+  return h("fieldset", { class: "respostes" }, llegenda, opcions.map(({ text, valor }) => {
+    const t = llegible(h("span", {}, text));
+    return h("div", { class: "resposta" }, h("label", { class: "opcio" }, h("input", { type: "radio", name: nom, value: valor }), t), botoEscolta(t));
+  }));
+}
+
 export function tria(el, ex) {
   const nom = `tria${++comptador}`;
-  el.append(h("fieldset", { class: "opcions" }, h("legend", { class: "ocult" }, ex.consigna),
-    barreja(ex.opcions).map((o) => h("label", { class: "opcio" },
-      h("input", { type: "radio", name: nom, value: ex.opcions.indexOf(o) }), o.text))));
+  el.append(respostes(nom, h("legend", { class: "ocult" }, ex.consigna),
+    barreja(ex.opcions).map((o) => ({ text: o.text, valor: ex.opcions.indexOf(o) }))));
   return () => {
     const i = el.querySelector("input:checked")?.value;
     if (i == null) return { be: null, text: "Tria una resposta." };
@@ -33,7 +41,7 @@ export function ordena(el, ex) {
     (bs[d < 0 ? 0 : 1].disabled ? bs[d < 0 ? 1 : 0] : bs[d < 0 ? 0 : 1]).focus();
     avis.textContent = `${ordre[i + d]}, posició ${i + d + 1}`;
   };
-  const pinta = () => llista.replaceChildren(...ordre.map((x, i) => h("li", {}, h("span", {}, x),
+  const pinta = () => llista.replaceChildren(...ordre.map((x, i) => h("li", {}, llegible(h("span", {}, x)),
     h("button", { type: "button", class: "boto rodo", "aria-label": `Puja ${x}`, disabled: i === 0, onclick: () => mou(i, -1) }, icona("amunt")),
     h("button", { type: "button", class: "boto rodo", "aria-label": `Baixa ${x}`, disabled: i === ordre.length - 1, onclick: () => mou(i, 1) }, icona("avall")))));
   pinta();
@@ -56,7 +64,7 @@ export function classifica(el, ex) {
   const fitxa = (e) => h("button", { type: "button", class: "opcio", "aria-pressed": String(triada === e), onclick: () => {
     triada = triada === e ? null : e; lloc.set(e, null); pinta();
     [...safata.children].find((b) => b.textContent === e.text)?.focus();
-  } }, e.text);
+  } }, llegible(h("span", {}, e.text)));
   const pinta = () => {
     safata.replaceChildren(...ordre.filter((e) => lloc.get(e) == null).map(fitxa));
     calaixos.forEach((c) => {

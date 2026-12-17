@@ -1,4 +1,7 @@
 import { h, icona, llegeix, preferits, botoPreferit, CICLES } from "./comu.js";
+import { botoLectura } from "./veu.js";
+
+document.querySelector("mv-cap .cap").append(botoLectura());
 
 const $ = (id) => document.getElementById(id);
 const url = new URLSearchParams(location.search);
@@ -27,6 +30,7 @@ if (nomesPreferits) {
   document.title = "Preferits · Mapa Viu";
   const c = document.querySelector("mv-cap");
   c.replaceChildren(); c.setAttribute("pagina", "preferits"); c.connectedCallback();
+  c.querySelector(".cap").append(botoLectura());
 }
 
 function botons() {

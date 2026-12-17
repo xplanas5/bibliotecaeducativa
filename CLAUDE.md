@@ -29,6 +29,9 @@ d'avaluació de primària a Catalunya. Pla: `docs/PLA.md`. Prompts per fases: `d
 
 ## Estil
 - Tota la interfície i totes les activitats en català (cap versió en aranès). Excepció: llengua estrangera. Colors, mides i tipografia només via variables de `nucli/estil.css`.
+- Apte per a dislèxia d'entrada, per a tothom: criteris a `docs/DISLEXIA.md`. Mides en `rem`, mai en px.
+  Els textos que llegeix l'alumnat passen per `llegible()` (`nucli/veu.js`) perquè es puguin escoltar.
+- Ha de funcionar amb els ajustos de lectura al màxim a 360 px i amb el tema fosc.
 - WCAG 2.2 AA. El color no és mai l'únic senyal. Respecta `prefers-reduced-motion`.
 - Noms, famílies i contextos diversos, i entorns de Catalunya (rurals i urbans).
 

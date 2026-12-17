@@ -1,6 +1,8 @@
 // Motor laboratori: dos tests, variables, predicció, mesura i registre.
 // Els resultats surten del model declarat al JSON: inici + base × producte dels factors.
 import { h, s } from "../../nucli/comu.js";
+import { respostes } from "../../nucli/exercicis.js";
+import { llegible } from "../../nucli/veu.js";
 
 let comptador = 0;
 
@@ -78,8 +80,8 @@ export function munta(el, cfg, { mode, mostra }) {
   if (mode !== "repte") return undefined;
 
   const o = cfg.objectiu;
-  el.append(h("fieldset", { class: "opcions conclusio" }, h("legend", {}, o.pregunta), o.conclusions.map((c, i) =>
-    h("label", { class: "opcio" }, h("input", { type: "radio", name: `c${k}`, value: i }), c.text))));
+  el.append(h("div", { class: "conclusio" }, respostes(`c${k}`, h("legend", {}, llegible(h("span", {}, o.pregunta))),
+    o.conclusions.map((c, i) => ({ text: c.text, valor: i })))));
   return () => {
     if (!registre.length) return { be: null, text: "Primer fes com a mínim una prova." };
     const justa = registre.some((r) => r.diferents.length === 1 && r.diferents[0] === o.variable

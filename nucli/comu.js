@@ -88,17 +88,6 @@ export function botoPreferit(id, titol, classe = "estrella") {
   return b;
 }
 
-/** Llegeix un text en veu alta. Retorna false si el dispositiu no té cap veu en català. */
-export function escolta(text) {
-  const veu = window.speechSynthesis?.getVoices().find((v) => v.lang.toLowerCase().startsWith("ca"));
-  if (!veu) return false;
-  const u = new SpeechSynthesisUtterance(text);
-  u.voice = veu; u.lang = veu.lang; u.rate = 0.9;
-  speechSynthesis.cancel(); speechSynthesis.speak(u);
-  return true;
-}
-window.speechSynthesis?.getVoices();
-
 customElements.define("mv-cap", class extends HTMLElement {
   connectedCallback() {
     const on = this.getAttribute("pagina");

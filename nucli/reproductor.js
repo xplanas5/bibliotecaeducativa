@@ -1,6 +1,7 @@
 // Reproductor: carrega una activitat, el seu motor, i porta els quatre moments.
-import { h, icona, llegeix, memoria, botoPreferit, escolta, CICLES, COBERTURA } from "./comu.js";
+import { h, icona, llegeix, memoria, botoPreferit, CICLES, COBERTURA } from "./comu.js";
 import { EXERCICIS } from "./exercicis.js";
+import { llegible, llegeixEnVeuAlta, atura, botoEscolta, botoLectura, SENSE_VEU } from "./veu.js";
 
 const MOMENTS = [["explora", "Explora"], ["practica", "Practica"], ["repte", "Repte"], ["reflexiona", "Reflexiona"]];
 const NIVELLS = ["Encara em costa", "Ho faig amb ajuda", "Ho faig pel meu compte", "Ho sé explicar a algú altre"];
@@ -28,26 +29,28 @@ function inicia(act, fitxa, nomArea, motor) {
   document.head.append(h("link", { rel: "stylesheet", href: `motors/${act.motor}/estil.css` }));
   const clau = `mv.progres.${act.id}`;
   const fets = new Set(memoria.recupera(clau, []));
-  let pistes = [], iPista = 0, perLlegir = "", continua = () => {}, exercici = 0;
+  let pistes = [], iPista = 0, continua = () => {}, exercici = 0;
 
   const cami = h("ol", { class: "cont" });
   const feina = h("div", { class: "feina" });
   const retro = h("div", { role: "status" });
   const bPista = h("button", { type: "button", class: "boto", onclick: () => { mostra(null, pistes[iPista++ % pistes.length]); } }, icona("pista"), h("span", {}, "Pista"));
+  const textEscolta = h("span", {}, "Escolta");
   const bEscolta = h("button", { type: "button", class: "boto", onclick: () => {
-    if (!escolta(perLlegir)) mostra(null, "Aquest dispositiu no té cap veu en català instal·lada.");
-  } }, icona("escolta"), h("span", {}, "Escolta"));
+    if (llegint) return atura();
+    const parts = [...feina.querySelectorAll("[data-llegible]")].filter((e) => !retro.contains(e) && e.checkVisibility());
+    if (!llegeixEnVeuAlta(parts, () => { llegint = false; textEscolta.textContent = "Escolta"; })) return mostra(null, SENSE_VEU);
+    llegint = true;
+    textEscolta.textContent = "Atura";
+  } }, icona("escolta"), textEscolta);
+  let llegint = false;
+  feina.addEventListener("senseveu", () => mostra(null, SENSE_VEU));
   const bContinua = h("button", { type: "button", class: "boto final", onclick: () => continua() });
-  const bPal = h("button", { type: "button", class: "boto", "aria-pressed": "false", "aria-label": "Lletra de pal", onclick: () => {
-    const si = document.body.classList.toggle("pal");
-    bPal.setAttribute("aria-pressed", String(si)); memoria.desa("mv.pal", si);
-  } }, "AB");
-  if (memoria.recupera("mv.pal", false)) bPal.click();
 
   app.append(h("a", { class: "salt", href: "#principal" }, "Ves al contingut"),
     h("header", { class: "capAct" }, h("div", { class: "cont" },
       h("a", { class: "boto rodo", href: "index.html", "aria-label": "Torna a les activitats" }, icona("enrere")),
-      h("h1", {}, act.titol, h("small", {}, `${nomArea} · ${CICLES[act.cicle]}`)), bPal, botoPreferit(act.id, act.titol, ""))),
+      h("h1", {}, act.titol, h("small", {}, `${nomArea} · ${CICLES[act.cicle]}`)), botoLectura(), botoPreferit(act.id, act.titol, ""))),
     h("nav", { class: "cami", "aria-label": "Moments de l'activitat" }, cami),
     h("main", { id: "principal", class: "cont", tabindex: "-1", style: "outline:0" }, feina),
     h("div", { class: "peu" }, h("div", { class: "cont" }, bEscolta, bPista, bContinua)));
@@ -55,7 +58,8 @@ function inicia(act, fitxa, nomArea, motor) {
   function mostra(be, text) {
     const tipus = be === true ? "be" : be === false ? "revisa" : "info";
     const pre = be === true ? "Molt bé! " : be === false ? "Revisa-ho. " : "";
-    retro.replaceChildren(h("div", { class: `retro ${tipus}` }, icona(tipus), h("p", {}, h("b", {}, pre), text)));
+    const t = llegible(h("span", {}, text));
+    retro.replaceChildren(h("div", { class: `retro ${tipus}` }, icona(tipus), h("p", {}, pre && h("b", {}, pre), t), text !== SENSE_VEU && botoEscolta(t)));
     retro.scrollIntoView({ block: "nearest" });
   }
   function acabat(m) { fets.add(m); memoria.desa(clau, [...fets]); pintaCami(m); }
@@ -72,13 +76,12 @@ function inicia(act, fitxa, nomArea, motor) {
     bContinua.classList.toggle("fort", fort); continua = fn;
   }
   function consigna(titol, text) {
-    perLlegir = [titol, text].filter(Boolean).join(". ");
-    return h("div", { class: "consigna" }, h("h2", {}, titol), text && h("p", {}, text));
+    return h("div", { class: "consigna" }, llegible(h("h2", {}, titol)), text && llegible(h("p", {}, text)));
   }
   function posaPistes(p) { pistes = p || []; iPista = 0; bPista.hidden = !pistes.length; retro.replaceChildren(); }
 
   function ves(m) {
-    window.speechSynthesis?.cancel();
+    atura();
     history.replaceState(null, "", `#${m}`);
     pintaCami(m); bContinua.hidden = false;
     ({ explora, practica, repte, reflexiona })[m]();
@@ -124,8 +127,8 @@ function inicia(act, fitxa, nomArea, motor) {
   }
   function reflexiona() {
     posaPistes([]);
-    const blocs = fitxa.criteris.map((c, i) => h("fieldset", { class: "auto" }, h("legend", {}, c.infant || c.text),
-      h("div", { class: "opcions quatre" }, NIVELLS.map((n, j) => h("label", { class: "opcio" }, h("input", { type: "radio", name: `n${i}`, value: j }), n)))));
+    const blocs = fitxa.criteris.map((c, i) => h("fieldset", { class: "auto" }, h("legend", {}, llegible(h("span", {}, c.infant || c.text))),
+      h("div", { class: "opcions quatre" }, NIVELLS.map((n, j) => h("label", { class: "opcio" }, h("input", { type: "radio", name: `n${i}`, value: j }), h("span", {}, n))))));
     feina.replaceChildren(consigna(act.reflexiona.consigna, act.reflexiona.text), ...blocs, retro);
     boto("Acaba", true, () => {
       const r = blocs.map((b) => b.querySelector("input:checked")?.value);

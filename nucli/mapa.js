@@ -1,4 +1,7 @@
 import { h, icona, llegeix, CICLES } from "./comu.js";
+import { botoLectura } from "./veu.js";
+
+document.querySelector("mv-cap .cap").append(botoLectura());
 
 const $ = (id) => document.getElementById(id);
 const url = new URLSearchParams(location.search);

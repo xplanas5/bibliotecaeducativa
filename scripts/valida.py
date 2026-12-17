@@ -8,6 +8,8 @@ sys.stdout.reconfigure(encoding="utf-8")
 ARREL = Path(__file__).resolve().parent.parent
 EXERCICIS = {"tria", "ordena", "classifica", "omple", "motor"}
 ESTATS = {"prevista", "esborrany", "provada", "revisada"}
+# Frases curtes: ajuden tothom i sobretot les persones amb dislèxia (docs/DISLEXIA.md).
+PARAULES_FRASE = {1: 12, 2: 20, 3: 22}
 COBERTURES = {"completa", "parcial", "suport"}
 
 
@@ -16,6 +18,15 @@ def referencies():
     crit = {x["id"] for n in cur["nodes"] for k in n["competencies"] for x in k["criteris"]}
     sab = {x["id"] for n in cur["nodes"] for b in n["blocs"] for x in b["sabers"]}
     return cur["arees"], crit, sab
+
+
+def textos(x):
+    """Tots els textos que llegeix l'alumnat dins d'una part de l'activitat."""
+    if isinstance(x, str):
+        return [x]
+    if isinstance(x, dict):
+        return [t for k, v in x.items() if k not in ("tipus", "joc", "variable", "calComparar", "id", "defecte", "compara") for t in textos(v)]
+    return [t for v in x for t in textos(v)] if isinstance(x, list) else []
 
 
 def valida_exercici(x):
@@ -69,11 +80,13 @@ def valida(a, nom, arees, crit, sab):
         e.append(f"no existeix el motor {a['motor']}")
     for i, x in enumerate(a["practica"], 1):
         e += [f"exercici {i}: {m}" for m in valida_exercici(x)]
-    if a["cicle"] == 1:
-        for x in [a["explora"], *a["practica"], a["repte"], a["reflexiona"]]:
-            for frase in re.split(r"(?<=[.?!])\s+", f"{x['consigna']} {x.get('text', '')}".strip()):
-                if len(frase.split()) > 12:
-                    e.append(f"frase de més de 12 paraules: {frase}")
+    maxim = PARAULES_FRASE.get(a["cicle"], 22)
+    for text in textos([a["explora"], a["practica"], a["repte"], a["reflexiona"]]):
+        for frase in re.split(r"(?<=[.?!:])\s+", text):
+            if len(frase.split()) > maxim:
+                e.append(f"frase de més de {maxim} paraules: {frase}")
+        if re.search(r"\b[A-ZÀ-Ú]{4,}\b", text):
+            e.append(f"paraula en majúscules: {text}")
     return e
 
 

@@ -2,6 +2,7 @@
 // config.joc: "lliure" (explora), "paga" (import exacte) o "encarrec" (compra amb condicions).
 import { h, icona } from "../../nucli/comu.js";
 import { producte, diner } from "./dibuixos.js";
+import { llegible } from "../../nucli/veu.js";
 
 const PRODUCTES = {
   poma: ["Poma", "menjar"], pa: ["Pa", "menjar"], suc: ["Suc", "beguda"], formatge: ["Formatge", "menjar"],
@@ -85,7 +86,7 @@ function encarrec(el, cfg) {
   const b = botiga(cfg.preus);
   const total = h("input", { type: "number", inputmode: "numeric", min: 0 });
   b.pinta();
-  el.append(h("ul", { class: "encarrec" }, cfg.condicions.map((c) => h("li", {}, icona("repte"), c.text))),
+  el.append(h("ul", { class: "encarrec" }, cfg.condicions.map((c) => h("li", {}, icona("repte"), llegible(h("span", {}, c.text))))),
     b.prestatge, b.el, h("label", { class: "omple" }, "Tot costa", total, "€"));
   return () => {
     const preus = b.cistell.map((p) => cfg.preus[p]);
