@@ -1,0 +1,284 @@
+{
+  "id": "tria-el-teu-cami",
+  "titol": "Tria el teu camí",
+  "resum": "Compara estratègies de càlcul i justifica quina et va millor.",
+  "paraules": "estratègies càlcul mental decimals percentatges justificar",
+  "motor": "problemes",
+  "icona": "camins",
+  "area": "mates",
+  "cicle": 3,
+  "criteris": [
+    "mates.3.c2.1",
+    "mates.3.c2.2"
+  ],
+  "sabers": [
+    "mates.3.b3.1",
+    "mates.3.b3.2",
+    "mates.3.b4.5"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "L'important és la justificació: per què aquest camí va bé amb aquests nombres? Feu que cada alumne defensi una estratègia que no és la seva.",
+  "explora": {
+    "consigna": "Resol-ho per diferents camins.",
+    "text": "Quin aprofita millor els nombres 25 i 16?",
+    "config": {
+      "eina": "estrategies",
+      "problema": "Quant fan 25 × 16?",
+      "camins": [
+        {
+          "nom": "Per parts",
+          "passos": [
+            {
+              "text": "25 × 10",
+              "resposta": 250
+            },
+            {
+              "text": "25 × 6",
+              "resposta": 150
+            },
+            {
+              "text": "250 + 150",
+              "resposta": 400
+            }
+          ]
+        },
+        {
+          "nom": "Meitats i dobles",
+          "passos": [
+            {
+              "text": "50 × 8",
+              "resposta": 400
+            },
+            {
+              "text": "100 × 4",
+              "resposta": 400
+            }
+          ]
+        },
+        {
+          "nom": "Quatre vegades 25",
+          "passos": [
+            {
+              "text": "4 × 25",
+              "resposta": 100
+            },
+            {
+              "text": "16 : 4",
+              "resposta": 4
+            },
+            {
+              "text": "100 × 4",
+              "resposta": 400
+            }
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Si un factor es dobla i l'altre es parteix per la meitat, el resultat no canvia."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Troba el 15 % de 80.",
+      "config": {
+        "eina": "estrategies",
+        "problema": "Quant és el 15 % de 80?",
+        "camins": [
+          {
+            "nom": "10 % i 5 %",
+            "passos": [
+              {
+                "text": "10 % de 80",
+                "resposta": 8
+              },
+              {
+                "text": "5 % de 80",
+                "resposta": 4
+              },
+              {
+                "text": "8 + 4",
+                "resposta": 12
+              }
+            ]
+          },
+          {
+            "nom": "Primer l'1 %",
+            "passos": [
+              {
+                "text": "1 % de 80",
+                "resposta": 0.8
+              },
+              {
+                "text": "0,8 × 15",
+                "resposta": 12
+              }
+            ]
+          }
+        ]
+      },
+      "pistes": [
+        "El 5 % és la meitat del 10 %."
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Quina estratègia aprofita millor els nombres?",
+      "calaixos": [
+        "Arrodonir i corregir",
+        "Dobles i meitats"
+      ],
+      "elements": [
+        {
+          "text": "6 × 199",
+          "calaix": 0,
+          "retro": "199 és gairebé 200. Fes 6 × 200 i treu 6."
+        },
+        {
+          "text": "5 × 48",
+          "calaix": 1,
+          "retro": "És el mateix que 10 × 24."
+        },
+        {
+          "text": "4,99 + 7,50",
+          "calaix": 0,
+          "retro": "4,99 és gairebé 5."
+        },
+        {
+          "text": "25 × 12",
+          "calaix": 1,
+          "retro": "És el mateix que 50 × 6."
+        }
+      ],
+      "retro": {
+        "be": "Abans de calcular, has mirat com són els nombres.",
+        "revisa": "Busca nombres gairebé rodons, o un 5 o un 25."
+      },
+      "pistes": [
+        "Quins nombres són a prop d'un nombre rodó?"
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Resol-ho de dues maneres.",
+      "config": {
+        "eina": "estrategies",
+        "problema": "Quant fan 3,5 × 4?",
+        "minim": 2,
+        "camins": [
+          {
+            "nom": "Per parts",
+            "passos": [
+              {
+                "text": "3 × 4",
+                "resposta": 12
+              },
+              {
+                "text": "0,5 × 4",
+                "resposta": 2
+              },
+              {
+                "text": "12 + 2",
+                "resposta": 14
+              }
+            ]
+          },
+          {
+            "nom": "Doble del doble",
+            "passos": [
+              {
+                "text": "3,5 + 3,5",
+                "resposta": 7
+              },
+              {
+                "text": "7 + 7",
+                "resposta": 14
+              }
+            ]
+          }
+        ]
+      },
+      "pistes": [
+        "0,5 és la meitat d'1."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "La Iu diu: «18 × 5 és la meitat de 18 × 10». Té raó?",
+      "opcions": [
+        {
+          "text": "Sí: 180 : 2 = 90",
+          "be": true,
+          "retro": "5 és la meitat de 10, i el producte també és la meitat."
+        },
+        {
+          "text": "No, s'ha de multiplicar per 5 i prou",
+          "retro": "També es pot fer així, però el seu camí és correcte."
+        },
+        {
+          "text": "No, seria la meitat de 18",
+          "retro": "La meitat de 18 és 9. Això és 18 : 2."
+        }
+      ],
+      "pistes": [
+        "Compara-ho amb 2 × 10 i 2 × 5."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Quant costa la pintura del mural?",
+    "text": "Resol-ho per dos camins i pensa quin defensaries davant la classe.",
+    "config": {
+      "eina": "estrategies",
+      "problema": "Comprem 12 pots de pintura a 4,95 € cadascun. Quant paguem?",
+      "minim": 2,
+      "camins": [
+        {
+          "nom": "Arrodonir",
+          "passos": [
+            {
+              "text": "12 × 5",
+              "resposta": 60
+            },
+            {
+              "text": "12 × 0,05",
+              "resposta": 0.6
+            },
+            {
+              "text": "60 - 0,6",
+              "resposta": 59.4
+            }
+          ]
+        },
+        {
+          "nom": "Per parts",
+          "passos": [
+            {
+              "text": "10 × 4,95",
+              "resposta": 49.5
+            },
+            {
+              "text": "2 × 4,95",
+              "resposta": 9.9
+            },
+            {
+              "text": "49,5 + 9,9",
+              "resposta": 59.4
+            }
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "4,95 és gairebé 5.",
+      "Si arrodoneixes, has de corregir al final."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

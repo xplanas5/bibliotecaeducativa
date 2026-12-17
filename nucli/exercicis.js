@@ -10,6 +10,27 @@ const barreja = (a) => {
   return b;
 };
 
+/** Camp per escriure un nombre. Amb decimals accepta coma o punt. `valor()` és null si és buit o no és un nombre. */
+export function campNombre({ decimal, ...atributs } = {}) {
+  const tipus = decimal ? { type: "text", inputmode: "decimal" } : { type: "number", inputmode: "numeric" };
+  const camp = h("input", { ...tipus, class: "camp", autocomplete: "off", ...atributs });
+  const valor = () => {
+    const t = camp.value.trim().replace(",", ".");
+    return t === "" || !Number.isFinite(Number(t)) ? null : Number(t);
+  };
+  return { camp, valor };
+}
+export const igualNum = (a, b) => a != null && Math.abs(a - b) < 1e-6;
+
+/** Control de menys i més per a un nombre enter. */
+export function pas(nom, inici, min, max, enCanvi) {
+  let v = inici;
+  const out = h("output", {}, String(v));
+  const mou = (d) => { v = Math.max(min, Math.min(max, v + d)); out.textContent = v; enCanvi?.(v); };
+  const boto = (d) => h("button", { type: "button", class: "boto rodo", "aria-label": `${d < 0 ? "Treu" : "Posa"} 1 a ${nom}`, onclick: () => mou(d) }, d < 0 ? "-" : "+");
+  return { el: h("div", { class: "pas", role: "group", "aria-label": nom }, h("span", {}, nom), h("div", {}, boto(-1), out, boto(1))), valor: () => v };
+}
+
 /** Llista de respostes d'opció única. Cada text té el seu botó d'escolta. */
 export function respostes(nom, llegenda, opcions) {
   return h("fieldset", { class: "respostes" }, llegenda, opcions.map(({ text, valor }) => {
@@ -83,12 +104,12 @@ export function classifica(el, ex) {
 }
 
 export function omple(el, ex) {
-  const camp = h("input", { type: "number", inputmode: "numeric", "aria-label": ex.etiqueta || "Resposta" });
+  const { camp, valor } = campNombre({ decimal: ex.decimal, "aria-label": ex.etiqueta || "Resposta" });
   el.append(h("div", { class: "omple" }, ex.abans && h("span", {}, ex.abans), camp, ex.despres && h("span", {}, ex.despres)));
   return () => {
-    if (camp.value === "") return { be: null, text: "Escriu un nombre." };
-    const v = Number(camp.value);
-    if (v === ex.resposta) return { be: true, text: ex.retro.be };
+    const v = valor();
+    if (v == null) return { be: null, text: "Escriu un nombre." };
+    if (igualNum(v, ex.resposta)) return { be: true, text: ex.retro.be };
     return { be: false, text: ex.errors?.[v] || ex.retro.revisa };
   };
 }

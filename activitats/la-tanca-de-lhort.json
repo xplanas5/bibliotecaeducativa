@@ -1,0 +1,170 @@
+{
+  "id": "la-tanca-de-lhort",
+  "titol": "La tanca de l'hort",
+  "resum": "Dibuixa horts i calcula quanta tanca els cal.",
+  "paraules": "perímetre figures costats geometria mesurar",
+  "motor": "manipulables",
+  "icona": "quadricula",
+  "area": "mates",
+  "cicle": 2,
+  "criteris": [
+    "mates.2.c3.3"
+  ],
+  "sabers": [
+    "mates.2.b10.2",
+    "mates.2.b13.2",
+    "mates.2.b7.1"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Distingiu sempre el tros de dins i la vora. Va bé resseguir la vora amb el dit i marcar per on es comença a comptar.",
+  "explora": {
+    "consigna": "Dibuixa un hort i mira la tanca.",
+    "text": "Pots canviar la forma sense canviar el nombre de caselles?",
+    "config": {
+      "eina": "quadricula",
+      "forma": "lliure",
+      "files": 6,
+      "cols": 8
+    },
+    "pistes": [
+      "El perímetre és la vora de la figura.",
+      "Fes una fila de 4 caselles i després un quadrat de 4."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Fes una figura de 6 caselles.",
+      "config": {
+        "eina": "quadricula",
+        "forma": "lliure",
+        "files": 6,
+        "cols": 8,
+        "objectiu": {
+          "area": 6
+        }
+      },
+      "pistes": [
+        "Les caselles s'han de tocar per un costat."
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "Quants metres de tanca calen?",
+      "text": "Un hort rectangular fa 5 m de llarg i 3 m d'ample.",
+      "resposta": 16,
+      "retro": {
+        "be": "5 + 3 + 5 + 3 = 16",
+        "revisa": "La tanca fa tota la volta. Compta els quatre costats."
+      },
+      "despres": "m",
+      "errors": {
+        "8": "Has sumat dos costats. En falten dos més.",
+        "15": "Això són les caselles de dins, no la tanca."
+      },
+      "pistes": [
+        "Dibuixa el rectangle i ressegueix-lo."
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Fes 8 caselles amb perímetre 12.",
+      "config": {
+        "eina": "quadricula",
+        "forma": "lliure",
+        "files": 6,
+        "cols": 8,
+        "objectiu": {
+          "area": 8,
+          "perimetre": 12
+        }
+      },
+      "pistes": [
+        "Prova un rectangle de dues files."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Retalles una casella de la cantonada d'un quadrat de 4 × 4. Què passa amb el perímetre?",
+      "opcions": [
+        {
+          "text": "És el mateix",
+          "be": true,
+          "retro": "Perds dos costats, però en surten dos de nous."
+        },
+        {
+          "text": "És més petit",
+          "retro": "Hi ha menys caselles, però torna a comptar la vora."
+        },
+        {
+          "text": "És més gran",
+          "retro": "En surten dos costats nous, però també n'has perdut dos."
+        }
+      ],
+      "pistes": [
+        "Dibuixa-ho i compta la vora."
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Què has de calcular?",
+      "calaixos": [
+        "La vora",
+        "El tros de dins"
+      ],
+      "elements": [
+        {
+          "text": "Posar una tanca a l'hort",
+          "calaix": 0,
+          "retro": "La tanca va per la vora."
+        },
+        {
+          "text": "Enrajolar el terra",
+          "calaix": 1,
+          "retro": "Les rajoles omplen el tros de dins."
+        },
+        {
+          "text": "Fer el marc d'una foto",
+          "calaix": 0,
+          "retro": "El marc va per la vora."
+        },
+        {
+          "text": "Pintar una paret",
+          "calaix": 1,
+          "retro": "La pintura cobreix tota la superfície."
+        }
+      ],
+      "retro": {
+        "be": "Distingeixes molt bé el perímetre de l'àrea.",
+        "revisa": "Pensa si ressegueixes o omples."
+      },
+      "pistes": [
+        "Ho faries amb una corda o amb un pinzell?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Gasta tan poca tanca com puguis.",
+    "text": "El teu hort ha de tenir 9 caselles.",
+    "config": {
+      "eina": "quadricula",
+      "forma": "lliure",
+      "files": 6,
+      "cols": 8,
+      "objectiu": {
+        "area": 9,
+        "perimetre": 12
+      }
+    },
+    "pistes": [
+      "Com més juntes estan les caselles, menys vora hi ha.",
+      "Quina forma és la més compacta?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

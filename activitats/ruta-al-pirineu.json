@@ -1,0 +1,288 @@
+{
+  "id": "ruta-al-pirineu",
+  "titol": "Ruta al Pirineu",
+  "resum": "Escriu algorismes curts amb bucles i punts cardinals.",
+  "paraules": "algorisme bucle punts cardinals escala mapa programació",
+  "motor": "programa",
+  "icona": "programa",
+  "area": "mates",
+  "cicle": 3,
+  "criteris": [
+    "mates.3.c4.4"
+  ],
+  "sabers": [
+    "mates.3.b11.1",
+    "mates.3.b17.1"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "Feu que escriguin el programa en paper, en predeixin el final i després el provin. L'objectiu és un algorisme curt i que es pugui explicar, no encertar-lo a la primera.",
+  "explora": {
+    "consigna": "Guia el robot per la muntanya.",
+    "text": "Com pots fer un camí llarg amb poques ordres?",
+    "config": {
+      "cols": 7,
+      "files": 6,
+      "inici": [
+        0,
+        5
+      ],
+      "meta": [
+        6,
+        0
+      ],
+      "parets": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "dibuixParet": "roca",
+      "repeteix": 6,
+      "direccions": {
+        "dreta": "Est",
+        "esquerra": "Oest",
+        "amunt": "Nord",
+        "avall": "Sud"
+      },
+      "noms": {
+        "meta": "cabana",
+        "paret": "roca",
+        "recull": "mapa"
+      }
+    },
+    "pistes": [
+      "El nord és a dalt del mapa.",
+      "Busca un tros de camí que es repeteixi."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Arriba a la cabana amb tres ordres.",
+      "config": {
+        "cols": 7,
+        "files": 6,
+        "inici": [
+          0,
+          5
+        ],
+        "meta": [
+          5,
+          2
+        ],
+        "parets": [
+          [
+            3,
+            5
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "dibuixParet": "roca",
+        "maxOrdres": 3,
+        "maxCops": 6,
+        "direccions": {
+          "dreta": "Est",
+          "esquerra": "Oest",
+          "amunt": "Nord",
+          "avall": "Sud"
+        },
+        "noms": {
+          "meta": "cabana",
+          "paret": "roca",
+          "recull": "mapa"
+        }
+      },
+      "pistes": [
+        "No pots anar cap a l'est tot recte: hi ha una roca.",
+        "Comença pujant una casella."
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "Quants metres camina el robot?",
+      "text": "Programa: nord × 3, est × 2. Al mapa, cada casella són 200 m.",
+      "resposta": 1000,
+      "retro": {
+        "be": "Són 3 + 2 = 5 caselles, i 5 × 200 = 1000.",
+        "revisa": "Compta les caselles i multiplica pel que val cadascuna."
+      },
+      "despres": "m",
+      "errors": {
+        "5": "5 són les caselles. Cada una val 200 m.",
+        "1200": "Has multiplicat 3 per 2. Les caselles se sumen."
+      },
+      "pistes": [
+        "Cada casella val 200 m."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Programa: est × 2, nord × 1. Es repeteix 3 vegades. On acaba?",
+      "opcions": [
+        {
+          "text": "6 a l'est i 3 al nord",
+          "be": true,
+          "retro": "La repetició multiplica cada ordre per 3."
+        },
+        {
+          "text": "2 a l'est i 3 al nord",
+          "retro": "També es repeteix l'ordre de l'est."
+        },
+        {
+          "text": "5 a l'est i 4 al nord",
+          "retro": "Multiplica, no sumis: 3 vegades 2 i 3 vegades 1."
+        }
+      ],
+      "pistes": [
+        "Segueix-ho amb el dit volta per volta."
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Fes-ho amb tres ordres i un bucle.",
+      "text": "Salta les roques i arriba a la cabana.",
+      "config": {
+        "cols": 7,
+        "files": 6,
+        "inici": [
+          0,
+          4
+        ],
+        "meta": [
+          6,
+          4
+        ],
+        "parets": [
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "dibuixParet": "roca",
+        "maxOrdres": 3,
+        "repeteix": 6,
+        "direccions": {
+          "dreta": "Est",
+          "esquerra": "Oest",
+          "amunt": "Nord",
+          "avall": "Sud"
+        },
+        "noms": {
+          "meta": "cabana",
+          "paret": "roca",
+          "recull": "mapa"
+        }
+      },
+      "pistes": [
+        "Pensa com passes per damunt d'una sola roca.",
+        "Puja, avança dues caselles i baixa. Després repeteix-ho."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Recull el mapa i arriba a la cabana.",
+    "text": "Només pots fer servir tres ordres i un bucle.",
+    "config": {
+      "cols": 7,
+      "files": 6,
+      "inici": [
+        0,
+        5
+      ],
+      "recull": [
+        3,
+        4
+      ],
+      "meta": [
+        6,
+        1
+      ],
+      "parets": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dibuixParet": "roca",
+      "maxOrdres": 3,
+      "repeteix": 6,
+      "direccions": {
+        "dreta": "Est",
+        "esquerra": "Oest",
+        "amunt": "Nord",
+        "avall": "Sud"
+      },
+      "noms": {
+        "meta": "cabana",
+        "paret": "roca",
+        "recull": "mapa"
+      }
+    },
+    "pistes": [
+      "Entre la sortida i la cabana hi ha 6 caselles a l'est i 4 al nord.",
+      "Parteix-ho en dues voltes iguals.",
+      "Comença pujant una casella: a l'est hi ha una roca."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

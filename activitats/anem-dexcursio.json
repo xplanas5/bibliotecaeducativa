@@ -1,0 +1,245 @@
+{
+  "id": "anem-dexcursio",
+  "titol": "Anem d'excursió",
+  "resum": "Organitza una sortida sense passar-te del pressupost.",
+  "paraules": "diners euros cèntims pressupost excursió total",
+  "motor": "problemes",
+  "icona": "pressupost",
+  "area": "mates",
+  "cicle": 2,
+  "criteris": [
+    "mates.2.c2.3",
+    "mates.2.c4.2",
+    "mates.2.c5.2"
+  ],
+  "sabers": [
+    "mates.2.b6.1",
+    "mates.2.b3.7"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "Feu que abans de calcular diguin en quantes parts es pot separar el problema. Al final, pregunteu si el preu total té sentit i com ho saben.",
+  "explora": {
+    "consigna": "Organitza una sortida per a 20 persones.",
+    "text": "Teniu 130 €. Quines combinacions hi caben?",
+    "config": {
+      "eina": "pressupost",
+      "limit": 130,
+      "grups": [
+        {
+          "nom": "Transport",
+          "cal": 20,
+          "opcions": [
+            {
+              "text": "Tren, per persona",
+              "preu": 3
+            },
+            {
+              "text": "Autocar, per a tot el grup",
+              "preu": 75,
+              "paquet": 0
+            }
+          ]
+        },
+        {
+          "nom": "Visita",
+          "cal": 20,
+          "opcions": [
+            {
+              "text": "Museu, per persona",
+              "preu": 2.5
+            },
+            {
+              "text": "Granja, per persona",
+              "preu": 4
+            }
+          ]
+        },
+        {
+          "nom": "Berenar",
+          "cal": 20,
+          "opcions": [
+            {
+              "text": "Fruita, per persona",
+              "preu": 0.5
+            },
+            {
+              "text": "Entrepà, per persona",
+              "preu": 1.5
+            }
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Canvia una sola opció cada vegada.",
+      "Quan surt a compte l'autocar?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "Què calcules primer?",
+      "opcions": [
+        {
+          "text": "El cost de cada part",
+          "be": true,
+          "retro": "Separar el problema en parts el fa més fàcil."
+        },
+        {
+          "text": "El total, de cop",
+          "retro": "Per saber el total necessites abans el cost de cada part."
+        },
+        {
+          "text": "Els diners que sobren",
+          "retro": "Això és l'últim: abans cal saber el total."
+        }
+      ],
+      "pistes": [
+        "Quines parts té una excursió?"
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Calcula només el transport.",
+      "text": "Hi van 12 persones. Tria una opció i calcula'n el cost.",
+      "config": {
+        "eina": "pressupost",
+        "grups": [
+          {
+            "nom": "Transport",
+            "cal": 12,
+            "opcions": [
+              {
+                "text": "Tren, per persona",
+                "preu": 4
+              },
+              {
+                "text": "Autocar, per a tot el grup",
+                "preu": 60,
+                "paquet": 0
+              }
+            ]
+          }
+        ]
+      },
+      "pistes": [
+        "El preu del tren es paga 12 vegades."
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "Quant costen 20 entrades a 2,50 € cadascuna?",
+      "resposta": 50,
+      "retro": {
+        "be": "Dues entrades són 5 €. Deu parelles d'entrades són 50 €.",
+        "revisa": "Ajunta les entrades de dues en dues."
+      },
+      "despres": "€",
+      "errors": {
+        "40": "Has oblidat els 50 cèntims de cada entrada.",
+        "22.5": "Has sumat. Cada persona paga 2,50 €."
+      },
+      "pistes": [
+        "Quant costen dues entrades?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Han calculat que 20 berenars d'1,50 € costen 300 €. Té sentit?",
+      "opcions": [
+        {
+          "text": "No. Si valguessin 2 €, serien 40 €",
+          "be": true,
+          "retro": "Arrodonir ajuda a veure que 300 € és massa."
+        },
+        {
+          "text": "Sí, són moltes persones",
+          "retro": "Prova-ho amb un preu més fàcil, com 2 €."
+        },
+        {
+          "text": "No es pot saber",
+          "retro": "Sí que es pot: fes un càlcul aproximat."
+        }
+      ],
+      "pistes": [
+        "Arrodoneix el preu a 2 €."
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "Paguen 120 € amb 150 €. Quants euros en tornen?",
+      "resposta": 30,
+      "retro": {
+        "be": "150 - 120 = 30",
+        "revisa": "Quant falta per anar de 120 a 150?"
+      },
+      "despres": "€",
+      "pistes": [
+        "Compta de deu en deu."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Organitza la sortida amb 100 €.",
+    "text": "Hi aneu 10 persones. Calcula cada part i després el total.",
+    "config": {
+      "eina": "pressupost",
+      "limit": 100,
+      "grups": [
+        {
+          "nom": "Transport",
+          "cal": 10,
+          "opcions": [
+            {
+              "text": "Tren, per persona",
+              "preu": 4
+            },
+            {
+              "text": "Autocar, per a tot el grup",
+              "preu": 60,
+              "paquet": 0
+            }
+          ]
+        },
+        {
+          "nom": "Visita",
+          "cal": 10,
+          "opcions": [
+            {
+              "text": "Cova, per persona",
+              "preu": 3.5
+            },
+            {
+              "text": "Planetari, per persona",
+              "preu": 5
+            }
+          ]
+        },
+        {
+          "nom": "Dinar",
+          "cal": 10,
+          "opcions": [
+            {
+              "text": "Pícnic, per persona",
+              "preu": 2
+            },
+            {
+              "text": "Restaurant, per persona",
+              "preu": 6
+            }
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Fes una part cada vegada.",
+      "Si us passeu, quina part és la més cara?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

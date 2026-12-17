@@ -1,0 +1,153 @@
+{
+  "id": "rectangles-de-rajoles",
+  "titol": "Rectangles de rajoles",
+  "resum": "Fes rectangles i descobreix què amaguen les taules de multiplicar.",
+  "paraules": "multiplicar taules divisors files columnes",
+  "motor": "manipulables",
+  "icona": "quadricula",
+  "area": "mates",
+  "cicle": 2,
+  "criteris": [
+    "mates.2.c3.1",
+    "mates.2.c5.1"
+  ],
+  "sabers": [
+    "mates.2.b3.4",
+    "mates.2.b3.5",
+    "mates.2.b4.3"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Demaneu una conjectura abans de provar: quants rectangles es poden fer amb 24 rajoles? I amb 13? Feu-los buscar un nombre que només en tingui un.",
+  "explora": {
+    "consigna": "Construeix rectangles amb rajoles.",
+    "text": "Què passa si canvies les files per les columnes?",
+    "config": {
+      "eina": "quadricula",
+      "forma": "rectangle",
+      "max": 10
+    },
+    "pistes": [
+      "Fes 3 files i 5 columnes. Després, 5 files i 3 columnes.",
+      "La suma del costat compta les rajoles fila per fila."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Fes un rectangle de 4 files i 7 columnes.",
+      "config": {
+        "eina": "quadricula",
+        "forma": "rectangle",
+        "objectiu": {
+          "files": 4,
+          "cols": 7
+        }
+      },
+      "pistes": [
+        "Les files van d'esquerra a dreta."
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "Quants pastissets hi ha a la safata?",
+      "text": "La safata té 6 files amb 8 pastissets a cada fila.",
+      "resposta": 48,
+      "retro": {
+        "be": "6 files de 8 són 6 × 8 = 48.",
+        "revisa": "Pensa en 6 vegades 8."
+      },
+      "errors": {
+        "14": "Has sumat 6 i 8. Hi ha 8 pastissets a cada una de les 6 files."
+      },
+      "pistes": [
+        "5 × 8 són 40. Ara afegeix-hi una fila."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Saps que 7 × 5 = 35. Com trobes 7 × 6?",
+      "opcions": [
+        {
+          "text": "Hi sumo 7",
+          "be": true,
+          "retro": "Hi ha una columna més, i cada columna té 7 rajoles."
+        },
+        {
+          "text": "Hi sumo 6",
+          "retro": "Pensa en el rectangle: quantes rajoles té la columna nova?"
+        },
+        {
+          "text": "Hi sumo 1",
+          "retro": "No s'hi afegeix una rajola, sinó una columna sencera."
+        }
+      ],
+      "pistes": [
+        "Imagina el rectangle de 7 files i 5 columnes."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Gires un rectangle de 3 × 8. Què canvia?",
+      "opcions": [
+        {
+          "text": "Les files i les columnes, però no el total",
+          "be": true,
+          "retro": "3 × 8 i 8 × 3 fan 24."
+        },
+        {
+          "text": "El total de rajoles",
+          "retro": "No has afegit ni tret cap rajola."
+        },
+        {
+          "text": "No canvia res de res",
+          "retro": "El total no canvia, però ara hi ha 8 files i 3 columnes."
+        }
+      ],
+      "pistes": [
+        "Gira un full quadriculat i compta-ho."
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Fes dos rectangles de 12 rajoles.",
+      "text": "Desa'ls tots dos.",
+      "config": {
+        "eina": "quadricula",
+        "forma": "rectangle",
+        "max": 12,
+        "objectiu": {
+          "area": 12
+        },
+        "maneres": 2
+      },
+      "pistes": [
+        "Prova amb 3 files.",
+        "Quines taules passen pel 12?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Planta 24 enciams a l'hort.",
+    "text": "Desa tres rectangles diferents. Si només el gires, és el mateix.",
+    "config": {
+      "eina": "quadricula",
+      "forma": "rectangle",
+      "max": 12,
+      "objectiu": {
+        "area": 24
+      },
+      "maneres": 3,
+      "girIgual": true
+    },
+    "pistes": [
+      "Comença amb 2 files i puja d'una en una.",
+      "Hi ha algun nombre de files que no va bé? Per què?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

@@ -1,0 +1,536 @@
+{
+  "id": "fabrica-de-problemes",
+  "titol": "Fàbrica de problemes",
+  "resum": "Crea problemes de dues operacions i comprova si es poden resoldre.",
+  "paraules": "inventar problemes operacions combinades dades raonar",
+  "motor": "problemes",
+  "icona": "inventor",
+  "area": "mates",
+  "cicle": 3,
+  "criteris": [
+    "mates.3.c1.1",
+    "mates.3.c3.2"
+  ],
+  "sabers": [
+    "mates.3.b3.3",
+    "mates.3.b15.1"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "Feu reescriure les preguntes que no es poden respondre afegint-hi la dada que falta. Després, cada grup crea una història pròpia i la passa a un altre per resoldre-la.",
+  "explora": {
+    "consigna": "Crea un problema de dues operacions.",
+    "text": "Quines preguntes necessiten una dada que no hi és?",
+    "config": {
+      "eina": "inventor",
+      "histories": [
+        {
+          "nom": "El teatre",
+          "text": "Al teatre hi ha {a} files de {b} butaques. S'han venut {c} entrades.",
+          "dades": [
+            [
+              "a",
+              "Files",
+              12
+            ],
+            [
+              "b",
+              "Butaques",
+              20
+            ],
+            [
+              "c",
+              "Entrades",
+              100
+            ]
+          ],
+          "preguntes": [
+            {
+              "text": "Quantes butaques queden lliures?",
+              "op": "a × b - c"
+            },
+            {
+              "text": "Quants diners s'han recaptat?",
+              "perque": "Falta saber quant val cada entrada."
+            }
+          ]
+        },
+        {
+          "nom": "L'hort escolar",
+          "text": "Collim {a} kg de tomàquets i {b} kg de mongetes cada setmana, durant {c} setmanes.",
+          "dades": [
+            [
+              "a",
+              "Tomàquets",
+              8
+            ],
+            [
+              "b",
+              "Mongetes",
+              4
+            ],
+            [
+              "c",
+              "Setmanes",
+              5
+            ]
+          ],
+          "preguntes": [
+            {
+              "text": "Quants quilos collim en total?",
+              "op": "(a + b) × c"
+            },
+            {
+              "text": "Quants tomàquets hi ha?",
+              "perque": "Sabem els quilos, però no quants tomàquets fan un quilo."
+            }
+          ]
+        },
+        {
+          "nom": "La cooperativa",
+          "text": "Arriben {a} capses amb {b} llapis cadascuna. Es reparteixen per igual entre {c} classes.",
+          "dades": [
+            [
+              "a",
+              "Capses",
+              10
+            ],
+            [
+              "b",
+              "Llapis",
+              24
+            ],
+            [
+              "c",
+              "Classes",
+              6
+            ]
+          ],
+          "preguntes": [
+            {
+              "text": "Quants llapis toquen a cada classe?",
+              "op": "a × b : c"
+            },
+            {
+              "text": "Quants llapis toquen a cada alumne?",
+              "perque": "No sabem quants alumnes hi ha a cada classe."
+            }
+          ]
+        },
+        {
+          "nom": "La llibreria",
+          "text": "Compro {a} llibretes de {b} € i un estoig de {c} €.",
+          "dades": [
+            [
+              "a",
+              "Llibretes",
+              4
+            ],
+            [
+              "b",
+              "Preu llibreta",
+              3
+            ],
+            [
+              "c",
+              "Preu estoig",
+              9
+            ]
+          ],
+          "preguntes": [
+            {
+              "text": "Quant gasto en total?",
+              "op": "a × b + c"
+            },
+            {
+              "text": "Quant em tornen?",
+              "perque": "No sabem amb quants diners pago."
+            }
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Prova les dues preguntes de cada història.",
+      "Mira quina operació es fa primer."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Fes un problema que necessiti parèntesis.",
+      "config": {
+        "eina": "inventor",
+        "histories": [
+          {
+            "nom": "La llibreria",
+            "text": "Compro {a} llibretes de {b} € i un estoig de {c} €.",
+            "dades": [
+              [
+                "a",
+                "Llibretes",
+                4
+              ],
+              [
+                "b",
+                "Preu llibreta",
+                3
+              ],
+              [
+                "c",
+                "Preu estoig",
+                9
+              ]
+            ],
+            "preguntes": [
+              {
+                "text": "Quant gasto en total?",
+                "op": "a × b + c"
+              },
+              {
+                "text": "Quant em tornen?",
+                "perque": "No sabem amb quants diners pago."
+              }
+            ]
+          },
+          {
+            "nom": "L'hort escolar",
+            "text": "Collim {a} kg de tomàquets i {b} kg de mongetes cada setmana, durant {c} setmanes.",
+            "dades": [
+              [
+                "a",
+                "Tomàquets",
+                8
+              ],
+              [
+                "b",
+                "Mongetes",
+                4
+              ],
+              [
+                "c",
+                "Setmanes",
+                5
+              ]
+            ],
+            "preguntes": [
+              {
+                "text": "Quants quilos collim en total?",
+                "op": "(a + b) × c"
+              },
+              {
+                "text": "Quants tomàquets hi ha?",
+                "perque": "Sabem els quilos, però no quants tomàquets fan un quilo."
+              }
+            ]
+          },
+          {
+            "nom": "El teatre",
+            "text": "Al teatre hi ha {a} files de {b} butaques. S'han venut {c} entrades.",
+            "dades": [
+              [
+                "a",
+                "Files",
+                12
+              ],
+              [
+                "b",
+                "Butaques",
+                20
+              ],
+              [
+                "c",
+                "Entrades",
+                100
+              ]
+            ],
+            "preguntes": [
+              {
+                "text": "Quantes butaques queden lliures?",
+                "op": "a × b - c"
+              },
+              {
+                "text": "Quants diners s'han recaptat?",
+                "perque": "Falta saber quant val cada entrada."
+              }
+            ]
+          }
+        ],
+        "vull": {
+          "op": "(a + b) × c"
+        }
+      },
+      "pistes": [
+        "Primer s'ajunten dues coses i després es repeteix."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quina expressió resol el problema?",
+      "text": "Pago 3 entrades de 12 € amb un bitllet de 50 €. Quant em tornen?",
+      "opcions": [
+        {
+          "text": "50 - 3 × 12",
+          "be": true,
+          "retro": "Primer es calcula què costen les 3 entrades."
+        },
+        {
+          "text": "(50 - 3) × 12",
+          "retro": "No es resten 3 entrades a 50 euros."
+        },
+        {
+          "text": "50 - 3 + 12",
+          "retro": "Cada entrada val 12 €. Cal multiplicar."
+        }
+      ],
+      "pistes": [
+        "Quant costen les tres entrades?"
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Fes un problema que doni 40.",
+      "config": {
+        "eina": "inventor",
+        "histories": [
+          {
+            "nom": "La llibreria",
+            "text": "Compro {a} llibretes de {b} € i un estoig de {c} €.",
+            "dades": [
+              [
+                "a",
+                "Llibretes",
+                4
+              ],
+              [
+                "b",
+                "Preu llibreta",
+                3
+              ],
+              [
+                "c",
+                "Preu estoig",
+                9
+              ]
+            ],
+            "preguntes": [
+              {
+                "text": "Quant gasto en total?",
+                "op": "a × b + c"
+              },
+              {
+                "text": "Quant em tornen?",
+                "perque": "No sabem amb quants diners pago."
+              }
+            ]
+          },
+          {
+            "nom": "L'hort escolar",
+            "text": "Collim {a} kg de tomàquets i {b} kg de mongetes cada setmana, durant {c} setmanes.",
+            "dades": [
+              [
+                "a",
+                "Tomàquets",
+                8
+              ],
+              [
+                "b",
+                "Mongetes",
+                4
+              ],
+              [
+                "c",
+                "Setmanes",
+                5
+              ]
+            ],
+            "preguntes": [
+              {
+                "text": "Quants quilos collim en total?",
+                "op": "(a + b) × c"
+              },
+              {
+                "text": "Quants tomàquets hi ha?",
+                "perque": "Sabem els quilos, però no quants tomàquets fan un quilo."
+              }
+            ]
+          },
+          {
+            "nom": "El teatre",
+            "text": "Al teatre hi ha {a} files de {b} butaques. S'han venut {c} entrades.",
+            "dades": [
+              [
+                "a",
+                "Files",
+                12
+              ],
+              [
+                "b",
+                "Butaques",
+                20
+              ],
+              [
+                "c",
+                "Entrades",
+                100
+              ]
+            ],
+            "preguntes": [
+              {
+                "text": "Quantes butaques queden lliures?",
+                "op": "a × b - c"
+              },
+              {
+                "text": "Quants diners s'han recaptat?",
+                "perque": "Falta saber quant val cada entrada."
+              }
+            ]
+          }
+        ],
+        "vull": {
+          "resultat": 40
+        }
+      },
+      "pistes": [
+        "Tria la història i ajusta els nombres d'un en un."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quin enunciat es resol amb 60 : 4 + 5?",
+      "opcions": [
+        {
+          "text": "Reparteixo 60 cromos entre 4 i a mi me'n donen 5 més",
+          "be": true,
+          "retro": "Em toquen 15 cromos, i 5 més en fan 20."
+        },
+        {
+          "text": "Reparteixo 60 cromos entre 4 nens i 5 nenes",
+          "retro": "Això seria repartir entre 9 persones."
+        },
+        {
+          "text": "Tinc 60 cromos, en dono 4 i en guanyo 5",
+          "retro": "Aquí no es reparteix: es resta i se suma."
+        }
+      ],
+      "pistes": [
+        "Què vol dir dividir entre 4?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Crea un repartiment just.",
+    "text": "Ha de donar 36 llapis per classe. Reparteix-los entre més d'una classe.",
+    "config": {
+      "eina": "inventor",
+      "histories": [
+        {
+          "nom": "El teatre",
+          "text": "Al teatre hi ha {a} files de {b} butaques. S'han venut {c} entrades.",
+          "dades": [
+            [
+              "a",
+              "Files",
+              12
+            ],
+            [
+              "b",
+              "Butaques",
+              20
+            ],
+            [
+              "c",
+              "Entrades",
+              100
+            ]
+          ],
+          "preguntes": [
+            {
+              "text": "Quantes butaques queden lliures?",
+              "op": "a × b - c"
+            },
+            {
+              "text": "Quants diners s'han recaptat?",
+              "perque": "Falta saber quant val cada entrada."
+            }
+          ]
+        },
+        {
+          "nom": "La cooperativa",
+          "text": "Arriben {a} capses amb {b} llapis cadascuna. Es reparteixen per igual entre {c} classes.",
+          "dades": [
+            [
+              "a",
+              "Capses",
+              10
+            ],
+            [
+              "b",
+              "Llapis",
+              24
+            ],
+            [
+              "c",
+              "Classes",
+              6
+            ]
+          ],
+          "preguntes": [
+            {
+              "text": "Quants llapis toquen a cada classe?",
+              "op": "a × b : c"
+            },
+            {
+              "text": "Quants llapis toquen a cada alumne?",
+              "perque": "No sabem quants alumnes hi ha a cada classe."
+            }
+          ]
+        },
+        {
+          "nom": "La llibreria",
+          "text": "Compro {a} llibretes de {b} € i un estoig de {c} €.",
+          "dades": [
+            [
+              "a",
+              "Llibretes",
+              4
+            ],
+            [
+              "b",
+              "Preu llibreta",
+              3
+            ],
+            [
+              "c",
+              "Preu estoig",
+              9
+            ]
+          ],
+          "preguntes": [
+            {
+              "text": "Quant gasto en total?",
+              "op": "a × b + c"
+            },
+            {
+              "text": "Quant em tornen?",
+              "perque": "No sabem amb quants diners pago."
+            }
+          ]
+        }
+      ],
+      "vull": {
+        "op": "a × b : c",
+        "resultat": 36
+      }
+    },
+    "pistes": [
+      "El total de llapis ha de ser 36 vegades el nombre de classes.",
+      "Prova amb 12 capses de 24."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

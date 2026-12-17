@@ -1,0 +1,295 @@
+{
+  "id": "un-problema-molts-camins",
+  "titol": "Un problema, molts camins",
+  "resum": "Resol el mateix càlcul de maneres diferents i compara-les.",
+  "paraules": "estratègies càlcul mental sumar restar multiplicar comparar",
+  "motor": "problemes",
+  "icona": "camins",
+  "area": "mates",
+  "cicle": 2,
+  "criteris": [
+    "mates.2.c2.1",
+    "mates.2.c2.2"
+  ],
+  "sabers": [
+    "mates.2.b3.1",
+    "mates.2.b3.3",
+    "mates.2.b3.6"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Abans de mostrar els camins, demaneu com ho farien. Recolliu les maneres a la pissarra amb el nom de qui les proposa i compareu-les sense dir que n'hi ha una de bona.",
+  "explora": {
+    "consigna": "Prova tots els camins.",
+    "text": "Quin t'agrada més? Per què?",
+    "config": {
+      "eina": "estrategies",
+      "problema": "Quant fan 48 + 37?",
+      "camins": [
+        {
+          "nom": "Per parts",
+          "passos": [
+            {
+              "text": "40 + 30",
+              "resposta": 70
+            },
+            {
+              "text": "8 + 7",
+              "resposta": 15
+            },
+            {
+              "text": "70 + 15",
+              "resposta": 85
+            }
+          ]
+        },
+        {
+          "nom": "Arrodonir",
+          "passos": [
+            {
+              "text": "50 + 37",
+              "resposta": 87
+            },
+            {
+              "text": "87 - 2",
+              "resposta": 85
+            }
+          ]
+        },
+        {
+          "nom": "Completar",
+          "passos": [
+            {
+              "text": "48 + 2",
+              "resposta": 50
+            },
+            {
+              "text": "50 + 35",
+              "resposta": 85
+            }
+          ]
+        }
+      ],
+      "minim": 1
+    },
+    "pistes": [
+      "A «Arrodonir» se suma 50 perquè és més fàcil.",
+      "Després cal treure el que has afegit de més."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Tria un camí i resol.",
+      "config": {
+        "eina": "estrategies",
+        "problema": "Quant fan 72 - 38?",
+        "camins": [
+          {
+            "nom": "Arrodonir",
+            "passos": [
+              {
+                "text": "72 - 40",
+                "resposta": 32
+              },
+              {
+                "text": "32 + 2",
+                "resposta": 34
+              }
+            ]
+          },
+          {
+            "nom": "Comptar del 38 al 72",
+            "passos": [
+              {
+                "text": "40 - 38",
+                "resposta": 2
+              },
+              {
+                "text": "72 - 40",
+                "resposta": 32
+              },
+              {
+                "text": "2 + 32",
+                "resposta": 34
+              }
+            ]
+          }
+        ]
+      },
+      "pistes": [
+        "Si restes 40, has tret 2 de més."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "En Biel calcula 25 + 26 així: el doble de 25, i 1 més. Què en penses?",
+      "opcions": [
+        {
+          "text": "És correcte: 50 + 1 = 51",
+          "be": true,
+          "retro": "26 és 25 + 1. Aprofita un doble que ja sap."
+        },
+        {
+          "text": "És incorrecte, cal fer-ho en columna",
+          "retro": "No cal. Hi ha moltes maneres correctes de sumar."
+        },
+        {
+          "text": "És incorrecte, hauria de restar 1",
+          "retro": "26 és més gran que 25. Per això cal sumar 1."
+        }
+      ],
+      "pistes": [
+        "En què s'assemblen 25 i 26?"
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Resol-ho de dues maneres.",
+      "config": {
+        "eina": "estrategies",
+        "problema": "Quant fan 6 × 14?",
+        "minim": 2,
+        "camins": [
+          {
+            "nom": "Per parts",
+            "passos": [
+              {
+                "text": "6 × 10",
+                "resposta": 60
+              },
+              {
+                "text": "6 × 4",
+                "resposta": 24
+              },
+              {
+                "text": "60 + 24",
+                "resposta": 84
+              }
+            ]
+          },
+          {
+            "nom": "Amb dobles",
+            "passos": [
+              {
+                "text": "3 × 14",
+                "resposta": 42
+              },
+              {
+                "text": "42 + 42",
+                "resposta": 84
+              }
+            ]
+          }
+        ]
+      },
+      "pistes": [
+        "6 és el doble de 3."
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Quin camí sembla més ràpid?",
+      "calaixos": [
+        "Arrodonir",
+        "Fer un doble"
+      ],
+      "elements": [
+        {
+          "text": "99 + 46",
+          "calaix": 0,
+          "retro": "99 és gairebé 100. Suma 100 i treu 1."
+        },
+        {
+          "text": "35 + 35",
+          "calaix": 1,
+          "retro": "És el mateix nombre dues vegades."
+        },
+        {
+          "text": "150 - 98",
+          "calaix": 0,
+          "retro": "98 és gairebé 100. Resta 100 i afegeix 2."
+        },
+        {
+          "text": "60 + 61",
+          "calaix": 1,
+          "retro": "És el doble de 60 i 1 més."
+        }
+      ],
+      "retro": {
+        "be": "Mirar els nombres abans de calcular estalvia feina.",
+        "revisa": "Busca nombres iguals o molt a prop d'una centena."
+      },
+      "pistes": [
+        "Quins nombres són gairebé 100?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Quantes cadires calen?",
+    "text": "Resol el problema per dos camins diferents.",
+    "config": {
+      "eina": "estrategies",
+      "problema": "Per al concert posem 4 files de 23 cadires. Quantes cadires són?",
+      "minim": 2,
+      "camins": [
+        {
+          "nom": "Per parts",
+          "passos": [
+            {
+              "text": "4 × 20",
+              "resposta": 80
+            },
+            {
+              "text": "4 × 3",
+              "resposta": 12
+            },
+            {
+              "text": "80 + 12",
+              "resposta": 92
+            }
+          ]
+        },
+        {
+          "nom": "Doble del doble",
+          "passos": [
+            {
+              "text": "23 + 23",
+              "resposta": 46
+            },
+            {
+              "text": "46 + 46",
+              "resposta": 92
+            }
+          ]
+        },
+        {
+          "nom": "Arrodonir",
+          "passos": [
+            {
+              "text": "4 × 25",
+              "resposta": 100
+            },
+            {
+              "text": "4 × 2",
+              "resposta": 8
+            },
+            {
+              "text": "100 - 8",
+              "resposta": 92
+            }
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Multiplicar per 4 és fer el doble dues vegades.",
+      "Explica a algú quin camí has triat i per què."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

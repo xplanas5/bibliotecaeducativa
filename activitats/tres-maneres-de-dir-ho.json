@@ -1,0 +1,174 @@
+{
+  "id": "tres-maneres-de-dir-ho",
+  "titol": "Tres maneres de dir-ho",
+  "resum": "Una mateixa quantitat pot ser fracció, decimal i percentatge.",
+  "paraules": "fraccions decimals percentatges equivalències",
+  "motor": "manipulables",
+  "icona": "fraccions",
+  "area": "mates",
+  "cicle": 3,
+  "criteris": [
+    "mates.3.c1.2",
+    "mates.3.c6.2"
+  ],
+  "sabers": [
+    "mates.3.b2.5",
+    "mates.3.b4.4",
+    "mates.3.b5.2"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Pregunteu quina representació va millor en cada situació: un quart de coca, 0,25 € o un 25 % de descompte. Recolliu exemples de fullets i etiquetes.",
+  "explora": {
+    "consigna": "Pinta caselles i mira els nombres.",
+    "text": "Busca quantitats que tinguin una fracció senzilla.",
+    "config": {
+      "eina": "fraccions",
+      "forma": "cent"
+    },
+    "pistes": [
+      "Prova 50, 25, 75, 20 i 10.",
+      "El percentatge diu quantes n'hi ha de cada 100."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Pinta 3/5 de la quadrícula.",
+      "config": {
+        "eina": "fraccions",
+        "forma": "cent",
+        "objectiu": 60,
+        "errors": {
+          "35": "35 no és 3/5. Reparteix les 100 caselles en 5 parts iguals.",
+          "20": "Aquesta és una cinquena part. En calen tres."
+        },
+        "retro": "1/5 de 100 són 20, i 3/5 són 60."
+      },
+      "pistes": [
+        "Quantes caselles són 1/5 de 100?"
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Pinta 0,07 de la quadrícula.",
+      "config": {
+        "eina": "fraccions",
+        "forma": "cent",
+        "objectiu": 7,
+        "errors": {
+          "70": "70 caselles són 0,70. Mira el lloc del 7."
+        },
+        "retro": "0,07 són 7 centèsimes: 7 caselles de 100."
+      },
+      "pistes": [
+        "Cada casella és una centèsima."
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Agrupa les quantitats iguals.",
+      "calaixos": [
+        "Val 1/4",
+        "Val 1/2",
+        "Val 3/4"
+      ],
+      "elements": [
+        {
+          "text": "25 %",
+          "calaix": 0,
+          "retro": "25 de cada 100 és un quart."
+        },
+        {
+          "text": "0,5",
+          "calaix": 1,
+          "retro": "0,5 és la meitat d'1."
+        },
+        {
+          "text": "0,75",
+          "calaix": 2,
+          "retro": "75 centèsimes són tres quarts."
+        },
+        {
+          "text": "50 %",
+          "calaix": 1,
+          "retro": "50 de cada 100 és la meitat."
+        },
+        {
+          "text": "0,25",
+          "calaix": 0,
+          "retro": "25 centèsimes són un quart."
+        },
+        {
+          "text": "75 %",
+          "calaix": 2,
+          "retro": "75 de cada 100 són tres quarts."
+        }
+      ],
+      "retro": {
+        "be": "Són noms diferents de les mateixes quantitats.",
+        "revisa": "Pensa quantes caselles de 100 pintaries."
+      },
+      "pistes": [
+        "Comença per la meitat."
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena de més petit a més gran.",
+      "elements": [
+        "1/10",
+        "20 %",
+        "0,35",
+        "1/2"
+      ],
+      "retro": {
+        "be": "Ho has passat tot a la mateixa forma per comparar.",
+        "revisa": "Passa-ho tot a caselles de 100."
+      },
+      "pistes": [
+        "1/10 són 10 caselles de 100."
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "Quin percentatge és 2/5?",
+      "resposta": 40,
+      "retro": {
+        "be": "1/5 és el 20 %, i 2/5 el 40 %.",
+        "revisa": "Reparteix 100 en 5 parts iguals i agafa'n dues."
+      },
+      "despres": "%",
+      "errors": {
+        "25": "Has ajuntat el 2 i el 5. Pensa en 5 parts iguals.",
+        "20": "Això és 1/5. Se'n demanen dos."
+      },
+      "pistes": [
+        "Quant és 1/5 de 100?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Quanta terra queda per a les mongetes?",
+    "text": "El 40 % del camp són enciams i 1/4 són tomàquets. La resta són mongetes. Pinta-la.",
+    "config": {
+      "eina": "fraccions",
+      "forma": "cent",
+      "objectiu": 35,
+      "errors": {
+        "65": "Aquestes són les que ja estan plantades. Es demana la resta.",
+        "60": "Has tret els enciams. Falta treure els tomàquets."
+      },
+      "retro": "40 % + 25 % = 65 %. Queda el 35 % per a les mongetes."
+    },
+    "pistes": [
+      "Passa 1/4 a percentatge.",
+      "Tot el camp és el 100 %."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

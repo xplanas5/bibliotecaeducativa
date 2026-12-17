@@ -10,13 +10,13 @@ export function munta(el, cfg) {
 function rols(el, cfg) {
   let gir = 0;
   const lloc = h("div", { class: "rols", "aria-live": "polite" });
-  const pinta = () => lloc.replaceChildren(...["Persona 1", "Persona 2"].map((p, i) => {
-    const r = cfg.rols[(i + gir) % 2];
+  const pinta = () => lloc.replaceChildren(...cfg.rols.map((_, i) => {
+    const p = `Persona ${i + 1}`, r = cfg.rols[(i + gir) % cfg.rols.length];
     return h("div", { class: "rol" }, h("p", { class: "suau" }, p), h("h3", {}, r.nom), h("ul", {}, r.fa.map((t) => h("li", {}, icona("be"), llegible(h("span", {}, t))))));
   }));
   pinta();
   el.append(h("div", { class: "material" }, h("b", {}, "Us cal: "), llegible(h("span", {}, cfg.material))), lloc,
-    h("button", { type: "button", class: "boto", onclick: () => { gir = 1 - gir; pinta(); } }, icona("revisa"), "Canvieu els papers"));
+    h("button", { type: "button", class: "boto", onclick: () => { gir = (gir + 1) % cfg.rols.length; pinta(); } }, icona("revisa"), "Canvieu els papers"));
 }
 
 function passos(el, cfg) {

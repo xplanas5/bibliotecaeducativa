@@ -1,0 +1,183 @@
+{
+  "id": "la-capsa-mes-gran",
+  "titol": "La capsa més gran",
+  "resum": "En equip, plegueu un full i busqueu la capsa on hi càpiga més.",
+  "paraules": "volum capsa equip cubs perseverança argumentar",
+  "motor": "quadern",
+  "icona": "quadern",
+  "area": "mates",
+  "cicle": 3,
+  "criteris": [
+    "mates.3.c7.1",
+    "mates.3.c7.2",
+    "mates.3.c8.1",
+    "mates.3.c8.2"
+  ],
+  "sabers": [
+    "mates.3.b7.1",
+    "mates.3.b21.1",
+    "mates.3.b21.2",
+    "mates.3.b22.1"
+  ],
+  "cobertura": "suport",
+  "durada": 50,
+  "estat": "esborrany",
+  "docent": "Cal un quadrat de 20 × 20 cm. Es retalla un quadrat igual a cada cantonada i es pleguen els costats. Amb talls de 2, 3, 4 i 5 cm, el volum és 512, 588, 576 i 500 cm³. No doneu els resultats abans: el valor és a discutir-los.",
+  "explora": {
+    "consigna": "Repartiu-vos els papers.",
+    "text": "A cada capsa, canvieu de paper.",
+    "config": {
+      "joc": "rols",
+      "material": "dos quadrats de cartolina de 20 × 20 cm, regle, tisores i cinta adhesiva.",
+      "rols": [
+        {
+          "nom": "Qui construeix",
+          "fa": [
+            "Retalla un quadrat igual a cada cantonada.",
+            "Plega els costats i munta la capsa."
+          ]
+        },
+        {
+          "nom": "Qui calcula",
+          "fa": [
+            "Mesura el llarg, l'ample i l'alt.",
+            "Els multiplica per trobar el volum."
+          ]
+        },
+        {
+          "nom": "Qui coordina",
+          "fa": [
+            "Pregunta què en pensa cadascú.",
+            "Vigila que tothom hi participi."
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Acordeu la mida del tall abans de retallar."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "omple",
+      "consigna": "Quin volum té la capsa?",
+      "text": "La base fa 16 × 16 cm i l'alçada és de 2 cm.",
+      "resposta": 512,
+      "retro": {
+        "be": "16 × 16 = 256, i 256 × 2 = 512.",
+        "revisa": "Multiplica el llarg, l'ample i l'alt."
+      },
+      "despres": "cm³",
+      "errors": {
+        "34": "Has sumat les mides. El volum es calcula multiplicant.",
+        "256": "Aquesta és la base. Falta l'alçada."
+      },
+      "pistes": [
+        "Primer calcula quants cubs caben a la base."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Retalles 3 cm a cada cantonada d'un full de 20 cm. Quant fa la base?",
+      "opcions": [
+        {
+          "text": "14 cm",
+          "be": true,
+          "retro": "Es perden 3 cm a cada banda: 20 - 6 = 14."
+        },
+        {
+          "text": "17 cm",
+          "retro": "Només has comptat una banda."
+        },
+        {
+          "text": "8 cm",
+          "retro": "Has restat les quatre cantonades. A cada costat n'hi ha dues."
+        }
+      ],
+      "pistes": [
+        "Quantes cantonades toca cada costat del full?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Portes estona encallat amb un càlcul. Què et pot ajudar més?",
+      "opcions": [
+        {
+          "text": "Parar, dir què ja sé i provar un altre camí",
+          "be": true,
+          "retro": "Canviar d'estratègia també és perseverar."
+        },
+        {
+          "text": "Repetir el mateix fins que surti",
+          "retro": "Si no canvies res, és fàcil caure en el mateix error."
+        },
+        {
+          "text": "Copiar el resultat d'algú",
+          "retro": "Així no sabràs què t'havia encallat."
+        }
+      ],
+      "pistes": [
+        "Què has provat fins ara?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Algú de l'equip no ha dit res en tota l'estona. Què feu?",
+      "opcions": [
+        {
+          "text": "Li preguntem què en pensa i esperem la resposta",
+          "be": true,
+          "retro": "Pot tenir una idea que us falta. Cal donar-li temps."
+        },
+        {
+          "text": "Continuem, ja parlarà",
+          "retro": "Potser no troba el moment d'entrar-hi."
+        },
+        {
+          "text": "Li diem que ha de parlar més",
+          "retro": "Pot sentir-se malament. És millor preguntar-li una cosa concreta."
+        }
+      ],
+      "pistes": [
+        "Com t'agradaria que t'hi convidessin?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Feu dues capses i compareu-les.",
+    "text": "Canvieu la mida del tall. On hi cap més?",
+    "config": {
+      "joc": "passos",
+      "passos": [
+        "Cadascú diu quin tall faria i per què.",
+        "Acordeu un tall, retalleu i munteu la capsa.",
+        "Mesureu-la i calculeu-ne el volum.",
+        "Parleu de què us ha costat i què canviareu.",
+        "Canvieu els papers i feu la segona capsa."
+      ],
+      "registre": {
+        "titol": "El quadern de l'equip",
+        "files": [
+          "Primera capsa",
+          "Segona capsa"
+        ],
+        "columnes": [
+          "Tall (cm)",
+          "Volum (cm³)"
+        ]
+      },
+      "retro": {
+        "iguals": "Tenen el mateix volum. Heu fet el mateix tall? Proveu-ne un altre.",
+        "diferents": "Un tall diferent canvia el volum. Com ho explicaríeu a un altre equip?"
+      }
+    },
+    "pistes": [
+      "Un tall petit fa una capsa ampla i baixa.",
+      "Un tall gran fa una capsa alta i estreta. On és l'equilibri?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

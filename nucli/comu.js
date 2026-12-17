@@ -24,6 +24,15 @@ const TRACOS = {
   balanca: "M12 4v16M7 20h10M4 7l16-2M4 7l-3 7h6ZM20 5l-3 7h6Z",
   programa: "M6 8h12v10H6ZM12 8V4M9.500 12v1M14.500 12v1M3 12v3M21 12v3M9 21h6",
   dades: "M4 4v16h17M8 20v-6h3v6M13 20V8h3v12M18 20v-9h3v9",
+  quadricula: "M4 4h16v16H4ZM4 12h16M12 4v16M4 8h8M8 4v8",
+  fraccions: "M12 3a9 9 0 1 0 .1 0M12 3v9h9M12 12l-6 6.500",
+  comptador: "M2 7h20v10H2ZM9 7v10M15 7v10M5 10v4M12 10v4M18 10v4",
+  maquina: "M7 6h10v12H7ZM1 12h6M17 12h6M20 9l3 3-3 3M10 10h4M10 14h4",
+  atzar: "M4 4h16v16H4ZM8 8v.1M16 8v.1M12 12v.1M8 16v.1M16 16v.1",
+  camins: "M12 21v-7M12 14c0-5-7-3-7-9M12 14c0-5 7-3 7-9M2 8l3-3 3 3M16 8l3-3 3 3",
+  inventor: "M4 20l1-5L15 5l4 4L9 19ZM19 15v6M16 18h6",
+  pressupost: "M6 8h12l2 13H4ZM9 11V7a3 3 0 0 1 6 0v4",
+  recepta: "M5 11h14v9H5ZM3 11h18M9 7c-2-2 1-2 0-4M14 7c-2-2 1-2 0-4",
   quadern: "M6 3h13v18H6ZM3 7h5M3 12h5M3 17h5M12 8h4M12 12h4",
   estrella: "m12 3 2.700 5.800 6.300.800-4.600 4.300 1.200 6.200L12 17l-5.600 3.100 1.200-6.200L3 9.600l6.300-.800Z",
   enrere: "M15 5l-7 7 7 7", endavant: "M9 5l7 7-7 7", amunt: "M5 15l7-7 7 7", avall: "M5 9l7 7 7-7",
@@ -59,6 +68,9 @@ function posa(e, atr) {
 }
 export const icona = (nom) =>
   s("svg", { class: "ico", viewBox: "0 0 24 24", "aria-hidden": "true" }, s("path", { d: TRACOS[nom] || TRACOS.info }));
+
+/** Nombre escrit a la catalana: coma decimal i com a màxim tres decimals. */
+export const nombre = (n) => (Math.round(n * 1000) / 1000).toLocaleString("ca-ES", { maximumFractionDigits: 3, useGrouping: false });
 
 export const CICLES = { 1: "1r i 2n", 2: "3r i 4t", 3: "5è i 6è" };
 export const COBERTURA = {

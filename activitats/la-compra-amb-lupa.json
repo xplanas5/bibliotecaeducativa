@@ -1,0 +1,251 @@
+{
+  "id": "la-compra-amb-lupa",
+  "titol": "La compra amb lupa",
+  "resum": "Compara ofertes, paquets i rebaixes per comprar bé.",
+  "paraules": "preu descompte percentatge ofertes consum pressupost decimals",
+  "motor": "problemes",
+  "icona": "pressupost",
+  "area": "mates",
+  "cicle": 3,
+  "criteris": [
+    "mates.3.c2.2",
+    "mates.3.c4.1"
+  ],
+  "sabers": [
+    "mates.3.b3.3",
+    "mates.3.b6.1"
+  ],
+  "cobertura": "parcial",
+  "durada": 35,
+  "estat": "esborrany",
+  "docent": "El paquet més gran no sempre surt més bé de preu, sobretot si en sobra. Parleu també de quan convé pagar més: qualitat, proximitat o residus.",
+  "explora": {
+    "consigna": "Prepara una festa per a 12 persones.",
+    "text": "Quin paquet surt més a compte? Sempre és el més gran?",
+    "config": {
+      "eina": "pressupost",
+      "limit": 30,
+      "grups": [
+        {
+          "nom": "Sucs",
+          "cal": 12,
+          "opcions": [
+            {
+              "text": "Paquet de 6",
+              "preu": 2.4,
+              "paquet": 6
+            },
+            {
+              "text": "Paquet de 10",
+              "preu": 3.5,
+              "paquet": 10
+            },
+            {
+              "text": "Solt",
+              "preu": 0.45
+            }
+          ]
+        },
+        {
+          "nom": "Gots reutilitzables",
+          "cal": 12,
+          "opcions": [
+            {
+              "text": "Paquet de 4",
+              "preu": 3,
+              "paquet": 4
+            },
+            {
+              "text": "Paquet de 20",
+              "preu": 10,
+              "paquet": 20
+            }
+          ]
+        },
+        {
+          "nom": "Pastís",
+          "opcions": [
+            {
+              "text": "Gran, amb un 25 % de descompte",
+              "preu": 16,
+              "descompte": 25
+            },
+            {
+              "text": "Petit, sense descompte",
+              "preu": 13
+            }
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Compara paquets mirant quants en calen.",
+      "Un 25 % de descompte vol dir treure'n una quarta part."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "omple",
+      "consigna": "Quant val cada iogurt?",
+      "text": "Un paquet de 6 iogurts val 1,80 €.",
+      "resposta": 0.3,
+      "retro": {
+        "be": "1,80 : 6 = 0,30",
+        "revisa": "Reparteix 1,80 € entre 6 iogurts."
+      },
+      "decimal": true,
+      "despres": "€",
+      "errors": {
+        "3": "3 € per iogurt és massa. Mira la coma.",
+        "30": "Són 30 cèntims. Escriu-ho en euros."
+      },
+      "pistes": [
+        "180 cèntims repartits entre 6."
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "Quant pagues per la motxilla?",
+      "text": "Valia 40 € i té un 20 % de descompte.",
+      "resposta": 32,
+      "retro": {
+        "be": "El 20 % de 40 són 8, i 40 - 8 = 32.",
+        "revisa": "Calcula el 20 % i resta'l del preu."
+      },
+      "despres": "€",
+      "errors": {
+        "20": "Has restat 20 €. El 20 % de 40 no són 20.",
+        "8": "Aquest és el descompte. Quant pagues?"
+      },
+      "pistes": [
+        "El 10 % de 40 són 4."
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Troba l'opció més barata.",
+      "text": "En calen 15. Tria una opció i calcula'n el cost.",
+      "config": {
+        "eina": "pressupost",
+        "millor": true,
+        "grups": [
+          {
+            "nom": "Llibretes",
+            "cal": 15,
+            "opcions": [
+              {
+                "text": "Paquet de 5",
+                "preu": 4.5,
+                "paquet": 5
+              },
+              {
+                "text": "Paquet de 10",
+                "preu": 8,
+                "paquet": 10
+              },
+              {
+                "text": "Solta",
+                "preu": 1
+              }
+            ]
+          }
+        ]
+      },
+      "pistes": [
+        "Amb paquets de 10, en calen dos.",
+        "Calcula el cost de totes tres opcions."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Una botiga fa «3 per 2». Què vol dir?",
+      "opcions": [
+        {
+          "text": "Te n'emportes 3 i en pagues 2",
+          "be": true,
+          "retro": "Cada unitat surt una tercera part més barata."
+        },
+        {
+          "text": "Cada unitat val la meitat",
+          "retro": "En pagues 2 de 3. No és la meitat."
+        },
+        {
+          "text": "En pagues 3 i te n'emportes 2",
+          "retro": "És al revés. Seria un mal negoci."
+        }
+      ],
+      "pistes": [
+        "Quants en pagues si n'agafes 3?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Compra per a 24 persones.",
+    "text": "Tens 30 €. Busca l'opció més barata de cada part i calcula el total.",
+    "config": {
+      "eina": "pressupost",
+      "limit": 30,
+      "millor": true,
+      "grups": [
+        {
+          "nom": "Sucs",
+          "cal": 24,
+          "opcions": [
+            {
+              "text": "Paquet de 6",
+              "preu": 2.4,
+              "paquet": 6
+            },
+            {
+              "text": "Paquet de 8",
+              "preu": 3.6,
+              "paquet": 8
+            },
+            {
+              "text": "Solt",
+              "preu": 0.45
+            }
+          ]
+        },
+        {
+          "nom": "Plats de paper",
+          "cal": 24,
+          "opcions": [
+            {
+              "text": "Paquet de 10",
+              "preu": 1.5,
+              "paquet": 10
+            },
+            {
+              "text": "Paquet de 25",
+              "preu": 4,
+              "paquet": 25
+            }
+          ]
+        },
+        {
+          "nom": "Pastís",
+          "opcions": [
+            {
+              "text": "De fruita, amb un 25 % de descompte",
+              "preu": 18,
+              "descompte": 25
+            },
+            {
+              "text": "De formatge, sense descompte",
+              "preu": 15
+            }
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Resol una part cada vegada.",
+      "Amb paquets de 10 no en tens prou amb dos."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

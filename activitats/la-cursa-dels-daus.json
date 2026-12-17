@@ -1,0 +1,161 @@
+{
+  "id": "la-cursa-dels-daus",
+  "titol": "La cursa dels daus",
+  "resum": "Tira dos daus moltes vegades i analitza quines sumes surten més.",
+  "paraules": "atzar probabilitat daus freqüència predicció experiment",
+  "motor": "dades",
+  "icona": "atzar",
+  "area": "mates",
+  "cicle": 3,
+  "criteris": [
+    "mates.3.c3.1"
+  ],
+  "sabers": [
+    "mates.3.b1.1",
+    "mates.3.b20.1",
+    "mates.3.b20.2"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "Feu escriure la predicció abans de tirar. Després, ompliu la taula de doble entrada de 6 × 6 per entendre per què el 7 surt més. Compareu 10 tirades amb 500.",
+  "explora": {
+    "consigna": "Tira dos daus i suma'ls.",
+    "text": "Quina suma sortirà més? Pensa-ho abans de tirar.",
+    "config": {
+      "joc": "atzar",
+      "daus": true
+    },
+    "pistes": [
+      "Amb 10 tirades no n'hi ha prou. Fes-ne 500.",
+      "De quantes maneres pots fer un 2? I un 7?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "omple",
+      "consigna": "De quantes maneres pots treure un 7 amb un dau vermell i un de blau?",
+      "resposta": 6,
+      "retro": {
+        "be": "1+6, 2+5, 3+4, 4+3, 5+2 i 6+1.",
+        "revisa": "Comença amb un 1 al dau vermell i ves pujant."
+      },
+      "errors": {
+        "3": "Has comptat una sola vegada cada parella. Els daus són de colors diferents."
+      },
+      "pistes": [
+        "1 i 6 no és el mateix que 6 i 1."
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena les sumes de la més difícil a la més fàcil.",
+      "elements": [
+        "12",
+        "10",
+        "8",
+        "7"
+      ],
+      "retro": {
+        "be": "Tenen 1, 3, 5 i 6 maneres de sortir.",
+        "revisa": "Compta de quantes maneres surt cada suma."
+      },
+      "pistes": [
+        "El 12 només surt amb 6 i 6."
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Fes una bossa amb 12 boles.",
+      "text": "La probabilitat de la vermella ha de ser 1/2 i la de la blava, 1/4.",
+      "config": {
+        "joc": "atzar",
+        "boles": {
+          "vermella": 1,
+          "blava": 1,
+          "groga": 1
+        },
+        "total": 12,
+        "condicions": [
+          [
+            "vermella",
+            "=",
+            {
+              "part": 0.5
+            },
+            "La meitat de les boles han de ser vermelles."
+          ],
+          [
+            "blava",
+            "=",
+            {
+              "part": 0.25
+            },
+            "Una quarta part de les boles han de ser blaves."
+          ]
+        ],
+        "retro": "6 vermelles, 3 blaves i 3 grogues: 1/2, 1/4 i 1/4."
+      },
+      "pistes": [
+        "Quant és la meitat de 12?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Tires un dau 10 vegades i el 6 no surt. El dau està trucat?",
+      "opcions": [
+        {
+          "text": "No ho puc dir: són poques tirades",
+          "be": true,
+          "retro": "Amb poques tirades passen coses estranyes. Cal provar-ho més."
+        },
+        {
+          "text": "Sí, segur",
+          "retro": "Pot passar per atzar. Caldrien moltes més tirades."
+        },
+        {
+          "text": "No, i ara sortirà un 6 segur",
+          "retro": "El dau no recorda les tirades d'abans."
+        }
+      ],
+      "pistes": [
+        "Quantes tirades caldrien per estar-ne més segurs?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Comprova la teva conjectura.",
+    "text": "Tira els daus almenys 300 vegades i després explica què passa.",
+    "config": {
+      "joc": "atzar",
+      "daus": true,
+      "aposta": {
+        "minim": 300,
+        "pregunta": "Per què el 7 acostuma a sortir més que el 2?",
+        "opcions": [
+          {
+            "text": "Perquè hi ha més maneres de sumar 7",
+            "be": true,
+            "retro": "6 de les 36 combinacions fan 7. Només una fa 2."
+          },
+          {
+            "text": "Perquè el 7 és més gran",
+            "retro": "El 12 encara és més gran i surt molt poc."
+          },
+          {
+            "text": "Per pura casualitat",
+            "retro": "Torna a zero i repeteix-ho. Passa gairebé sempre."
+          }
+        ]
+      }
+    },
+    "pistes": [
+      "Fes servir el botó de 100 vegades.",
+      "Escriu totes les maneres de sumar 2."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "id": "la-tira-mes-llarga",
+  "titol": "La tira més llarga",
+  "resum": "En equip, retalleu un full i feu la tira de paper més llarga possible.",
+  "paraules": "equip mesurar regla centímetres errors esforç emocions",
+  "motor": "quadern",
+  "icona": "quadern",
+  "area": "mates",
+  "cicle": 2,
+  "criteris": [
+    "mates.2.c7.1",
+    "mates.2.c7.2",
+    "mates.2.c8.1",
+    "mates.2.c8.2"
+  ],
+  "sabers": [
+    "mates.2.b8.2",
+    "mates.2.b9.2",
+    "mates.2.b21.1",
+    "mates.2.b22.1"
+  ],
+  "cobertura": "suport",
+  "durada": 45,
+  "estat": "esborrany",
+  "docent": "Es fa fora de la pantalla, en grups de tres. No hi ha rànquing entre grups: cada equip compara el segon intent amb el primer. Reserveu cinc minuts per parlar de com s'han sentit quan la tira es trencava.",
+  "explora": {
+    "consigna": "Repartiu-vos els papers.",
+    "text": "A cada intent, canvieu de paper.",
+    "config": {
+      "joc": "rols",
+      "material": "dos fulls usats, tisores i una cinta mètrica.",
+      "rols": [
+        {
+          "nom": "Qui retalla",
+          "fa": [
+            "Escolta el pla de l'equip.",
+            "Retalla a poc a poc, sense partir la tira."
+          ]
+        },
+        {
+          "nom": "Qui mesura",
+          "fa": [
+            "Estira la tira a terra.",
+            "La mesura en centímetres."
+          ]
+        },
+        {
+          "nom": "Qui pregunta",
+          "fa": [
+            "Pregunta què en pensa cadascú.",
+            "Apunta els resultats."
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Decidiu el pla abans d'agafar les tisores."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "La tira s'ha trencat. Què feu?",
+      "opcions": [
+        {
+          "text": "Mirem on s'ha trencat i pensem per què",
+          "be": true,
+          "retro": "L'error us diu què heu de canviar."
+        },
+        {
+          "text": "Ho deixem estar",
+          "retro": "Encara teniu un altre full. Què heu après?"
+        },
+        {
+          "text": "Busquem qui en té la culpa",
+          "retro": "Això no arregla la tira i fa sentir malament."
+        }
+      ],
+      "pistes": [
+        "Què podeu aprendre del que ha passat?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Com demanes ajuda perquè et serveixi?",
+      "opcions": [
+        {
+          "text": "«No sé com girar a la cantonada. Com ho faries?»",
+          "be": true,
+          "retro": "Dius què has provat i on t'has encallat."
+        },
+        {
+          "text": "«No en sé.»",
+          "retro": "Així ningú no sap què necessites."
+        },
+        {
+          "text": "«Fes-ho tu.»",
+          "retro": "Així no ho aprens ni hi participes."
+        }
+      ],
+      "pistes": [
+        "Digues quina part no et surt."
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "La tira fa 2 m i 35 cm. Quants centímetres són?",
+      "resposta": 235,
+      "retro": {
+        "be": "2 m són 200 cm, i 35 més fan 235.",
+        "revisa": "Passa primer els metres a centímetres."
+      },
+      "despres": "cm",
+      "errors": {
+        "37": "Un metre no és un centímetre. Són 100 cm.",
+        "2035": "Has ajuntat les xifres. 2 m són 200 cm."
+      },
+      "pistes": [
+        "Un metre són 100 centímetres."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Dues persones de l'equip tenen idees diferents. Què feu?",
+      "opcions": [
+        {
+          "text": "Les escoltem totes dues i en provem una",
+          "be": true,
+          "retro": "Teniu dos intents: podeu provar les dues idees."
+        },
+        {
+          "text": "Fem la de qui parla més fort",
+          "retro": "Parlar fort no vol dir tenir una idea millor."
+        },
+        {
+          "text": "Cadascú fa la seva tira",
+          "retro": "És una feina d'equip. Escoltar-vos us ajudarà."
+        }
+      ],
+      "pistes": [
+        "Quants intents teniu?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Feu la tira més llarga.",
+    "text": "Teniu dos intents. Marqueu cada pas quan estigui fet.",
+    "config": {
+      "joc": "passos",
+      "passos": [
+        "Parleu del pla i escolteu totes les idees.",
+        "Digueu quants centímetres penseu que farà.",
+        "Retalleu, estireu la tira i mesureu-la.",
+        "Parleu de què canviaríeu i de com us heu sentit.",
+        "Canvieu els papers i feu el segon intent."
+      ],
+      "registre": {
+        "titol": "El quadern de l'equip",
+        "files": [
+          "Primer intent",
+          "Segon intent"
+        ],
+        "columnes": [
+          "Pensem (cm)",
+          "Mesurem (cm)"
+        ]
+      },
+      "retro": {
+        "iguals": "Les dues tires fan el mateix. Què podríeu canviar encara?",
+        "diferents": "Són mides diferents. Què heu canviat entre un intent i l'altre?"
+      }
+    },
+    "pistes": [
+      "Com més estreta és la tira, més llarga surt.",
+      "Podeu retallar en espiral o en ziga-zaga."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

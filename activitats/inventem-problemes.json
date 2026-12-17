@@ -1,0 +1,497 @@
+{
+  "id": "inventem-problemes",
+  "titol": "Inventem problemes",
+  "resum": "Tria una història, uns nombres i una pregunta. Es podrà resoldre?",
+  "paraules": "inventar problemes enunciat dades pregunta operacions",
+  "motor": "problemes",
+  "icona": "inventor",
+  "area": "mates",
+  "cicle": 2,
+  "criteris": [
+    "mates.2.c1.1",
+    "mates.2.c3.2"
+  ],
+  "sabers": [
+    "mates.2.b3.3",
+    "mates.2.b15.1"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "La feina de debò és discutir per què una pregunta no es pot respondre. Acabeu fent que cada parella escrigui un problema propi i el passi a una altra.",
+  "explora": {
+    "consigna": "Inventa un problema.",
+    "text": "Prova també les preguntes estranyes. Què els passa?",
+    "config": {
+      "eina": "inventor",
+      "histories": [
+        {
+          "nom": "El mercat",
+          "text": "La Salma compra {a} capses. A cada capsa hi ha {b} préssecs.",
+          "dades": [
+            [
+              "a",
+              "Capses",
+              5
+            ],
+            [
+              "b",
+              "Préssecs",
+              6
+            ]
+          ],
+          "preguntes": [
+            {
+              "text": "Quants préssecs compra?",
+              "op": "a × b"
+            },
+            {
+              "text": "Quant ha pagat?",
+              "perque": "No se sap el preu. Falta una dada."
+            },
+            {
+              "text": "Quants préssecs queden a la parada?",
+              "perque": "No sabem quants n'hi havia al principi."
+            }
+          ]
+        },
+        {
+          "nom": "L'autobús",
+          "text": "A l'autobús hi van {a} persones. A la plaça en baixen {b}.",
+          "dades": [
+            [
+              "a",
+              "Hi van",
+              34
+            ],
+            [
+              "b",
+              "Baixen",
+              12
+            ]
+          ],
+          "preguntes": [
+            {
+              "text": "Quantes persones queden?",
+              "op": "a - b"
+            },
+            {
+              "text": "Quants anys té qui condueix?",
+              "perque": "Els nombres de la història no parlen de l'edat."
+            }
+          ]
+        },
+        {
+          "nom": "Els cromos",
+          "text": "{a} cromos es reparteixen entre {b} persones. Totes en reben els mateixos.",
+          "dades": [
+            [
+              "a",
+              "Cromos",
+              24
+            ],
+            [
+              "b",
+              "Persones",
+              4
+            ]
+          ],
+          "preguntes": [
+            {
+              "text": "Quants cromos toquen a cadascú?",
+              "op": "a : b"
+            },
+            {
+              "text": "Quants cromos en té ara en Roc?",
+              "perque": "No sabem si en Roc ja en tenia abans."
+            }
+          ]
+        },
+        {
+          "nom": "La biblioteca",
+          "text": "A la biblioteca hi ha {a} còmics i {b} contes.",
+          "dades": [
+            [
+              "a",
+              "Còmics",
+              45
+            ],
+            [
+              "b",
+              "Contes",
+              30
+            ]
+          ],
+          "preguntes": [
+            {
+              "text": "Quants llibres hi ha en total?",
+              "op": "a + b"
+            },
+            {
+              "text": "Quants còmics hi ha més que contes?",
+              "op": "a - b"
+            },
+            {
+              "text": "Quin és el més divertit?",
+              "perque": "És una opinió. No es pot calcular."
+            }
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Canvia els nombres i torna-ho a provar.",
+      "Pensa si la història et diu tot el que cal saber."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Inventa un problema que es resolgui restant.",
+      "config": {
+        "eina": "inventor",
+        "histories": [
+          {
+            "nom": "El mercat",
+            "text": "La Salma compra {a} capses. A cada capsa hi ha {b} préssecs.",
+            "dades": [
+              [
+                "a",
+                "Capses",
+                5
+              ],
+              [
+                "b",
+                "Préssecs",
+                6
+              ]
+            ],
+            "preguntes": [
+              {
+                "text": "Quants préssecs compra?",
+                "op": "a × b"
+              },
+              {
+                "text": "Quant ha pagat?",
+                "perque": "No se sap el preu. Falta una dada."
+              },
+              {
+                "text": "Quants préssecs queden a la parada?",
+                "perque": "No sabem quants n'hi havia al principi."
+              }
+            ]
+          },
+          {
+            "nom": "L'autobús",
+            "text": "A l'autobús hi van {a} persones. A la plaça en baixen {b}.",
+            "dades": [
+              [
+                "a",
+                "Hi van",
+                34
+              ],
+              [
+                "b",
+                "Baixen",
+                12
+              ]
+            ],
+            "preguntes": [
+              {
+                "text": "Quantes persones queden?",
+                "op": "a - b"
+              },
+              {
+                "text": "Quants anys té qui condueix?",
+                "perque": "Els nombres de la història no parlen de l'edat."
+              }
+            ]
+          },
+          {
+            "nom": "La biblioteca",
+            "text": "A la biblioteca hi ha {a} còmics i {b} contes.",
+            "dades": [
+              [
+                "a",
+                "Còmics",
+                45
+              ],
+              [
+                "b",
+                "Contes",
+                30
+              ]
+            ],
+            "preguntes": [
+              {
+                "text": "Quants llibres hi ha en total?",
+                "op": "a + b"
+              },
+              {
+                "text": "Quants còmics hi ha més que contes?",
+                "op": "a - b"
+              },
+              {
+                "text": "Quin és el més divertit?",
+                "perque": "És una opinió. No es pot calcular."
+              }
+            ]
+          }
+        ],
+        "vull": {
+          "op": "a - b"
+        }
+      },
+      "pistes": [
+        "Busca una història on algú marxi o on es compari."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quina dada sobra?",
+      "text": "La Laia fa 8 anys i té 15 €. Compra un llibre de 9 €. Quants diners li queden?",
+      "opcions": [
+        {
+          "text": "Que fa 8 anys",
+          "be": true,
+          "retro": "L'edat no ajuda a saber quants diners li queden."
+        },
+        {
+          "text": "Que té 15 €",
+          "retro": "Aquesta cal per saber quants diners li queden."
+        },
+        {
+          "text": "Que el llibre val 9 €",
+          "retro": "Aquesta cal per saber quant ha gastat."
+        }
+      ],
+      "pistes": [
+        "Llegeix la pregunta i busca què necessites."
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Inventa un problema que doni 24.",
+      "config": {
+        "eina": "inventor",
+        "histories": [
+          {
+            "nom": "El mercat",
+            "text": "La Salma compra {a} capses. A cada capsa hi ha {b} préssecs.",
+            "dades": [
+              [
+                "a",
+                "Capses",
+                5
+              ],
+              [
+                "b",
+                "Préssecs",
+                6
+              ]
+            ],
+            "preguntes": [
+              {
+                "text": "Quants préssecs compra?",
+                "op": "a × b"
+              },
+              {
+                "text": "Quant ha pagat?",
+                "perque": "No se sap el preu. Falta una dada."
+              },
+              {
+                "text": "Quants préssecs queden a la parada?",
+                "perque": "No sabem quants n'hi havia al principi."
+              }
+            ]
+          },
+          {
+            "nom": "L'autobús",
+            "text": "A l'autobús hi van {a} persones. A la plaça en baixen {b}.",
+            "dades": [
+              [
+                "a",
+                "Hi van",
+                34
+              ],
+              [
+                "b",
+                "Baixen",
+                12
+              ]
+            ],
+            "preguntes": [
+              {
+                "text": "Quantes persones queden?",
+                "op": "a - b"
+              },
+              {
+                "text": "Quants anys té qui condueix?",
+                "perque": "Els nombres de la història no parlen de l'edat."
+              }
+            ]
+          },
+          {
+            "nom": "Els cromos",
+            "text": "{a} cromos es reparteixen entre {b} persones. Totes en reben els mateixos.",
+            "dades": [
+              [
+                "a",
+                "Cromos",
+                24
+              ],
+              [
+                "b",
+                "Persones",
+                4
+              ]
+            ],
+            "preguntes": [
+              {
+                "text": "Quants cromos toquen a cadascú?",
+                "op": "a : b"
+              },
+              {
+                "text": "Quants cromos en té ara en Roc?",
+                "perque": "No sabem si en Roc ja en tenia abans."
+              }
+            ]
+          }
+        ],
+        "vull": {
+          "resultat": 24
+        }
+      },
+      "pistes": [
+        "Quines multiplicacions fan 24?",
+        "També pots fer-ho restant."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quina pregunta es pot respondre?",
+      "text": "Una colla fa 12 km en bicicleta cada dia.",
+      "opcions": [
+        {
+          "text": "Quants quilòmetres fan en 4 dies?",
+          "be": true,
+          "retro": "Són 4 vegades 12 quilòmetres."
+        },
+        {
+          "text": "A quina hora arriben?",
+          "retro": "No sabem a quina hora surten."
+        },
+        {
+          "text": "Quant pesa la bicicleta?",
+          "retro": "La història no parla de pesos."
+        }
+      ],
+      "pistes": [
+        "Quines dades tens?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Inventa un problema de repartir.",
+    "text": "Ha de donar 7 i s'ha de poder repartir just.",
+    "config": {
+      "eina": "inventor",
+      "histories": [
+        {
+          "nom": "L'autobús",
+          "text": "A l'autobús hi van {a} persones. A la plaça en baixen {b}.",
+          "dades": [
+            [
+              "a",
+              "Hi van",
+              34
+            ],
+            [
+              "b",
+              "Baixen",
+              12
+            ]
+          ],
+          "preguntes": [
+            {
+              "text": "Quantes persones queden?",
+              "op": "a - b"
+            },
+            {
+              "text": "Quants anys té qui condueix?",
+              "perque": "Els nombres de la història no parlen de l'edat."
+            }
+          ]
+        },
+        {
+          "nom": "Els cromos",
+          "text": "{a} cromos es reparteixen entre {b} persones. Totes en reben els mateixos.",
+          "dades": [
+            [
+              "a",
+              "Cromos",
+              24
+            ],
+            [
+              "b",
+              "Persones",
+              4
+            ]
+          ],
+          "preguntes": [
+            {
+              "text": "Quants cromos toquen a cadascú?",
+              "op": "a : b"
+            },
+            {
+              "text": "Quants cromos en té ara en Roc?",
+              "perque": "No sabem si en Roc ja en tenia abans."
+            }
+          ]
+        },
+        {
+          "nom": "El mercat",
+          "text": "La Salma compra {a} capses. A cada capsa hi ha {b} préssecs.",
+          "dades": [
+            [
+              "a",
+              "Capses",
+              5
+            ],
+            [
+              "b",
+              "Préssecs",
+              6
+            ]
+          ],
+          "preguntes": [
+            {
+              "text": "Quants préssecs compra?",
+              "op": "a × b"
+            },
+            {
+              "text": "Quant ha pagat?",
+              "perque": "No se sap el preu. Falta una dada."
+            },
+            {
+              "text": "Quants préssecs queden a la parada?",
+              "perque": "No sabem quants n'hi havia al principi."
+            }
+          ]
+        }
+      ],
+      "vull": {
+        "op": "a : b",
+        "resultat": 7
+      }
+    },
+    "pistes": [
+      "Tria la història on es reparteix.",
+      "Pensa en la taula del 7."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

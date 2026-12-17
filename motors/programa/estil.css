@@ -8,5 +8,6 @@
 .ordres{display:grid;gap:8px;margin-bottom:16px}
 .ordres li{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:6px 6px 6px 14px;background:var(--paper);border:2px solid var(--linia);border-radius:var(--radi)}
 .ordres .ara{border-color:var(--enllac);background:var(--accio-suau)}
+.voltes{margin-bottom:16px;border-style:dashed}
 .dirOrdre{display:flex;align-items:center;gap:8px;flex:1}
 @media(max-width:800px){.robotLloc{grid-template-columns:minmax(0,1fr)}}

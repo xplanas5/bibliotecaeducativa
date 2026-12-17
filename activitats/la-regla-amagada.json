@@ -1,0 +1,154 @@
+{
+  "id": "la-regla-amagada",
+  "titol": "La regla amagada",
+  "resum": "Descobreix la regla d'un patró i prediu casos molt llunyans.",
+  "paraules": "patrons regla funció taula àlgebra predicció",
+  "motor": "manipulables",
+  "icona": "maquina",
+  "area": "mates",
+  "cicle": 3,
+  "criteris": [
+    "mates.3.c4.2",
+    "mates.3.c4.3"
+  ],
+  "sabers": [
+    "mates.3.b14.1",
+    "mates.3.b14.2",
+    "mates.3.b16.2"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "Distingiu quant creix a cada pas i quant hi ha al principi. Demaneu que expliquin la regla mirant el dibuix: dues cadires per taula i una a cada punta.",
+  "explora": {
+    "consigna": "Afegeix taules i compta cadires.",
+    "text": "Quantes cadires s'hi afegeixen cada vegada?",
+    "config": {
+      "eina": "maquina",
+      "a": 2,
+      "b": 2,
+      "noms": [
+        "Taules",
+        "Cadires"
+      ]
+    },
+    "pistes": [
+      "Mira la diferència entre una fila i la següent.",
+      "Quines cadires hi són sempre, encara que afegeixis taules?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Troba la regla dels quadrats de llumins.",
+      "text": "Els quadrats van en fila i comparteixen un costat.",
+      "config": {
+        "eina": "maquina",
+        "a": 3,
+        "b": 1,
+        "noms": [
+          "Quadrats",
+          "Llumins"
+        ],
+        "exemples": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "pistes": [
+        "Quants llumins s'afegeixen per cada quadrat nou?",
+        "Mira què falta per arribar al primer nombre."
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "Quin nombre ha entrat a la màquina?",
+      "text": "La regla és × 4 + 1, i n'ha sortit 29.",
+      "resposta": 7,
+      "retro": {
+        "be": "29 - 1 = 28, i 28 : 4 = 7.",
+        "revisa": "Desfés la regla començant pel final."
+      },
+      "errors": {
+        "117": "Has aplicat la regla al 29. Cal anar enrere.",
+        "28": "Has tret l'1. Ara desfés la multiplicació per 4."
+      },
+      "pistes": [
+        "Primer treu l'1. Després desfés la multiplicació."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quina regla segueix la sèrie 3, 6, 12, 24?",
+      "opcions": [
+        {
+          "text": "Cada nombre és el doble de l'anterior",
+          "be": true,
+          "retro": "De 3 a 6, de 6 a 12 i de 12 a 24 es dobla."
+        },
+        {
+          "text": "Se suma 3 cada vegada",
+          "retro": "De 3 a 6 funciona, però de 6 a 12 no."
+        },
+        {
+          "text": "Se suma 6 cada vegada",
+          "retro": "Comprova-ho del 12 al 24."
+        }
+      ],
+      "pistes": [
+        "Una regla ha de funcionar a tots els passos."
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Troba la regla del preu del taxi.",
+      "config": {
+        "eina": "maquina",
+        "a": 2,
+        "b": 5,
+        "noms": [
+          "Quilòmetres",
+          "Euros"
+        ],
+        "exemples": [
+          1,
+          3,
+          6
+        ]
+      },
+      "pistes": [
+        "De 3 a 6 km, quant puja el preu?",
+        "Vigila: els quilòmetres no van d'un en un."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Quantes cadires caldran a l'aplec?",
+    "text": "Les taules són grans i verdes. Fan 2 metres i van en fila. Troba la regla i calcula 20 taules.",
+    "config": {
+      "eina": "maquina",
+      "a": 4,
+      "b": 2,
+      "noms": [
+        "Taules",
+        "Cadires"
+      ],
+      "exemples": [
+        1,
+        2,
+        3
+      ],
+      "demana": 20
+    },
+    "pistes": [
+      "El color i els metres no calen per trobar la regla.",
+      "Primer fes que la regla funcioni amb els tres exemples."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

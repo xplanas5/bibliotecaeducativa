@@ -1,0 +1,238 @@
+{
+  "id": "quin-taller-fem",
+  "titol": "Quin taller fem?",
+  "resum": "Recull opinions, llegeix gràfics i pren una decisió amb dades.",
+  "paraules": "dades gràfic moda freqüència enquesta decidir escala",
+  "motor": "dades",
+  "icona": "dades",
+  "area": "mates",
+  "cicle": 2,
+  "criteris": [
+    "mates.2.c5.2",
+    "mates.2.c6.1"
+  ],
+  "sabers": [
+    "mates.2.b18.2",
+    "mates.2.b18.3",
+    "mates.2.b19.1",
+    "mates.2.b19.3",
+    "mates.2.b19.4"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "Atenció a l'escala: un quadret pot valer 5 persones. Compareu el gràfic amb una decisió real de la classe i parleu de qui no ha quedat representat.",
+  "explora": {
+    "consigna": "Pregunta quin taller prefereix cadascú.",
+    "text": "Quina és l'opció que més es repeteix? Se'n diu moda.",
+    "config": {
+      "joc": "enquesta",
+      "pregunta": "Quin taller vols fer?",
+      "categories": [
+        "Ceràmica",
+        "Robòtica",
+        "Circ",
+        "Cuina"
+      ],
+      "persones": [
+        [
+          "Aya",
+          1
+        ],
+        [
+          "Bernat",
+          2
+        ],
+        [
+          "Carla",
+          1
+        ],
+        [
+          "Dídac",
+          0
+        ],
+        [
+          "Emma",
+          2
+        ],
+        [
+          "Faris",
+          1
+        ],
+        [
+          "Gal·la",
+          3
+        ],
+        [
+          "Hugo",
+          2
+        ],
+        [
+          "Ivet",
+          1
+        ],
+        [
+          "Jana",
+          0
+        ],
+        [
+          "Kofi",
+          1
+        ],
+        [
+          "Lluc",
+          3
+        ]
+      ]
+    },
+    "pistes": [
+      "Toca els noms per saber què responen.",
+      "La columna més alta és la moda."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Quantes persones han triat circ?",
+      "text": "Han votat totes les persones de l'escola.",
+      "config": {
+        "joc": "llegeix",
+        "categories": [
+          "Ceràmica",
+          "Robòtica",
+          "Circ",
+          "Cuina"
+        ],
+        "valors": [
+          3,
+          6,
+          4,
+          2
+        ],
+        "passa": 5,
+        "resposta": 20,
+        "unitat": "persones",
+        "retro": {
+          "be": "Són 4 quadrets de 5 persones.",
+          "revisa": "Mira els nombres de l'esquerra."
+        },
+        "errors": {
+          "4": "Hi ha 4 quadrets, però cada quadret val 5 persones."
+        }
+      },
+      "pistes": [
+        "Cada quadret val 5 persones."
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "Quantes persones més han triat robòtica que cuina?",
+      "text": "Robòtica té 6 quadrets i cuina en té 2. Cada quadret val 5 persones.",
+      "resposta": 20,
+      "retro": {
+        "be": "30 - 10 = 20",
+        "revisa": "Calcula primer quantes n'hi ha a cada taller."
+      },
+      "errors": {
+        "4": "4 són els quadrets. Cada un val 5 persones.",
+        "40": "Has sumat. Busca la diferència."
+      },
+      "pistes": [
+        "La diferència són 4 quadrets de 5."
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Fes el gràfic de la taula.",
+      "text": "Cada quadret val 10 visites.",
+      "config": {
+        "joc": "construeix",
+        "categories": [
+          "Dilluns",
+          "Dimarts",
+          "Dimecres"
+        ],
+        "taula": [
+          30,
+          50,
+          20
+        ],
+        "passa": 10,
+        "unitat": "visites"
+      },
+      "pistes": [
+        "Quants quadrets de 10 hi ha en 30?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quina és la moda d'aquestes edats?",
+      "text": "8, 9, 9, 8, 9, 10",
+      "opcions": [
+        {
+          "text": "9",
+          "be": true,
+          "retro": "El 9 surt tres vegades. És el que més es repeteix."
+        },
+        {
+          "text": "10",
+          "retro": "És l'edat més gran, però només surt una vegada."
+        },
+        {
+          "text": "3",
+          "retro": "3 són les vegades que surt. La moda és l'edat."
+        }
+      ],
+      "pistes": [
+        "Quin nombre es repeteix més?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Què posem al pati?",
+    "text": "Cada quadret val 5 vots. Fes el gràfic i tria la millor decisió.",
+    "config": {
+      "joc": "construeix",
+      "categories": [
+        "Arbres",
+        "Taules",
+        "Rocòdrom",
+        "Hort"
+      ],
+      "taula": [
+        35,
+        10,
+        30,
+        15
+      ],
+      "passa": 5,
+      "unitat": "vots",
+      "conclusio": {
+        "pregunta": "Només hi ha diners per a dues coses. Què diuen les dades?",
+        "opcions": [
+          {
+            "text": "Arbres i rocòdrom",
+            "be": true,
+            "retro": "Són les dues opcions amb més vots: 65 de 90."
+          },
+          {
+            "text": "Només arbres, perquè han guanyat",
+            "retro": "Es poden fer dues coses. Mira quina és la segona."
+          },
+          {
+            "text": "Taules i hort, que tenen menys vots",
+            "retro": "Les dades diuen que són les menys demanades."
+          }
+        ]
+      }
+    },
+    "pistes": [
+      "35 vots són 7 quadrets.",
+      "Quines són les dues columnes més altes?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

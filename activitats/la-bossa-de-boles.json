@@ -1,0 +1,206 @@
+{
+  "id": "la-bossa-de-boles",
+  "titol": "La bossa de boles",
+  "resum": "Omple una bossa, treu boles i descobreix què és més probable.",
+  "paraules": "atzar probabilitat possible impossible segur boles",
+  "motor": "dades",
+  "icona": "atzar",
+  "area": "mates",
+  "cicle": 2,
+  "criteris": [
+    "mates.2.c6.2",
+    "mates.2.c3.1"
+  ],
+  "sabers": [
+    "mates.2.b20.1",
+    "mates.2.b20.2"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Feu predir abans de treure boles. Amb poques tirades surten resultats sorprenents; amb moltes es veu millor la tendència. Demaneu sempre el perquè.",
+  "explora": {
+    "consigna": "Treu boles de la bossa.",
+    "text": "Surt igual si en treus 10 o si en treus 100?",
+    "config": {
+      "joc": "atzar",
+      "boles": {
+        "vermella": 5,
+        "blava": 3,
+        "groga": 1,
+        "verda": 0
+      }
+    },
+    "pistes": [
+      "Canvia les boles i torna-ho a provar.",
+      "Quina bola no sortirà mai?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "classifica",
+      "consigna": "Treus una bola sense mirar. Què pot passar?",
+      "text": "A la bossa hi ha 3 boles vermelles i 2 de blaves.",
+      "calaixos": [
+        "Impossible",
+        "Possible",
+        "Segur"
+      ],
+      "elements": [
+        {
+          "text": "Surt verda",
+          "calaix": 0,
+          "retro": "No n'hi ha cap de verda."
+        },
+        {
+          "text": "Surt blava",
+          "calaix": 1,
+          "retro": "N'hi ha, però també en pot sortir una de vermella."
+        },
+        {
+          "text": "Surt vermella o blava",
+          "calaix": 2,
+          "retro": "Totes les boles són vermelles o blaves."
+        },
+        {
+          "text": "Surt vermella",
+          "calaix": 1,
+          "retro": "N'hi ha, però també en pot sortir una de blava."
+        }
+      ],
+      "retro": {
+        "be": "Has mirat totes les boles de la bossa.",
+        "revisa": "Imagina totes les boles que poden sortir."
+      },
+      "pistes": [
+        "Quins colors hi ha a la bossa?"
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Fes que treure una bola vermella sigui segur.",
+      "config": {
+        "joc": "atzar",
+        "boles": {
+          "vermella": 1,
+          "blava": 2,
+          "groga": 1
+        },
+        "condicions": [
+          [
+            "vermella",
+            "=",
+            "total",
+            "Encara pot sortir un altre color."
+          ]
+        ],
+        "retro": "Només hi ha boles vermelles. No pot sortir res més."
+      },
+      "pistes": [
+        "Quines boles has de treure?"
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Fes que la blava sigui més probable que la vermella.",
+      "text": "La vermella ha de ser possible i la verda, impossible.",
+      "config": {
+        "joc": "atzar",
+        "boles": {
+          "vermella": 3,
+          "blava": 1,
+          "verda": 1
+        },
+        "condicions": [
+          [
+            "verda",
+            "=",
+            0,
+            "La verda ha de ser impossible. No n'hi pot haver cap."
+          ],
+          [
+            "vermella",
+            ">",
+            0,
+            "La vermella ha de ser possible."
+          ],
+          [
+            "blava",
+            ">",
+            "vermella",
+            "Hi ha d'haver més boles blaves que vermelles."
+          ]
+        ],
+        "retro": "Hi ha més boles blaves. Per això és més probable que en surti una."
+      },
+      "pistes": [
+        "Com més boles d'un color, més fàcil és que surti."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Han sortit 4 vermelles seguides. Què sortirà ara?",
+      "text": "A la bossa hi ha 5 boles vermelles i 5 de blaves.",
+      "opcions": [
+        {
+          "text": "No ho puc saber del cert",
+          "be": true,
+          "retro": "La bossa és igual que al principi. L'atzar no recorda."
+        },
+        {
+          "text": "Una blava, segur",
+          "retro": "La bola torna a la bossa. Res no és segur."
+        },
+        {
+          "text": "Una vermella, segur",
+          "retro": "És possible, però també pot sortir una blava."
+        }
+      ],
+      "pistes": [
+        "La bola torna sempre a la bossa."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Prepara la bossa per a la festa major.",
+    "text": "Posa-hi 10 boles. Vermella i blava han de ser igual de probables. La groga, possible però més difícil.",
+    "config": {
+      "joc": "atzar",
+      "boles": {
+        "vermella": 0,
+        "blava": 0,
+        "groga": 0
+      },
+      "total": 10,
+      "condicions": [
+        [
+          "groga",
+          ">",
+          0,
+          "La groga ha de ser possible."
+        ],
+        [
+          "vermella",
+          "=",
+          "blava",
+          "Vermella i blava han de tenir les mateixes boles."
+        ],
+        [
+          "groga",
+          "<",
+          "vermella",
+          "La groga ha de ser més difícil que les altres."
+        ]
+      ],
+      "retro": "Les boles iguals fan que dos colors siguin igual de probables."
+    },
+    "pistes": [
+      "Comença posant les mateixes boles vermelles i blaves.",
+      "Quantes boles queden per a la groga?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

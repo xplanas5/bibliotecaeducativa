@@ -91,7 +91,7 @@ mv-cap{display:block;background:var(--paper);border-bottom:1px solid var(--linia
 .area[aria-pressed=true]{background:var(--area);border-color:var(--area);color:#fff;font-weight:700}
 .cerca{display:flex;gap:12px;flex-wrap:wrap;align-items:end}
 .cerca label{display:grid;gap:4px;font-size:.89rem;flex:1 1 240px}
-input[type=search],input[type=number],select{min-height:var(--toc);padding:6px 14px;border:2px solid var(--linia-forta);border-radius:var(--radi);background:var(--paper);width:100%}
+input[type=search],input.camp,input[type=number],select{min-height:var(--toc);padding:6px 14px;border:2px solid var(--linia-forta);border-radius:var(--radi);background:var(--paper);width:100%}
 .recompte{padding-block:14px;font-weight:700}
 
 /* Fitxes */
@@ -177,6 +177,7 @@ label.opcio{cursor:pointer}
 .calaix{display:grid;align-content:start;gap:10px;padding:14px;min-height:150px;border:2px dashed var(--linia-forta);border-radius:var(--radi)}
 .fitxes{display:flex;flex-wrap:wrap;gap:10px}
 .omple{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.omple input{width:130px;font-size:1.2em;font-weight:700;text-align:center}
+.pas{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;max-width:460px}.pas>div{display:flex;align-items:center;gap:10px}.pas>span{flex:1 1 5rem;min-width:0}.pas output{min-width:2.5ch;text-align:center;font-weight:700}
 .nivells{display:grid;gap:10px}
 #app{min-height:100vh;display:flex;flex-direction:column}#app>main{flex:1;width:100%}
 .quatre{grid-template-columns:repeat(auto-fit,minmax(min(11rem,100%),1fr));max-width:none}

@@ -1,0 +1,166 @@
+{
+  "id": "el-comptador-de-passos",
+  "titol": "El comptador de passos",
+  "resum": "Suma i resta milers, centenes, desenes i unitats amb pocs moviments.",
+  "paraules": "nombres milers centenes desenes unitats posició 9999",
+  "motor": "manipulables",
+  "icona": "comptador",
+  "area": "mates",
+  "cicle": 2,
+  "criteris": [
+    "mates.2.c4.3"
+  ],
+  "sabers": [
+    "mates.2.b2.1",
+    "mates.2.b2.3",
+    "mates.2.b4.1",
+    "mates.2.b4.2"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "La clau és veure el patró: quan una columna passa del 9, en canvia una altra. Demaneu que diguin quines xifres canviaran abans de tocar el botó.",
+  "explora": {
+    "consigna": "Mou el comptador.",
+    "text": "Quan canvia més d'una xifra alhora?",
+    "config": {
+      "eina": "comptador",
+      "valor": 2985,
+      "ordres": [
+        1000,
+        100,
+        10,
+        1
+      ],
+      "max": 9999
+    },
+    "pistes": [
+      "Suma desenes fins que canviïn les centenes.",
+      "Les xifres que canvien queden marcades."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Ves del 1290 al 1310.",
+      "text": "Fes-ho amb dos moviments.",
+      "config": {
+        "eina": "comptador",
+        "valor": 1290,
+        "ordres": [
+          1000,
+          100,
+          10,
+          1
+        ],
+        "max": 9999,
+        "objectiu": 1310,
+        "maxMoviments": 2
+      },
+      "pistes": [
+        "Quantes desenes hi ha de diferència?"
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "Quin nombre ve just després del 5999?",
+      "resposta": 6000,
+      "retro": {
+        "be": "Les unitats, les desenes i les centenes passen del 9 al 0.",
+        "revisa": "Què passa quan afegeixes 1 a tres nous seguits?"
+      },
+      "errors": {
+        "5100": "Mira-ho bé: 5100 és més petit que 5999.",
+        "51000": "El nombre ha de tenir quatre xifres."
+      },
+      "pistes": [
+        "Prova primer amb el 99 i el 999."
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena de més petit a més gran.",
+      "elements": [
+        "2089",
+        "2098",
+        "2809",
+        "2908"
+      ],
+      "retro": {
+        "be": "Has comparat les xifres d'esquerra a dreta.",
+        "revisa": "Compara primer les centenes i després les desenes."
+      },
+      "pistes": [
+        "Tots tenen 2 milers. Mira les centenes."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quin nombre són 3 milers, 12 desenes i 4 unitats?",
+      "opcions": [
+        {
+          "text": "3124",
+          "be": true,
+          "retro": "12 desenes són 1 centena i 2 desenes."
+        },
+        {
+          "text": "3012",
+          "retro": "Falten les 4 unitats, i 12 desenes són 120."
+        },
+        {
+          "text": "31 204",
+          "retro": "12 desenes no es poden escriure tal qual en una sola columna."
+        }
+      ],
+      "pistes": [
+        "Quant valen 12 desenes?"
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Ves del 4950 al 5050 amb un sol moviment.",
+      "config": {
+        "eina": "comptador",
+        "valor": 4950,
+        "ordres": [
+          1000,
+          100,
+          10,
+          1
+        ],
+        "max": 9999,
+        "objectiu": 5050,
+        "maxMoviments": 1
+      },
+      "pistes": [
+        "Quant hi ha de diferència entre els dos nombres?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Arriba a l'objectiu de passos.",
+    "text": "Avui has fet 2460 passos i en vols fer 3260. Només tens tres moviments.",
+    "config": {
+      "eina": "comptador",
+      "valor": 2460,
+      "ordres": [
+        1000,
+        100,
+        10,
+        1
+      ],
+      "max": 9999,
+      "objectiu": 3260,
+      "maxMoviments": 3,
+      "retro": "Sumar 1000 i restar 200 és el mateix que sumar 800."
+    },
+    "pistes": [
+      "Pots passar-te i tornar enrere.",
+      "800 és gairebé 1000."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

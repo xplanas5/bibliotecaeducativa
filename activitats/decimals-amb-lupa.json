@@ -1,0 +1,165 @@
+{
+  "id": "decimals-amb-lupa",
+  "titol": "Decimals amb lupa",
+  "resum": "Suma i resta dècimes, centèsimes i mil·lèsimes sense perdre't.",
+  "paraules": "decimals dècimes centèsimes mil·lèsimes posició comparar",
+  "motor": "manipulables",
+  "icona": "comptador",
+  "area": "mates",
+  "cicle": 3,
+  "criteris": [
+    "mates.3.c5.1",
+    "mates.3.c6.1"
+  ],
+  "sabers": [
+    "mates.3.b2.3",
+    "mates.3.b2.4",
+    "mates.3.b4.1",
+    "mates.3.b4.2"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "L'error més habitual és llegir els decimals com a nombres naturals i dir que 0,65 és més gran que 0,7. Connecteu-ho amb els diners i amb les mesures en metres.",
+  "explora": {
+    "consigna": "Mou el comptador decimal.",
+    "text": "En què s'assembla al sistema de milers, centenes i desenes?",
+    "config": {
+      "eina": "comptador",
+      "valor": 2.985,
+      "ordres": [
+        1,
+        0.1,
+        0.01,
+        0.001
+      ],
+      "max": 9.999
+    },
+    "pistes": [
+      "Suma centèsimes fins que canviïn les dècimes.",
+      "Les xifres que canvien queden marcades."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Ves del 3,95 al 4,05 amb un sol moviment.",
+      "config": {
+        "eina": "comptador",
+        "valor": 3.95,
+        "ordres": [
+          1,
+          0.1,
+          0.01
+        ],
+        "max": 9.99,
+        "objectiu": 4.05,
+        "maxMoviments": 1
+      },
+      "pistes": [
+        "Quina és la diferència entre els dos nombres?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quin nombre és més gran?",
+      "opcions": [
+        {
+          "text": "0,7",
+          "be": true,
+          "retro": "0,7 són 70 centèsimes, i 0,65 en són 65."
+        },
+        {
+          "text": "0,65",
+          "retro": "Té més xifres, però només té 6 dècimes."
+        },
+        {
+          "text": "Són iguals",
+          "retro": "Compara primer les dècimes."
+        }
+      ],
+      "pistes": [
+        "Pensa-ho en diners: 0,70 € i 0,65 €."
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "Escriu el nombre: 2 unitats i 5 centèsimes.",
+      "resposta": 2.05,
+      "retro": {
+        "be": "No hi ha dècimes, i per això hi va un zero.",
+        "revisa": "Quina xifra va al lloc de les dècimes?"
+      },
+      "decimal": true,
+      "errors": {
+        "2.5": "Això són 5 dècimes. Les centèsimes van un lloc més a la dreta.",
+        "2.005": "Això són 5 mil·lèsimes."
+      },
+      "pistes": [
+        "L'ordre és: unitats, coma, dècimes, centèsimes."
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena de més petit a més gran.",
+      "elements": [
+        "0,09",
+        "0,305",
+        "0,35",
+        "0,4"
+      ],
+      "retro": {
+        "be": "Has comparat primer les dècimes i després les centèsimes.",
+        "revisa": "Escriu-los tots amb tres decimals i compara'ls."
+      },
+      "pistes": [
+        "0,4 és el mateix que 0,400."
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Ves de l'1,995 al 2,005 amb un sol moviment.",
+      "config": {
+        "eina": "comptador",
+        "valor": 1.995,
+        "ordres": [
+          1,
+          0.1,
+          0.01,
+          0.001
+        ],
+        "max": 9.999,
+        "objectiu": 2.005,
+        "maxMoviments": 1
+      },
+      "pistes": [
+        "Deu mil·lèsimes fan una unitat d'un altre ordre."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Baixa la marca de la cursa.",
+    "text": "L'Ares fa 12,48 s i vol arribar a 12,29 s. Només tens tres moviments.",
+    "config": {
+      "eina": "comptador",
+      "valor": 12.48,
+      "ordres": [
+        1,
+        0.1,
+        0.01
+      ],
+      "max": 20,
+      "objectiu": 12.29,
+      "maxMoviments": 3,
+      "retro": "Restar 0,20 i sumar 0,01 és el mateix que restar 0,19."
+    },
+    "pistes": [
+      "19 centèsimes són gairebé 2 dècimes.",
+      "Pots passar-te i tornar enrere."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

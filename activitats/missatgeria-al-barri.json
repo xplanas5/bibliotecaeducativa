@@ -1,0 +1,240 @@
+{
+  "id": "missatgeria-al-barri",
+  "titol": "Missatgeria al barri",
+  "resum": "Programa un robot missatger amb ordres que es repeteixen.",
+  "paraules": "programació bucle repetir plànol itinerari ordres",
+  "motor": "programa",
+  "icona": "programa",
+  "area": "mates",
+  "cicle": 2,
+  "criteris": [
+    "mates.2.c4.1",
+    "mates.2.c4.4"
+  ],
+  "sabers": [
+    "mates.2.b11.2",
+    "mates.2.b11.3",
+    "mates.2.b17.1"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "La novetat és repetir tot el programa. Feu buscar quin tros del camí es repeteix abans d'escriure'l. Corregir el programa és part de la feina.",
+  "explora": {
+    "consigna": "Mou el robot pel barri.",
+    "text": "Què fa el botó «Repeteix-ho tot»?",
+    "config": {
+      "cols": 6,
+      "files": 5,
+      "inici": [
+        0,
+        4
+      ],
+      "meta": [
+        5,
+        0
+      ],
+      "parets": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "dibuixParet": "casa",
+      "repeteix": 4,
+      "noms": {
+        "meta": "biblioteca",
+        "paret": "casa"
+      }
+    },
+    "pistes": [
+      "Prova «Dreta» i «Amunt», i repeteix-ho tot.",
+      "Si xoca, mira quina ordre ho ha fet."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Porta el robot a la biblioteca.",
+      "text": "Fes-ho amb dues ordres.",
+      "config": {
+        "cols": 6,
+        "files": 5,
+        "inici": [
+          0,
+          4
+        ],
+        "meta": [
+          3,
+          1
+        ],
+        "parets": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "dibuixParet": "casa",
+        "maxOrdres": 2,
+        "repeteix": 4,
+        "noms": {
+          "meta": "biblioteca",
+          "paret": "casa"
+        }
+      },
+      "pistes": [
+        "Compta les caselles fins a la biblioteca."
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "Quantes caselles avança el robot en total?",
+      "text": "El programa és: dreta × 2, amunt × 1. Tot es repeteix 2 vegades.",
+      "resposta": 6,
+      "retro": {
+        "be": "Cada volta fa 2 + 1 = 3 caselles. Dues voltes en fan 6.",
+        "revisa": "Compta una volta i després repeteix-la."
+      },
+      "errors": {
+        "3": "Aquesta és una sola volta.",
+        "5": "La repetició afecta totes les ordres."
+      },
+      "pistes": [
+        "Quantes caselles fa en una volta?"
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Puja l'escala de carrers.",
+      "text": "Fes servir dues ordres i repeteix-les.",
+      "config": {
+        "cols": 6,
+        "files": 5,
+        "inici": [
+          0,
+          4
+        ],
+        "meta": [
+          3,
+          1
+        ],
+        "parets": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "dibuixParet": "casa",
+        "maxOrdres": 2,
+        "repeteix": 4,
+        "noms": {
+          "meta": "biblioteca",
+          "paret": "casa"
+        }
+      },
+      "pistes": [
+        "Quin tros del camí es repeteix?",
+        "Fes un graó i repeteix-ho tot."
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena els passos per enviar una carta.",
+      "elements": [
+        "Escric la carta",
+        "La poso dins del sobre",
+        "Hi escric l'adreça i hi enganxo el segell",
+        "La tiro a la bústia"
+      ],
+      "retro": {
+        "be": "Cada pas prepara el següent.",
+        "revisa": "Què ha d'estar fet abans de tancar el sobre?"
+      },
+      "pistes": [
+        "Al final, la carta surt de casa."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Recull el paquet i porta'l.",
+    "text": "El robot ha de passar pel paquet. Fes-ho amb dues ordres que es repeteixin.",
+    "config": {
+      "cols": 6,
+      "files": 5,
+      "inici": [
+        0,
+        4
+      ],
+      "recull": [
+        2,
+        3
+      ],
+      "meta": [
+        4,
+        2
+      ],
+      "parets": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "dibuixParet": "casa",
+      "maxOrdres": 2,
+      "repeteix": 4,
+      "noms": {
+        "meta": "biblioteca",
+        "paret": "casa",
+        "recull": "paquet"
+      }
+    },
+    "pistes": [
+      "Mira com vas fins al paquet.",
+      "El camí del paquet a la biblioteca és igual?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

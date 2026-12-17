@@ -9,14 +9,14 @@ Fitxer generat per `scripts/genera.py`. No l'editis a mà.
 | Educació física | 0 / 15 | 0 / 15 | 0 / 15 |
 | Llengua catalana, castellana i aranès | 0 / 23 | 0 / 23 | 0 / 23 |
 | Llengua estrangera | 0 / 17 | 0 / 25 | 0 / 25 |
-| Matemàtiques | 14 / 14 | 0 / 20 | 0 / 21 |
+| Matemàtiques | 14 / 14 | 20 / 20 | 21 / 21 |
 | Educació en valors cívics i ètics | – | – | 0 / 17 |
 | Competència ciutadana | 0 / 9 | 0 / 9 | 0 / 10 |
 | Competència digital | 0 / 7 | 0 / 16 | 0 / 17 |
 | Competència emprenedora | 0 / 7 | 0 / 9 | 0 / 9 |
 | Competència personal, social i d'aprendre a aprendre | 0 / 10 | 0 / 14 | 0 / 14 |
 
-Total: 17 de 503 criteris.
+Total: 58 de 503 criteris.
 
 ## Criteris pendents
 
@@ -361,53 +361,6 @@ Total: 17 de 503 criteris.
 - `estrangera.3.c9.3` Identificar, registrar i utilitzar, de manera guiada, els progressos i dificultats d’aprenentatge de la llengua estrangera, reconeixent els aspectes que ajuden a millorar i realitzant activitats d’autoavaluació i coavaluació.
 - `estrangera.3.c10.1` Rebutjar els usos lingüístics discriminatoris i els abusos de poder a través de la paraula identificats mitjançant la reflexió grupal acompanyada sobre diferents aspectes, verbals i no verbals, que regeixen la comunicació, i tenint en compte la perspectiva de gènere.
 - `estrangera.3.c10.2` Utilitzar, amb l’acompanyament i planificació necessaris, estratègies bàsiques per a la deliberació argumentada i la gestió dialogada de conflictes, proposant solucions creatives.
-
-### Matemàtiques, cicle 2
-
-- `mates.2.c1.1` Interpretar la informació d’un problema i d’una situació de la vida quotidiana responent a les preguntes plantejades o fent noves preguntes.
-- `mates.2.c1.2` Proposar representacions matemàtiques, amb recursos manipulatius, gràfics i digitals, que ajudin en la resolució de problemes i de situacions de la vida quotidiana.
-- `mates.2.c2.1` Emprar estratègies i formes de raonament diverses per resoldre un problema i explicar-ne el procés.
-- `mates.2.c2.2` Explorar, compartir i resoldre un mateix problema a partir de diferents propostes, parlant-ne sense biaix de gènere.
-- `mates.2.c2.3` Demostrar la correcció matemàtica de les solucions d’un problema i la seva coherència en el context plantejat.
-- `mates.2.c3.1` Formular conjectures matemàtiques senzilles i investigant patrons, propietats i relacions, així com fent deduccions i comprovant-les.
-- `mates.2.c3.2` Proposar exemples de problemes i situacions, explicant com es poden resoldre raonant i argumentant en les situacions en què calgui aplicar-ho.
-- `mates.2.c3.3` Incorporar la utilització de la visualització i del raonament geomètric com a forma de raonament per entendre i gestionar la informació referida a l’espai.
-- `mates.2.c4.1` Descriure rutines i activitats senzilles que es realitzin pas a pas, en situacions de l’aula i de la vida quotidiana.
-- `mates.2.c4.2` Descompondre un problema o situació de la vida quotidiana en tasques concretes, abordant-les d’una en una per poder trobar la solució global.
-- `mates.2.c4.3` Reconèixer patrons, similituds i tendències en els problemes o situacions que es volen solucionar.
-- `mates.2.c4.4` Definir instruccions pas a pas per resoldre un problema i d’altres de similars provant i duent a terme possibles solucions amb dispositius digitals i sense.
-- `mates.2.c5.1` Realitzar connexions entre els diferents elements matemàtics valorant-ne la utilitat per raonar i fixar coneixements en un context matemàtic.
-- `mates.2.c5.2` Interpretar situacions en contextos diversos reconeixent les connexions entre les matemàtiques i la vida quotidiana en situacions en què se’n pugui fer ús.
-- `mates.2.c6.1` Reconèixer i usar llenguatge matemàtic present en el seu entorn donant-li significat.
-- `mates.2.c6.2` Explicar idees i processos matemàtics utilitzats en la resolució d’un problema o justificant la solució obtinguda de forma verbal, amb l’ajuda del gest, la representació gràfica i també la representació digital.
-- `mates.2.c7.1` Identificar les pròpies emocions en abordar nous reptes matemàtics, sent proactiu en la cerca de possibles solucions, demanant ajuda, si cal, formulant clarament la pregunta.
-- `mates.2.c7.2` Mostrar actituds positives davant de nous reptes matemàtics, com ara l’esforç i la flexibilitat, entenent l’error com una oportunitat d’aprenentatge.
-- `mates.2.c8.1` Col·laborar en el treball en equip, tant en entorn presencial com virtual, assumint-ne responsabilitats per construir coneixement matemàtic.
-- `mates.2.c8.2` Implicar-se amb el grup, amb empatia i respecte, compartint les pròpies opinions, maneres de fer, estratègies i pensaments tot escoltant i reconeixent les aportacions de les altres persones per enriquir l’aprenentatge propi i col·lectiu.
-
-### Matemàtiques, cicle 3
-
-- `mates.3.c1.1` Interpretar i reformular de forma verbal i gràfica, problemes i situacions de la vida quotidiana, responent a les preguntes plantejades o fent noves preguntes.
-- `mates.3.c1.2` Elaborar representacions matemàtiques eficaces, amb recursos manipulatius, gràfics i digitals, que portin a la resolució de problemes i de situacions de la vida quotidiana
-- `mates.3.c2.1` Seleccionar entre diferents estratègies per resoldre un problema i compartint i justificant l’estratègia seleccionada
-- `mates.3.c2.2` Compartir i obtenir possibles solucions d’un problema seleccionant d’entre diverses opcions compartides i justificant l’escollida sense biaix de gènere.
-- `mates.3.c2.3` Argumentar la correcció matemàtica de les solucions d’un problema i la seva coherència en el context plantejat generant, si escau, noves preguntes i reptes.
-- `mates.3.c3.1` Analitzar conjectures matemàtiques senzilles investigant patrons, propietats i relacions, així com fent deduccions i comprovant-les.
-- `mates.3.c3.2` Crear exemples de problemes i situacions justificant que es poden resoldre oferint els propis raonaments i arguments.
-- `mates.3.c3.3` Incorporar la utilització de la visualització i del raonament geomètric com a forma de raonament per entendre i gestionar la informació referida a l’espai.
-- `mates.3.c4.1` Descompondre un problema o situació de la vida quotidiana en tasques, abordant-les d’una en una per poder trobar la solució global, entre d’altres, amb dispositius digitals.
-- `mates.3.c4.2` Reconèixer patrons, similituds i tendències en els problemes o situacions que es volen solucionar.
-- `mates.3.c4.3` Trobar els principis que generen els patrons d’un problema, descartant les dades irrellevants tot identificant les parts més importants.
-- `mates.3.c4.4` Definir instruccions pas a pas per resoldre un problema i d’altres de similars provant i duent a terme possibles solucions amb dispositius digitals.
-- `mates.3.c5.1` Connectar diferents elements de les matemàtiques valorant-ne la utilitat per relacionar i ampliar coneixements en un context matemàtic.
-- `mates.3.c5.2` Utilitzar les connexions entre les matemàtiques i altres àrees i també entre les matemàtiques i situacions de contextos no matemàtics en què se’n pugui fer ús, desenvolupant la capacitat crítica, creativa i innovadora.
-- `mates.3.c6.1` Interpretar i usar llenguatge matemàtic adequat donant-li significat.
-- `mates.3.c6.2` Representar conceptes, procediments i resultats matemàtics utilitzant diferents eines i formes de representació, inclosa la digital, per visualitzar idees i estructurar processos matemàtics.
-- `mates.3.c6.3` Explicar idees i processos matemàtics utilitzats en la resolució d’un problema o argumentant la solució obtinguda de forma verbal, amb l’ajuda del gest, la representació gràfica i també la representació digital.
-- `mates.3.c7.1` Regular les pròpies emocions i desenvolupar l’autoconfiança per abordar nous reptes matemàtics, identificant les pròpies fortaleses i superant les debilitats.
-- `mates.3.c7.2` Mantenir actituds positives davant de nous reptes matemàtics, com ara la perseverança i la flexibilitat, entenent l’error com una oportunitat d’aprenentatge.
-- `mates.3.c8.1` Col·laborar i aportar estratègies i raonaments matemàtics en el treball en equip, tant en entorn presencial com virtual, construint coneixement matemàtic de manera conjunta.
-- `mates.3.c8.2` Equilibrar les necessitats personals amb les del grup, des de l’empatia i el respecte, reconeixent la diversitat i el valor de les aportacions de les altres persones per generar nou aprenentatge matemàtic, tant individual com col·lectiu.
 
 ### Educació en valors cívics i ètics, cicle 3
 

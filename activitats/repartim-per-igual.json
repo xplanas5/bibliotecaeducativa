@@ -1,0 +1,172 @@
+{
+  "id": "repartim-per-igual",
+  "titol": "Repartim per igual",
+  "resum": "Mou valors i descobreix què volen dir mitjana, mediana i moda.",
+  "paraules": "mitjana mediana moda estadística dades repartir",
+  "motor": "dades",
+  "icona": "dades",
+  "area": "mates",
+  "cicle": 3,
+  "criteris": [
+    "mates.3.c6.3",
+    "mates.3.c1.1"
+  ],
+  "sabers": [
+    "mates.3.b18.3",
+    "mates.3.b19.3",
+    "mates.3.b19.4"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "Presenteu la mitjana com un repartiment igual, abans que com una fórmula. Pregunteu què passa quan hi ha un valor molt diferent dels altres i quina mesura el representa millor.",
+  "explora": {
+    "consigna": "Canvia els llibres que ha llegit cadascú.",
+    "text": "Què passa amb la mitjana i la mediana si algú llegeix moltíssim?",
+    "config": {
+      "joc": "mitjana",
+      "noms": [
+        "Ona",
+        "Amir",
+        "Clara",
+        "Jan",
+        "Fatou"
+      ],
+      "valors": [
+        3,
+        4,
+        4,
+        5,
+        4
+      ],
+      "max": 20,
+      "unitat": "llibres"
+    },
+    "pistes": [
+      "Posa 19 llibres a una sola persona.",
+      "La mediana és el valor del mig quan els ordenes."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "omple",
+      "consigna": "Quina és la mitjana?",
+      "text": "En tres partits, l'equip ha fet 4, 9 i 5 punts.",
+      "resposta": 6,
+      "retro": {
+        "be": "4 + 9 + 5 = 18, i 18 : 3 = 6.",
+        "revisa": "Ajunta-ho tot i reparteix-ho entre tres."
+      },
+      "errors": {
+        "18": "Aquest és el total. Ara reparteix-lo entre 3 partits.",
+        "5": "Aquesta és la mediana. Es demana la mitjana."
+      },
+      "pistes": [
+        "Quant sumen els tres valors?"
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "Quina és la mediana d'aquests nombres?",
+      "text": "8, 2, 30, 7, 5",
+      "resposta": 7,
+      "retro": {
+        "be": "Ordenats són 2, 5, 7, 8 i 30. El del mig és el 7.",
+        "revisa": "Ordena'ls primer i busca el del mig."
+      },
+      "errors": {
+        "30": "És el del mig tal com estan escrits. Primer ordena'ls."
+      },
+      "pistes": [
+        "N'hi ha cinc. El tercer és el del mig."
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Fes que la mitjana sigui 5.",
+      "text": "Canvia els quilòmetres caminats cada dia.",
+      "config": {
+        "joc": "mitjana",
+        "noms": [
+          "Dilluns",
+          "Dimarts",
+          "Dimecres",
+          "Dijous"
+        ],
+        "valors": [
+          2,
+          3,
+          4,
+          3
+        ],
+        "max": 12,
+        "unitat": "km",
+        "objectiu": {
+          "mitjana": 5
+        }
+      },
+      "pistes": [
+        "Quant han de sumar 4 dies amb mitjana 5?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quina frase explica millor aquestes dades?",
+      "text": "Minuts per arribar a l'escola: 10, 10, 8, 12 i 90.",
+      "opcions": [
+        {
+          "text": "La majoria fa uns 10 minuts. N'hi ha un que en fa molts més",
+          "be": true,
+          "retro": "La mitjana és 26, però només per culpa d'un valor."
+        },
+        {
+          "text": "Tothom triga uns 26 minuts",
+          "retro": "És la mitjana, però ningú no triga 26 minuts."
+        },
+        {
+          "text": "Tothom triga 90 minuts",
+          "retro": "Només hi triga una persona."
+        }
+      ],
+      "pistes": [
+        "Mira cada dada, no només la mitjana."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Inventa els resultats d'un equip.",
+    "text": "La mitjana ha de ser 6, la mediana 5 i el valor més gran 12.",
+    "config": {
+      "joc": "mitjana",
+      "noms": [
+        "Partit 1",
+        "Partit 2",
+        "Partit 3",
+        "Partit 4",
+        "Partit 5"
+      ],
+      "valors": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max": 15,
+      "unitat": "punts",
+      "objectiu": {
+        "mitjana": 6,
+        "mediana": 5,
+        "maxim": 12
+      }
+    },
+    "pistes": [
+      "Cinc partits amb mitjana 6 sumen 30.",
+      "Posa primer el 12 i el 5. Què falta per repartir?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

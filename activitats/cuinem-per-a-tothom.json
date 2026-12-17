@@ -1,0 +1,203 @@
+{
+  "id": "cuinem-per-a-tothom",
+  "titol": "Cuinem per a tothom",
+  "resum": "Adapta una recepta a més persones i descobreix què és proporcional.",
+  "paraules": "proporcionalitat recepta doble meitat regla quantitats",
+  "motor": "problemes",
+  "icona": "recepta",
+  "area": "mates",
+  "cicle": 3,
+  "criteris": [
+    "mates.3.c2.3",
+    "mates.3.c5.2"
+  ],
+  "sabers": [
+    "mates.3.b3.5",
+    "mates.3.b5.1",
+    "mates.3.b5.2"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "Hi ha una trampa volguda: el temps de forn no depèn de les persones. Contrasteu el raonament additiu, sumar 4 a tot, amb el multiplicatiu. Si podeu, feu la recepta de debò.",
+  "explora": {
+    "consigna": "Canvia el nombre de persones.",
+    "text": "Quina quantitat no canvia? Per què?",
+    "config": {
+      "eina": "recepta",
+      "base": 4,
+      "ingredients": [
+        {
+          "nom": "Farina",
+          "quant": 200,
+          "unitat": "g"
+        },
+        {
+          "nom": "Ous",
+          "quant": 2,
+          "unitat": "ous"
+        },
+        {
+          "nom": "Temps de forn",
+          "quant": 25,
+          "unitat": "min",
+          "fix": true
+        }
+      ]
+    },
+    "pistes": [
+      "Prova 2, 4 i 8 persones.",
+      "Si hi ha el doble de persones, què passa amb la farina?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Fes la recepta per a 8 persones.",
+      "text": "És un hummus per a 4 persones.",
+      "config": {
+        "eina": "recepta",
+        "base": 4,
+        "persones": 8,
+        "ingredients": [
+          {
+            "nom": "Cigrons",
+            "quant": 300,
+            "unitat": "g"
+          },
+          {
+            "nom": "Llimones",
+            "quant": 1,
+            "unitat": "llimones"
+          }
+        ],
+        "retro": "8 és el doble de 4. Per això tot es multiplica per 2."
+      },
+      "pistes": [
+        "Quantes vegades hi cap el 4 dins del 8?"
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "3 kg de taronges valen 6 €. Quant en valen 5 kg?",
+      "resposta": 10,
+      "retro": {
+        "be": "Cada quilo val 2 €, i 5 × 2 = 10.",
+        "revisa": "Calcula primer el preu d'un quilo."
+      },
+      "despres": "€",
+      "errors": {
+        "8": "Has sumat 2 perquè hi ha 2 kg més. Però cada quilo val 2 €.",
+        "30": "Has multiplicat 5 per 6. 6 € és el preu de 3 kg."
+      },
+      "pistes": [
+        "Quant val 1 kg?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Si es fa el doble, l'altra quantitat també es dobla?",
+      "calaixos": [
+        "Sí, és proporcional",
+        "No ho és"
+      ],
+      "elements": [
+        {
+          "text": "Litres de benzina i preu",
+          "calaix": 0,
+          "retro": "El doble de litres costa el doble."
+        },
+        {
+          "text": "Edat i alçada",
+          "calaix": 1,
+          "retro": "Amb 20 anys no fas el doble que amb 10."
+        },
+        {
+          "text": "Persones que canten i durada de la cançó",
+          "calaix": 1,
+          "retro": "La cançó dura igual amb més veus."
+        },
+        {
+          "text": "Metres de corda i pes de la corda",
+          "calaix": 0,
+          "retro": "El doble de corda pesa el doble."
+        }
+      ],
+      "retro": {
+        "be": "Has comprovat què passa quan es dobla.",
+        "revisa": "Imagina un cas concret i dobla'l."
+      },
+      "pistes": [
+        "Posa-hi nombres i mira si té sentit."
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Ara per a 6 persones.",
+      "text": "És un arròs per a 4 persones.",
+      "config": {
+        "eina": "recepta",
+        "base": 4,
+        "persones": 6,
+        "ingredients": [
+          {
+            "nom": "Arròs",
+            "quant": 400,
+            "unitat": "g"
+          },
+          {
+            "nom": "Brou",
+            "quant": 1,
+            "unitat": "litres"
+          }
+        ],
+        "retro": "6 persones són 4 i la meitat de 4."
+      },
+      "pistes": [
+        "Calcula quant cal per a 2 persones.",
+        "Pots escriure decimals amb coma."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Fes coca per a 10 persones.",
+    "text": "La recepta és per a 4. Compte: potser no tot canvia.",
+    "config": {
+      "eina": "recepta",
+      "base": 4,
+      "persones": 10,
+      "ingredients": [
+        {
+          "nom": "Farina",
+          "quant": 300,
+          "unitat": "g"
+        },
+        {
+          "nom": "Ous",
+          "quant": 2,
+          "unitat": "ous"
+        },
+        {
+          "nom": "Oli",
+          "quant": 60,
+          "unitat": "ml"
+        },
+        {
+          "nom": "Temperatura del forn",
+          "quant": 180,
+          "unitat": "graus",
+          "fix": true
+        }
+      ],
+      "retro": "Els ingredients es multipliquen per 2,5. La temperatura del forn és la mateixa."
+    },
+    "pistes": [
+      "Calcula-ho per a 2 persones i després per a 10.",
+      "Si poses el forn més calent, la coca es crema."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

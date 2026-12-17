@@ -1,0 +1,136 @@
+{
+  "id": "mateixa-area-altra-tanca",
+  "titol": "Mateixa àrea, una altra tanca",
+  "resum": "Investiga si dues figures iguals d'àrea tenen el mateix perímetre.",
+  "paraules": "àrea perímetre conjectura figures contraexemple",
+  "motor": "manipulables",
+  "icona": "quadricula",
+  "area": "mates",
+  "cicle": 3,
+  "criteris": [
+    "mates.3.c3.1",
+    "mates.3.c3.3"
+  ],
+  "sabers": [
+    "mates.3.b10.4",
+    "mates.3.b13.1",
+    "mates.3.b13.2"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "Treballeu la idea de contraexemple: un sol cas que falla és prou per descartar una conjectura. Feu-los escriure la seva conjectura abans d'explorar.",
+  "explora": {
+    "consigna": "Dibuixa figures i compara-les.",
+    "text": "Conjectura: més àrea vol dir més perímetre. És sempre cert?",
+    "config": {
+      "eina": "quadricula",
+      "forma": "lliure",
+      "files": 6,
+      "cols": 8
+    },
+    "pistes": [
+      "Fes una fila de 5 caselles i un quadrat de 9.",
+      "Busca un cas que falli."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Fes 6 caselles amb perímetre 14.",
+      "config": {
+        "eina": "quadricula",
+        "forma": "lliure",
+        "files": 6,
+        "cols": 8,
+        "objectiu": {
+          "area": 6,
+          "perimetre": 14
+        }
+      },
+      "pistes": [
+        "Evita els blocs de 2 × 2."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "«Si dues figures tenen la mateixa àrea, tenen el mateix perímetre.» És cert?",
+      "opcions": [
+        {
+          "text": "No: 1 × 6 i 2 × 3 ho desmenteixen",
+          "be": true,
+          "retro": "Tenen àrea 6, però perímetres 14 i 10. Un cas n'hi ha prou."
+        },
+        {
+          "text": "Sí, sempre",
+          "retro": "Compara un rectangle d'1 × 6 amb un de 2 × 3."
+        },
+        {
+          "text": "No es pot saber",
+          "retro": "Sí que es pot: busca un cas que falli."
+        }
+      ],
+      "pistes": [
+        "Dibuixa dues figures de 6 caselles."
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "Quina àrea té la terrassa?",
+      "text": "És un rectangle de 6 × 4 m. A una cantonada hi falta un quadrat de 2 × 2 m.",
+      "resposta": 20,
+      "retro": {
+        "be": "6 × 4 = 24, i 24 - 4 = 20.",
+        "revisa": "Calcula el rectangle sencer i treu-ne el tros que falta."
+      },
+      "despres": "m²",
+      "errors": {
+        "24": "Aquest és el rectangle sencer. Hi falta un tros.",
+        "22": "El tros que falta fa 2 × 2 = 4 m²."
+      },
+      "pistes": [
+        "El tros que falta fa 2 × 2 m."
+      ]
+    },
+    {
+      "tipus": "omple",
+      "consigna": "I quin és el perímetre d'aquesta terrassa?",
+      "text": "És la mateixa: 6 × 4 m, sense un quadrat de 2 × 2 m a la cantonada.",
+      "resposta": 20,
+      "retro": {
+        "be": "És igual que el del rectangle sencer: 6 + 4 + 6 + 4.",
+        "revisa": "Dibuixa-la i suma tots els costats, també els dos nous."
+      },
+      "despres": "m",
+      "errors": {
+        "16": "Has restat el tros. Però apareixen dos costats nous."
+      },
+      "pistes": [
+        "Els costats nous substitueixen els que falten."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Fes el corral més gran.",
+    "text": "Tens 16 costats de tanca, ni més ni menys. Busca l'àrea més gran.",
+    "config": {
+      "eina": "quadricula",
+      "forma": "lliure",
+      "files": 6,
+      "cols": 8,
+      "objectiu": {
+        "area": 16,
+        "perimetre": 16,
+        "maxima": true
+      }
+    },
+    "pistes": [
+      "Prova els rectangles d'1 × 7, 2 × 6 i 3 × 5.",
+      "Com canvia l'àrea quan els costats s'assemblen més?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}
