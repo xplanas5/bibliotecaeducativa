@@ -23,7 +23,7 @@ try {
 }
 
 function inicia(act, fitxa, nomArea, motor) {
-  document.title = `${act.titol} · Mapa Viu`;
+  document.title = `${act.titol} · Biblioteca Educativa`;
   document.body.dataset.cicle = act.cicle;
   document.body.dataset.area = act.area;
   document.head.append(h("link", { rel: "stylesheet", href: `motors/${act.motor}/estil.css` }));

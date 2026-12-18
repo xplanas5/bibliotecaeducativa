@@ -129,7 +129,7 @@ customElements.define("mv-cap", class extends HTMLElement {
       s("circle", { cx: 7, cy: 25, r: 3.5, fill: "#8FC79A" }), s("circle", { cx: 27, cy: 9, r: 4.5, fill: "#F2B84B" }));
     this.append(h("a", { class: "salt", href: "#principal" }, "Ves al contingut"),
       h("header", { class: "cont cap" },
-        h("a", { class: "marca", href: "index.html" }, logo, "Mapa Viu"),
+        h("a", { class: "marca", href: "index.html" }, logo, "Biblioteca Educativa"),
         h("nav", { class: "nav", "aria-label": "Principal" },
           enllac("activitats", "index.html", "graella", "Activitats"),
           enllac("mapa", "mapa.html", "mapa", "Mapa curricular"),

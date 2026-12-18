@@ -1,4 +1,4 @@
-# Mapa Viu
+# Biblioteca Educativa
 
 Activitats interactives de simulació i pràctica per a les competències de primària a Catalunya.
 Gratuïtes, sense publicitat i sense recollir dades de l'alumnat. **Versió de prova.**

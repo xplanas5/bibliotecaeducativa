@@ -27,7 +27,7 @@ customElements.define("mv-fitxa", class extends HTMLElement {
 if (nomesPreferits) {
   $("portada").hidden = $("filtres").hidden = true;
   $("titolPreferits").hidden = false;
-  document.title = "Preferits · Mapa Viu";
+  document.title = "Preferits · Biblioteca Educativa";
   const c = document.querySelector("mv-cap");
   c.replaceChildren(); c.setAttribute("pagina", "preferits"); c.connectedCallback();
   c.querySelector(".cap").append(botoLectura());

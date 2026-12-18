@@ -64,7 +64,7 @@ svg{display:block}
 mv-cap{display:block;background:var(--paper);border-bottom:1px solid var(--linia)}
 .cap{display:flex;align-items:center;gap:8px 24px;flex-wrap:wrap;min-height:68px;padding-block:8px}
 .marca{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.17rem;color:var(--tinta);text-decoration:none;margin-right:auto}
-.marca svg{width:34px;height:34px}
+.marca svg{width:34px;height:34px;flex-shrink:0}
 .nav{display:flex;gap:4px;flex-wrap:wrap}
 .nav a{display:flex;align-items:center;gap:8px;min-height:var(--toc);padding:0 14px;border-radius:var(--radi);color:var(--tinta);text-decoration:none}
 .nav a:hover{background:var(--fons)}
