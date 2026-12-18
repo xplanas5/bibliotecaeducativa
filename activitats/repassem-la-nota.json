@@ -1,0 +1,179 @@
+{
+  "id": "repassem-la-nota",
+  "titol": "Repassem la nota",
+  "resum": "Busca els errors de la nota i corregeix-los.",
+  "paraules": "revisar escriure errors majúscula punt ortografia",
+  "motor": "paraules",
+  "icona": "llengua",
+  "area": "llengua",
+  "cicle": 1,
+  "criteris": [
+    "llengua.1.c9.2",
+    "llengua.1.c5.2"
+  ],
+  "sabers": [
+    "llengua.1.b4.3",
+    "llengua.1.b4.5",
+    "llengua.1.b7.3"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "Feu servir les paraules majúscula, punt i lletra. Demaneu sempre per què una paraula està malament. Acabeu revisant en parella un text propi amb la mateixa llista.",
+  "explora": {
+    "consigna": "Busca errors.",
+    "text": "Toca les paraules que creguis que estan malament.",
+    "config": {
+      "eina": "revisa",
+      "text": "ola, mama. avui vinc tard.",
+      "errors": [
+        {
+          "mot": "ola,",
+          "opcions": [
+            "Hola,",
+            "Ola,"
+          ],
+          "bona": 0,
+          "motiu": "Hola porta hac i majúscula al principi."
+        },
+        {
+          "mot": "avui",
+          "opcions": [
+            "Avui",
+            "Abui"
+          ],
+          "bona": 0,
+          "motiu": "Després de punt, majúscula."
+        }
+      ]
+    },
+    "pistes": [
+      "Mira el principi de cada frase."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Corregeix la nota.",
+      "config": {
+        "eina": "revisa",
+        "text": "La Marta té un gos. el gos és negre",
+        "errors": [
+          {
+            "mot": "el",
+            "opcions": [
+              "El",
+              "Él"
+            ],
+            "bona": 0,
+            "motiu": "Després de punt, majúscula."
+          },
+          {
+            "mot": "negre",
+            "opcions": [
+              "negre.",
+              "Negre"
+            ],
+            "bona": 0,
+            "motiu": "Al final de la frase cal punt."
+          }
+        ],
+        "retro": "Ara la nota està ben escrita."
+      },
+      "pistes": [
+        "Mira els punts."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Què has de mirar quan repasses?",
+      "opcions": [
+        {
+          "text": "Majúscules, punts i lletres",
+          "be": true,
+          "retro": "Són les coses que repassem."
+        },
+        {
+          "text": "Només si és bonic",
+          "retro": "També cal que estigui ben escrit."
+        },
+        {
+          "text": "Res, ja està bé",
+          "retro": "Repassar sempre ajuda."
+        }
+      ],
+      "pistes": [
+        "Què hi ha al principi de la frase?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Com comença?",
+      "calaixos": [
+        "Amb majúscula",
+        "Amb minúscula"
+      ],
+      "elements": [
+        {
+          "text": "El nom d'una persona",
+          "calaix": 0,
+          "retro": "Els noms porten majúscula."
+        },
+        {
+          "text": "El principi d'una frase",
+          "calaix": 0,
+          "retro": "Sempre amb majúscula."
+        },
+        {
+          "text": "Una paraula del mig",
+          "calaix": 1,
+          "retro": "Al mig, minúscula."
+        }
+      ],
+      "retro": {
+        "be": "Ja saps on van les majúscules.",
+        "revisa": "És un nom o un principi?"
+      },
+      "pistes": [
+        "La Laia, amb majúscula?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "La nota per a la mestra.",
+    "text": "En Pau ha escrit una nota. Corregeix-la.",
+    "config": {
+      "eina": "revisa",
+      "text": "Bon dia. dema porto la tortuga a laescola.",
+      "errors": [
+        {
+          "mot": "dema",
+          "opcions": [
+            "Demà",
+            "Dema"
+          ],
+          "bona": 0,
+          "motiu": "Després de punt, majúscula. I demà porta accent."
+        },
+        {
+          "mot": "laescola.",
+          "opcions": [
+            "l'escola.",
+            "la escola."
+          ],
+          "bona": 0,
+          "motiu": "Escola comença amb vocal: s'escriu l'escola, amb apòstrof."
+        }
+      ],
+      "retro": "Ara la nota està ben escrita."
+    },
+    "pistes": [
+      "Mira després del punt.",
+      "Escola comença amb vocal."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

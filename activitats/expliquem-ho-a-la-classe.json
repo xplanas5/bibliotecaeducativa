@@ -1,0 +1,157 @@
+{
+  "id": "expliquem-ho-a-la-classe",
+  "titol": "Expliquem-ho a la classe",
+  "resum": "En equip, prepareu i expliqueu en veu alta el que heu après.",
+  "paraules": "parlar explicar exposició oral equip mural",
+  "motor": "quadern",
+  "icona": "quadern",
+  "area": "llengua",
+  "cicle": 1,
+  "criteris": [
+    "llengua.1.c3.1",
+    "llengua.1.c6.2"
+  ],
+  "sabers": [
+    "llengua.1.b2.1",
+    "llengua.1.b2.7",
+    "llengua.1.b5.3"
+  ],
+  "cobertura": "suport",
+  "durada": 45,
+  "estat": "esborrany",
+  "docent": "Doneu una pauta molt curta: què vam fer, què hem après i una cosa que ens ha sorprès. No avalueu la timidesa: qui ho necessiti pot explicar-ho amb un dibuix o en un grup petit.",
+  "explora": {
+    "consigna": "Repartiu-vos les feines.",
+    "text": "Cada persona en fa una part.",
+    "config": {
+      "joc": "rols",
+      "material": "un full gran, colors i el que heu après.",
+      "rols": [
+        {
+          "nom": "Qui comença",
+          "fa": [
+            "Diu el tema.",
+            "Mira el públic."
+          ]
+        },
+        {
+          "nom": "Qui ensenya",
+          "fa": [
+            "Ensenya el dibuix.",
+            "Explica què es veu."
+          ]
+        },
+        {
+          "nom": "Qui acaba",
+          "fa": [
+            "Diu què us ha agradat.",
+            "Dona les gràcies."
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Assageu abans."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena l'explicació.",
+      "elements": [
+        "Avui us expliquem les abelles",
+        "Fan mel amb les flors",
+        "Viuen juntes al rusc",
+        "Gràcies per escoltar!"
+      ],
+      "retro": {
+        "be": "Principi, explicació i final.",
+        "revisa": "Com comences?"
+      },
+      "pistes": [
+        "Primer, el tema."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Com parles quan expliques?",
+      "opcions": [
+        {
+          "text": "Fort i a poc a poc",
+          "be": true,
+          "retro": "Així tothom t'entén."
+        },
+        {
+          "text": "Molt de pressa",
+          "retro": "No t'entendrien."
+        },
+        {
+          "text": "D'esquena al públic",
+          "retro": "Cal mirar qui t'escolta."
+        }
+      ],
+      "pistes": [
+        "Com t'agrada escoltar?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Has fet servir un dibuix d'un llibre. Què dius?",
+      "opcions": [
+        {
+          "text": "D'on l'has tret",
+          "be": true,
+          "retro": "Així respectes qui l'ha fet."
+        },
+        {
+          "text": "Que l'has fet tu",
+          "retro": "No seria veritat."
+        },
+        {
+          "text": "Res",
+          "retro": "Cal dir d'on ve."
+        }
+      ],
+      "pistes": [
+        "Qui ha fet el dibuix?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Feu dues explicacions.",
+    "text": "Assageu, expliqueu i milloreu.",
+    "config": {
+      "joc": "passos",
+      "passos": [
+        "Trieu què explicareu.",
+        "Feu el mural.",
+        "Assageu en veu alta.",
+        "Expliqueu-ho a un altre grup.",
+        "Milloreu una cosa i torneu-ho a explicar."
+      ],
+      "registre": {
+        "titol": "Les nostres explicacions",
+        "files": [
+          "Primera vegada",
+          "Segona vegada"
+        ],
+        "columnes": [
+          "Idees explicades",
+          "Preguntes del públic"
+        ]
+      },
+      "retro": {
+        "iguals": "Heu dit el mateix nombre d'idees. Què heu millorat?",
+        "diferents": "Ha canviat! Què ha anat millor?"
+      }
+    },
+    "pistes": [
+      "Parleu fort i a poc a poc.",
+      "Mireu el públic."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

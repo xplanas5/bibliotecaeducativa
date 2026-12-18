@@ -1,0 +1,120 @@
+{
+  "id": "llegeixo-en-veu-alta",
+  "titol": "Llegeixo en veu alta",
+  "resum": "Prepara un text per llegir-lo en veu alta amb bon ritme.",
+  "paraules": "llegir veu alta fluïdesa entonació pauses",
+  "motor": "paraules",
+  "icona": "llengua",
+  "area": "llengua",
+  "cicle": 2,
+  "criteris": [
+    "llengua.2.c4.1"
+  ],
+  "sabers": [
+    "llengua.2.b3.1",
+    "llengua.2.b7.3",
+    "llengua.2.b7.5"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "Una pausa entre grups de sentit també és bona encara que no hi hagi signe: el text ja n'indica algunes amb barra. Feu lectures repetides en parella, mai cronometrades en públic.",
+  "explora": {
+    "consigna": "Llegeix amb mi.",
+    "text": "Segueix el tros il·luminat en veu alta.",
+    "config": {
+      "eina": "pausa",
+      "text": "Quan va sonar el timbre, tots els infants van córrer cap al pati. La Fàtima, que era la més ràpida, | va arribar primer a la porteria. Qui la podria atrapar?"
+    },
+    "pistes": [
+      "Llegeix-lo dues vegades.",
+      "Puja la veu a la pregunta."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Marca les pauses.",
+      "config": {
+        "eina": "pausa",
+        "text": "El bosc era fosc, fred i silenciós. De sobte, un mussol va xiular.",
+        "retro": "Has respectat totes les comes i els punts."
+      },
+      "pistes": [
+        "Busca els signes de puntuació."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Com llegeixes «Quina por!»?",
+      "opcions": [
+        {
+          "text": "Amb força, com una exclamació",
+          "be": true,
+          "retro": "El signe d'exclamació demana emoció."
+        },
+        {
+          "text": "Pujant al final, com una pregunta",
+          "retro": "No és una pregunta."
+        },
+        {
+          "text": "Sense cap emoció",
+          "retro": "El signe diu que hi ha emoció."
+        }
+      ],
+      "pistes": [
+        "Quin signe hi ha?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Quin tipus de frase és?",
+      "calaixos": [
+        "Pregunta",
+        "Exclamació",
+        "Afirmació"
+      ],
+      "elements": [
+        {
+          "text": "Vens al cinema?",
+          "calaix": 0,
+          "retro": "Demana una resposta."
+        },
+        {
+          "text": "Quin goig!",
+          "calaix": 1,
+          "retro": "Expressa una emoció."
+        },
+        {
+          "text": "Demà plourà.",
+          "calaix": 2,
+          "retro": "Diu una informació."
+        }
+      ],
+      "retro": {
+        "be": "Cada tipus de frase es llegeix diferent.",
+        "revisa": "Mira el signe del final."
+      },
+      "pistes": [
+        "Hi ha interrogant?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "El conte per a primer.",
+    "text": "Prepara la lectura que faràs als petits.",
+    "config": {
+      "eina": "pausa",
+      "text": "Hi havia una vegada un drac que tenia por de la foscor. Cada nit, | abans de dormir, encenia una espelma. Però una nit, | l'espelma es va apagar.",
+      "retro": "Text preparat! Ara llegeix-lo amb calma i mirant els petits."
+    },
+    "pistes": [
+      "Les barres ja marquen algunes pauses.",
+      "Respecta cada coma."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

@@ -1,0 +1,426 @@
+{
+  "id": "laboratori-de-frases",
+  "titol": "Laboratori de frases",
+  "resum": "Manipula frases, formula hipòtesis i descobreix les regles de la concordança.",
+  "paraules": "gramàtica concordança subjecte verb hipòtesi passat perifràstic",
+  "motor": "paraules",
+  "icona": "llengua",
+  "area": "llengua",
+  "cicle": 3,
+  "criteris": [
+    "llengua.3.c9.1"
+  ],
+  "sabers": [
+    "llengua.3.b7.7",
+    "llengua.3.b7.4",
+    "llengua.3.b7.6"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Proposeu una hipòtesi abans de manipular: «si canvio el subjecte, canvia el verb però no el complement». Busqueu-ne contraexemples. «Vosaltres» no marca gènere: tant «cansats» com «cansades» són correctes.",
+  "explora": {
+    "consigna": "Experimenta amb la frase.",
+    "text": "Formula una hipòtesi: què canvia si canvio el subjecte?",
+    "config": {
+      "eina": "frase",
+      "caselles": [
+        {
+          "nom": "Subjecte",
+          "opcions": [
+            {
+              "text": "Jo",
+              "p": 1,
+              "n": "s"
+            },
+            {
+              "text": "Tu",
+              "p": 2,
+              "n": "s"
+            },
+            {
+              "text": "L'Íker",
+              "p": 3,
+              "n": "s",
+              "g": "m"
+            },
+            {
+              "text": "Vosaltres",
+              "p": 2,
+              "n": "p"
+            },
+            {
+              "text": "Les germanes",
+              "p": 3,
+              "n": "p",
+              "g": "f"
+            }
+          ]
+        },
+        {
+          "nom": "Verb",
+          "opcions": [
+            {
+              "text": "vaig arribar",
+              "p": 1,
+              "n": "s"
+            },
+            {
+              "text": "vas arribar",
+              "p": 2,
+              "n": "s"
+            },
+            {
+              "text": "va arribar",
+              "p": 3,
+              "n": "s"
+            },
+            {
+              "text": "vau arribar",
+              "p": 2,
+              "n": "p"
+            },
+            {
+              "text": "van arribar",
+              "p": 3,
+              "n": "p"
+            }
+          ]
+        },
+        {
+          "nom": "Com?",
+          "opcions": [
+            {
+              "text": "cansat",
+              "g": "m",
+              "n": "s"
+            },
+            {
+              "text": "cansada",
+              "g": "f",
+              "n": "s"
+            },
+            {
+              "text": "cansats",
+              "g": "m",
+              "n": "p"
+            },
+            {
+              "text": "cansades",
+              "g": "f",
+              "n": "p"
+            }
+          ]
+        }
+      ],
+      "final": " a casa.",
+      "inici": [
+        2,
+        2,
+        0
+      ]
+    },
+    "pistes": [
+      "Canvia «L'Íker» per «Les germanes».",
+      "Què passa amb l'adjectiu?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Posa la frase en segona persona del plural.",
+      "config": {
+        "eina": "frase",
+        "caselles": [
+          {
+            "nom": "Subjecte",
+            "opcions": [
+              {
+                "text": "Jo",
+                "p": 1,
+                "n": "s"
+              },
+              {
+                "text": "Tu",
+                "p": 2,
+                "n": "s"
+              },
+              {
+                "text": "L'Íker",
+                "p": 3,
+                "n": "s",
+                "g": "m"
+              },
+              {
+                "text": "Vosaltres",
+                "p": 2,
+                "n": "p"
+              },
+              {
+                "text": "Les germanes",
+                "p": 3,
+                "n": "p",
+                "g": "f"
+              }
+            ]
+          },
+          {
+            "nom": "Verb",
+            "opcions": [
+              {
+                "text": "vaig arribar",
+                "p": 1,
+                "n": "s"
+              },
+              {
+                "text": "vas arribar",
+                "p": 2,
+                "n": "s"
+              },
+              {
+                "text": "va arribar",
+                "p": 3,
+                "n": "s"
+              },
+              {
+                "text": "vau arribar",
+                "p": 2,
+                "n": "p"
+              },
+              {
+                "text": "van arribar",
+                "p": 3,
+                "n": "p"
+              }
+            ]
+          },
+          {
+            "nom": "Com?",
+            "opcions": [
+              {
+                "text": "cansat",
+                "g": "m",
+                "n": "s"
+              },
+              {
+                "text": "cansada",
+                "g": "f",
+                "n": "s"
+              },
+              {
+                "text": "cansats",
+                "g": "m",
+                "n": "p"
+              },
+              {
+                "text": "cansades",
+                "g": "f",
+                "n": "p"
+              }
+            ]
+          }
+        ],
+        "final": " a casa.",
+        "objectiu": {
+          "p": 2,
+          "n": "p"
+        },
+        "retro": "Vosaltres vau arribar cansats o cansades. Persona i nombre concorden."
+      },
+      "pistes": [
+        "Segona del plural: vosaltres."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quina hipòtesi confirma la frase?",
+      "opcions": [
+        {
+          "text": "El verb concorda amb el subjecte en persona i nombre",
+          "be": true,
+          "retro": "Si canvies el subjecte, el verb canvia."
+        },
+        {
+          "text": "El verb concorda amb el complement",
+          "retro": "El complement «a casa» no canvia res."
+        },
+        {
+          "text": "L'adjectiu no canvia mai",
+          "retro": "Canvia en gènere i nombre."
+        }
+      ],
+      "pistes": [
+        "Què ha canviat quan has canviat el subjecte?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Substitució: quina paraula pot ocupar el lloc de «la Neus»?",
+      "calaixos": [
+        "Hi encaixa",
+        "No hi encaixa"
+      ],
+      "elements": [
+        {
+          "text": "Ella",
+          "calaix": 0,
+          "retro": "És un pronom de tercera persona del singular."
+        },
+        {
+          "text": "Elles",
+          "calaix": 1,
+          "retro": "És plural: el verb no hi concordaria."
+        },
+        {
+          "text": "La meva cosina",
+          "calaix": 0,
+          "retro": "És un grup nominal en singular."
+        },
+        {
+          "text": "Nosaltres",
+          "calaix": 1,
+          "retro": "És primera del plural."
+        }
+      ],
+      "retro": {
+        "be": "La prova de substitució ajuda a trobar el subjecte.",
+        "revisa": "Concordaria amb «va arribar»?"
+      },
+      "pistes": [
+        "Prova-ho en veu alta."
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena els passos d'un experiment gramatical.",
+      "elements": [
+        "Formulo una hipòtesi",
+        "Manipulo la frase",
+        "Busco exemples i contraexemples",
+        "Formulo la regla"
+      ],
+      "retro": {
+        "be": "Com en ciències!",
+        "revisa": "Què fas abans de manipular?"
+      },
+      "pistes": [
+        "Primer, la hipòtesi."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Contraexemple!",
+    "text": "La Laia diu que l'adjectiu sempre va en masculí. Fes una frase que la contradigui.",
+    "config": {
+      "eina": "frase",
+      "caselles": [
+        {
+          "nom": "Subjecte",
+          "opcions": [
+            {
+              "text": "Jo",
+              "p": 1,
+              "n": "s"
+            },
+            {
+              "text": "Tu",
+              "p": 2,
+              "n": "s"
+            },
+            {
+              "text": "L'Íker",
+              "p": 3,
+              "n": "s",
+              "g": "m"
+            },
+            {
+              "text": "Vosaltres",
+              "p": 2,
+              "n": "p"
+            },
+            {
+              "text": "Les germanes",
+              "p": 3,
+              "n": "p",
+              "g": "f"
+            }
+          ]
+        },
+        {
+          "nom": "Verb",
+          "opcions": [
+            {
+              "text": "vaig arribar",
+              "p": 1,
+              "n": "s"
+            },
+            {
+              "text": "vas arribar",
+              "p": 2,
+              "n": "s"
+            },
+            {
+              "text": "va arribar",
+              "p": 3,
+              "n": "s"
+            },
+            {
+              "text": "vau arribar",
+              "p": 2,
+              "n": "p"
+            },
+            {
+              "text": "van arribar",
+              "p": 3,
+              "n": "p"
+            }
+          ]
+        },
+        {
+          "nom": "Com?",
+          "opcions": [
+            {
+              "text": "cansat",
+              "g": "m",
+              "n": "s"
+            },
+            {
+              "text": "cansada",
+              "g": "f",
+              "n": "s"
+            },
+            {
+              "text": "cansats",
+              "g": "m",
+              "n": "p"
+            },
+            {
+              "text": "cansades",
+              "g": "f",
+              "n": "p"
+            }
+          ]
+        }
+      ],
+      "final": " a casa.",
+      "inici": [
+        2,
+        2,
+        0
+      ],
+      "objectiu": {
+        "g": "f",
+        "n": "p"
+      },
+      "retro": "L'adjectiu és femení plural i tot concorda. Hipòtesi refutada!"
+    },
+    "pistes": [
+      "Busca un subjecte femení.",
+      "Que concordi tot."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

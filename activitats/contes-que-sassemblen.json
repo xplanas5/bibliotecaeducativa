@@ -1,0 +1,246 @@
+{
+  "id": "contes-que-sassemblen",
+  "titol": "Contes que s'assemblen",
+  "resum": "Compara contes populars i descobreix què tenen en comú.",
+  "paraules": "contes rondalles personatges llop patufet comparar",
+  "motor": "entorn",
+  "icona": "estudi",
+  "area": "llengua",
+  "cicle": 1,
+  "criteris": [
+    "llengua.1.c8.1"
+  ],
+  "sabers": [
+    "llengua.1.b6.1",
+    "llengua.1.b6.2",
+    "llengua.1.b6.3"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Hi ha moltes versions de cada conte: compareu-les amb les que coneixen de casa, també d'altres llengües. Feu notar que el llop surt en dos contes i que en molts hi ha una panxa d'animal!",
+  "explora": {
+    "consigna": "Compara dos contes.",
+    "text": "Què tenen igual? Què tenen diferent?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "La rateta que escombrava l'escaleta",
+          "aspectes": {
+            "Qui és?": "Una rateta.",
+            "Què passa?": "Molts animals la volen per casar-s'hi.",
+            "Com acaba?": "Tria el gat i surt malament."
+          }
+        },
+        {
+          "nom": "La Caputxeta Vermella",
+          "aspectes": {
+            "Qui és?": "Una nena amb caputxa vermella.",
+            "Què passa?": "Un llop l'enganya al bosc.",
+            "Com acaba?": "La salven de la panxa del llop."
+          }
+        },
+        {
+          "nom": "Els tres porquets",
+          "aspectes": {
+            "Qui és?": "Tres germans porquets.",
+            "Què passa?": "Un llop bufa les seves cases.",
+            "Com acaba?": "La casa de totxanes aguanta."
+          }
+        },
+        {
+          "nom": "En Patufet",
+          "aspectes": {
+            "Qui és?": "Un nen molt i molt petit.",
+            "Què passa?": "Va a comprar safrà i es perd.",
+            "Com acaba?": "El troben dins la panxa del bou."
+          }
+        }
+      ]
+    },
+    "pistes": [
+      "Compara la Caputxeta i els porquets.",
+      "Busca el llop."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "De quin conte és?",
+      "config": {
+        "eina": "compara",
+        "llocs": [
+          {
+            "nom": "La rateta que escombrava l'escaleta",
+            "aspectes": {
+              "Qui és?": "Una rateta.",
+              "Què passa?": "Molts animals la volen per casar-s'hi.",
+              "Com acaba?": "Tria el gat i surt malament."
+            }
+          },
+          {
+            "nom": "La Caputxeta Vermella",
+            "aspectes": {
+              "Qui és?": "Una nena amb caputxa vermella.",
+              "Què passa?": "Un llop l'enganya al bosc.",
+              "Com acaba?": "La salven de la panxa del llop."
+            }
+          },
+          {
+            "nom": "Els tres porquets",
+            "aspectes": {
+              "Qui és?": "Tres germans porquets.",
+              "Què passa?": "Un llop bufa les seves cases.",
+              "Com acaba?": "La casa de totxanes aguanta."
+            }
+          },
+          {
+            "nom": "En Patufet",
+            "aspectes": {
+              "Qui és?": "Un nen molt i molt petit.",
+              "Què passa?": "Va a comprar safrà i es perd.",
+              "Com acaba?": "El troben dins la panxa del bou."
+            }
+          }
+        ],
+        "casos": [
+          {
+            "text": "Patim, patam, patum!",
+            "lloc": 3,
+            "retro": "És la cançó d'en Patufet."
+          },
+          {
+            "text": "Bufaré i bufaré!",
+            "lloc": 2,
+            "retro": "Ho diu el llop dels porquets."
+          },
+          {
+            "text": "Quines orelles més grosses!",
+            "lloc": 1,
+            "retro": "Ho diu la Caputxeta al llop."
+          },
+          {
+            "text": "Escombra que escombraràs",
+            "lloc": 0,
+            "retro": "La rateta escombra."
+          }
+        ],
+        "retro": "Coneixes molt bé els contes!"
+      },
+      "pistes": [
+        "Qui diu cada frase?"
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena el conte dels porquets.",
+      "elements": [
+        "Fan tres cases",
+        "Arriba el llop",
+        "Bufa les cases",
+        "La de totxanes aguanta"
+      ],
+      "retro": {
+        "be": "Principi, problema i final.",
+        "revisa": "Què passa primer?"
+      },
+      "pistes": [
+        "Primer, les cases."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Què tenen en comú la Caputxeta i els tres porquets?",
+      "opcions": [
+        {
+          "text": "Hi surt un llop",
+          "be": true,
+          "retro": "El llop és el dolent dels dos contes."
+        },
+        {
+          "text": "Passen a la platja",
+          "retro": "Passen al bosc i al camp."
+        },
+        {
+          "text": "Hi surt una rateta",
+          "retro": "La rateta és d'un altre conte."
+        }
+      ],
+      "pistes": [
+        "Qui fa por?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Barreja de contes.",
+    "text": "Algú ha barrejat els finals. Posa cada final al seu conte.",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "La rateta que escombrava l'escaleta",
+          "aspectes": {
+            "Qui és?": "Una rateta.",
+            "Què passa?": "Molts animals la volen per casar-s'hi.",
+            "Com acaba?": "Tria el gat i surt malament."
+          }
+        },
+        {
+          "nom": "La Caputxeta Vermella",
+          "aspectes": {
+            "Qui és?": "Una nena amb caputxa vermella.",
+            "Què passa?": "Un llop l'enganya al bosc.",
+            "Com acaba?": "La salven de la panxa del llop."
+          }
+        },
+        {
+          "nom": "Els tres porquets",
+          "aspectes": {
+            "Qui és?": "Tres germans porquets.",
+            "Què passa?": "Un llop bufa les seves cases.",
+            "Com acaba?": "La casa de totxanes aguanta."
+          }
+        },
+        {
+          "nom": "En Patufet",
+          "aspectes": {
+            "Qui és?": "Un nen molt i molt petit.",
+            "Què passa?": "Va a comprar safrà i es perd.",
+            "Com acaba?": "El troben dins la panxa del bou."
+          }
+        }
+      ],
+      "casos": [
+        {
+          "text": "Tria el gat i surt malament.",
+          "lloc": 0,
+          "retro": "La rateta es casa amb el gat."
+        },
+        {
+          "text": "El troben dins la panxa del bou.",
+          "lloc": 3,
+          "retro": "Era tan petit que el bou se'l va menjar."
+        },
+        {
+          "text": "La casa de totxanes aguanta.",
+          "lloc": 2,
+          "retro": "La casa forta salva els porquets."
+        },
+        {
+          "text": "La salven de la panxa del llop.",
+          "lloc": 1,
+          "retro": "El llop se l'havia menjat."
+        }
+      ],
+      "retro": "Saps com acaben els contes!"
+    },
+    "pistes": [
+      "Pensa en qui surt a cada final."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

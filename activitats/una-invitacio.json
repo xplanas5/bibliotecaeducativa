@@ -1,0 +1,216 @@
+{
+  "id": "una-invitacio",
+  "titol": "Una invitació",
+  "resum": "Escriu una invitació que s'entengui bé.",
+  "paraules": "escriure invitació destinatari festa data",
+  "motor": "paraules",
+  "icona": "llengua",
+  "area": "llengua",
+  "cicle": 1,
+  "criteris": [
+    "llengua.1.c5.1"
+  ],
+  "sabers": [
+    "llengua.1.b4.2",
+    "llengua.1.b4.4"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "Escriviu després invitacions reals, a mà o a l'ordinador. Remarqueu les dades que no poden faltar: qui, què, quan i on.",
+  "explora": {
+    "consigna": "Prepara una invitació.",
+    "text": "Tria les paraules i escolta com queda.",
+    "config": {
+      "eina": "buits",
+      "text": "Hola, {0}! Us convidem a {1}. Serà {2} a la nostra classe.",
+      "buits": [
+        {
+          "opcions": [
+            {
+              "text": "famílies",
+              "be": true
+            },
+            {
+              "text": "monstres",
+              "diu": "Escriu a qui convides de debò."
+            }
+          ]
+        },
+        {
+          "opcions": [
+            {
+              "text": "la festa de la tardor",
+              "be": true
+            },
+            {
+              "text": "una cosa",
+              "diu": "Digues quina cosa."
+            }
+          ]
+        },
+        {
+          "opcions": [
+            {
+              "text": "divendres a les tres",
+              "be": true,
+              "diu": "Ara se sap quan és."
+            },
+            {
+              "text": "algun dia",
+              "diu": "Sense dia, ningú vindrà."
+            }
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Què ha de saber qui la llegeix?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "classifica",
+      "consigna": "Ha de sortir a la invitació?",
+      "calaixos": [
+        "Sí",
+        "No cal"
+      ],
+      "elements": [
+        {
+          "text": "Quin dia és",
+          "calaix": 0,
+          "retro": "Si no, no sabran quan venir."
+        },
+        {
+          "text": "On és",
+          "calaix": 0,
+          "retro": "Si no, no sabran on anar."
+        },
+        {
+          "text": "El teu color preferit",
+          "calaix": 1,
+          "retro": "No cal per venir a la festa."
+        },
+        {
+          "text": "Què farem",
+          "calaix": 0,
+          "retro": "Així saben de què va."
+        }
+      ],
+      "retro": {
+        "be": "Qui, què, quan i on!",
+        "revisa": "Ho necessita qui ve?"
+      },
+      "pistes": [
+        "Què cal saber per anar a una festa?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Com acabes la invitació?",
+      "opcions": [
+        {
+          "text": "Us esperem!",
+          "be": true,
+          "retro": "És un comiat amable."
+        },
+        {
+          "text": "Fi.",
+          "retro": "Això és per a contes."
+        },
+        {
+          "text": "Adeu per sempre!",
+          "retro": "Sembla que no els vulguis veure."
+        }
+      ],
+      "pistes": [
+        "Com t'acomiades d'algú que vols veure?"
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena la invitació.",
+      "elements": [
+        "Hola, famílies!",
+        "Us convidem a la festa.",
+        "Serà divendres a l'escola.",
+        "Us esperem!"
+      ],
+      "retro": {
+        "be": "Salutació, invitació, dades i comiat.",
+        "revisa": "Com comença una carta?"
+      },
+      "pistes": [
+        "Primer, la salutació."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Invitació per a l'avi Joan.",
+    "text": "Convida l'avi Joan a veure l'obra de teatre.",
+    "config": {
+      "eina": "buits",
+      "text": "{0}, et convido a l'obra de teatre. És {1} a {2}. {3}",
+      "buits": [
+        {
+          "opcions": [
+            {
+              "text": "Estimat avi Joan",
+              "be": true
+            },
+            {
+              "text": "Hola, monstre",
+              "diu": "És un avi: escriu-li amb carinyo."
+            }
+          ]
+        },
+        {
+          "opcions": [
+            {
+              "text": "dimarts a les cinc",
+              "be": true
+            },
+            {
+              "text": "aviat",
+              "diu": "Digues el dia i l'hora."
+            }
+          ]
+        },
+        {
+          "opcions": [
+            {
+              "text": "l'escola",
+              "be": true
+            },
+            {
+              "text": "algun lloc",
+              "diu": "Digues on és."
+            }
+          ]
+        },
+        {
+          "opcions": [
+            {
+              "text": "T'espero!",
+              "be": true
+            },
+            {
+              "text": "Fi.",
+              "diu": "Acomiada't de l'avi."
+            }
+          ]
+        }
+      ],
+      "retro": "L'avi sabrà qui el convida, quan i on."
+    },
+    "pistes": [
+      "A qui escrius?",
+      "Diu quan i on?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

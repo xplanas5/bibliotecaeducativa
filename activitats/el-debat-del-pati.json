@@ -1,0 +1,213 @@
+{
+  "id": "el-debat-del-pati",
+  "titol": "El debat del pati",
+  "resum": "Argumenta, escolta i busca una solució creativa en un debat.",
+  "paraules": "debat argumentar escoltar opinió consens solució",
+  "motor": "entorn",
+  "icona": "conversa",
+  "area": "llengua",
+  "cicle": 3,
+  "criteris": [
+    "llengua.3.c3.2",
+    "llengua.3.c10.2"
+  ],
+  "sabers": [
+    "llengua.3.b2.8",
+    "llengua.3.b2.9",
+    "llengua.3.b2.12"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Feu un debat real amb rols: moderació, dues posicions i secretaria. Valoreu que integrin el que han dit els altres: «Com ha dit la Carla…».",
+  "explora": {
+    "consigna": "Pantalles al pati?",
+    "text": "La classe debat si es poden portar mòbils al pati.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "La Carla diu que el mòbil serveix per avisar la família. Què respons?",
+          "opcions": [
+            {
+              "text": "«Com diu la Carla, pot ser útil. Però al pati juguem menys.»",
+              "va": "integro"
+            },
+            {
+              "text": "«Això és una tonteria.»",
+              "va": "tonteria"
+            }
+          ]
+        },
+        "integro": {
+          "text": "Algú proposa prohibir-los del tot.",
+          "opcions": [
+            {
+              "text": "Proposo: es guarden a la consergeria i es poden fer servir si cal.",
+              "va": "creativa"
+            },
+            {
+              "text": "Dic que sí, prohibits i prou.",
+              "va": "prohibir"
+            }
+          ]
+        },
+        "tonteria": {
+          "text": "La Carla ja no vol parlar.",
+          "final": "revisa",
+          "retro": "Menysprear un argument no el rebat."
+        },
+        "creativa": {
+          "text": "L'assemblea ho aprova i tothom hi veu les seves raons.",
+          "final": "be",
+          "retro": "Has integrat les dues postures en una solució nova."
+        },
+        "prohibir": {
+          "text": "Mitja classe se sent ignorada.",
+          "final": "revisa",
+          "retro": "No has tingut en compte la preocupació de la Carla."
+        }
+      }
+    },
+    "pistes": [
+      "Quina part té raó la Carla?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "classifica",
+      "consigna": "És un argument o una fal·làcia?",
+      "calaixos": [
+        "Argument",
+        "Fal·làcia"
+      ],
+      "elements": [
+        {
+          "text": "Un estudi diu que al pati sense mòbil es parla més",
+          "calaix": 0,
+          "retro": "Es basa en dades."
+        },
+        {
+          "text": "Ho diu en Pere, que és un pesat",
+          "calaix": 1,
+          "retro": "Ataca la persona, no la idea."
+        },
+        {
+          "text": "Si deixem el mòbil, després ho voldran tot",
+          "calaix": 1,
+          "retro": "Exagera les conseqüències."
+        },
+        {
+          "text": "El mòbil pot servir en una emergència",
+          "calaix": 0,
+          "retro": "És una raó real."
+        }
+      ],
+      "retro": {
+        "be": "Un bon argument es fixa en les idees.",
+        "revisa": "Parla de la idea o de la persona?"
+      },
+      "pistes": [
+        "Hi ha dades?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Com integres l'opinió d'algú altre?",
+      "opcions": [
+        {
+          "text": "«Com ha dit l'Àlex…, i a més…»",
+          "be": true,
+          "retro": "Reconeixes l'altre i hi afegeixes."
+        },
+        {
+          "text": "«Jo no he sentit res.»",
+          "retro": "No escoltes."
+        },
+        {
+          "text": "«L'Àlex s'equivoca sempre.»",
+          "retro": "Generalitza i ataca."
+        }
+      ],
+      "pistes": [
+        "Què ha dit l'Àlex?"
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena una intervenció en un debat.",
+      "elements": [
+        "Demano la paraula",
+        "Recullo el que s'ha dit",
+        "Dono el meu argument",
+        "Proposo una solució"
+      ],
+      "retro": {
+        "be": "Una intervenció clara i respectuosa.",
+        "revisa": "Què fas primer?"
+      },
+      "pistes": [
+        "Primer, el torn."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "El menjador escolar.",
+    "text": "Uns volen més pasta i altres més verdura al menú.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "Ets moderadora. Com comences?",
+          "opcions": [
+            {
+              "text": "Demano que cada grup doni un argument.",
+              "va": "arguments"
+            },
+            {
+              "text": "Dic què és millor per a mi.",
+              "va": "jo"
+            }
+          ]
+        },
+        "arguments": {
+          "text": "Un grup diu que la verdura és sana. L'altre, que la pasta agrada.",
+          "opcions": [
+            {
+              "text": "Proposo plats de pasta amb verdura i un tast setmanal.",
+              "va": "solucio"
+            },
+            {
+              "text": "Faig votar de seguida.",
+              "va": "vota"
+            }
+          ]
+        },
+        "jo": {
+          "text": "El debat es trenca.",
+          "final": "revisa",
+          "retro": "Qui modera ha de donar veu a tothom."
+        },
+        "solucio": {
+          "text": "La cuina hi està d'acord i tothom hi guanya.",
+          "final": "be",
+          "retro": "Has escoltat i has trobat una solució creativa."
+        },
+        "vota": {
+          "text": "Guanyen per poc i l'altre grup protesta.",
+          "final": "revisa",
+          "retro": "Abans de votar, val la pena buscar una solució per a tothom."
+        }
+      }
+    },
+    "pistes": [
+      "Què vol cada grup?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

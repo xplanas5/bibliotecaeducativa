@@ -1,0 +1,207 @@
+{
+  "id": "et-recomano-un-llibre",
+  "titol": "Et recomano un llibre",
+  "resum": "Tria un llibre que t'agradi i prepara'n una recomanació.",
+  "paraules": "llibres biblioteca recomanar gustos lectura",
+  "motor": "paraules",
+  "icona": "estudi",
+  "area": "llengua",
+  "cicle": 1,
+  "criteris": [
+    "llengua.1.c7.1",
+    "llengua.1.c7.2"
+  ],
+  "sabers": [
+    "llengua.1.b6.4",
+    "llengua.1.b6.5",
+    "llengua.1.b6.6"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "Feu un racó de recomanacions a la biblioteca d'aula amb les fitxes que facin. Animeu-los a triar llibres pel que els agrada, no pel nivell. Les dades del llibre (títol, autor o autora, il·lustrador o il·lustradora) són a la coberta.",
+  "explora": {
+    "consigna": "Prepara la recomanació.",
+    "text": "Tria i escolta com queda.",
+    "config": {
+      "eina": "buits",
+      "text": "Et recomano aquest llibre perquè {0}. Et pot agradar si {1}.",
+      "buits": [
+        {
+          "opcions": [
+            {
+              "text": "és molt divertit",
+              "be": true,
+              "diu": "Dones una raó."
+            },
+            {
+              "text": "sí",
+              "diu": "«Sí» no explica res."
+            },
+            {
+              "text": "al final el drac es mor",
+              "diu": "No expliquis el final!"
+            }
+          ]
+        },
+        {
+          "opcions": [
+            {
+              "text": "t'agraden els animals",
+              "be": true,
+              "diu": "Dius a qui pot agradar."
+            },
+            {
+              "text": "ets petit",
+              "diu": "L'edat no diu el que agrada."
+            }
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Una bona raó ajuda a triar."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Recomana un llibre de pirates.",
+      "config": {
+        "eina": "buits",
+        "text": "Aquest llibre va de {0}. T'agradarà si t'agraden {1}.",
+        "buits": [
+          {
+            "opcions": [
+              {
+                "text": "pirates que busquen un tresor",
+                "be": true
+              },
+              {
+                "text": "res",
+                "diu": "Explica de què va."
+              }
+            ]
+          },
+          {
+            "opcions": [
+              {
+                "text": "les aventures",
+                "be": true
+              },
+              {
+                "text": "les pomes",
+                "diu": "No té res a veure amb els pirates."
+              }
+            ]
+          }
+        ],
+        "retro": "Has dit de què va i a qui pot agradar."
+      },
+      "pistes": [
+        "De què va el llibre?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Com tries un llibre a la biblioteca?",
+      "opcions": [
+        {
+          "text": "Miro la coberta i llegeixo una mica",
+          "be": true,
+          "retro": "Així saps si t'agrada."
+        },
+        {
+          "text": "Agafo el més gruixut",
+          "retro": "Gruixut no vol dir que t'agradi."
+        },
+        {
+          "text": "Agafo el primer",
+          "retro": "Val la pena mirar-ne uns quants."
+        }
+      ],
+      "pistes": [
+        "Què et diu la coberta?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "On ho trobes al llibre?",
+      "calaixos": [
+        "Coberta",
+        "Dins"
+      ],
+      "elements": [
+        {
+          "text": "El títol",
+          "calaix": 0,
+          "retro": "És a la coberta."
+        },
+        {
+          "text": "Qui l'ha escrit",
+          "calaix": 0,
+          "retro": "També és a la coberta."
+        },
+        {
+          "text": "El conte",
+          "calaix": 1,
+          "retro": "El conte és a dins."
+        }
+      ],
+      "retro": {
+        "be": "La coberta et dona pistes.",
+        "revisa": "Mira un llibre de debò."
+      },
+      "pistes": [
+        "On és el títol?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "La fitxa del racó.",
+    "text": "Fes una recomanació sense explicar el final.",
+    "config": {
+      "eina": "buits",
+      "text": "Llibre: {0}. M'ha agradat perquè {1}.",
+      "buits": [
+        {
+          "opcions": [
+            {
+              "text": "El monstre de colors",
+              "be": true
+            },
+            {
+              "text": "No ho sé",
+              "diu": "Escriu el títol del llibre."
+            }
+          ]
+        },
+        {
+          "opcions": [
+            {
+              "text": "parla de les emocions amb colors",
+              "be": true
+            },
+            {
+              "text": "al final ho arregla tot",
+              "diu": "No expliquis el final!"
+            },
+            {
+              "text": "sí",
+              "diu": "Dona una raó."
+            }
+          ]
+        }
+      ],
+      "retro": "Una recomanació clara i sense explicar el final."
+    },
+    "pistes": [
+      "Escriu el títol.",
+      "No expliquis com acaba."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

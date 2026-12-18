@@ -1,0 +1,40 @@
+.feina h3{font-size:1em;margin:16px 0 8px}
+.feina select{min-height:var(--toc);padding:4px 10px;border:2px solid var(--linia-forta);border-radius:8px;background:var(--paper);color:var(--tinta);font:inherit;max-width:100%}
+.feina select:focus-visible{outline:3px solid var(--enllac);outline-offset:2px}
+.siFont,.noFont{display:flex;gap:10px;padding:10px 14px;border-radius:var(--radi);max-width:820px;margin-top:10px}.siFont .ico,.noFont .ico{margin-top:.3em}
+.siFont{background:var(--encert-suau);color:var(--be-text)}.noFont{background:var(--revisa-suau);color:var(--revisa-text)}
+.textCas{display:flex;gap:10px;align-items:center;justify-content:space-between}.textCas>[data-llegible]{min-width:0;overflow-wrap:anywhere}
+.etiqueta{display:block;font-size:.85em;font-weight:700;color:var(--tinta-2);margin-bottom:4px}
+/* Frase */
+.peces{display:flex;flex-wrap:wrap;gap:12px;max-width:900px}
+.peca{display:grid;gap:4px;min-width:0}.peca label{font-size:.85em;font-weight:700;color:var(--tinta-2)}
+.sortidaFrase{display:flex;gap:12px;align-items:center;margin:20px 0 8px;max-width:820px;padding:14px 18px;background:var(--paper);border:1px solid var(--linia);border-radius:var(--radi)}
+.fraseFeta{font-size:1.3em;margin:0;flex:1;min-width:0;overflow-wrap:anywhere}
+.estatFrase{display:flex;gap:10px;align-items:center;padding:10px 14px;border-radius:var(--radi);max-width:820px}
+.estatFrase.dins{background:var(--encert-suau);color:var(--be-text)}.estatFrase.fora{background:var(--revisa-suau);color:var(--revisa-text)}
+/* Buits */
+.textBuits{font-size:1.15em;line-height:2.4;max-width:820px;padding:14px 18px;background:var(--paper);border:1px solid var(--linia);border-radius:var(--radi)}
+.textBuits select{width:auto;margin:2px 4px;font-weight:700}
+.textFet{max-width:820px;margin-top:12px}
+/* Revisa i pausa */
+.textRevisa,.textPausa{font-size:1.15em;line-height:2.2;max-width:820px;padding:14px 18px;background:var(--paper);border:1px solid var(--linia);border-radius:var(--radi);overflow-wrap:anywhere}
+.mot-r,.mot-p{font:inherit;color:inherit;background:none;border:0;border-bottom:2px dotted var(--linia-forta);padding:2px 2px;min-height:2.2em;cursor:pointer;border-radius:4px}
+.mot-r:hover,.mot-p:hover{background:var(--accio-suau)}
+.mot-r[aria-pressed=true]{background:var(--revisa-suau);color:var(--revisa-text);border-bottom:3px solid currentColor;text-decoration:line-through}
+.mot-p[aria-pressed=true]{background:var(--accio-suau);border-bottom:3px solid var(--enllac)}
+.mot-p[aria-pressed=true]::after{content:" /";font-weight:700;color:var(--enllac)}
+.mot-r:focus-visible,.mot-p:focus-visible,.frase:focus-visible{outline:3px solid var(--enllac);outline-offset:2px}
+.arreglos{display:grid;gap:10px;margin-top:14px;max-width:820px}
+.arreglo{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tros{border-radius:6px;padding:2px 0}.tros.ara{background:var(--accio-suau);box-shadow:0 0 0 3px var(--accio-suau);font-weight:700}
+.marcaPausa{color:var(--enllac);font-weight:700;margin:0 .3em}
+.triaVel{margin-top:14px;align-items:center}.triaVel [aria-pressed=true]{border-color:var(--enllac);background:var(--accio-suau)}
+/* Llegeix */
+.lectura{max-width:760px;padding:18px 22px;background:var(--paper);border:1px solid var(--linia);border-radius:var(--radi);margin-bottom:12px}
+.lectura h3{margin-top:0}.lectura p{max-width:none;margin:0 0 12px}.lectura p:last-child{margin:0}
+.frase{cursor:pointer;border-radius:4px;padding:1px 0}.frase:hover{background:var(--accio-suau)}
+.frase[aria-pressed=true]{background:var(--accio-suau);box-shadow:0 0 0 2px var(--enllac)}
+.glossa{font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline dotted;text-decoration-thickness:2px;text-underline-offset:4px;cursor:help}
+.glossa:focus-visible{outline:3px solid var(--enllac)}
+.consellProva{display:flex;gap:8px;align-items:center;margin-top:12px;font-weight:700}
+.lectura[hidden]{display:none}

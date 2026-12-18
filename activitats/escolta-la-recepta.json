@@ -1,0 +1,180 @@
+{
+  "id": "escolta-la-recepta",
+  "titol": "Escolta la recepta",
+  "resum": "Escolta una recepta i digues què cal fer.",
+  "paraules": "escoltar recepta comprensió oral ordre",
+  "motor": "paraules",
+  "icona": "llengua",
+  "area": "llengua",
+  "cicle": 1,
+  "criteris": [
+    "llengua.1.c2.1",
+    "llengua.1.c2.2"
+  ],
+  "sabers": [
+    "llengua.1.b2.2",
+    "llengua.1.b2.5"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "El text sona amb la veu del dispositiu. Si no n'hi ha cap en català, llegiu-lo vosaltres en veu alta i després deixeu que el mirin. Proposeu fer el batut de debò i explicar-lo.",
+  "explora": {
+    "consigna": "Escolta la recepta.",
+    "text": "Després mira el text si vols.",
+    "config": {
+      "eina": "llegeix",
+      "titol": "Batut de plàtan",
+      "frases": [
+        "Avui farem un batut de plàtan.",
+        "Primer, peleu dos plàtans.",
+        "Després, talleu-los a trossos.",
+        "Poseu-los al got de la batedora amb llet.",
+        "Una persona adulta engega la batedora.",
+        "I a beure!"
+      ],
+      "oral": true
+    },
+    "pistes": [
+      "Escolta-la dues vegades.",
+      "Compta els passos."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "De què parla?",
+      "config": {
+        "eina": "llegeix",
+        "titol": "Batut de plàtan",
+        "frases": [
+          "Avui farem un batut de plàtan.",
+          "Primer, peleu dos plàtans.",
+          "Després, talleu-los a trossos.",
+          "Poseu-los al got de la batedora amb llet.",
+          "Una persona adulta engega la batedora.",
+          "I a beure!"
+        ],
+        "pregunta": {
+          "text": "De què parla la recepta?",
+          "opcions": [
+            {
+              "text": "D'un batut de plàtan",
+              "be": true,
+              "retro": "Ho diu al principi."
+            },
+            {
+              "text": "D'un pastís",
+              "retro": "No es posa res al forn."
+            },
+            {
+              "text": "D'una amanida",
+              "retro": "No hi ha enciam."
+            }
+          ]
+        },
+        "oral": true
+      },
+      "pistes": [
+        "Escolta el principi."
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena els passos.",
+      "elements": [
+        "Pelar els plàtans",
+        "Tallar-los a trossos",
+        "Posar-los amb llet",
+        "Engegar la batedora"
+      ],
+      "retro": {
+        "be": "Has escoltat bé l'ordre.",
+        "revisa": "Què es fa primer?"
+      },
+      "pistes": [
+        "Primer, el plàtan sense pell."
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Qui engega la batedora?",
+      "config": {
+        "eina": "llegeix",
+        "titol": "Batut de plàtan",
+        "frases": [
+          "Avui farem un batut de plàtan.",
+          "Primer, peleu dos plàtans.",
+          "Després, talleu-los a trossos.",
+          "Poseu-los al got de la batedora amb llet.",
+          "Una persona adulta engega la batedora.",
+          "I a beure!"
+        ],
+        "pregunta": {
+          "text": "Qui engega la batedora?",
+          "opcions": [
+            {
+              "text": "Una persona adulta",
+              "be": true,
+              "retro": "La batedora talla: cal anar amb compte."
+            },
+            {
+              "text": "Tu sol",
+              "retro": "La recepta diu una altra cosa."
+            },
+            {
+              "text": "El plàtan",
+              "retro": "Els plàtans no engeguen res!"
+            }
+          ]
+        },
+        "oral": true
+      },
+      "pistes": [
+        "Escolta el penúltim pas."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "El batut de la classe.",
+    "text": "Escolta i respon. Què cal tenir abans de començar?",
+    "config": {
+      "eina": "llegeix",
+      "titol": "Batut de plàtan",
+      "frases": [
+        "Avui farem un batut de plàtan.",
+        "Primer, peleu dos plàtans.",
+        "Després, talleu-los a trossos.",
+        "Poseu-los al got de la batedora amb llet.",
+        "Una persona adulta engega la batedora.",
+        "I a beure!"
+      ],
+      "pregunta": {
+        "text": "Què cal per fer el batut?",
+        "opcions": [
+          {
+            "text": "Plàtans i llet",
+            "be": true,
+            "retro": "Són els ingredients."
+          },
+          {
+            "text": "Pomes i aigua",
+            "retro": "Escolta bé la fruita."
+          },
+          {
+            "text": "Farina i ous",
+            "retro": "Això és per fer pastissos."
+          }
+        ]
+      },
+      "oral": true
+    },
+    "pistes": [
+      "Escolta quins aliments surten."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

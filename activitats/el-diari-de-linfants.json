@@ -1,0 +1,218 @@
+{
+  "id": "el-diari-de-linfants",
+  "titol": "El diari dels infants",
+  "resum": "Llegeix una notícia, separa fets d'opinions i busca les proves.",
+  "paraules": "notícia llegir comprensió fets opinions fiable",
+  "motor": "paraules",
+  "icona": "llengua",
+  "area": "llengua",
+  "cicle": 2,
+  "criteris": [
+    "llengua.2.c4.2",
+    "llengua.2.c4.3"
+  ],
+  "sabers": [
+    "llengua.2.b3.3",
+    "llengua.2.b5.2",
+    "llengua.2.b3.2"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "La notícia és inventada. Feu notar les parts: titular, entradeta i cos. Un fet es pot comprovar; una opinió diu què pensa algú. Després, porteu una notícia real d'un diari infantil.",
+  "explora": {
+    "consigna": "Llegeix la notícia.",
+    "text": "Toca les paraules subratllades.",
+    "config": {
+      "eina": "llegeix",
+      "titol": "Més fonts al parc",
+      "frases": [
+        "El Consell d'Infants de Vic proposa més fonts al parc.",
+        "Ho van presentar dilluns a l'ajuntament.",
+        "¶",
+        "Segons els infants, a l'estiu molta gent passa set.",
+        "Al parc ara hi ha una sola font.",
+        "L'alcaldessa va dir que estudiarà la proposta.",
+        "¶",
+        "«És la millor idea del món», va dir un nen del consell."
+      ],
+      "glossari": {
+        "proposa": "Explica una idea perquè es tingui en compte.",
+        "consell": "Grup de persones que es reuneixen per decidir o aconsellar."
+      }
+    },
+    "pistes": [
+      "Qui proposa les fonts?",
+      "Quantes fonts hi ha ara?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Quantes fonts hi ha ara al parc?",
+      "config": {
+        "eina": "llegeix",
+        "titol": "Més fonts al parc",
+        "frases": [
+          "El Consell d'Infants de Vic proposa més fonts al parc.",
+          "Ho van presentar dilluns a l'ajuntament.",
+          "¶",
+          "Segons els infants, a l'estiu molta gent passa set.",
+          "Al parc ara hi ha una sola font.",
+          "L'alcaldessa va dir que estudiarà la proposta.",
+          "¶",
+          "«És la millor idea del món», va dir un nen del consell."
+        ],
+        "pregunta": {
+          "text": "Quantes fonts hi ha ara?",
+          "opcions": [
+            {
+              "text": "Una",
+              "be": true,
+              "retro": "Ho diu la notícia."
+            },
+            {
+              "text": "Moltes",
+              "retro": "Llegeix bé: n'hi ha poques."
+            },
+            {
+              "text": "Cap",
+              "retro": "N'hi ha alguna."
+            }
+          ],
+          "prova": [
+            4
+          ]
+        }
+      },
+      "pistes": [
+        "Busca la paraula «font»."
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Quina frase és una opinió?",
+      "config": {
+        "eina": "llegeix",
+        "titol": "Més fonts al parc",
+        "frases": [
+          "El Consell d'Infants de Vic proposa més fonts al parc.",
+          "Ho van presentar dilluns a l'ajuntament.",
+          "¶",
+          "Segons els infants, a l'estiu molta gent passa set.",
+          "Al parc ara hi ha una sola font.",
+          "L'alcaldessa va dir que estudiarà la proposta.",
+          "¶",
+          "«És la millor idea del món», va dir un nen del consell."
+        ],
+        "pregunta": {
+          "text": "Quina és una opinió?",
+          "opcions": [
+            {
+              "text": "«És la millor idea del món.»",
+              "be": true,
+              "retro": "Diu què pensa algú. No es pot comprovar."
+            },
+            {
+              "text": "Ho van presentar dilluns.",
+              "retro": "És un fet: es pot comprovar."
+            },
+            {
+              "text": "Hi ha una sola font.",
+              "retro": "És un fet: es pot comptar."
+            }
+          ],
+          "prova": [
+            7
+          ]
+        }
+      },
+      "pistes": [
+        "Una opinió diu què pensa algú."
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Fet o opinió?",
+      "calaixos": [
+        "Fet",
+        "Opinió"
+      ],
+      "elements": [
+        {
+          "text": "El parc té una font",
+          "calaix": 0,
+          "retro": "Es pot comprovar anant-hi."
+        },
+        {
+          "text": "El parc és avorrit",
+          "calaix": 1,
+          "retro": "Depèn de qui ho digui."
+        },
+        {
+          "text": "La reunió va ser dilluns",
+          "calaix": 0,
+          "retro": "Es pot comprovar."
+        },
+        {
+          "text": "L'alcaldessa és molt simpàtica",
+          "calaix": 1,
+          "retro": "És el que pensa algú."
+        }
+      ],
+      "retro": {
+        "be": "Els fets es comproven; les opinions es respecten i es raonen.",
+        "revisa": "Es pot comprovar?"
+      },
+      "pistes": [
+        "Ho podries mesurar o comptar?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Per què volen fonts?",
+    "text": "Respon i marca la frase que ho demostra.",
+    "config": {
+      "eina": "llegeix",
+      "titol": "Més fonts al parc",
+      "frases": [
+        "El Consell d'Infants de Vic proposa més fonts al parc.",
+        "Ho van presentar dilluns a l'ajuntament.",
+        "¶",
+        "Segons els infants, a l'estiu molta gent passa set.",
+        "Al parc ara hi ha una sola font.",
+        "L'alcaldessa va dir que estudiarà la proposta.",
+        "¶",
+        "«És la millor idea del món», va dir un nen del consell."
+      ],
+      "pregunta": {
+        "text": "Per què volen més fonts?",
+        "opcions": [
+          {
+            "text": "Perquè a l'estiu la gent passa set",
+            "be": true,
+            "retro": "És el motiu que donen."
+          },
+          {
+            "text": "Perquè les fonts són boniques",
+            "retro": "No ho diuen."
+          },
+          {
+            "text": "Perquè l'alcaldessa ho vol",
+            "retro": "Ella només ho estudiarà."
+          }
+        ],
+        "prova": [
+          3
+        ]
+      }
+    },
+    "pistes": [
+      "Busca «segons els infants»."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

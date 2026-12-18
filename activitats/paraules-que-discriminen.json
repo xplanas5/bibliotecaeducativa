@@ -1,0 +1,226 @@
+{
+  "id": "paraules-que-discriminen",
+  "titol": "Paraules que discriminen",
+  "resum": "Detecta frases amb prejudicis i proposa'n de respectuoses.",
+  "paraules": "prejudicis estereotips discriminació llenguatge inclusiu",
+  "motor": "entorn",
+  "icona": "conversa",
+  "area": "llengua",
+  "cicle": 2,
+  "criteris": [
+    "llengua.2.c10.1"
+  ],
+  "sabers": [
+    "llengua.2.b1.4",
+    "llengua.2.b2.10",
+    "llengua.2.b3.4"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "Parleu de qui té el poder en cada situació: no és el mateix una broma entre iguals que un comentari de qui mana. Recolliu alternatives inclusives: «l'alumnat», «les famílies», «nens i nenes».",
+  "explora": {
+    "consigna": "A l'entrenament.",
+    "text": "L'entrenador fa servir paraules que fan mal.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "L'entrenador crida a l'Aleix: «Corres com una nena!». Què fas?",
+          "opcions": [
+            {
+              "text": "Al final, li dic que aquesta frase fa mal.",
+              "va": "dic"
+            },
+            {
+              "text": "Ric amb tothom.",
+              "va": "ric"
+            },
+            {
+              "text": "Ho repeteixo a l'Aleix.",
+              "va": "repeteixo"
+            }
+          ]
+        },
+        "dic": {
+          "text": "L'entrenador diu: «Només era una expressió».",
+          "opcions": [
+            {
+              "text": "«Però fa pensar que les nenes són pitjors.»",
+              "va": "explico"
+            },
+            {
+              "text": "Me'n vaig sense dir res.",
+              "va": "marxo"
+            }
+          ]
+        },
+        "ric": {
+          "text": "L'Aleix i les nenes de l'equip se senten malament.",
+          "final": "revisa",
+          "retro": "Riure ajuda que la frase es repeteixi."
+        },
+        "repeteixo": {
+          "text": "L'Aleix plora a casa.",
+          "final": "revisa",
+          "retro": "Repetir-la la fa més gran."
+        },
+        "explico": {
+          "text": "L'entrenador hi pensa i diu: «Tens raó. Ho canviaré.»",
+          "final": "be",
+          "retro": "Has explicat per què discrimina, amb respecte."
+        },
+        "marxo": {
+          "text": "Tot continua igual.",
+          "final": "revisa",
+          "retro": "Has començat bé, però cal explicar el perquè."
+        }
+      }
+    },
+    "pistes": [
+      "Qui té més poder: l'entrenador o l'Aleix?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "Quina és una alternativa respectuosa a «els nens de la classe» per parlar de tothom?",
+      "opcions": [
+        {
+          "text": "«L'alumnat de la classe»",
+          "be": true,
+          "retro": "Inclou tothom."
+        },
+        {
+          "text": "«Els nens i prou»",
+          "retro": "Deixa fora les nenes."
+        },
+        {
+          "text": "«Els de sempre»",
+          "retro": "No diu qui són."
+        }
+      ],
+      "pistes": [
+        "Qui hi ha a la classe?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Hi ha prejudici?",
+      "calaixos": [
+        "Sí",
+        "No"
+      ],
+      "elements": [
+        {
+          "text": "Les nenes no saben de futbol",
+          "calaix": 0,
+          "retro": "Generalitza sobre un grup."
+        },
+        {
+          "text": "Hi ha nenes que juguen a futbol",
+          "calaix": 1,
+          "retro": "És un fet."
+        },
+        {
+          "text": "Els de poble parlen malament",
+          "calaix": 0,
+          "retro": "Menysprea una manera de parlar."
+        },
+        {
+          "text": "Cada poble té les seves paraules",
+          "calaix": 1,
+          "retro": "És un fet."
+        }
+      ],
+      "retro": {
+        "be": "Un prejudici posa tothom al mateix sac.",
+        "revisa": "Parla de tot un grup?"
+      },
+      "pistes": [
+        "Diu «tots» o «totes»?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Un anunci diu: «Joguines per a nenes: nines i cuinetes». Què hi trobes?",
+      "opcions": [
+        {
+          "text": "Un estereotip: fa creure que només són per a nenes",
+          "be": true,
+          "retro": "Les joguines són per a qui les vulgui."
+        },
+        {
+          "text": "Res, és normal",
+          "retro": "Que sigui habitual no vol dir que sigui just."
+        },
+        {
+          "text": "Que les nines són cares",
+          "retro": "El problema és el missatge."
+        }
+      ],
+      "pistes": [
+        "Qui pot jugar a cuinetes?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "El cartell de la festa.",
+    "text": "Ajudes a fer el cartell de la festa de l'escola.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "L'esborrany diu: «Els pares, porteu el pastís».",
+          "opcions": [
+            {
+              "text": "Proposo «Famílies, porteu el pastís».",
+              "va": "families"
+            },
+            {
+              "text": "Ho deixo així.",
+              "va": "igual"
+            }
+          ]
+        },
+        "families": {
+          "text": "Algú diu que «pares» ja vol dir tothom.",
+          "opcions": [
+            {
+              "text": "Explico que hi ha mares, àvies i famílies diverses.",
+              "va": "explico"
+            },
+            {
+              "text": "Dic que és una ximpleria.",
+              "va": "ximple"
+            }
+          ]
+        },
+        "igual": {
+          "text": "Algunes mares i àvies pensen que no van amb elles.",
+          "final": "revisa",
+          "retro": "Les paraules diuen qui hi és convidat."
+        },
+        "explico": {
+          "text": "El cartell diu «Famílies» i hi va tothom.",
+          "final": "be",
+          "retro": "Has triat una paraula que inclou tothom."
+        },
+        "ximple": {
+          "text": "Discutiu i el cartell no s'acaba.",
+          "final": "revisa",
+          "retro": "Explica-ho sense menysprear l'altre."
+        }
+      }
+    },
+    "pistes": [
+      "Qui porta el pastís a la teva família?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

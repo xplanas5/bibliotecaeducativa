@@ -1,0 +1,120 @@
+{
+  "id": "lectura-expressiva",
+  "titol": "Lectura expressiva",
+  "resum": "Prepara un text per llegir-lo en veu alta amb entonació i ritme.",
+  "paraules": "llegir veu alta entonació fluïdesa pauses expressió",
+  "motor": "paraules",
+  "icona": "llengua",
+  "area": "llengua",
+  "cicle": 3,
+  "criteris": [
+    "llengua.3.c4.1"
+  ],
+  "sabers": [
+    "llengua.3.b3.1",
+    "llengua.3.b7.3",
+    "llengua.3.b7.5"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "Una bona lectura expressiva comença entenent el text. Feu lectures repetides, enregistrades al dispositiu si voleu escoltar-vos: aquesta web no grava res.",
+  "explora": {
+    "consigna": "Llegeix amb mi.",
+    "text": "Segueix el text i pensa quina emoció ha de tenir.",
+    "config": {
+      "eina": "pausa",
+      "text": "La porta es va obrir lentament. Dins, tot era fosc i silenciós. —Hi ha algú? —va preguntar en Marc, | amb la veu tremolosa. Ningú no va respondre."
+    },
+    "pistes": [
+      "Abaixa la veu a la part de misteri.",
+      "Puja-la a la pregunta."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Marca les pauses.",
+      "config": {
+        "eina": "pausa",
+        "text": "Quan vam arribar al cim, cansats però feliços, el sol ja es ponia. Quina vista!",
+        "retro": "Has respectat totes les pauses."
+      },
+      "pistes": [
+        "Les comes fan pauses curtes."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Com llegeixes un diàleg?",
+      "opcions": [
+        {
+          "text": "Canviant una mica la veu segons qui parla",
+          "be": true,
+          "retro": "Ajuda a saber qui parla."
+        },
+        {
+          "text": "Tot igual",
+          "retro": "Costa saber qui parla."
+        },
+        {
+          "text": "Cridant",
+          "retro": "La veu ha d'anar amb l'emoció."
+        }
+      ],
+      "pistes": [
+        "Com sona cada personatge?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Quina entonació?",
+      "calaixos": [
+        "Pujant",
+        "Amb força",
+        "Neutra"
+      ],
+      "elements": [
+        {
+          "text": "On vas?",
+          "calaix": 0,
+          "retro": "Les preguntes pugen."
+        },
+        {
+          "text": "Ajuda!",
+          "calaix": 1,
+          "retro": "Les exclamacions tenen força."
+        },
+        {
+          "text": "El tren surt a les sis.",
+          "calaix": 2,
+          "retro": "Informa sense emoció."
+        }
+      ],
+      "retro": {
+        "be": "L'entonació també comunica.",
+        "revisa": "Mira el signe."
+      },
+      "pistes": [
+        "Hi ha interrogant?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "El poema del recital.",
+    "text": "Prepara un fragment per al recital de l'escola.",
+    "config": {
+      "eina": "pausa",
+      "text": "Caminant pel bosc, | vaig trobar una font. L'aigua cantava, | clara i freda, i em va dir: no t'aturis mai.",
+      "retro": "Preparat per al recital! Llegeix-lo amb calma."
+    },
+    "pistes": [
+      "Les barres marquen pauses de sentit.",
+      "Respecta les comes."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

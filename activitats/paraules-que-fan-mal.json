@@ -1,0 +1,238 @@
+{
+  "id": "paraules-que-fan-mal",
+  "titol": "Paraules que fan mal",
+  "resum": "Tria les paraules que cuiden i descobreix les que fan mal.",
+  "paraules": "paraules respecte insults gènere sentiments",
+  "motor": "entorn",
+  "icona": "conversa",
+  "area": "llengua",
+  "cicle": 1,
+  "criteris": [
+    "llengua.1.c1.2",
+    "llengua.1.c10.1"
+  ],
+  "sabers": [
+    "llengua.1.b1.2",
+    "llengua.1.b1.3",
+    "llengua.1.b3.5"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "Parleu de per què fan mal: no és la paraula sola, sinó com es diu i a qui. Treballeu frases com «corres com una nena» o «els nens no ploren» i busqueu-ne alternatives entre tots.",
+  "explora": {
+    "consigna": "Què dius?",
+    "text": "Prova respostes diferents i mira què passa.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "La Lia s'equivoca llegint. En Joel diu: «Quina burra!»",
+          "opcions": [
+            {
+              "text": "Dic: «Tothom s'equivoca. Torna-hi!»",
+              "va": "anima"
+            },
+            {
+              "text": "Ric amb en Joel.",
+              "va": "ric"
+            },
+            {
+              "text": "No dic res.",
+              "va": "callo"
+            }
+          ]
+        },
+        "anima": {
+          "text": "En Joel diu: «Només era broma».",
+          "opcions": [
+            {
+              "text": "Dic: «A la Lia no li ha fet gràcia.»",
+              "va": "explico"
+            },
+            {
+              "text": "Li dic «burro» a ell.",
+              "va": "insult"
+            }
+          ]
+        },
+        "ric": {
+          "text": "La Lia no vol llegir mai més.",
+          "final": "revisa",
+          "retro": "Riure també fa mal."
+        },
+        "callo": {
+          "text": "La Lia queda trista.",
+          "final": "revisa",
+          "retro": "Ningú l'ha ajudada."
+        },
+        "explico": {
+          "text": "En Joel demana perdó a la Lia.",
+          "final": "be",
+          "retro": "Has explicat què sent la Lia sense insultar."
+        },
+        "insult": {
+          "text": "Ara en Joel també està trist.",
+          "final": "revisa",
+          "retro": "Un insult no arregla un altre insult."
+        }
+      }
+    },
+    "pistes": [
+      "Com se sent la Lia?",
+      "Pots tornar enrere."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "classifica",
+      "consigna": "Cuida o fa mal?",
+      "calaixos": [
+        "Cuida",
+        "Fa mal"
+      ],
+      "elements": [
+        {
+          "text": "Ho has fet molt bé",
+          "calaix": 0,
+          "retro": "Anima l'altra persona."
+        },
+        {
+          "text": "Ets un inútil",
+          "calaix": 1,
+          "retro": "És un insult."
+        },
+        {
+          "text": "Vols jugar?",
+          "calaix": 0,
+          "retro": "Convida a jugar."
+        },
+        {
+          "text": "Tu no hi jugues",
+          "calaix": 1,
+          "retro": "Deixa algú de banda."
+        }
+      ],
+      "retro": {
+        "be": "Les paraules poden ajudar o fer mal.",
+        "revisa": "Com et sentiries si t'ho diguessin?"
+      },
+      "pistes": [
+        "Imagina que t'ho diuen a tu."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Algú diu: «Plores com una nena». Què hi ha de malament?",
+      "opcions": [
+        {
+          "text": "Plorar és de tothom, nens i nenes",
+          "be": true,
+          "retro": "Tothom té emocions."
+        },
+        {
+          "text": "Res, és veritat",
+          "retro": "Plorar no és de nenes ni de nens."
+        },
+        {
+          "text": "Que la nena plora fort",
+          "retro": "El problema és la frase, no la nena."
+        }
+      ],
+      "pistes": [
+        "Qui pot plorar?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Com ho dius millor?",
+      "opcions": [
+        {
+          "text": "«No m'agrada que m'empenyis.»",
+          "be": true,
+          "retro": "Dius què et passa sense insultar."
+        },
+        {
+          "text": "«Ets un animal!»",
+          "retro": "Això és un insult."
+        },
+        {
+          "text": "«Ja t'ho faré jo!»",
+          "retro": "Això amenaça."
+        }
+      ],
+      "pistes": [
+        "Busca la frase sense insults."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Al menjador.",
+    "text": "El Biel no vol dinar al costat de l'Amina. Diu que fa olor estranya.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "Ets a la taula. Què fas?",
+          "opcions": [
+            {
+              "text": "Dic: «Això no es diu.»",
+              "va": "dic"
+            },
+            {
+              "text": "Em canvio de lloc també.",
+              "va": "canvio"
+            },
+            {
+              "text": "Faig cara de fàstic.",
+              "va": "cara"
+            }
+          ]
+        },
+        "dic": {
+          "text": "En Biel diu: «És que menja coses rares».",
+          "opcions": [
+            {
+              "text": "Dic: «És menjar de casa seva. Té bona pinta!»",
+              "va": "menjar"
+            },
+            {
+              "text": "Dic: «Tu sí que ets rar.»",
+              "va": "rar"
+            }
+          ]
+        },
+        "canvio": {
+          "text": "L'Amina es queda sola a la taula.",
+          "final": "revisa",
+          "retro": "Si tothom marxa, ella pateix més."
+        },
+        "cara": {
+          "text": "L'Amina abaixa el cap.",
+          "final": "revisa",
+          "retro": "Les cares també diuen coses que fan mal."
+        },
+        "menjar": {
+          "text": "L'Amina somriu i us deixa tastar-ho.",
+          "final": "be",
+          "retro": "Has defensat l'Amina i has convidat a conèixer."
+        },
+        "rar": {
+          "text": "En Biel s'enfada i crida.",
+          "final": "revisa",
+          "retro": "Respondre amb un insult no ajuda ningú."
+        }
+      }
+    },
+    "pistes": [
+      "Com se sent l'Amina?",
+      "Busca un final on ningú pateixi."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

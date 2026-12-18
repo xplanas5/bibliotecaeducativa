@@ -1,0 +1,228 @@
+{
+  "id": "llegir-entre-linies",
+  "titol": "Llegir entre línies",
+  "resum": "Fes inferències: descobreix el que el text no diu però deixa entendre.",
+  "paraules": "inferència comprensió lectora implícit narració pistes",
+  "motor": "paraules",
+  "icona": "llengua",
+  "area": "llengua",
+  "cicle": 3,
+  "criteris": [
+    "llengua.3.c4.2",
+    "llengua.3.c4.3"
+  ],
+  "sabers": [
+    "llengua.3.b3.3",
+    "llengua.3.b3.2",
+    "llengua.3.b6.2"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "La inferència clau és que la noia de la foto és l'àvia, i que això anima la Gal·la a tornar a tocar. Demaneu sempre la pista del text que justifica cada inferència.",
+  "explora": {
+    "consigna": "Llegeix el relat.",
+    "text": "Què passa que no es diu directament?",
+    "config": {
+      "eina": "llegeix",
+      "titol": "El violí",
+      "frases": [
+        "La Gal·la feia tres setmanes que no tocava el violí.",
+        "El tenia a sobre de l'armari, dins la funda, ple de pols.",
+        "¶",
+        "Aquell dissabte, la seva àvia va arribar amb una capsa.",
+        "—Mira què he trobat —va dir.",
+        "A dins hi havia una foto antiga: una noia jove tocant el violí en un escenari.",
+        "¶",
+        "La Gal·la va mirar la foto i després l'armari.",
+        "Va pujar a la cadira i va baixar la funda."
+      ],
+      "glossari": {
+        "funda": "Estoig on es guarda un instrument.",
+        "escenari": "Lloc d'un teatre on actuen els artistes."
+      }
+    },
+    "pistes": [
+      "Qui deu ser la noia de la foto?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Per què el violí té pols?",
+      "config": {
+        "eina": "llegeix",
+        "titol": "El violí",
+        "frases": [
+          "La Gal·la feia tres setmanes que no tocava el violí.",
+          "El tenia a sobre de l'armari, dins la funda, ple de pols.",
+          "¶",
+          "Aquell dissabte, la seva àvia va arribar amb una capsa.",
+          "—Mira què he trobat —va dir.",
+          "A dins hi havia una foto antiga: una noia jove tocant el violí en un escenari.",
+          "¶",
+          "La Gal·la va mirar la foto i després l'armari.",
+          "Va pujar a la cadira i va baixar la funda."
+        ],
+        "pregunta": {
+          "text": "Per què té pols el violí?",
+          "opcions": [
+            {
+              "text": "Perquè fa temps que no el toca",
+              "be": true,
+              "retro": "Ho dedueixes de les tres setmanes."
+            },
+            {
+              "text": "Perquè és nou",
+              "retro": "La pols no ho indica."
+            },
+            {
+              "text": "Perquè l'àvia l'ha amagat",
+              "retro": "No ho diu enlloc."
+            }
+          ],
+          "prova": [
+            0
+          ]
+        }
+      },
+      "pistes": [
+        "Quant fa que no el toca?"
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Qui és la noia de la foto?",
+      "config": {
+        "eina": "llegeix",
+        "titol": "El violí",
+        "frases": [
+          "La Gal·la feia tres setmanes que no tocava el violí.",
+          "El tenia a sobre de l'armari, dins la funda, ple de pols.",
+          "¶",
+          "Aquell dissabte, la seva àvia va arribar amb una capsa.",
+          "—Mira què he trobat —va dir.",
+          "A dins hi havia una foto antiga: una noia jove tocant el violí en un escenari.",
+          "¶",
+          "La Gal·la va mirar la foto i després l'armari.",
+          "Va pujar a la cadira i va baixar la funda."
+        ],
+        "pregunta": {
+          "text": "Qui deu ser la noia jove de la foto?",
+          "opcions": [
+            {
+              "text": "L'àvia de jove",
+              "be": true,
+              "retro": "L'àvia porta la foto i diu «mira què he trobat»."
+            },
+            {
+              "text": "Una desconeguda",
+              "retro": "Per què l'àvia la portaria?"
+            },
+            {
+              "text": "La Gal·la",
+              "retro": "La foto és antiga."
+            }
+          ],
+          "prova": [
+            5
+          ]
+        }
+      },
+      "pistes": [
+        "Qui porta la foto?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Com acaba el relat? Què creus que farà la Gal·la?",
+      "opcions": [
+        {
+          "text": "Tornarà a tocar el violí",
+          "be": true,
+          "retro": "Baixa la funda: és la pista."
+        },
+        {
+          "text": "Llençarà el violí",
+          "retro": "Res no ho indica."
+        },
+        {
+          "text": "Se n'anirà a dormir",
+          "retro": "Per què baixaria la funda?"
+        }
+      ],
+      "pistes": [
+        "Què fa amb la funda?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Què opines del final?",
+      "opcions": [
+        {
+          "text": "M'agrada que no ho expliqui tot, perquè deixa imaginar",
+          "be": true,
+          "retro": "Opines i ho justifiques."
+        },
+        {
+          "text": "És un final",
+          "retro": "Dona una raó."
+        },
+        {
+          "text": "No m'agrada",
+          "retro": "Està bé, però digues per què."
+        }
+      ],
+      "pistes": [
+        "Justifica la teva opinió."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "La prova del canvi.",
+    "text": "Què fa canviar d'idea la Gal·la? Marca la frase clau.",
+    "config": {
+      "eina": "llegeix",
+      "titol": "El violí",
+      "frases": [
+        "La Gal·la feia tres setmanes que no tocava el violí.",
+        "El tenia a sobre de l'armari, dins la funda, ple de pols.",
+        "¶",
+        "Aquell dissabte, la seva àvia va arribar amb una capsa.",
+        "—Mira què he trobat —va dir.",
+        "A dins hi havia una foto antiga: una noia jove tocant el violí en un escenari.",
+        "¶",
+        "La Gal·la va mirar la foto i després l'armari.",
+        "Va pujar a la cadira i va baixar la funda."
+      ],
+      "pregunta": {
+        "text": "Què fa que la Gal·la torni a buscar el violí?",
+        "opcions": [
+          {
+            "text": "Veure la foto de l'àvia tocant",
+            "be": true,
+            "retro": "Després de mirar-la, va a buscar el violí."
+          },
+          {
+            "text": "Que l'àvia li ho ordena",
+            "retro": "L'àvia no li diu què ha de fer."
+          },
+          {
+            "text": "Que ha netejat l'armari",
+            "retro": "No ho diu."
+          }
+        ],
+        "prova": [
+          7
+        ]
+      }
+    },
+    "pistes": [
+      "Què mira abans de pujar a la cadira?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

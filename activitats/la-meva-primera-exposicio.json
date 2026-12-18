@@ -1,0 +1,171 @@
+{
+  "id": "la-meva-primera-exposicio",
+  "titol": "La meva primera exposició",
+  "resum": "Prepara i fes una exposició oral clara amb suport visual.",
+  "paraules": "exposició oral parlar en públic presentació esquema",
+  "motor": "quadern",
+  "icona": "quadern",
+  "area": "llengua",
+  "cicle": 2,
+  "criteris": [
+    "llengua.2.c3.1"
+  ],
+  "sabers": [
+    "llengua.2.b2.1",
+    "llengua.2.b2.7",
+    "llengua.2.b2.13"
+  ],
+  "cobertura": "suport",
+  "durada": 50,
+  "estat": "esborrany",
+  "docent": "Feu una pauta amb tres parts: introducció, desenvolupament i conclusió. Deixeu fer servir fitxes amb paraules clau, no el text sencer. Ningú ha d'exposar davant de tota la classe si no s'hi sent preparat: un grup petit també val.",
+  "explora": {
+    "consigna": "Repartiu-vos els papers.",
+    "text": "Cada persona fa una part de l'exposició.",
+    "config": {
+      "joc": "rols",
+      "material": "fitxes, el tema i un suport visual: cartell o presentació.",
+      "rols": [
+        {
+          "nom": "Qui introdueix",
+          "fa": [
+            "Saluda i diu el tema.",
+            "Explica de què parlareu."
+          ]
+        },
+        {
+          "nom": "Qui explica",
+          "fa": [
+            "Diu les idees principals.",
+            "Ensenya les imatges."
+          ]
+        },
+        {
+          "nom": "Qui conclou",
+          "fa": [
+            "Fa un resum.",
+            "Demana si hi ha preguntes."
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Feu servir fitxes amb paraules clau."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena l'exposició.",
+      "elements": [
+        "Saludo i dic el tema",
+        "Explico les idees principals",
+        "Faig un resum",
+        "Responc preguntes"
+      ],
+      "retro": {
+        "be": "Introducció, desenvolupament i conclusió.",
+        "revisa": "Què va primer?"
+      },
+      "pistes": [
+        "Primer, el tema."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Què hi ha a les fitxes?",
+      "opcions": [
+        {
+          "text": "Paraules clau",
+          "be": true,
+          "retro": "Et recorden què dir sense llegir."
+        },
+        {
+          "text": "Tot el text",
+          "retro": "Llegiries sense mirar el públic."
+        },
+        {
+          "text": "Res, ho improviso",
+          "retro": "Preparar-ho dona seguretat."
+        }
+      ],
+      "pistes": [
+        "Per què no llegir-ho tot?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Ajuda o no?",
+      "calaixos": [
+        "Ajuda",
+        "No ajuda"
+      ],
+      "elements": [
+        {
+          "text": "Mirar el públic",
+          "calaix": 0,
+          "retro": "Connectes amb qui t'escolta."
+        },
+        {
+          "text": "Parlar molt de pressa",
+          "calaix": 1,
+          "retro": "No t'entendran."
+        },
+        {
+          "text": "Assajar abans",
+          "calaix": 0,
+          "retro": "Et sents més segur."
+        },
+        {
+          "text": "Llegir de la pantalla",
+          "calaix": 1,
+          "retro": "Dones l'esquena al públic."
+        }
+      ],
+      "retro": {
+        "be": "Parlar en públic s'aprèn practicant.",
+        "revisa": "Ho fa més clar?"
+      },
+      "pistes": [
+        "Com t'agrada escoltar?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Assaig i exposició.",
+    "text": "Assageu, demaneu consells i exposeu.",
+    "config": {
+      "joc": "passos",
+      "passos": [
+        "Feu l'esquema de tres parts.",
+        "Prepareu fitxes i imatges.",
+        "Assageu davant d'un company.",
+        "Escolteu-ne els consells i milloreu.",
+        "Feu l'exposició."
+      ],
+      "registre": {
+        "titol": "El quadern de l'exposició",
+        "files": [
+          "Assaig",
+          "Exposició"
+        ],
+        "columnes": [
+          "Minuts",
+          "Idees principals"
+        ]
+      },
+      "retro": {
+        "iguals": "Igual de llarga. Què heu millorat?",
+        "diferents": "Ha canviat! Què heu ajustat?"
+      }
+    },
+    "pistes": [
+      "Un bon consell és concret.",
+      "Respireu abans de començar."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

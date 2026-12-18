@@ -115,6 +115,7 @@ Totes segueixen els mateixos quatre moments:
 | `estudi` | So, ritme, imatge i color | Artística |
 | `quadern` | Guia i registre d'una tasca presencial | EF, Personal, treball en equip |
 | `entorn` | Ombres, equilibris, xarxes tròfiques, comparacions, fonts i històries amb decisions | Medi, Valors, Ciutadana |
+| `paraules` | Frases que concorden, buits, revisió d'errors, lectura amb evidències i pauses | Llengua, Estrangera |
 
 El moment Practica comparteix un mateix joc d'exercicis: triar, ordenar, relacionar, classificar,
 omplir i situar. Formen part del nucli, no de cada motor.
@@ -184,7 +185,7 @@ de semblants, cada àrea porta sempre icona i nom.
 | Què necessita una planta? | `laboratori` | 2 | `medi.2.c2.1`, `medi.2.c2.3`, `medi.2.c2.4` |
 | At the market | `conversa` | 2 | `estrangera.2.c2.1`, `estrangera.2.c2.2` |
 | Me'n puc refiar? | `entorn-digital` | 3 | `digital.3.c1.1`, `digital.3.c1.2` |
-| De l'esborrany al text final | `taller-textos` | 3 | `llengua.3.c5.2`, `llengua.3.c9.2` |
+| De l'esborrany al text final | `paraules` | 3 | `llengua.3.c5.2`, `llengua.3.c9.2` |
 
 Cobreix els tres cicles, sis àrees i sis motors ben diferents. Si l'estil comú aguanta aquí,
 aguantarà a la resta.

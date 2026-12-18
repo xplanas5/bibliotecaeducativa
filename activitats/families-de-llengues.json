@@ -1,0 +1,307 @@
+{
+  "id": "families-de-llengues",
+  "titol": "Famílies de llengües",
+  "resum": "Compara paraules i descobreix quines llengües són germanes.",
+  "paraules": "llengües famílies romàniques germàniques basc llatí",
+  "motor": "entorn",
+  "icona": "llengua",
+  "area": "llengua",
+  "cicle": 3,
+  "criteris": [
+    "llengua.3.c1.1",
+    "llengua.3.c1.3"
+  ],
+  "sabers": [
+    "llengua.3.b1.1",
+    "llengua.3.b1.2",
+    "llengua.3.b7.4"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Les formes del basc són amb article (-a): ogia, ura, gaua. El basc és anterior al llatí a la península i no se li coneix cap família. Amplieu-ho amb les llengües de l'aula: hi ha paraules semblants en romanès, portuguès o francès?",
+  "explora": {
+    "consigna": "Compara dues llengües.",
+    "text": "Quines s'assemblen més? Per què?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Català",
+          "aspectes": {
+            "Família": "Romànica, ve del llatí.",
+            "Pa": "pa",
+            "Aigua": "aigua",
+            "Nit": "nit"
+          }
+        },
+        {
+          "nom": "Italià",
+          "aspectes": {
+            "Família": "Romànica, ve del llatí.",
+            "Pa": "pane",
+            "Aigua": "acqua",
+            "Nit": "notte"
+          }
+        },
+        {
+          "nom": "Anglès",
+          "aspectes": {
+            "Família": "Germànica.",
+            "Pa": "bread",
+            "Aigua": "water",
+            "Nit": "night"
+          }
+        },
+        {
+          "nom": "Alemany",
+          "aspectes": {
+            "Família": "Germànica.",
+            "Pa": "Brot",
+            "Aigua": "Wasser",
+            "Nit": "Nacht"
+          }
+        },
+        {
+          "nom": "Basc",
+          "aspectes": {
+            "Família": "No té cap llengua germana coneguda.",
+            "Pa": "ogia",
+            "Aigua": "ura",
+            "Nit": "gaua"
+          }
+        }
+      ]
+    },
+    "pistes": [
+      "Compara el català i l'italià.",
+      "Compara l'anglès i l'alemany."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "De quina llengua és?",
+      "config": {
+        "eina": "compara",
+        "llocs": [
+          {
+            "nom": "Català",
+            "aspectes": {
+              "Família": "Romànica, ve del llatí.",
+              "Pa": "pa",
+              "Aigua": "aigua",
+              "Nit": "nit"
+            }
+          },
+          {
+            "nom": "Italià",
+            "aspectes": {
+              "Família": "Romànica, ve del llatí.",
+              "Pa": "pane",
+              "Aigua": "acqua",
+              "Nit": "notte"
+            }
+          },
+          {
+            "nom": "Anglès",
+            "aspectes": {
+              "Família": "Germànica.",
+              "Pa": "bread",
+              "Aigua": "water",
+              "Nit": "night"
+            }
+          },
+          {
+            "nom": "Alemany",
+            "aspectes": {
+              "Família": "Germànica.",
+              "Pa": "Brot",
+              "Aigua": "Wasser",
+              "Nit": "Nacht"
+            }
+          },
+          {
+            "nom": "Basc",
+            "aspectes": {
+              "Família": "No té cap llengua germana coneguda.",
+              "Pa": "ogia",
+              "Aigua": "ura",
+              "Nit": "gaua"
+            }
+          }
+        ],
+        "casos": [
+          {
+            "text": "«Nacht» vol dir nit.",
+            "lloc": 3,
+            "retro": "S'assembla a l'anglès «night»: són germàniques."
+          },
+          {
+            "text": "«Acqua» vol dir aigua.",
+            "lloc": 1,
+            "retro": "Ve del llatí «aqua», com «aigua»."
+          },
+          {
+            "text": "«Ura» vol dir aigua.",
+            "lloc": 4,
+            "retro": "No s'assembla a cap altra: el basc no té família coneguda."
+          },
+          {
+            "text": "«Water» vol dir aigua.",
+            "lloc": 2,
+            "retro": "S'assembla a l'alemany «Wasser»."
+          }
+        ],
+        "retro": "Les paraules semblants delaten les llengües germanes."
+      },
+      "pistes": [
+        "Busca semblances amb el català o l'anglès."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Per què el català i l'italià s'assemblen?",
+      "opcions": [
+        {
+          "text": "Tots dos venen del llatí",
+          "be": true,
+          "retro": "Són llengües germanes, com el castellà o el francès."
+        },
+        {
+          "text": "Perquè Itàlia és a prop",
+          "retro": "La proximitat ajuda, però la raó és l'origen."
+        },
+        {
+          "text": "Per casualitat",
+          "retro": "Hi ha massa semblances per ser casualitat."
+        }
+      ],
+      "pistes": [
+        "Quina llengua parlaven els romans?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Quina família?",
+      "calaixos": [
+        "Romànica",
+        "Germànica"
+      ],
+      "elements": [
+        {
+          "text": "Francès",
+          "calaix": 0,
+          "retro": "Ve del llatí."
+        },
+        {
+          "text": "Neerlandès",
+          "calaix": 1,
+          "retro": "És germana de l'alemany."
+        },
+        {
+          "text": "Romanès",
+          "calaix": 0,
+          "retro": "També ve del llatí."
+        },
+        {
+          "text": "Suec",
+          "calaix": 1,
+          "retro": "És germànica."
+        }
+      ],
+      "retro": {
+        "be": "Totes dues famílies són indoeuropees.",
+        "revisa": "Ve del llatí?"
+      },
+      "pistes": [
+        "El romanès ve de Roma?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "El diccionari barrejat.",
+    "text": "Posa cada paraula amb la seva llengua.",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Català",
+          "aspectes": {
+            "Família": "Romànica, ve del llatí.",
+            "Pa": "pa",
+            "Aigua": "aigua",
+            "Nit": "nit"
+          }
+        },
+        {
+          "nom": "Italià",
+          "aspectes": {
+            "Família": "Romànica, ve del llatí.",
+            "Pa": "pane",
+            "Aigua": "acqua",
+            "Nit": "notte"
+          }
+        },
+        {
+          "nom": "Anglès",
+          "aspectes": {
+            "Família": "Germànica.",
+            "Pa": "bread",
+            "Aigua": "water",
+            "Nit": "night"
+          }
+        },
+        {
+          "nom": "Alemany",
+          "aspectes": {
+            "Família": "Germànica.",
+            "Pa": "Brot",
+            "Aigua": "Wasser",
+            "Nit": "Nacht"
+          }
+        },
+        {
+          "nom": "Basc",
+          "aspectes": {
+            "Família": "No té cap llengua germana coneguda.",
+            "Pa": "ogia",
+            "Aigua": "ura",
+            "Nit": "gaua"
+          }
+        }
+      ],
+      "casos": [
+        {
+          "text": "notte",
+          "lloc": 1,
+          "retro": "Nit, en italià."
+        },
+        {
+          "text": "gaua",
+          "lloc": 4,
+          "retro": "Nit, en basc."
+        },
+        {
+          "text": "Brot",
+          "lloc": 3,
+          "retro": "Pa, en alemany."
+        },
+        {
+          "text": "bread",
+          "lloc": 2,
+          "retro": "Pa, en anglès."
+        }
+      ],
+      "retro": "Has fet de lingüista!"
+    },
+    "pistes": [
+      "Les germàniques s'assemblen entre elles.",
+      "La que no s'assembla a cap…"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

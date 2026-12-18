@@ -1,0 +1,266 @@
+{
+  "id": "rondalles-faules-i-poemes",
+  "titol": "Rondalles, faules i poemes",
+  "resum": "Compara gèneres literaris i descobreix què els fa diferents.",
+  "paraules": "literatura gèneres rondalla faula poema còmic lectura",
+  "motor": "entorn",
+  "icona": "estudi",
+  "area": "llengua",
+  "cicle": 2,
+  "criteris": [
+    "llengua.2.c8.1",
+    "llengua.2.c7.1",
+    "llengua.2.c7.2"
+  ],
+  "sabers": [
+    "llengua.2.b6.1",
+    "llengua.2.b6.2",
+    "llengua.2.b6.4",
+    "llengua.2.b6.5"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Porteu exemples de cada gènere a l'aula. Pregunteu quin gènere prefereixen i per què: és el primer pas per construir el seu gust lector.",
+  "explora": {
+    "consigna": "Compara dos gèneres.",
+    "text": "En què s'assemblen? En què es diferencien?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Rondalla",
+          "aspectes": {
+            "Com és?": "Conte popular que es transmetia de paraula.",
+            "Personatges": "Reis, gegants, animals que parlen.",
+            "Com comença?": "«Hi havia una vegada…»",
+            "Exemple": "En Patufet"
+          }
+        },
+        {
+          "nom": "Faula",
+          "aspectes": {
+            "Com és?": "Història curta amb una lliçó.",
+            "Personatges": "Animals que actuen com persones.",
+            "Com comença?": "Directament, amb els animals.",
+            "Exemple": "La cigala i la formiga"
+          }
+        },
+        {
+          "nom": "Poema",
+          "aspectes": {
+            "Com és?": "Text en versos, sovint amb rima i ritme.",
+            "Personatges": "No sempre n'hi ha.",
+            "Com comença?": "Amb un vers.",
+            "Exemple": "Una cançó de bressol"
+          }
+        },
+        {
+          "nom": "Còmic",
+          "aspectes": {
+            "Com és?": "Història amb vinyetes i bafarades.",
+            "Personatges": "Qualsevol: herois, nens, animals.",
+            "Com comença?": "Amb la primera vinyeta.",
+            "Exemple": "Un còmic d'aventures"
+          }
+        }
+      ]
+    },
+    "pistes": [
+      "Compara la faula i la rondalla.",
+      "Quin té bafarades?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Quin gènere és?",
+      "config": {
+        "eina": "compara",
+        "llocs": [
+          {
+            "nom": "Rondalla",
+            "aspectes": {
+              "Com és?": "Conte popular que es transmetia de paraula.",
+              "Personatges": "Reis, gegants, animals que parlen.",
+              "Com comença?": "«Hi havia una vegada…»",
+              "Exemple": "En Patufet"
+            }
+          },
+          {
+            "nom": "Faula",
+            "aspectes": {
+              "Com és?": "Història curta amb una lliçó.",
+              "Personatges": "Animals que actuen com persones.",
+              "Com comença?": "Directament, amb els animals.",
+              "Exemple": "La cigala i la formiga"
+            }
+          },
+          {
+            "nom": "Poema",
+            "aspectes": {
+              "Com és?": "Text en versos, sovint amb rima i ritme.",
+              "Personatges": "No sempre n'hi ha.",
+              "Com comença?": "Amb un vers.",
+              "Exemple": "Una cançó de bressol"
+            }
+          },
+          {
+            "nom": "Còmic",
+            "aspectes": {
+              "Com és?": "Història amb vinyetes i bafarades.",
+              "Personatges": "Qualsevol: herois, nens, animals.",
+              "Com comença?": "Amb la primera vinyeta.",
+              "Exemple": "Un còmic d'aventures"
+            }
+          }
+        ],
+        "casos": [
+          {
+            "text": "La formiga treballa i la cigala canta. Moraleja: cal ser previsor.",
+            "lloc": 1,
+            "retro": "Té animals i una lliçó."
+          },
+          {
+            "text": "Les vinyetes i les bafarades expliquen l'aventura.",
+            "lloc": 3,
+            "retro": "Vinyetes i bafarades són del còmic."
+          },
+          {
+            "text": "Versos que rimen: lluna, una.",
+            "lloc": 2,
+            "retro": "Té versos i rima."
+          },
+          {
+            "text": "Hi havia una vegada un gegant que vivia en un castell…",
+            "lloc": 0,
+            "retro": "Comença com les rondalles."
+          }
+        ],
+        "retro": "Ja reconeixes els gèneres."
+      },
+      "pistes": [
+        "Busca la pista de cada text."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "La cigala i la formiga és una faula. Per què?",
+      "opcions": [
+        {
+          "text": "Té animals i acaba amb una lliçó",
+          "be": true,
+          "retro": "És el que fa una faula."
+        },
+        {
+          "text": "Perquè té rima",
+          "retro": "No cal rima per ser faula."
+        },
+        {
+          "text": "Perquè és molt llarga",
+          "retro": "Les faules acostumen a ser curtes."
+        }
+      ],
+      "pistes": [
+        "Què ensenya la història?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Vols un llibre per riure. Com tries?",
+      "opcions": [
+        {
+          "text": "Llegeixo la contracoberta i les primeres pàgines",
+          "be": true,
+          "retro": "Així veus si t'agrada."
+        },
+        {
+          "text": "Agafo el que té més pàgines",
+          "retro": "Les pàgines no diuen si fa riure."
+        },
+        {
+          "text": "Agafo el que porta la resta",
+          "retro": "El teu gust és teu."
+        }
+      ],
+      "pistes": [
+        "Què t'explica la contracoberta?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "La biblioteca desordenada.",
+    "text": "Classifica els llibres al prestatge del seu gènere.",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Rondalla",
+          "aspectes": {
+            "Com és?": "Conte popular que es transmetia de paraula.",
+            "Personatges": "Reis, gegants, animals que parlen.",
+            "Com comença?": "«Hi havia una vegada…»",
+            "Exemple": "En Patufet"
+          }
+        },
+        {
+          "nom": "Faula",
+          "aspectes": {
+            "Com és?": "Història curta amb una lliçó.",
+            "Personatges": "Animals que actuen com persones.",
+            "Com comença?": "Directament, amb els animals.",
+            "Exemple": "La cigala i la formiga"
+          }
+        },
+        {
+          "nom": "Poema",
+          "aspectes": {
+            "Com és?": "Text en versos, sovint amb rima i ritme.",
+            "Personatges": "No sempre n'hi ha.",
+            "Com comença?": "Amb un vers.",
+            "Exemple": "Una cançó de bressol"
+          }
+        },
+        {
+          "nom": "Còmic",
+          "aspectes": {
+            "Com és?": "Història amb vinyetes i bafarades.",
+            "Personatges": "Qualsevol: herois, nens, animals.",
+            "Com comença?": "Amb la primera vinyeta.",
+            "Exemple": "Un còmic d'aventures"
+          }
+        }
+      ],
+      "casos": [
+        {
+          "text": "«La rateta que escombrava l'escaleta»",
+          "lloc": 0,
+          "retro": "És una rondalla popular."
+        },
+        {
+          "text": "Un llibre de versos sobre el mar",
+          "lloc": 2,
+          "retro": "Té versos."
+        },
+        {
+          "text": "La guineu i el corb: no et refiïs dels qui t'afalaguen",
+          "lloc": 1,
+          "retro": "Animals i lliçó."
+        },
+        {
+          "text": "Una història de superherois amb vinyetes",
+          "lloc": 3,
+          "retro": "Té vinyetes."
+        }
+      ],
+      "retro": "Biblioteca ordenada!"
+    },
+    "pistes": [
+      "Hi ha versos? Vinyetes? Una lliçó?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

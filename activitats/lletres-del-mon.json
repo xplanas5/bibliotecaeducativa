@@ -1,0 +1,259 @@
+{
+  "id": "lletres-del-mon",
+  "titol": "Lletres del món",
+  "resum": "Compara com s'escriuen i se saluden llengües d'arreu.",
+  "paraules": "llengües món alfabets escriptura signes diversitat",
+  "motor": "entorn",
+  "icona": "llengua",
+  "area": "llengua",
+  "cicle": 2,
+  "criteris": [
+    "llengua.2.c1.3"
+  ],
+  "sabers": [
+    "llengua.2.b1.2"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "Feu un mural amb la paraula «hola» escrita per les famílies en les llengües de casa. Les transcripcions són aproximades. La llengua de signes catalana és reconeguda per llei al Parlament de Catalunya des del 2010.",
+  "explora": {
+    "consigna": "Compara dues llengües.",
+    "text": "Com s'escriu cada una?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Àrab",
+          "aspectes": {
+            "Com s'escriu?": "Amb lletres àrabs, de dreta a esquerra.",
+            "Hola": "Marhaba",
+            "On?": "Nord d'Àfrica i Orient Mitjà."
+          }
+        },
+        {
+          "nom": "Xinès",
+          "aspectes": {
+            "Com s'escriu?": "Amb caràcters. Cada un és una paraula o una part.",
+            "Hola": "Nǐ hǎo",
+            "On?": "Xina i altres països d'Àsia."
+          }
+        },
+        {
+          "nom": "Rus",
+          "aspectes": {
+            "Com s'escriu?": "Amb l'alfabet ciríl·lic.",
+            "Hola": "Privet",
+            "On?": "Rússia i països veïns."
+          }
+        },
+        {
+          "nom": "Llengua de signes",
+          "aspectes": {
+            "Com s'escriu?": "No s'escriu: es fa amb les mans, la cara i el cos.",
+            "Hola": "Amb un gest de la mà.",
+            "On?": "Cada país en té una de pròpia."
+          }
+        }
+      ]
+    },
+    "pistes": [
+      "Quina s'escriu de dreta a esquerra?",
+      "Quina no s'escriu?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Quina llengua és?",
+      "config": {
+        "eina": "compara",
+        "llocs": [
+          {
+            "nom": "Àrab",
+            "aspectes": {
+              "Com s'escriu?": "Amb lletres àrabs, de dreta a esquerra.",
+              "Hola": "Marhaba",
+              "On?": "Nord d'Àfrica i Orient Mitjà."
+            }
+          },
+          {
+            "nom": "Xinès",
+            "aspectes": {
+              "Com s'escriu?": "Amb caràcters. Cada un és una paraula o una part.",
+              "Hola": "Nǐ hǎo",
+              "On?": "Xina i altres països d'Àsia."
+            }
+          },
+          {
+            "nom": "Rus",
+            "aspectes": {
+              "Com s'escriu?": "Amb l'alfabet ciríl·lic.",
+              "Hola": "Privet",
+              "On?": "Rússia i països veïns."
+            }
+          },
+          {
+            "nom": "Llengua de signes",
+            "aspectes": {
+              "Com s'escriu?": "No s'escriu: es fa amb les mans, la cara i el cos.",
+              "Hola": "Amb un gest de la mà.",
+              "On?": "Cada país en té una de pròpia."
+            }
+          }
+        ],
+        "casos": [
+          {
+            "text": "S'escriu de dreta a esquerra.",
+            "lloc": 0,
+            "retro": "L'àrab s'escriu de dreta a esquerra."
+          },
+          {
+            "text": "Fa servir caràcters.",
+            "lloc": 1,
+            "retro": "Cada caràcter té un significat."
+          },
+          {
+            "text": "Fa servir l'alfabet ciríl·lic.",
+            "lloc": 2,
+            "retro": "El rus fa servir el ciríl·lic."
+          },
+          {
+            "text": "Es fa amb el cos i les mans.",
+            "lloc": 3,
+            "retro": "La fan servir moltes persones sordes."
+          }
+        ],
+        "retro": "Hi ha moltes maneres d'escriure el món."
+      },
+      "pistes": [
+        "Mira la fila «Com s'escriu?»."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Per què és bo que hi hagi moltes llengües?",
+      "opcions": [
+        {
+          "text": "Cada una explica el món a la seva manera",
+          "be": true,
+          "retro": "Són una riquesa de tots."
+        },
+        {
+          "text": "No ho és, ens costa entendre'ns",
+          "retro": "Es poden aprendre i traduir."
+        },
+        {
+          "text": "Perquè així hi ha més llibres d'exercicis",
+          "retro": "No és el motiu."
+        }
+      ],
+      "pistes": [
+        "Què perdríem si se'n perdés una?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Es diu amb veu o amb el cos?",
+      "calaixos": [
+        "Amb la veu",
+        "Amb el cos"
+      ],
+      "elements": [
+        {
+          "text": "Xinès",
+          "calaix": 0,
+          "retro": "Es parla."
+        },
+        {
+          "text": "Llengua de signes catalana",
+          "calaix": 1,
+          "retro": "Es fa amb les mans i la cara."
+        },
+        {
+          "text": "Rus",
+          "calaix": 0,
+          "retro": "Es parla."
+        }
+      ],
+      "retro": {
+        "be": "Totes són llengües completes.",
+        "revisa": "Com es comunica qui la fa servir?"
+      },
+      "pistes": [
+        "Com parla una persona sorda?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "El mural de la biblioteca.",
+    "text": "Classifica els cartells de benvinguda.",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Àrab",
+          "aspectes": {
+            "Com s'escriu?": "Amb lletres àrabs, de dreta a esquerra.",
+            "Hola": "Marhaba",
+            "On?": "Nord d'Àfrica i Orient Mitjà."
+          }
+        },
+        {
+          "nom": "Xinès",
+          "aspectes": {
+            "Com s'escriu?": "Amb caràcters. Cada un és una paraula o una part.",
+            "Hola": "Nǐ hǎo",
+            "On?": "Xina i altres països d'Àsia."
+          }
+        },
+        {
+          "nom": "Rus",
+          "aspectes": {
+            "Com s'escriu?": "Amb l'alfabet ciríl·lic.",
+            "Hola": "Privet",
+            "On?": "Rússia i països veïns."
+          }
+        },
+        {
+          "nom": "Llengua de signes",
+          "aspectes": {
+            "Com s'escriu?": "No s'escriu: es fa amb les mans, la cara i el cos.",
+            "Hola": "Amb un gest de la mà.",
+            "On?": "Cada país en té una de pròpia."
+          }
+        }
+      ],
+      "casos": [
+        {
+          "text": "Un cartell amb caràcters",
+          "lloc": 1,
+          "retro": "Els caràcters són xinesos."
+        },
+        {
+          "text": "Un cartell escrit de dreta a esquerra",
+          "lloc": 0,
+          "retro": "L'àrab va de dreta a esquerra."
+        },
+        {
+          "text": "Un vídeo d'una noia que saluda amb la mà",
+          "lloc": 3,
+          "retro": "És llengua de signes."
+        },
+        {
+          "text": "Un cartell que diu Privet",
+          "lloc": 2,
+          "retro": "Privet és hola en rus."
+        }
+      ],
+      "retro": "A la biblioteca tothom hi és benvingut."
+    },
+    "pistes": [
+      "Mira com s'escriu cada cartell."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

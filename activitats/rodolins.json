@@ -1,0 +1,213 @@
+{
+  "id": "rodolins",
+  "titol": "Rodolins",
+  "resum": "Tria paraules que rimin i inventa rodolins.",
+  "paraules": "rima rodolí poesia paraules sons jugar",
+  "motor": "paraules",
+  "icona": "llengua",
+  "area": "llengua",
+  "cicle": 1,
+  "criteris": [
+    "llengua.1.c8.2"
+  ],
+  "sabers": [
+    "llengua.1.b6.7",
+    "llengua.1.b7.3"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "Una rima pot ser bona tot i que no sigui la única: deixeu que en triïn d'altres i que les justifiquin. Acabeu escrivint un rodolí amb el nom d'algú de la classe, amb el seu permís.",
+  "explora": {
+    "consigna": "Juga amb les rimes.",
+    "text": "Tria una paraula. Rima?",
+    "config": {
+      "eina": "buits",
+      "text": "El gat de la Mar té ganes de {0}.",
+      "buits": [
+        {
+          "opcions": [
+            {
+              "text": "ballar",
+              "be": true,
+              "diu": "Mar i ballar rimen!"
+            },
+            {
+              "text": "dormir",
+              "diu": "Mar i dormir no rimen."
+            },
+            {
+              "text": "cantar",
+              "be": true,
+              "diu": "Mar i cantar rimen!"
+            },
+            {
+              "text": "córrer",
+              "diu": "Mar i córrer no rimen."
+            }
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Escolta el final de Mar."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Acaba el rodolí.",
+      "config": {
+        "eina": "buits",
+        "text": "La sargantana s'amaga a la {0}.",
+        "buits": [
+          {
+            "opcions": [
+              {
+                "text": "finestra",
+                "diu": "Sargantana i finestra no rimen."
+              },
+              {
+                "text": "muntanya",
+                "diu": "Sona semblant, però no rima del tot."
+              },
+              {
+                "text": "fontana",
+                "be": true
+              }
+            ]
+          }
+        ],
+        "retro": "Sargantana i fontana rimen."
+      },
+      "pistes": [
+        "Quin final sona com -ana?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Rima amb gat?",
+      "calaixos": [
+        "Sí",
+        "No"
+      ],
+      "elements": [
+        {
+          "text": "plat",
+          "calaix": 0,
+          "retro": "Gat, plat: rimen!"
+        },
+        {
+          "text": "sabata",
+          "calaix": 1,
+          "retro": "No acaben igual."
+        },
+        {
+          "text": "mercat",
+          "calaix": 0,
+          "retro": "Gat, mercat: rimen!"
+        },
+        {
+          "text": "cotxe",
+          "calaix": 1,
+          "retro": "No acaben igual."
+        }
+      ],
+      "retro": {
+        "be": "Rimen quan acaben igual.",
+        "revisa": "Escolta el final."
+      },
+      "pistes": [
+        "Gat acaba en -at."
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Fes un rodolí.",
+      "config": {
+        "eina": "buits",
+        "text": "Un {0} molt petit menja {1} pel llit.",
+        "buits": [
+          {
+            "opcions": [
+              {
+                "text": "ratolí",
+                "be": true
+              },
+              {
+                "text": "cavall",
+                "be": true
+              }
+            ]
+          },
+          {
+            "opcions": [
+              {
+                "text": "pa",
+                "diu": "Llit i pa no rimen."
+              },
+              {
+                "text": "fruit",
+                "diu": "Llit i fruit no rimen."
+              },
+              {
+                "text": "confit",
+                "be": true
+              }
+            ]
+          }
+        ],
+        "retro": "Llit i confit rimen!"
+      },
+      "pistes": [
+        "Què rima amb llit?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "El rodolí del dinar.",
+    "text": "Fes un rodolí que rimi del tot.",
+    "config": {
+      "eina": "buits",
+      "text": "A l'hora de {0} tothom vol {1}.",
+      "buits": [
+        {
+          "opcions": [
+            {
+              "text": "dinar",
+              "be": true
+            },
+            {
+              "text": "sopar",
+              "be": true
+            }
+          ]
+        },
+        {
+          "opcions": [
+            {
+              "text": "menjar",
+              "be": true
+            },
+            {
+              "text": "dormir",
+              "diu": "No rima amb dinar ni amb sopar."
+            },
+            {
+              "text": "pasta",
+              "diu": "No rima amb dinar ni amb sopar."
+            }
+          ]
+        }
+      ],
+      "retro": "Rima! Ja ets poeta."
+    },
+    "pistes": [
+      "Dinar i menjar acaben igual."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

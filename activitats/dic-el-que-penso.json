@@ -1,0 +1,223 @@
+{
+  "id": "dic-el-que-penso",
+  "titol": "Dic el que penso",
+  "resum": "Practica parlar de manera assertiva i arribar a acords.",
+  "paraules": "assertivitat conversa conflicte acord escoltar opinió",
+  "motor": "entorn",
+  "icona": "conversa",
+  "area": "llengua",
+  "cicle": 2,
+  "criteris": [
+    "llengua.2.c3.2",
+    "llengua.2.c10.2"
+  ],
+  "sabers": [
+    "llengua.2.b2.8",
+    "llengua.2.b2.9",
+    "llengua.2.b2.12"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Assertiu vol dir dir el que penses i sents respectant l'altra persona: ni passiu ni agressiu. Modeleu frases: «Em sento… quan… M'agradaria…».",
+  "explora": {
+    "consigna": "El treball en grup.",
+    "text": "Prova respostes diferents.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "En Ot vol fer tot el treball sol. Tu també vols participar.",
+          "opcions": [
+            {
+              "text": "«M'agradaria fer una part. Ens la repartim?»",
+              "va": "assertiu"
+            },
+            {
+              "text": "«Tu sempre manes!»",
+              "va": "agressiu"
+            },
+            {
+              "text": "No dic res i deixo que ho faci.",
+              "va": "passiu"
+            }
+          ]
+        },
+        "assertiu": {
+          "text": "En Ot diu: «És que tu ho fas lent».",
+          "opcions": [
+            {
+              "text": "«Potser sí. Si em dius com ho vols, ho faré.»",
+              "va": "acord"
+            },
+            {
+              "text": "«I tu ho fas malament!»",
+              "va": "ataque"
+            }
+          ]
+        },
+        "agressiu": {
+          "text": "En Ot s'enfada i no us parleu.",
+          "final": "revisa",
+          "retro": "Acusar fa que l'altre es defensi."
+        },
+        "passiu": {
+          "text": "Acabes sense haver fet res i enfadat.",
+          "final": "revisa",
+          "retro": "Si no dius el que vols, ningú ho sap."
+        },
+        "acord": {
+          "text": "Feu cadascú una part i en Ot t'explica què espera.",
+          "final": "be",
+          "retro": "Has dit què volies i has escoltat."
+        },
+        "ataque": {
+          "text": "Discutiu i el treball queda a mitges.",
+          "final": "revisa",
+          "retro": "Un atac no ajuda a fer el treball."
+        }
+      }
+    },
+    "pistes": [
+      "Com dius el que vols sense atacar?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "Quina frase és assertiva?",
+      "opcions": [
+        {
+          "text": "«Em molesta que em tallis. Deixa'm acabar, si us plau.»",
+          "be": true,
+          "retro": "Dius què sents i què vols, amb respecte."
+        },
+        {
+          "text": "«Calla d'una vegada!»",
+          "retro": "És agressiva."
+        },
+        {
+          "text": "«Bé, és igual…»",
+          "retro": "És passiva: no dius el que penses."
+        }
+      ],
+      "pistes": [
+        "Busca la que diu què sent i què vol."
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Assertiu, agressiu o passiu?",
+      "calaixos": [
+        "Assertiu",
+        "Agressiu",
+        "Passiu"
+      ],
+      "elements": [
+        {
+          "text": "«Prefereixo jugar a una altra cosa.»",
+          "calaix": 0,
+          "retro": "Dius el que vols amb calma."
+        },
+        {
+          "text": "«Ets un pesat.»",
+          "calaix": 1,
+          "retro": "Ataca la persona."
+        },
+        {
+          "text": "Callar sempre per no molestar",
+          "calaix": 2,
+          "retro": "No dius el que penses."
+        }
+      ],
+      "retro": {
+        "be": "Ser assertiu és el punt d'equilibri.",
+        "revisa": "Respecta les dues persones?"
+      },
+      "pistes": [
+        "Qui surt perdent?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Algú diu una idea que no t'agrada. Com respons?",
+      "opcions": [
+        {
+          "text": "«Entenc la teva idea. Jo proposo una altra cosa.»",
+          "be": true,
+          "retro": "Reconeixes l'altre i aportes."
+        },
+        {
+          "text": "«Quina idea més tonta.»",
+          "retro": "Fa mal i no aporta."
+        },
+        {
+          "text": "No dic res i faig mala cara",
+          "retro": "La cara també comunica."
+        }
+      ],
+      "pistes": [
+        "Com t'agradaria que et responguessin?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "L'assemblea de classe.",
+    "text": "Cal decidir on anem d'excursió.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "Mitja classe vol anar a la platja i l'altra mitja al bosc.",
+          "opcions": [
+            {
+              "text": "Proposo dir els motius de cada opció.",
+              "va": "motius"
+            },
+            {
+              "text": "Dic que el bosc és avorrit.",
+              "va": "avorrit"
+            }
+          ]
+        },
+        "motius": {
+          "text": "Surten bons motius per a les dues.",
+          "opcions": [
+            {
+              "text": "I si triem el lloc que té de tot?",
+              "va": "tot"
+            },
+            {
+              "text": "Que decideixi qui crida més.",
+              "va": "crida"
+            }
+          ]
+        },
+        "avorrit": {
+          "text": "Els del bosc s'ofenen.",
+          "final": "revisa",
+          "retro": "Pots preferir la platja sense menysprear el bosc."
+        },
+        "tot": {
+          "text": "Trieu un parc amb bosc i riu. Tothom està content!",
+          "final": "be",
+          "retro": "Heu escoltat els motius i heu buscat una solució per a tothom."
+        },
+        "crida": {
+          "text": "Guanyen els que criden, i la resta s'enfada.",
+          "final": "revisa",
+          "retro": "Cridar no és argumentar."
+        }
+      }
+    },
+    "pistes": [
+      "Quins motius té cada grup?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

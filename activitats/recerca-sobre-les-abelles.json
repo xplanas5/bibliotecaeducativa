@@ -1,0 +1,206 @@
+{
+  "id": "recerca-sobre-les-abelles",
+  "titol": "Recerca sobre les abelles",
+  "resum": "Busca informació fiable i cita d'on la treus.",
+  "paraules": "recerca fonts internet autoria citar abelles",
+  "motor": "entorn",
+  "icona": "fonts",
+  "area": "llengua",
+  "cicle": 2,
+  "criteris": [
+    "llengua.2.c6.1",
+    "llengua.2.c6.2",
+    "llengua.2.c6.3"
+  ],
+  "sabers": [
+    "llengua.2.b5.1",
+    "llengua.2.b5.3",
+    "llengua.2.b5.4"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "Les fonts són inventades. Quan facin la recerca real, que apuntin títol, autoria i data de cada font. Copiar un text sencer sense dir d'on surt és apropiar-se de la feina d'algú.",
+  "explora": {
+    "consigna": "Investiga les fonts.",
+    "text": "Quines són de fiar?",
+    "config": {
+      "eina": "fonts",
+      "pregunta": "Per què desapareixen les abelles?",
+      "fonts": [
+        {
+          "titol": "Web d'una associació d'apicultors",
+          "tros": "Els pesticides i la falta de flors les afecten.",
+          "dades": {
+            "Qui ho diu?": "Apicultors i biòlogues.",
+            "De quan és?": "D'aquest any.",
+            "Per a què?": "Informar i protegir les abelles."
+          },
+          "fiable": true,
+          "motiu": "Saben molt d'abelles i expliquen les causes."
+        },
+        {
+          "titol": "Vídeo «Abelles robot!»",
+          "tros": "Les abelles ja no calen: hi ha robots.",
+          "dades": {
+            "Qui ho diu?": "Un canal de bromes.",
+            "De quan és?": "No ho diu.",
+            "Per a què?": "Fer riure i tenir visites."
+          },
+          "fiable": false,
+          "motiu": "És una broma, no informació."
+        },
+        {
+          "titol": "Enciclopèdia digital",
+          "tros": "Les abelles pol·linitzen moltes plantes que mengem.",
+          "dades": {
+            "Qui ho diu?": "Un equip d'experts.",
+            "De quan és?": "Actualitzada fa un mes.",
+            "Per a què?": "Explicar."
+          },
+          "fiable": true,
+          "motiu": "És recent i escrita per experts."
+        }
+      ]
+    },
+    "pistes": [
+      "Mira qui ho diu i per a què.",
+      "Una broma no és una font."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "classifica",
+      "consigna": "Està bé o no?",
+      "calaixos": [
+        "Està bé",
+        "No està bé"
+      ],
+      "elements": [
+        {
+          "text": "Escriure-ho amb les meves paraules",
+          "calaix": 0,
+          "retro": "Demostra que ho has entès."
+        },
+        {
+          "text": "Copiar un text sencer sense dir d'on surt",
+          "calaix": 1,
+          "retro": "És apropiar-se de la feina d'altres."
+        },
+        {
+          "text": "Posar d'on he tret la foto",
+          "calaix": 0,
+          "retro": "Respectes qui l'ha feta."
+        },
+        {
+          "text": "Dir que una foto d'internet és meva",
+          "calaix": 1,
+          "retro": "No és veritat i no és teva."
+        }
+      ],
+      "retro": {
+        "be": "Citar les fonts és respectar l'autoria.",
+        "revisa": "Diu la veritat sobre qui ho ha fet?"
+      },
+      "pistes": [
+        "Qui ha fet la foto?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quines paraules escrius al cercador?",
+      "opcions": [
+        {
+          "text": "abelles desaparició causes",
+          "be": true,
+          "retro": "Paraules clau, sense frases llargues."
+        },
+        {
+          "text": "m'agradaria saber coses",
+          "retro": "No diu de què."
+        },
+        {
+          "text": "abelles",
+          "retro": "Sortiran massa coses."
+        }
+      ],
+      "pistes": [
+        "Quines són les paraules clau?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Una web et demana el nom i l'adreça per veure un vídeo. Què fas?",
+      "opcions": [
+        {
+          "text": "No els poso i busco una altra font",
+          "be": true,
+          "retro": "Les dades personals no es donen."
+        },
+        {
+          "text": "Els poso, si és un vídeo",
+          "retro": "Cap vídeo d'abelles necessita la teva adreça."
+        },
+        {
+          "text": "Poso les d'un amic",
+          "retro": "Tampoc són teves."
+        }
+      ],
+      "pistes": [
+        "Per què ho voldria saber?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Tria les fonts del treball.",
+    "text": "Marca les que faries servir per explicar què fan les abelles.",
+    "config": {
+      "eina": "fonts",
+      "pregunta": "Què fan les abelles a la natura?",
+      "fonts": [
+        {
+          "titol": "Llibre de la biblioteca: «El món de les abelles»",
+          "tros": "Les abelles porten pol·len de flor en flor.",
+          "dades": {
+            "Qui ho diu?": "Una biòloga.",
+            "De quan és?": "De fa tres anys.",
+            "Per a què?": "Ensenyar."
+          },
+          "fiable": true,
+          "motiu": "Té autora experta i és a la biblioteca."
+        },
+        {
+          "titol": "Anunci de mel",
+          "tros": "La nostra mel és la millor del món!",
+          "dades": {
+            "Qui ho diu?": "Una marca.",
+            "De quan és?": "D'aquesta setmana.",
+            "Per a què?": "Vendre."
+          },
+          "fiable": false,
+          "motiu": "Vol vendre. No explica què fan les abelles."
+        },
+        {
+          "titol": "Web d'un parc natural",
+          "tros": "Sense abelles, moltes plantes no farien fruits.",
+          "dades": {
+            "Qui ho diu?": "Les guardes del parc.",
+            "De quan és?": "De l'any passat.",
+            "Per a què?": "Protegir la natura."
+          },
+          "fiable": true,
+          "motiu": "Saben del tema i volen informar."
+        }
+      ],
+      "retro": "Bona tria! Ara cita-les al teu treball."
+    },
+    "pistes": [
+      "Qui vol vendre alguna cosa?",
+      "Pots triar més d'una font."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

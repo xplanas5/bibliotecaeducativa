@@ -1,0 +1,199 @@
+{
+  "id": "taller-de-poesia",
+  "titol": "Taller de poesia",
+  "resum": "Escriu poemes amb metàfores, personificacions i rima.",
+  "paraules": "poesia metàfora personificació rima escriure recursos",
+  "motor": "paraules",
+  "icona": "estudi",
+  "area": "llengua",
+  "cicle": 3,
+  "criteris": [
+    "llengua.3.c8.2"
+  ],
+  "sabers": [
+    "llengua.3.b6.7",
+    "llengua.3.b2.6"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "La metàfora identifica dues coses sense «com»: «el teu somriure és un sol». Llegiu poemes de Miquel Martí i Pol o de Joana Raspall abans d'escriure i feu un recital al final.",
+  "explora": {
+    "consigna": "Experimenta amb recursos.",
+    "text": "Tria i mira quin recurs fas servir.",
+    "config": {
+      "eina": "buits",
+      "text": "La ciutat {0} quan arriba la nit. Els fanals són {1}.",
+      "buits": [
+        {
+          "opcions": [
+            {
+              "text": "dorm",
+              "be": true,
+              "diu": "Personificació: la ciutat fa una cosa de persona."
+            },
+            {
+              "text": "s'apaga",
+              "be": true,
+              "diu": "Correcte, però no és personificació."
+            },
+            {
+              "text": "menja peix",
+              "diu": "No crea cap imatge que s'entengui."
+            }
+          ]
+        },
+        {
+          "opcions": [
+            {
+              "text": "estrelles de carrer",
+              "be": true,
+              "diu": "Metàfora: els fanals són estrelles."
+            },
+            {
+              "text": "com estrelles",
+              "be": true,
+              "diu": "Comparació, perquè fa servir «com»."
+            },
+            {
+              "text": "de ferro",
+              "diu": "És una descripció, no un recurs poètic."
+            }
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Una metàfora no fa servir «com»."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "classifica",
+      "consigna": "Quin recurs és?",
+      "calaixos": [
+        "Metàfora",
+        "Comparació",
+        "Personificació"
+      ],
+      "elements": [
+        {
+          "text": "Els teus ulls són dos estels",
+          "calaix": 0,
+          "retro": "Identifica sense «com»."
+        },
+        {
+          "text": "Rius com una cascada",
+          "calaix": 1,
+          "retro": "Fa servir «com»."
+        },
+        {
+          "text": "El vent xiuxiueja secrets",
+          "calaix": 2,
+          "retro": "El vent fa una acció humana."
+        }
+      ],
+      "retro": {
+        "be": "Tres eines per crear imatges.",
+        "revisa": "Hi ha «com»? Qui fa l'acció?"
+      },
+      "pistes": [
+        "Busca la paraula «com»."
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Fes una metàfora.",
+      "config": {
+        "eina": "buits",
+        "text": "El mar és {0}.",
+        "buits": [
+          {
+            "opcions": [
+              {
+                "text": "un llençol blau que respira",
+                "be": true
+              },
+              {
+                "text": "molt gran",
+                "diu": "Descriu, però no és una metàfora."
+              },
+              {
+                "text": "com un llençol",
+                "diu": "Amb «com» és una comparació."
+              }
+            ]
+          }
+        ],
+        "retro": "Una metàfora potent!"
+      },
+      "pistes": [
+        "Sense «com»."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quin vers rima amb «cançó»?",
+      "opcions": [
+        {
+          "text": "i el vent li respon amb amor i passió",
+          "be": true,
+          "retro": "Cançó i passió rimen."
+        },
+        {
+          "text": "i el vent li respon des del cel",
+          "retro": "No rima."
+        },
+        {
+          "text": "i el vent li respon cada dia",
+          "retro": "No rima."
+        }
+      ],
+      "pistes": [
+        "Escolta com acaba."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "El poema del pati.",
+    "text": "Acaba el poema amb una personificació i una metàfora.",
+    "config": {
+      "eina": "buits",
+      "text": "El pati {0} quan sona el timbre. Les rialles són {1}.",
+      "buits": [
+        {
+          "opcions": [
+            {
+              "text": "es desperta",
+              "be": true
+            },
+            {
+              "text": "és gran",
+              "diu": "Fes que el pati faci una acció humana."
+            }
+          ]
+        },
+        {
+          "opcions": [
+            {
+              "text": "ocells que volen",
+              "be": true
+            },
+            {
+              "text": "sorolls",
+              "diu": "Busca una metàfora: les rialles són…"
+            }
+          ]
+        }
+      ],
+      "retro": "Ja tens un poema amb recursos!"
+    },
+    "pistes": [
+      "Què fa una persona quan sona el despertador?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

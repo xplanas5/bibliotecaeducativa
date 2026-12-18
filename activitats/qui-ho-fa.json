@@ -1,0 +1,436 @@
+{
+  "id": "qui-ho-fa",
+  "titol": "Qui ho fa?",
+  "resum": "Canvia qui fa l'acció i fes concordar el verb i l'adjectiu.",
+  "paraules": "concordança persona nombre gènere verb adjectiu",
+  "motor": "paraules",
+  "icona": "llengua",
+  "area": "llengua",
+  "cicle": 2,
+  "criteris": [
+    "llengua.2.c9.1"
+  ],
+  "sabers": [
+    "llengua.2.b7.4",
+    "llengua.2.b7.7",
+    "llengua.2.b7.1"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "Feu formular la regla als infants: «si canvio el subjecte, què més canvia?». «Jo» i «tu» no marquen gènere: van bé amb «cansat» i «cansada».",
+  "explora": {
+    "consigna": "Canvia el subjecte.",
+    "text": "Què més ha de canviar?",
+    "config": {
+      "eina": "frase",
+      "caselles": [
+        {
+          "nom": "Qui?",
+          "opcions": [
+            {
+              "text": "Jo",
+              "p": 1,
+              "n": "s"
+            },
+            {
+              "text": "Tu",
+              "p": 2,
+              "n": "s"
+            },
+            {
+              "text": "La Lola",
+              "p": 3,
+              "n": "s",
+              "g": "f"
+            },
+            {
+              "text": "Nosaltres",
+              "p": 1,
+              "n": "p"
+            },
+            {
+              "text": "Els avis",
+              "p": 3,
+              "n": "p",
+              "g": "m"
+            }
+          ]
+        },
+        {
+          "nom": "Verb",
+          "opcions": [
+            {
+              "text": "estic",
+              "p": 1,
+              "n": "s"
+            },
+            {
+              "text": "estàs",
+              "p": 2,
+              "n": "s"
+            },
+            {
+              "text": "està",
+              "p": 3,
+              "n": "s"
+            },
+            {
+              "text": "estem",
+              "p": 1,
+              "n": "p"
+            },
+            {
+              "text": "estan",
+              "p": 3,
+              "n": "p"
+            }
+          ]
+        },
+        {
+          "nom": "Com?",
+          "opcions": [
+            {
+              "text": "cansat",
+              "g": "m",
+              "n": "s"
+            },
+            {
+              "text": "cansada",
+              "g": "f",
+              "n": "s"
+            },
+            {
+              "text": "cansats",
+              "g": "m",
+              "n": "p"
+            },
+            {
+              "text": "cansades",
+              "g": "f",
+              "n": "p"
+            }
+          ]
+        }
+      ],
+      "final": ".",
+      "inici": [
+        2,
+        4,
+        0
+      ]
+    },
+    "pistes": [
+      "Prova «Nosaltres».",
+      "Fixa't en com acaba el verb."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Fes una frase amb «Nosaltres».",
+      "config": {
+        "eina": "frase",
+        "caselles": [
+          {
+            "nom": "Qui?",
+            "opcions": [
+              {
+                "text": "Jo",
+                "p": 1,
+                "n": "s"
+              },
+              {
+                "text": "Tu",
+                "p": 2,
+                "n": "s"
+              },
+              {
+                "text": "La Lola",
+                "p": 3,
+                "n": "s",
+                "g": "f"
+              },
+              {
+                "text": "Nosaltres",
+                "p": 1,
+                "n": "p"
+              },
+              {
+                "text": "Els avis",
+                "p": 3,
+                "n": "p",
+                "g": "m"
+              }
+            ]
+          },
+          {
+            "nom": "Verb",
+            "opcions": [
+              {
+                "text": "estic",
+                "p": 1,
+                "n": "s"
+              },
+              {
+                "text": "estàs",
+                "p": 2,
+                "n": "s"
+              },
+              {
+                "text": "està",
+                "p": 3,
+                "n": "s"
+              },
+              {
+                "text": "estem",
+                "p": 1,
+                "n": "p"
+              },
+              {
+                "text": "estan",
+                "p": 3,
+                "n": "p"
+              }
+            ]
+          },
+          {
+            "nom": "Com?",
+            "opcions": [
+              {
+                "text": "cansat",
+                "g": "m",
+                "n": "s"
+              },
+              {
+                "text": "cansada",
+                "g": "f",
+                "n": "s"
+              },
+              {
+                "text": "cansats",
+                "g": "m",
+                "n": "p"
+              },
+              {
+                "text": "cansades",
+                "g": "f",
+                "n": "p"
+              }
+            ]
+          }
+        ],
+        "final": ".",
+        "objectiu": {
+          "p": 1,
+          "n": "p",
+          "conte": [
+            "Nosaltres"
+          ]
+        },
+        "retro": "Nosaltres estem cansats o cansades: tot en plural."
+      },
+      "pistes": [
+        "Nosaltres som més d'un."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Què falla a «Els avis està cansats»?",
+      "opcions": [
+        {
+          "text": "El verb: ha de ser «estan»",
+          "be": true,
+          "retro": "Els avis són més d'un: estan."
+        },
+        {
+          "text": "L'adjectiu",
+          "retro": "«Cansats» ja va en plural."
+        },
+        {
+          "text": "Res",
+          "retro": "Llegeix-ho en veu alta."
+        }
+      ],
+      "pistes": [
+        "Quants avis hi ha?"
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena la frase.",
+      "elements": [
+        "Les",
+        "nenes",
+        "del",
+        "barri",
+        "juguen",
+        "a",
+        "bàsquet."
+      ],
+      "retro": {
+        "be": "Subjecte, verb i complements.",
+        "revisa": "Qui juga?"
+      },
+      "pistes": [
+        "Comença per «Les»."
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "És singular o plural?",
+      "calaixos": [
+        "Singular",
+        "Plural"
+      ],
+      "elements": [
+        {
+          "text": "la tortuga",
+          "calaix": 0,
+          "retro": "Només una."
+        },
+        {
+          "text": "els peixos",
+          "calaix": 1,
+          "retro": "Més d'un."
+        },
+        {
+          "text": "un llapis",
+          "calaix": 0,
+          "retro": "«Un» vol dir un de sol."
+        },
+        {
+          "text": "uns llapis",
+          "calaix": 1,
+          "retro": "«Uns» vol dir més d'un."
+        }
+      ],
+      "retro": {
+        "be": "L'article dona la pista quan la paraula no canvia.",
+        "revisa": "Mira l'article."
+      },
+      "pistes": [
+        "Un llapis, uns llapis: què canvia?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "La frase de la Lola.",
+    "text": "Fes una frase sobre la Lola que concordi.",
+    "config": {
+      "eina": "frase",
+      "caselles": [
+        {
+          "nom": "Qui?",
+          "opcions": [
+            {
+              "text": "Jo",
+              "p": 1,
+              "n": "s"
+            },
+            {
+              "text": "Tu",
+              "p": 2,
+              "n": "s"
+            },
+            {
+              "text": "La Lola",
+              "p": 3,
+              "n": "s",
+              "g": "f"
+            },
+            {
+              "text": "Nosaltres",
+              "p": 1,
+              "n": "p"
+            },
+            {
+              "text": "Els avis",
+              "p": 3,
+              "n": "p",
+              "g": "m"
+            }
+          ]
+        },
+        {
+          "nom": "Verb",
+          "opcions": [
+            {
+              "text": "estic",
+              "p": 1,
+              "n": "s"
+            },
+            {
+              "text": "estàs",
+              "p": 2,
+              "n": "s"
+            },
+            {
+              "text": "està",
+              "p": 3,
+              "n": "s"
+            },
+            {
+              "text": "estem",
+              "p": 1,
+              "n": "p"
+            },
+            {
+              "text": "estan",
+              "p": 3,
+              "n": "p"
+            }
+          ]
+        },
+        {
+          "nom": "Com?",
+          "opcions": [
+            {
+              "text": "cansat",
+              "g": "m",
+              "n": "s"
+            },
+            {
+              "text": "cansada",
+              "g": "f",
+              "n": "s"
+            },
+            {
+              "text": "cansats",
+              "g": "m",
+              "n": "p"
+            },
+            {
+              "text": "cansades",
+              "g": "f",
+              "n": "p"
+            }
+          ]
+        }
+      ],
+      "final": ".",
+      "inici": [
+        4,
+        0,
+        3
+      ],
+      "objectiu": {
+        "g": "f",
+        "n": "s",
+        "p": 3,
+        "conte": [
+          "La Lola"
+        ]
+      },
+      "retro": "La Lola està cansada. Has fet concordar persona, nombre i gènere!"
+    },
+    "pistes": [
+      "La Lola és una sola persona.",
+      "Quin verb va amb ella?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "id": "busquem-a-la-tauleta",
+  "titol": "Busquem a la tauleta",
+  "resum": "Busca informació a la tauleta de manera segura.",
+  "paraules": "cercar tauleta internet segur informació pantalles",
+  "motor": "entorn",
+  "icona": "fonts",
+  "area": "llengua",
+  "cicle": 1,
+  "criteris": [
+    "llengua.1.c6.1",
+    "llengua.1.c6.3"
+  ],
+  "sabers": [
+    "llengua.1.b5.1",
+    "llengua.1.b5.4"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "Feu una cerca real i guiada sobre el mateix tema. Recordeu les normes de la classe sobre l'ús de pantalles i el temps.",
+  "explora": {
+    "consigna": "Busquem què mengen els dofins.",
+    "text": "Decideix què fas.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "Tens la tauleta. Què escrius?",
+          "opcions": [
+            {
+              "text": "dofins menjar",
+              "va": "bona"
+            },
+            {
+              "text": "hola",
+              "va": "hola"
+            }
+          ]
+        },
+        "bona": {
+          "text": "Surt un anunci de jocs. Què fas?",
+          "opcions": [
+            {
+              "text": "No el toco i busco el que volia.",
+              "va": "segueixo"
+            },
+            {
+              "text": "Toco l'anunci.",
+              "va": "anunci"
+            }
+          ]
+        },
+        "hola": {
+          "text": "Surten coses que no tenen res a veure.",
+          "final": "revisa",
+          "retro": "Escriu de què vols saber."
+        },
+        "segueixo": {
+          "text": "Ja ho has trobat. Què fas ara?",
+          "opcions": [
+            {
+              "text": "Ho explico i deso la tauleta.",
+              "va": "deso"
+            },
+            {
+              "text": "Miro vídeos una hora.",
+              "va": "videos"
+            }
+          ]
+        },
+        "anunci": {
+          "text": "S'obre una pàgina estranya.",
+          "final": "revisa",
+          "retro": "Els anuncis no són el que busques. Avisa una persona adulta."
+        },
+        "deso": {
+          "text": "Mengen peixos i calamars. Ho has trobat!",
+          "final": "be",
+          "retro": "Has buscat bé i has sabut parar."
+        },
+        "videos": {
+          "text": "Et fan mal els ulls i no has après res més.",
+          "final": "revisa",
+          "retro": "Les pantalles, una estona curta."
+        }
+      }
+    },
+    "pistes": [
+      "Escriu el que vols saber.",
+      "Què fas amb els anuncis?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "Vols saber com són les tortugues. Què escrius?",
+      "opcions": [
+        {
+          "text": "tortugues com són",
+          "be": true,
+          "retro": "Paraules curtes i clares."
+        },
+        {
+          "text": "animal",
+          "retro": "Hi ha molts animals!"
+        },
+        {
+          "text": "m'agrada molt",
+          "retro": "No diu què busques."
+        }
+      ],
+      "pistes": [
+        "Quin animal busques?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Bona idea o mala idea?",
+      "calaixos": [
+        "Bona idea",
+        "Mala idea"
+      ],
+      "elements": [
+        {
+          "text": "Demanar ajuda si surt alguna cosa estranya",
+          "calaix": 0,
+          "retro": "Una persona adulta t'ajuda."
+        },
+        {
+          "text": "Escriure el meu nom a un joc",
+          "calaix": 1,
+          "retro": "El teu nom és teu."
+        },
+        {
+          "text": "Parar després d'una estona",
+          "calaix": 0,
+          "retro": "Els ulls descansen."
+        },
+        {
+          "text": "Tocar tots els anuncis",
+          "calaix": 1,
+          "retro": "Poden ser enganys."
+        }
+      ],
+      "retro": {
+        "be": "Així fas servir bé la tauleta.",
+        "revisa": "Et protegeix?"
+      },
+      "pistes": [
+        "És segur?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Has trobat la informació. Com ho expliques?",
+      "opcions": [
+        {
+          "text": "Amb les meves paraules",
+          "be": true,
+          "retro": "Així demostres que ho has entès."
+        },
+        {
+          "text": "Copio tot el text",
+          "retro": "Copiar no és entendre."
+        },
+        {
+          "text": "No ho explico",
+          "retro": "El que trobes, ho pots compartir."
+        }
+      ],
+      "pistes": [
+        "Ho has entès?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Una pregunta del Martí.",
+    "text": "El Martí vol saber on viuen els pingüins.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "Què escrius a la tauleta?",
+          "opcions": [
+            {
+              "text": "on viuen els pingüins",
+              "va": "bona"
+            },
+            {
+              "text": "pingüí joc",
+              "va": "joc"
+            }
+          ]
+        },
+        "bona": {
+          "text": "Surten dues pàgines. Una és d'un museu i l'altra d'un joc.",
+          "opcions": [
+            {
+              "text": "Miro la del museu.",
+              "va": "museu"
+            },
+            {
+              "text": "Miro la del joc.",
+              "va": "jocb"
+            }
+          ]
+        },
+        "joc": {
+          "text": "Només surten jocs.",
+          "final": "revisa",
+          "retro": "Has buscat un joc, no informació."
+        },
+        "museu": {
+          "text": "Viuen sobretot al sud del món, on fa fred.",
+          "final": "be",
+          "retro": "Has triat una pàgina que sap del tema."
+        },
+        "jocb": {
+          "text": "El joc diu que els pingüins volen!",
+          "final": "revisa",
+          "retro": "Els jocs s'inventen coses."
+        }
+      }
+    },
+    "pistes": [
+      "Què vol saber el Martí?",
+      "Qui sap més de pingüins?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

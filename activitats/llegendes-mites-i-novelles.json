@@ -1,0 +1,263 @@
+{
+  "id": "llegendes-mites-i-novelles",
+  "titol": "Llegendes, mites i novel·les",
+  "resum": "Relaciona gèneres literaris, èpoques i finalitats.",
+  "paraules": "literatura llegenda mite novel·la poesia Sant Jordi Rodoreda",
+  "motor": "entorn",
+  "icona": "estudi",
+  "area": "llengua",
+  "cicle": 3,
+  "criteris": [
+    "llengua.3.c8.1"
+  ],
+  "sabers": [
+    "llengua.3.b6.1",
+    "llengua.3.b6.2",
+    "llengua.3.b6.3"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "La plaça del Diamant és de 1962. La llegenda de Sant Jordi té moltes versions; a Catalunya se situa sovint a Montblanc. Relacioneu-ho amb altres arts: pintura, música i cinema.",
+  "explora": {
+    "consigna": "Compara dos gèneres.",
+    "text": "Per a què servia cada un?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Llegenda",
+          "aspectes": {
+            "Què explica?": "Fets extraordinaris lligats a un lloc real.",
+            "Exemple": "Sant Jordi i el drac de Montblanc.",
+            "Qui la va crear?": "El poble, i es va transmetre de paraula.",
+            "Per a què?": "Explicar costums i llocs."
+          }
+        },
+        {
+          "nom": "Mite",
+          "aspectes": {
+            "Què explica?": "L'origen del món o de la natura.",
+            "Exemple": "Prometeu roba el foc als déus.",
+            "Qui la va crear?": "Pobles antics, com els grecs.",
+            "Per a què?": "Explicar el món quan no hi havia ciència."
+          }
+        },
+        {
+          "nom": "Novel·la",
+          "aspectes": {
+            "Què explica?": "Una història llarga amb molts personatges.",
+            "Exemple": "La plaça del Diamant, de Mercè Rodoreda.",
+            "Qui la va crear?": "Una autora o un autor amb nom.",
+            "Per a què?": "Explicar vides i emocions."
+          }
+        },
+        {
+          "nom": "Poesia",
+          "aspectes": {
+            "Què explica?": "Emocions i imatges en versos.",
+            "Exemple": "Els poemes de Miquel Martí i Pol.",
+            "Qui la va crear?": "Una poeta o un poeta.",
+            "Per a què?": "Fer sentir i pensar."
+          }
+        }
+      ]
+    },
+    "pistes": [
+      "Compara el mite i la llegenda.",
+      "Qui va crear cada un?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Quin gènere és?",
+      "config": {
+        "eina": "compara",
+        "llocs": [
+          {
+            "nom": "Llegenda",
+            "aspectes": {
+              "Què explica?": "Fets extraordinaris lligats a un lloc real.",
+              "Exemple": "Sant Jordi i el drac de Montblanc.",
+              "Qui la va crear?": "El poble, i es va transmetre de paraula.",
+              "Per a què?": "Explicar costums i llocs."
+            }
+          },
+          {
+            "nom": "Mite",
+            "aspectes": {
+              "Què explica?": "L'origen del món o de la natura.",
+              "Exemple": "Prometeu roba el foc als déus.",
+              "Qui la va crear?": "Pobles antics, com els grecs.",
+              "Per a què?": "Explicar el món quan no hi havia ciència."
+            }
+          },
+          {
+            "nom": "Novel·la",
+            "aspectes": {
+              "Què explica?": "Una història llarga amb molts personatges.",
+              "Exemple": "La plaça del Diamant, de Mercè Rodoreda.",
+              "Qui la va crear?": "Una autora o un autor amb nom.",
+              "Per a què?": "Explicar vides i emocions."
+            }
+          },
+          {
+            "nom": "Poesia",
+            "aspectes": {
+              "Què explica?": "Emocions i imatges en versos.",
+              "Exemple": "Els poemes de Miquel Martí i Pol.",
+              "Qui la va crear?": "Una poeta o un poeta.",
+              "Per a què?": "Fer sentir i pensar."
+            }
+          }
+        ],
+        "casos": [
+          {
+            "text": "Explica per què hi ha estacions amb déus i deesses.",
+            "lloc": 1,
+            "retro": "Explica la natura amb déus."
+          },
+          {
+            "text": "Un cavaller salva una princesa d'un drac a prop d'un poble.",
+            "lloc": 0,
+            "retro": "Lloc real i fet extraordinari."
+          },
+          {
+            "text": "Tres-centes pàgines sobre la vida d'una dona a Barcelona.",
+            "lloc": 2,
+            "retro": "És una història llarga."
+          },
+          {
+            "text": "Versos sobre la tristesa de la tardor.",
+            "lloc": 3,
+            "retro": "Emocions en versos."
+          }
+        ],
+        "retro": "Has relacionat gènere i finalitat."
+      },
+      "pistes": [
+        "Per a què serveix cada text?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Per què les llegendes tenen tantes versions?",
+      "opcions": [
+        {
+          "text": "Perquè es transmetien de paraula",
+          "be": true,
+          "retro": "Cada persona que l'explicava hi canviava detalls."
+        },
+        {
+          "text": "Perquè ningú no les entenia",
+          "retro": "S'entenien molt bé."
+        },
+        {
+          "text": "Perquè són falses",
+          "retro": "Ser inventada no explica les versions."
+        }
+      ],
+      "pistes": [
+        "Com es transmetien?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "La rosa de Sant Jordi surt de la sang del drac. Quin vincle hi ha amb avui?",
+      "opcions": [
+        {
+          "text": "El costum de regalar roses el 23 d'abril",
+          "be": true,
+          "retro": "La llegenda explica una tradició viva."
+        },
+        {
+          "text": "Cap",
+          "retro": "Encara el celebrem!"
+        },
+        {
+          "text": "Que les roses són vermelles",
+          "retro": "És un detall, no el vincle."
+        }
+      ],
+      "pistes": [
+        "Què fem el 23 d'abril?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "La prestatgeria de la biblioteca.",
+    "text": "Classifica aquests llibres.",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Llegenda",
+          "aspectes": {
+            "Què explica?": "Fets extraordinaris lligats a un lloc real.",
+            "Exemple": "Sant Jordi i el drac de Montblanc.",
+            "Qui la va crear?": "El poble, i es va transmetre de paraula.",
+            "Per a què?": "Explicar costums i llocs."
+          }
+        },
+        {
+          "nom": "Mite",
+          "aspectes": {
+            "Què explica?": "L'origen del món o de la natura.",
+            "Exemple": "Prometeu roba el foc als déus.",
+            "Qui la va crear?": "Pobles antics, com els grecs.",
+            "Per a què?": "Explicar el món quan no hi havia ciència."
+          }
+        },
+        {
+          "nom": "Novel·la",
+          "aspectes": {
+            "Què explica?": "Una història llarga amb molts personatges.",
+            "Exemple": "La plaça del Diamant, de Mercè Rodoreda.",
+            "Qui la va crear?": "Una autora o un autor amb nom.",
+            "Per a què?": "Explicar vides i emocions."
+          }
+        },
+        {
+          "nom": "Poesia",
+          "aspectes": {
+            "Què explica?": "Emocions i imatges en versos.",
+            "Exemple": "Els poemes de Miquel Martí i Pol.",
+            "Qui la va crear?": "Una poeta o un poeta.",
+            "Per a què?": "Fer sentir i pensar."
+          }
+        }
+      ],
+      "casos": [
+        {
+          "text": "Recull de poemes de Miquel Martí i Pol",
+          "lloc": 3,
+          "retro": "És poesia."
+        },
+        {
+          "text": "Llegendes del Pirineu",
+          "lloc": 0,
+          "retro": "Llocs reals i fets extraordinaris."
+        },
+        {
+          "text": "Mites grecs per a joves",
+          "lloc": 1,
+          "retro": "Déus i orígens."
+        },
+        {
+          "text": "La plaça del Diamant",
+          "lloc": 2,
+          "retro": "És la novel·la de Mercè Rodoreda."
+        }
+      ],
+      "retro": "Cada gènere té la seva manera d'explicar el món."
+    },
+    "pistes": [
+      "Torna a la taula si cal."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

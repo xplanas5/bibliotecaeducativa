@@ -1,0 +1,205 @@
+{
+  "id": "verifiquem-la-informacio",
+  "titol": "Verifiquem la informació",
+  "resum": "Busca, contrasta i cita fonts per a un treball.",
+  "paraules": "fonts verificar autoria data citar propietat intel·lectual",
+  "motor": "entorn",
+  "icona": "fonts",
+  "area": "llengua",
+  "cicle": 3,
+  "criteris": [
+    "llengua.3.c6.1",
+    "llengua.3.c6.2",
+    "llengua.3.c6.3"
+  ],
+  "sabers": [
+    "llengua.3.b5.1",
+    "llengua.3.b5.2",
+    "llengua.3.b5.4"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "Les fonts són inventades. Ensenyeu a citar: autoria, títol, data i adreça. Parleu de llicències lliures i de per què cal citar també les imatges.",
+  "explora": {
+    "consigna": "Investiga les fonts.",
+    "text": "Fixa't en l'autoria, la data i el propòsit.",
+    "config": {
+      "eina": "fonts",
+      "pregunta": "La llengua de signes catalana és una llengua?",
+      "fonts": [
+        {
+          "titol": "Web de la Federació de Persones Sordes",
+          "tros": "És una llengua completa, amb gramàtica pròpia.",
+          "dades": {
+            "Autoria": "Una entitat de persones sordes.",
+            "Data": "Actualitzada aquest any.",
+            "Proves": "Cita la llei que la reconeix."
+          },
+          "fiable": true,
+          "motiu": "Coneix el tema de primera mà i cita la llei."
+        },
+        {
+          "titol": "Fòrum anònim",
+          "tros": "Només són gestos, no és una llengua de veritat.",
+          "dades": {
+            "Autoria": "Un sobrenom.",
+            "Data": "No consta.",
+            "Proves": "Cap."
+          },
+          "fiable": false,
+          "motiu": "No té autoria ni proves, i contradiu les fonts expertes."
+        },
+        {
+          "titol": "Article d'una universitat",
+          "tros": "Les llengües de signes tenen gramàtica i variants.",
+          "dades": {
+            "Autoria": "Una lingüista, amb nom.",
+            "Data": "De fa dos anys.",
+            "Proves": "Estudis citats."
+          },
+          "fiable": true,
+          "motiu": "És expert i cita estudis."
+        }
+      ]
+    },
+    "pistes": [
+      "Quina font cita proves?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "Com cites una font?",
+      "opcions": [
+        {
+          "text": "Autoria, títol, data i adreça",
+          "be": true,
+          "retro": "Així qui llegeix la pot trobar."
+        },
+        {
+          "text": "Només «internet»",
+          "retro": "Internet és enorme: no la trobaria ningú."
+        },
+        {
+          "text": "No cal si és a internet",
+          "retro": "Tot el que trobes té algun autor."
+        }
+      ],
+      "pistes": [
+        "Què necessita algú per trobar-la?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Respecta la propietat intel·lectual?",
+      "calaixos": [
+        "Sí",
+        "No"
+      ],
+      "elements": [
+        {
+          "text": "Fer servir una imatge amb llicència lliure i citar-la",
+          "calaix": 0,
+          "retro": "La llicència ho permet."
+        },
+        {
+          "text": "Copiar un paràgraf sense cometes ni font",
+          "calaix": 1,
+          "retro": "És presentar com a teu el que no ho és."
+        },
+        {
+          "text": "Resumir amb paraules pròpies i citar",
+          "calaix": 0,
+          "retro": "És la manera bona."
+        },
+        {
+          "text": "Penjar una cançó d'altri com si fos teva",
+          "calaix": 1,
+          "retro": "La cançó té autoria."
+        }
+      ],
+      "retro": {
+        "be": "Respectar l'autoria és respectar la feina dels altres.",
+        "revisa": "Algú podria pensar que ho has fet tu?"
+      },
+      "pistes": [
+        "Hi ha cometes o cita?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Has passat dues hores buscant i estàs cansat. Què fas?",
+      "opcions": [
+        {
+          "text": "Paro, descanso i ho reprenc després",
+          "be": true,
+          "retro": "Les pantalles també necessiten pauses."
+        },
+        {
+          "text": "Continuo fins acabar",
+          "retro": "El cansament fa que treballis pitjor."
+        },
+        {
+          "text": "Copio el primer resultat",
+          "retro": "Així no verifiques res."
+        }
+      ],
+      "pistes": [
+        "Com treballes millor?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "El treball de la classe.",
+    "text": "Marca les fonts que citaríeu en un treball sobre la Mediterrània.",
+    "config": {
+      "eina": "fonts",
+      "pregunta": "Com està la posidònia al Mediterrani?",
+      "fonts": [
+        {
+          "titol": "Informe d'un institut de recerca marina",
+          "tros": "Les praderies han retrocedit en algunes zones.",
+          "dades": {
+            "Autoria": "Un equip científic.",
+            "Data": "D'aquest any.",
+            "Proves": "Mesures de camp."
+          },
+          "fiable": true,
+          "motiu": "Té proves i és recent."
+        },
+        {
+          "titol": "Publicació d'una agència de viatges",
+          "tros": "Vine al mar més net del món!",
+          "dades": {
+            "Autoria": "Una empresa.",
+            "Data": "D'aquest mes.",
+            "Proves": "Cap."
+          },
+          "fiable": false,
+          "motiu": "Vol vendre viatges i exagera."
+        },
+        {
+          "titol": "Article d'un diari",
+          "tros": "Una periodista entrevista biòlogues sobre la posidònia.",
+          "dades": {
+            "Autoria": "Una periodista que signa.",
+            "Data": "De fa un mes.",
+            "Proves": "Entrevistes i dades de l'informe."
+          },
+          "fiable": true,
+          "motiu": "Signa i cita les expertes."
+        }
+      ],
+      "retro": "Has triat fonts fiables i contrastades."
+    },
+    "pistes": [
+      "Qui vol vendre?",
+      "Quines coincideixen?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

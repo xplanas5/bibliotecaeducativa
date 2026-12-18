@@ -1,0 +1,265 @@
+{
+  "id": "parlars-del-catala",
+  "titol": "Parlars del català",
+  "resum": "Descobreix com canvia el català d'un lloc a l'altre.",
+  "paraules": "dialectes variants parlars valencià balear català",
+  "motor": "entorn",
+  "icona": "llengua",
+  "area": "llengua",
+  "cicle": 2,
+  "criteris": [
+    "llengua.2.c1.1",
+    "llengua.2.c1.2"
+  ],
+  "sabers": [
+    "llengua.2.b1.1",
+    "llengua.2.b1.2",
+    "llengua.2.b1.3"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "És una simplificació: dins de cada gran parlar hi ha molta variació, i l'article «lo» és sobretot col·loquial. A les Balears també es diu «ca» per «gos». Busqueu enregistraments de parlants reals i insistiu que tots els parlars són igual de correctes.",
+  "explora": {
+    "consigna": "Compara dos parlars.",
+    "text": "Què canvia? Què és igual?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Central",
+          "aspectes": {
+            "On?": "Barcelona, Girona i bona part de Tarragona.",
+            "Jo canto": "Jo canto",
+            "Nen": "Nen",
+            "Article": "El gos, la casa"
+          }
+        },
+        {
+          "nom": "Nord-occidental",
+          "aspectes": {
+            "On?": "Lleida, la Franja i les terres de l'Ebre.",
+            "Jo canto": "Jo canto",
+            "Nen": "Xiquet",
+            "Article": "Lo gos, la casa"
+          }
+        },
+        {
+          "nom": "Valencià",
+          "aspectes": {
+            "On?": "El País Valencià.",
+            "Jo canto": "Jo cante",
+            "Nen": "Xiquet",
+            "Article": "El gos, la casa"
+          }
+        },
+        {
+          "nom": "Balear",
+          "aspectes": {
+            "On?": "Mallorca, Menorca, Eivissa i Formentera.",
+            "Jo canto": "Jo cant",
+            "Nen": "Al·lot",
+            "Article": "Es ca, sa casa"
+          }
+        }
+      ]
+    },
+    "pistes": [
+      "Mira la fila de «nen».",
+      "Compara el balear i el central."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "D'on és qui parla?",
+      "config": {
+        "eina": "compara",
+        "llocs": [
+          {
+            "nom": "Central",
+            "aspectes": {
+              "On?": "Barcelona, Girona i bona part de Tarragona.",
+              "Jo canto": "Jo canto",
+              "Nen": "Nen",
+              "Article": "El gos, la casa"
+            }
+          },
+          {
+            "nom": "Nord-occidental",
+            "aspectes": {
+              "On?": "Lleida, la Franja i les terres de l'Ebre.",
+              "Jo canto": "Jo canto",
+              "Nen": "Xiquet",
+              "Article": "Lo gos, la casa"
+            }
+          },
+          {
+            "nom": "Valencià",
+            "aspectes": {
+              "On?": "El País Valencià.",
+              "Jo canto": "Jo cante",
+              "Nen": "Xiquet",
+              "Article": "El gos, la casa"
+            }
+          },
+          {
+            "nom": "Balear",
+            "aspectes": {
+              "On?": "Mallorca, Menorca, Eivissa i Formentera.",
+              "Jo canto": "Jo cant",
+              "Nen": "Al·lot",
+              "Article": "Es ca, sa casa"
+            }
+          }
+        ],
+        "casos": [
+          {
+            "text": "«Sa casa de s'al·lot»",
+            "lloc": 3,
+            "retro": "L'article «sa» i la paraula «al·lot» són balears."
+          },
+          {
+            "text": "«Jo cante i el xiquet balla»",
+            "lloc": 2,
+            "retro": "«Cante» és la forma valenciana."
+          },
+          {
+            "text": "«Lo xiquet canta»",
+            "lloc": 1,
+            "retro": "«Lo» i «xiquet» se senten a Lleida."
+          },
+          {
+            "text": "«El nen canta»",
+            "lloc": 0,
+            "retro": "És la forma de Barcelona."
+          }
+        ],
+        "retro": "Has reconegut els parlars pel que diuen."
+      },
+      "pistes": [
+        "Busca l'article i com diuen nen."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quin parlar és el català correcte?",
+      "opcions": [
+        {
+          "text": "Tots, cadascun al seu territori",
+          "be": true,
+          "retro": "Tots els parlars són català i són correctes."
+        },
+        {
+          "text": "Només el de Barcelona",
+          "retro": "El de Barcelona és un parlar més, com els altres."
+        },
+        {
+          "text": "Cap, només el dels llibres",
+          "retro": "L'estàndard dels llibres es basa en tots els parlars."
+        }
+      ],
+      "pistes": [
+        "Hi ha una manera millor de dir xiquet o nen?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Algú es riu de l'accent de la Neus, que és de Tortosa. Què hi dius?",
+      "opcions": [
+        {
+          "text": "«Parla com a casa seva i ho fa bé.»",
+          "be": true,
+          "retro": "Riure's d'un accent és un prejudici."
+        },
+        {
+          "text": "«Sí que parla estrany.»",
+          "retro": "Estrany no: diferent."
+        },
+        {
+          "text": "Res, que s'hi acostumi",
+          "retro": "Callar deixa sola la Neus."
+        }
+      ],
+      "pistes": [
+        "Tu també tens un accent per a algú altre!"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Missatges de tot arreu.",
+    "text": "Has rebut quatre missatges. D'on és cada persona?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Central",
+          "aspectes": {
+            "On?": "Barcelona, Girona i bona part de Tarragona.",
+            "Jo canto": "Jo canto",
+            "Nen": "Nen",
+            "Article": "El gos, la casa"
+          }
+        },
+        {
+          "nom": "Nord-occidental",
+          "aspectes": {
+            "On?": "Lleida, la Franja i les terres de l'Ebre.",
+            "Jo canto": "Jo canto",
+            "Nen": "Xiquet",
+            "Article": "Lo gos, la casa"
+          }
+        },
+        {
+          "nom": "Valencià",
+          "aspectes": {
+            "On?": "El País Valencià.",
+            "Jo canto": "Jo cante",
+            "Nen": "Xiquet",
+            "Article": "El gos, la casa"
+          }
+        },
+        {
+          "nom": "Balear",
+          "aspectes": {
+            "On?": "Mallorca, Menorca, Eivissa i Formentera.",
+            "Jo canto": "Jo cant",
+            "Nen": "Al·lot",
+            "Article": "Es ca, sa casa"
+          }
+        }
+      ],
+      "casos": [
+        {
+          "text": "«Demà vinc amb s'al·lota de sa meva cosina.»",
+          "lloc": 3,
+          "retro": "«S'al·lota» i «sa» ho diuen."
+        },
+        {
+          "text": "«Jo menjo amb lo xiquet.»",
+          "lloc": 1,
+          "retro": "«Lo xiquet» és de Lleida."
+        },
+        {
+          "text": "«Jo parle amb el xiquet.»",
+          "lloc": 2,
+          "retro": "«Parle» és valencià."
+        },
+        {
+          "text": "«Jo parlo amb el nen.»",
+          "lloc": 0,
+          "retro": "Parlar central."
+        }
+      ],
+      "retro": "Una llengua, moltes veus."
+    },
+    "pistes": [
+      "Fixa't en com acaba el verb.",
+      "Busca «sa» o «lo»."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

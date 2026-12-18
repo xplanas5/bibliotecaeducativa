@@ -1,0 +1,199 @@
+{
+  "id": "el-podcast-de-les-orenetes",
+  "titol": "El pòdcast de les orenetes",
+  "resum": "Escolta un pòdcast i distingeix les idees principals de les secundàries.",
+  "paraules": "escoltar pòdcast idea principal secundària comprensió oral",
+  "motor": "paraules",
+  "icona": "llengua",
+  "area": "llengua",
+  "cicle": 2,
+  "criteris": [
+    "llengua.2.c2.1",
+    "llengua.2.c2.2"
+  ],
+  "sabers": [
+    "llengua.2.b2.2",
+    "llengua.2.b2.11",
+    "llengua.2.b2.5"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "El text sona amb la veu del dispositiu. La idea implícita és que les orenetes ens ajuden perquè mengen mosquits. Proposeu fer un petit pòdcast propi sobre un animal de l'entorn.",
+  "explora": {
+    "consigna": "Escolta el pòdcast.",
+    "text": "Després pots mirar el text.",
+    "config": {
+      "eina": "llegeix",
+      "titol": "Les orenetes",
+      "frases": [
+        "Hola! Avui parlem de les orenetes.",
+        "Les orenetes arriben a Catalunya a la primavera.",
+        "Venen de l'Àfrica, on passen l'hivern.",
+        "Fan el niu amb fang sota les teulades.",
+        "Mengen mosquits i altres insectes mentre volen.",
+        "Per això ens fan un gran favor!",
+        "A la tardor, tornen a marxar cap al sud."
+      ],
+      "oral": true
+    },
+    "pistes": [
+      "Escolta'l sencer abans de mirar el text."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Quina és la idea principal?",
+      "config": {
+        "eina": "llegeix",
+        "titol": "Les orenetes",
+        "frases": [
+          "Hola! Avui parlem de les orenetes.",
+          "Les orenetes arriben a Catalunya a la primavera.",
+          "Venen de l'Àfrica, on passen l'hivern.",
+          "Fan el niu amb fang sota les teulades.",
+          "Mengen mosquits i altres insectes mentre volen.",
+          "Per això ens fan un gran favor!",
+          "A la tardor, tornen a marxar cap al sud."
+        ],
+        "pregunta": {
+          "text": "De què parla, sobretot?",
+          "opcions": [
+            {
+              "text": "De com viuen les orenetes durant l'any",
+              "be": true,
+              "retro": "Tot el pòdcast en parla."
+            },
+            {
+              "text": "Dels mosquits",
+              "retro": "Surten, però no són el tema."
+            },
+            {
+              "text": "De les teulades",
+              "retro": "És un detall."
+            }
+          ]
+        },
+        "oral": true
+      },
+      "pistes": [
+        "Pensa en un títol per al pòdcast."
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Idea principal o detall?",
+      "calaixos": [
+        "Principal",
+        "Detall"
+      ],
+      "elements": [
+        {
+          "text": "Les orenetes viatgen cada any",
+          "calaix": 0,
+          "retro": "És la idea que lliga tot el pòdcast."
+        },
+        {
+          "text": "El niu és de fang",
+          "calaix": 1,
+          "retro": "És un detall interessant."
+        },
+        {
+          "text": "Mengen mosquits",
+          "calaix": 1,
+          "retro": "És un detall."
+        }
+      ],
+      "retro": {
+        "be": "La idea principal resumeix; els detalls l'expliquen.",
+        "revisa": "Si ho treus, encara s'entén el tema?"
+      },
+      "pistes": [
+        "Quina frase ho resumeix tot?"
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Per què diu que ens fan un favor?",
+      "config": {
+        "eina": "llegeix",
+        "titol": "Les orenetes",
+        "frases": [
+          "Hola! Avui parlem de les orenetes.",
+          "Les orenetes arriben a Catalunya a la primavera.",
+          "Venen de l'Àfrica, on passen l'hivern.",
+          "Fan el niu amb fang sota les teulades.",
+          "Mengen mosquits i altres insectes mentre volen.",
+          "Per això ens fan un gran favor!",
+          "A la tardor, tornen a marxar cap al sud."
+        ],
+        "pregunta": {
+          "text": "Per què ens fan un favor?",
+          "opcions": [
+            {
+              "text": "Perquè mengen mosquits",
+              "be": true,
+              "retro": "No ho diu directament, però s'entén."
+            },
+            {
+              "text": "Perquè canten",
+              "retro": "No ho diu."
+            },
+            {
+              "text": "Perquè fan nius",
+              "retro": "Això no ens ajuda a nosaltres."
+            }
+          ]
+        },
+        "oral": true
+      },
+      "pistes": [
+        "Escolta la frase d'abans de «favor»."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "La fitxa de les orenetes.",
+    "text": "Escolta i respon.",
+    "config": {
+      "eina": "llegeix",
+      "titol": "Les orenetes",
+      "frases": [
+        "Hola! Avui parlem de les orenetes.",
+        "Les orenetes arriben a Catalunya a la primavera.",
+        "Venen de l'Àfrica, on passen l'hivern.",
+        "Fan el niu amb fang sota les teulades.",
+        "Mengen mosquits i altres insectes mentre volen.",
+        "Per això ens fan un gran favor!",
+        "A la tardor, tornen a marxar cap al sud."
+      ],
+      "pregunta": {
+        "text": "On passen l'hivern les orenetes?",
+        "opcions": [
+          {
+            "text": "A l'Àfrica",
+            "be": true,
+            "retro": "Ho diu el pòdcast."
+          },
+          {
+            "text": "A Catalunya",
+            "retro": "Aquí hi són a la primavera i l'estiu."
+          },
+          {
+            "text": "Dins el niu",
+            "retro": "Escolta bé on passen l'hivern."
+          }
+        ]
+      },
+      "oral": true
+    },
+    "pistes": [
+      "Escolta d'on venen."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

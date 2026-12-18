@@ -1,0 +1,239 @@
+{
+  "id": "el-poder-de-les-paraules",
+  "titol": "El poder de les paraules",
+  "resum": "Detecta prejudicis i abusos de poder amb la paraula i actua.",
+  "paraules": "prejudicis abús poder llenguatge discriminació accent",
+  "motor": "entorn",
+  "icona": "conversa",
+  "area": "llengua",
+  "cicle": 3,
+  "criteris": [
+    "llengua.3.c1.2",
+    "llengua.3.c10.1"
+  ],
+  "sabers": [
+    "llengua.3.b1.3",
+    "llengua.3.b1.4",
+    "llengua.3.b2.10",
+    "llengua.3.b3.4"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Diferencieu un conflicte entre iguals d'un abús de poder: qui parla té més força, autoritat o audiència. Treballeu exemples de mitjans i xarxes. Si apareix un cas real, aneu amb cura i seguiu el protocol del centre.",
+  "explora": {
+    "consigna": "La càmera de l'equip.",
+    "text": "Ets a l'equip que fa els vídeos de l'escola.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "El presentador imita l'accent de la Yasmina per fer riure. Tothom ho veurà.",
+          "opcions": [
+            {
+              "text": "Proposo treure-ho del vídeo i explico per què.",
+              "va": "trec"
+            },
+            {
+              "text": "Ho deixem: és graciós.",
+              "va": "deixem"
+            },
+            {
+              "text": "Li ho dic a la Yasmina perquè no s'enfadi.",
+              "va": "avisar"
+            }
+          ]
+        },
+        "trec": {
+          "text": "El presentador diu: «Ella no s'hi ha queixat».",
+          "opcions": [
+            {
+              "text": "«Potser no s'hi atreveix. El vídeo el veurà tothom.»",
+              "va": "poder"
+            },
+            {
+              "text": "Cedeixo.",
+              "va": "cedeixo"
+            }
+          ]
+        },
+        "deixem": {
+          "text": "Durant setmanes, la imiten pel pati.",
+          "final": "revisa",
+          "retro": "Una paraula davant de molta gent té molt de poder."
+        },
+        "avisar": {
+          "text": "La Yasmina se sent encara pitjor.",
+          "final": "revisa",
+          "retro": "El problema no és ella, és la broma."
+        },
+        "poder": {
+          "text": "Es treu i el presentador demana disculpes.",
+          "final": "be",
+          "retro": "Has vist que qui té el micròfon té poder."
+        },
+        "cedeixo": {
+          "text": "El vídeo surt amb la imitació.",
+          "final": "revisa",
+          "retro": "Que algú no es queixi no vol dir que no li faci mal."
+        }
+      }
+    },
+    "pistes": [
+      "Qui té el micròfon?",
+      "Qui ho veurà?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "classifica",
+      "consigna": "És un prejudici lingüístic?",
+      "calaixos": [
+        "Sí",
+        "No"
+      ],
+      "elements": [
+        {
+          "text": "Els que tenen accent no saben parlar bé",
+          "calaix": 0,
+          "retro": "Tothom parla amb un accent."
+        },
+        {
+          "text": "El valencià és una variant del català",
+          "calaix": 1,
+          "retro": "És un fet acceptat per la filologia."
+        },
+        {
+          "text": "Qui parla dues llengües les barreja malament",
+          "calaix": 0,
+          "retro": "El bilingüisme és una riquesa."
+        },
+        {
+          "text": "Totes les llengües tenen gramàtica",
+          "calaix": 1,
+          "retro": "És un fet."
+        }
+      ],
+      "retro": {
+        "be": "Un prejudici jutja les persones per com parlen.",
+        "revisa": "Jutja algú?"
+      },
+      "pistes": [
+        "Hi ha algú que no tingui accent?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Un titular diu: «Els joves d'avui no saben escriure». Què hi veus?",
+      "opcions": [
+        {
+          "text": "Una generalització sense proves",
+          "be": true,
+          "retro": "Posa tots els joves al mateix sac."
+        },
+        {
+          "text": "Un fet comprovat",
+          "retro": "No dona cap dada."
+        },
+        {
+          "text": "Una notícia de successos",
+          "retro": "És una opinió presentada com a fet."
+        }
+      ],
+      "pistes": [
+        "Hi ha dades?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Un adult insulta un infant davant de tothom. Què és?",
+      "opcions": [
+        {
+          "text": "Un abús de poder amb la paraula",
+          "be": true,
+          "retro": "L'adult té més força i autoritat."
+        },
+        {
+          "text": "Una discussió entre iguals",
+          "retro": "No són iguals: un té més poder."
+        },
+        {
+          "text": "Una broma",
+          "retro": "Si fa mal i humilia, no és broma."
+        }
+      ],
+      "pistes": [
+        "Qui té més poder?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "El grup de la colla.",
+    "text": "Al grup de missatges es comença a fer servir un malnom per a l'Èric.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "El malnom es riu del seu pes. Què fas?",
+          "opcions": [
+            {
+              "text": "Escric: «Aquest malnom fa mal. Parem.»",
+              "va": "escric"
+            },
+            {
+              "text": "Hi poso un emoji de riure.",
+              "va": "emoji"
+            },
+            {
+              "text": "Surto del grup.",
+              "va": "surto"
+            }
+          ]
+        },
+        "escric": {
+          "text": "Algú respon: «Ets un avorrit».",
+          "opcions": [
+            {
+              "text": "Parlo amb l'Èric i avisem un adult de confiança.",
+              "va": "adult"
+            },
+            {
+              "text": "L'insulto.",
+              "va": "insult"
+            }
+          ]
+        },
+        "emoji": {
+          "text": "El malnom es fa servir a tot l'institut.",
+          "final": "revisa",
+          "retro": "Cada emoji suma."
+        },
+        "surto": {
+          "text": "Tu ja no ho veus, però l'Èric sí.",
+          "final": "revisa",
+          "retro": "Protegir-te és lícit, però l'Èric queda sol."
+        },
+        "adult": {
+          "text": "El malnom deixa de circular.",
+          "final": "be",
+          "retro": "Has plantat cara i has buscat ajuda."
+        },
+        "insult": {
+          "text": "Ara la discussió és contra tu.",
+          "final": "revisa",
+          "retro": "Respondre amb insults desvia el problema."
+        }
+      }
+    },
+    "pistes": [
+      "Com se sent l'Èric?",
+      "Qui et pot ajudar?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

@@ -234,6 +234,136 @@
    ]
   },
   {
+   "id": "bon-dia-en-moltes-llengues",
+   "titol": "Bon dia en moltes llengües",
+   "resum": "Descobreix com se saluda en les llengües del teu voltant.",
+   "paraules": "llengües saludar gràcies diversitat signes aranès",
+   "motor": "entorn",
+   "icona": "llengua",
+   "area": "llengua",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.1.c1.1",
+     "text": "Identificar les diferents llengües de l’entorn, inclosa la llengua de signes, i les seves variants dialectals, a través de la descripció d’algunes expressions d’ús quotidià.",
+     "infant": "Conec llengües que es parlen a prop meu.",
+     "rubrica": [
+      "Escolta paraules en altres llengües i mostra interès.",
+      "Reconeix que una salutació és d'una altra llengua o en llengua de signes.",
+      "Identifica algunes llengües que parlen els companys i en diu una expressió.",
+      "Identifica llengües de l'entorn, inclosa la de signes, i variants a partir d'expressions quotidianes."
+     ]
+    },
+    {
+     "id": "llengua.1.c1.3",
+     "text": "Descriure i valorar la pluralitat lingüística de l’entorn com a font de riquesa cultural, a partir de l’observació i la identificació de la realitat pròxima.",
+     "infant": "M'agrada que es parlin moltes llengües.",
+     "rubrica": [
+      "Escolta amb respecte quan algú parla una altra llengua.",
+      "Diu quines llengües sent a casa o a l'aula.",
+      "Descriu les llengües de l'aula i del barri amb interès.",
+      "Descriu la pluralitat lingüística de l'entorn i la valora com una riquesa."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.1.b1.1",
+     "text": "Presa de consciència de la diversitat lingüística per mitjà de la biografia lingüística personal i el mapa lingüístic de l’aula, treballats amb acompanyament."
+    }
+   ]
+  },
+  {
+   "id": "busquem-a-la-tauleta",
+   "titol": "Busquem a la tauleta",
+   "resum": "Busca informació a la tauleta de manera segura.",
+   "paraules": "cercar tauleta internet segur informació pantalles",
+   "motor": "entorn",
+   "icona": "fonts",
+   "area": "llengua",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.1.c6.1",
+     "text": "Aplicar estratègies de cerca d’informació (localització, selecció i contrast) en diferents fonts, incloses les digitals, sobre temes propers i d’interès personal, de forma guiada, a la xarxa i a les biblioteques",
+     "infant": "Busco informació a llibres i a internet.",
+     "rubrica": [
+      "Busca en un llibre o pantalla amb l'adult al costat.",
+      "Localitza una informació en una font donada.",
+      "Troba informació sobre un tema que li interessa en dues fonts proposades.",
+      "Localitza, selecciona i contrasta, de forma guiada, informació de diferents fonts."
+     ]
+    },
+    {
+     "id": "llengua.1.c6.3",
+     "text": "Adoptar hàbits d’ús segur i saludable de les tecnologies digitals de forma guiada en relació amb l’accés a la informació i a la comunicació en l’entorn immediat.",
+     "infant": "Faig servir bé les pantalles.",
+     "rubrica": [
+      "Fa servir la pantalla amb un adult i para quan toca.",
+      "Segueix les normes d'ús amb recordatoris.",
+      "Respecta el temps i la postura i demana permís per entrar a una web.",
+      "Adopta hàbits segurs i saludables amb guia quan busca o es comunica."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.1.b5.1",
+     "text": "Aplicació d’estratègies bàsiques per a la recerca guiada d’informació senzilla en fonts documentals variades i amb diferents suports i formats, reconeixent l’autoria."
+    },
+    {
+     "id": "llengua.1.b5.4",
+     "text": "Utilització de la biblioteca i dels recursos digitals de l’aula i del centre, amb guiatge, per dur a terme treballs d’investigació."
+    }
+   ]
+  },
+  {
+   "id": "contes-que-sassemblen",
+   "titol": "Contes que s'assemblen",
+   "resum": "Compara contes populars i descobreix què tenen en comú.",
+   "paraules": "contes rondalles personatges llop patufet comparar",
+   "motor": "entorn",
+   "icona": "estudi",
+   "area": "llengua",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.1.c8.1",
+     "text": "Escoltar i llegir textos orals i escrits de la literatura infantil, d’autors i autores reconeguts, descobrint de manera acompanyada els elements essencials de l’obra i establint relacions elementals entre els textos i amb altres manifestacions artístiques i culturals.",
+     "infant": "Escolto contes i els relaciono amb altres coses.",
+     "rubrica": [
+      "Escolta un conte i en recorda un personatge.",
+      "Diu personatges i lloc d'un conte amb ajuda.",
+      "Explica què passa al conte i el compara amb un altre.",
+      "Descobreix, acompanyat, els elements essencials d'una obra i la relaciona amb altres textos o arts."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.1.b6.1",
+     "text": "Lectura d’obres o fragments variats i diversos de la literatura infantil adequats als seus interessos i organitzats en itineraris lectors"
+    },
+    {
+     "id": "llengua.1.b6.2",
+     "text": "Comprensió dels elements constitutius essencials de l’obra literària (tema, personatges, trama, escenari) i dels diferents gèneres literaris, a partir de la lectura compartida i guiada d’obres de qualitat."
+    },
+    {
+     "id": "llengua.1.b6.3",
+     "text": "Establiment de vincles de la literatura amb altres manifestacions artístiques i culturals amb acompanyament."
+    }
+   ]
+  },
+  {
    "id": "de-que-esta-fet",
    "titol": "De què està fet?",
    "resum": "Descobreix d'on surten la fusta, la llana, el vidre i el metall.",
@@ -419,6 +549,202 @@
     {
      "id": "mates.1.b17.1",
      "text": "Descoberta i comprensió d’estratègies quan s’interpreten, modifiquen o creen algorismes senzills que incorporen processos seqüencials i instruccions de bucle i condicionals."
+    }
+   ]
+  },
+  {
+   "id": "ens-posem-dacord",
+   "titol": "Ens posem d'acord",
+   "resum": "Escolta, espera el torn i arriba a un acord.",
+   "paraules": "escoltar torn parlar acord conversa conflicte",
+   "motor": "entorn",
+   "icona": "conversa",
+   "area": "llengua",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.1.c3.2",
+     "text": "Participar en interaccions orals espontànies i en les situacions comunicatives habituals del context escolar respectant les normes d’interacció oral, mostrant interès i respecte quan parlen els altres i iniciant-se en l’ús d’estratègies d’escolta activa.",
+     "infant": "Parlo, escolto i espero el meu torn.",
+     "rubrica": [
+      "Intervé quan se li demana i escolta una estona curta.",
+      "Participa en converses amb recordatoris del torn.",
+      "Respecta el torn i parla del tema de la conversa.",
+      "Participa en interaccions de l'aula, respecta les normes i escolta activament."
+     ]
+    },
+    {
+     "id": "llengua.1.c10.2",
+     "text": "Utilitzar, amb l’acompanyament i planificació necessaris, estratègies elementals per a l’escolta activa i el consens, iniciant-se en la gestió dialogada de conflictes.",
+     "infant": "Escolto i ens posem d'acord.",
+     "rubrica": [
+      "Escolta l'altre quan l'adult guia la conversa.",
+      "Diu què li ha molestat amb una frase model.",
+      "Escolta les dues parts i accepta un acord.",
+      "Fa servir, amb acompanyament, estratègies d'escolta i consens davant d'un conflicte."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.1.b2.8",
+     "text": "Interacció oral adequada en situacions d’aula. Reconeixement i utilització d’estratègies bàsiques de cortesia lingüística."
+    },
+    {
+     "id": "llengua.1.b2.9",
+     "text": "Aplicació d’estratègies d’escolta activa en la resolució dialogada dels conflictes, tenint en compte la perspectiva de gènere."
+    }
+   ]
+  },
+  {
+   "id": "escolta-la-recepta",
+   "titol": "Escolta la recepta",
+   "resum": "Escolta una recepta i digues què cal fer.",
+   "paraules": "escoltar recepta comprensió oral ordre",
+   "motor": "paraules",
+   "icona": "llengua",
+   "area": "llengua",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.1.c2.1",
+     "text": "Extreure informació rellevant de produccions orals i multimodals relacionats amb situacions d’aprenentatge i la vida quotidiana de l’aula.",
+     "infant": "Entenc què em diuen i en trec el més important.",
+     "rubrica": [
+      "Capta una informació senzilla amb suport d'imatges o gestos.",
+      "Respon una pregunta concreta sobre el que ha escoltat.",
+      "Extreu algunes informacions rellevants de missatges de l'aula.",
+      "Extreu la informació rellevant de produccions orals i multimodals properes."
+     ]
+    },
+    {
+     "id": "llengua.1.c2.2",
+     "text": "Reconèixer, de forma acompanyada, el tema, idees principals i missatges explícits de textos orals i multimodals. Iniciar-se, també de forma acompanyada, en la valoració del contingut i de la forma (elements no verbals).",
+     "infant": "Sé de què parla el que escolto.",
+     "rubrica": [
+      "Diu de què tracta el text amb ajuda d'imatges.",
+      "Reconeix el tema amb preguntes guia.",
+      "Reconeix el tema i alguna idea principal, i diu si li ha agradat.",
+      "Reconeix, acompanyat, tema, idees principals i missatges explícits, i en comenta contingut i forma."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.1.b2.2",
+     "text": "Comprensió de textos orals de tipologia diversa en diferents formats i mitjans."
+    },
+    {
+     "id": "llengua.1.b2.5",
+     "text": "Identificació d’elements bàsics de contingut (tema, fórmules fixes, lèxic) i forma (estructura, format, imatges) en les produccions orals."
+    }
+   ]
+  },
+  {
+   "id": "et-recomano-un-llibre",
+   "titol": "Et recomano un llibre",
+   "resum": "Tria un llibre que t'agradi i prepara'n una recomanació.",
+   "paraules": "llibres biblioteca recomanar gustos lectura",
+   "motor": "paraules",
+   "icona": "estudi",
+   "area": "llengua",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.1.c7.1",
+     "text": "Llegir de manera autònoma textos de diferents autors i autores que s’adeqüin als seus gustos i interessos, seleccionats de manera acompanyada, des de les diferents etapes del procés evolutiu de la lectura.",
+     "infant": "Llegeixo llibres que m'agraden.",
+     "rubrica": [
+      "Mira i fulleja llibres que li criden l'atenció.",
+      "Llegeix amb ajuda llibres curts triats amb l'adult.",
+      "Llegeix sol llibres adequats durant una estona.",
+      "Llegeix de manera autònoma textos que s'adeqüen als seus gustos, triats amb acompanyament."
+     ]
+    },
+    {
+     "id": "llengua.1.c7.2",
+     "text": "Compartir lectures, per mitjà de recomanacions, presentacions i a partir d’interaccions orals, mitjançant la biblioteca d’aula i de centre, per expressar gustos i interessos i iniciar-se en una comunitat lectora.",
+     "infant": "Recomano llibres als companys.",
+     "rubrica": [
+      "Ensenya un llibre que li ha agradat.",
+      "Diu si un llibre li ha agradat i quina part.",
+      "Recomana un llibre amb un motiu senzill.",
+      "Comparteix lectures a la biblioteca i expressa gustos i interessos."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.1.b6.4",
+     "text": "Inici de la construcció de la identitat lectora, afavorint l’expressió de gustos i interessos, per mitjà de la lectura autònoma i la lectura compartida i guiada."
+    },
+    {
+     "id": "llengua.1.b6.5",
+     "text": "Ús de la biblioteca de l’aula, del centre i de l’entorn proper com a espai de trobada d’activitats literàries compartides i com a element impulsor de comunitats lectores."
+    },
+    {
+     "id": "llengua.1.b6.6",
+     "text": "Reconeixement de les dades bàsiques d’un llibre (persones autores, il·lustradores, editorial, col·lecció) en el context de les lectures d’aula i de la biblioteca, amb acompanyament."
+    }
+   ]
+  },
+  {
+   "id": "expliquem-ho-a-la-classe",
+   "titol": "Expliquem-ho a la classe",
+   "resum": "En equip, prepareu i expliqueu en veu alta el que heu après.",
+   "paraules": "parlar explicar exposició oral equip mural",
+   "motor": "quadern",
+   "icona": "quadern",
+   "area": "llengua",
+   "cicle": 1,
+   "cobertura": "suport",
+   "durada": 45,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.1.c3.1",
+     "text": "Produir textos orals i multimodals coherents a partir d’una situació comunicativa propera (vivències, fets i aprenentatges), amb planificació acompanyada, adaptant el to de veu i el gest a la situació, i utilitzant recursos no verbals elementals i elements de suport.",
+     "infant": "Sé explicar coses meves perquè m'entenguin.",
+     "rubrica": [
+      "Explica una vivència amb paraules soltes o frases curtes i ajuda.",
+      "Explica un fet en frases senzilles amb suport d'imatges.",
+      "Explica una vivència amb principi i final i una veu que se sent bé.",
+      "Produeix textos orals coherents, amb planificació acompanyada, i adapta la veu i el gest."
+     ]
+    },
+    {
+     "id": "llengua.1.c6.2",
+     "text": "Comunicar els resultats d’un procés d’investigació, individual o grupal, realitzat de forma acompanyada, sobre temes propers i d’interès personal",
+     "infant": "Explico el que he investigat.",
+     "rubrica": [
+      "Mostra un dibuix o una imatge del que ha investigat.",
+      "Diu una o dues coses apreses amb suport.",
+      "Explica els resultats amb un mural o unes imatges.",
+      "Comunica els resultats de la investigació acompanyada, sol o en grup."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.1.b2.1",
+     "text": "Interès per expressar-se oralment amb pronunciació i entonació adequades en les situacions d’aula."
+    },
+    {
+     "id": "llengua.1.b2.7",
+     "text": "Ús de models textuals elementals (narració, descripció, diàleg) en les produccions orals, en el marc de les propostes didàctiques d’aula."
+    },
+    {
+     "id": "llengua.1.b5.3",
+     "text": "Comunicació creativa del coneixement, de forma acompanyada, amb respecte a la propietat intel·lectual."
     }
    ]
   },
@@ -641,6 +967,93 @@
    ]
   },
   {
+   "id": "la-carta-del-drac",
+   "titol": "La carta del drac",
+   "resum": "Llegeix la carta i troba on diu les respostes.",
+   "paraules": "llegir comprensió carta drac pistes",
+   "motor": "paraules",
+   "icona": "llengua",
+   "area": "llengua",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.1.c4.2",
+     "text": "Comprendre textos escrits i multimodals propers, adequats al desenvolupament cognitiu, amb l’ajuda d’elements gràfics i paratextuals bàsics, a través de la identificació del sentit global i informació rellevant i emprant, de forma guiada, estratègies bàsiques de comprensió",
+     "infant": "Entenc el que llegeixo.",
+     "rubrica": [
+      "Relaciona una imatge amb una paraula o frase llegida.",
+      "Entén frases i textos molt curts amb suport d'imatges.",
+      "Diu de què va el text i hi localitza una informació concreta.",
+      "Comprèn el sentit global i la informació rellevant amb estratègies guiades."
+     ]
+    },
+    {
+     "id": "llengua.1.c4.3",
+     "text": "Valorar, de manera acompanyada, el contingut i aspectes formals i paratextuals en textos escrits i multimodals senzills.",
+     "infant": "Dic què em sembla un text.",
+     "rubrica": [
+      "Diu si un text li agrada o no.",
+      "Assenyala el títol o una imatge i diu què li sembla.",
+      "Comenta amb ajuda el contingut o la presentació del text.",
+      "Valora, acompanyat, el contingut i els aspectes formals de textos senzills."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.1.b3.3",
+     "text": "Ús d’elements gràfics i paratextuals bàsics que afavoreixen la comprensió abans, durant i després de l’experiència lectora, en textos propers de la vida quotidiana, de mitjans de comunicació i escolars."
+    },
+    {
+     "id": "llengua.1.b3.4",
+     "text": "Aplicació d’estratègies de comprensió lectora abans, durant i després de la lectura (planificació, anticipació, inferències…), en textos diversos i amb acompanyament."
+    },
+    {
+     "id": "llengua.1.b4.1",
+     "text": "Comprensió i ús de convencions del codi escrit en el marc de les propostes de comprensió o producció de textos d’ús escolar i social."
+    }
+   ]
+  },
+  {
+   "id": "la-frase-boja",
+   "titol": "La frase boja",
+   "resum": "Canvia les peces i fes que la frase soni bé.",
+   "paraules": "frase concordança singular plural masculí femení",
+   "motor": "paraules",
+   "icona": "llengua",
+   "area": "llengua",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.1.c9.1",
+     "text": "Formular conclusions elementals sobre la construcció de paraules, frases i textos utilitzant l’ordre adequat i la concordança dels mots en una frase a partir de l’experimentació amb les paraules.",
+     "infant": "Jugo amb paraules i descobreixo com van.",
+     "rubrica": [
+      "Juga a canviar sons o paraules amb un model.",
+      "Ordena paraules per fer una frase amb ajuda.",
+      "Canvia una paraula i s'adona si la frase encara sona bé.",
+      "Formula conclusions senzilles sobre l'ordre i la concordança a partir de provatures."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.1.b7.1",
+     "text": "Utilització de metallenguatge específic bàsic en el marc de propostes de producció i comprensió de textos orals, escrits o multimodals."
+    },
+    {
+     "id": "llengua.1.b7.3",
+     "text": "Discriminació fonètica de sons, síl·labes i accents i correspondència entre els sons i les grafies en la lectura i en les diferents produccions escrites, tenint en compte les diferents etapes del procés evolutiu."
+    }
+   ]
+  },
+  {
    "id": "fabrica-de-sanefes",
    "titol": "La fàbrica de sanefes",
    "resum": "Inventa un patró, repeteix-lo i endevina quina peça vindrà.",
@@ -684,6 +1097,42 @@
     {
      "id": "mates.1.b10.1",
      "text": "Identificació i classificació de formes geomètriques de dues dimensions en objectes de la vida quotidiana tenint en compte els seus elements."
+    }
+   ]
+  },
+  {
+   "id": "llegim-amb-ritme",
+   "titol": "Llegim amb ritme",
+   "resum": "Llegeix en veu alta fent les pauses on toca.",
+   "paraules": "llegir veu alta pausa punt coma fluïdesa",
+   "motor": "paraules",
+   "icona": "llengua",
+   "area": "llengua",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 15,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.1.c4.1",
+     "text": "Llegir textos propers, de la vida quotidiana, dels mitjans de comunicació i textos escolars, de forma silenciosa i en veu alta, amb fluïdesa suficient (velocitat, precisió en el reconeixement de les paraules, ritme, fraseig i entonació).",
+     "infant": "Llegeixo cada vegada millor.",
+     "rubrica": [
+      "Llegeix paraules conegudes o curtes amb ajuda.",
+      "Llegeix frases curtes a poc a poc i reconeix paraules freqüents.",
+      "Llegeix textos curts amb poques errades i comença a respectar les pauses.",
+      "Llegeix textos propers en silenci i en veu alta amb fluïdesa suficient."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.1.b3.2",
+     "text": "Lectura en veu alta amb entonació i ritme progressivament adequats al nivell cognitiu, amb preparació prèvia."
+    },
+    {
+     "id": "llengua.1.b7.3",
+     "text": "Discriminació fonètica de sons, síl·labes i accents i correspondència entre els sons i les grafies en la lectura i en les diferents produccions escrites, tenint en compte les diferents etapes del procés evolutiu."
     }
    ]
   },
@@ -805,6 +1254,57 @@
    ]
   },
   {
+   "id": "paraules-que-fan-mal",
+   "titol": "Paraules que fan mal",
+   "resum": "Tria les paraules que cuiden i descobreix les que fan mal.",
+   "paraules": "paraules respecte insults gènere sentiments",
+   "motor": "entorn",
+   "icona": "conversa",
+   "area": "llengua",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.1.c1.2",
+     "text": "Detectar i rebutjar, de manera acompanyada i en contextos senzills i propers, alguns prejudicis i estereotips lingüístics, de gènere i culturals molt freqüents.",
+     "infant": "Sé quan una frase fa mal a algú.",
+     "rubrica": [
+      "Reconeix amb ajuda que una paraula pot fer mal.",
+      "Assenyala una frase injusta en un exemple clar.",
+      "Detecta un prejudici senzill en un conte o una situació amb preguntes guia.",
+      "Detecta i rebutja, amb acompanyament, prejudicis i estereotips molt freqüents."
+     ]
+    },
+    {
+     "id": "llengua.1.c10.1",
+     "text": "Rebutjar els usos lingüístics discriminatoris identificats a partir de la reflexió grupal acompanyada sobre els aspectes elementals, verbals i no verbals, que regeixen la comunicació, tenint en compte la perspectiva de gènere.",
+     "infant": "No faig servir paraules que fan mal.",
+     "rubrica": [
+      "Escolta per què una paraula pot molestar.",
+      "Reconeix una paraula o un gest que exclou.",
+      "Diu per què no s'ha de fer servir una expressió després de parlar-ne en grup.",
+      "Rebutja usos discriminatoris identificats en la reflexió de grup."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.1.b1.2",
+     "text": "Identificació, amb acompanyament, de prejudicis i estereotips lingüístics i cerca de solucions"
+    },
+    {
+     "id": "llengua.1.b1.3",
+     "text": "Ús d’un llenguatge no discriminatori i respectuós amb les diferències en la vida quotidiana."
+    },
+    {
+     "id": "llengua.1.b3.5",
+     "text": "Detecció d’usos clarament discriminatoris del llenguatge verbal i icònic, de forma guiada, en contextos quotidians i mitjans de comunicació."
+    }
+   ]
+  },
+  {
    "id": "qui-ens-ajuda",
    "titol": "Qui ens ajuda?",
    "resum": "Coneix qui ens ajuda al poble o al barri, i els teus drets.",
@@ -907,6 +1407,93 @@
     {
      "id": "mates.1.b19.3",
      "text": "Identificació dels elements que intervenen en els gràfics estadístics de fets o situacions de la vida quotidiana."
+    }
+   ]
+  },
+  {
+   "id": "repassem-la-nota",
+   "titol": "Repassem la nota",
+   "resum": "Busca els errors de la nota i corregeix-los.",
+   "paraules": "revisar escriure errors majúscula punt ortografia",
+   "motor": "paraules",
+   "icona": "llengua",
+   "area": "llengua",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.1.c9.2",
+     "text": "Revisar i millorar les diferents produccions, escrites, orals i multimodals, de manera acompanyada i usant la terminologia lingüística bàsica adequada.",
+     "infant": "Repasso el que escric i ho milloro.",
+     "rubrica": [
+      "Torna a mirar el text quan l'adult l'hi demana.",
+      "Corregeix una errada assenyalada.",
+      "Revisa el text amb una pauta curta i en millora un aspecte.",
+      "Revisa i millora produccions, acompanyat, amb termes bàsics com paraula, frase o majúscula."
+     ]
+    },
+    {
+     "id": "llengua.1.c5.2",
+     "text": "Aplicar estratègies de planificació, redacció, revisió i edició de textos amb acompanyament, de manera individual o grupal",
+     "infant": "Penso, escric i repasso.",
+     "rubrica": [
+      "Diu abans d'escriure què vol explicar.",
+      "Segueix els passos d'escriptura amb l'adult.",
+      "Planifica amb un dibuix o una llista i revisa una cosa indicada.",
+      "Planifica, redacta, revisa i edita textos amb acompanyament, sol o en grup."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.1.b4.3",
+     "text": "Aplicació d’estratègies elementals, individuals o grupals, de planificació, redacció, revisió i edició de textos escrits i multimodals propers a la seva experiència personal, en diferents suports, amb diferents propòsits i de forma acompanyada."
+    },
+    {
+     "id": "llengua.1.b4.5",
+     "text": "Cura en la presentació de les produccions escrites en qualsevol suport"
+    },
+    {
+     "id": "llengua.1.b7.3",
+     "text": "Discriminació fonètica de sons, síl·labes i accents i correspondència entre els sons i les grafies en la lectura i en les diferents produccions escrites, tenint en compte les diferents etapes del procés evolutiu."
+    }
+   ]
+  },
+  {
+   "id": "rodolins",
+   "titol": "Rodolins",
+   "resum": "Tria paraules que rimin i inventa rodolins.",
+   "paraules": "rima rodolí poesia paraules sons jugar",
+   "motor": "paraules",
+   "icona": "llengua",
+   "area": "llengua",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.1.c8.2",
+     "text": "Produir textos individuals o col·lectius amb intenció literària, segons les diferents etapes del procés evolutiu de l’escriptura, de manera acompanyada, en diferents suports, i complementant-los amb altres llenguatges artístics.",
+     "infant": "Invento contes i poemes.",
+     "rubrica": [
+      "Completa una rima o un final amb ajuda.",
+      "Inventa una frase o un personatge a partir d'un model.",
+      "Crea un text curt seguint l'estructura d'un conte o poema treballat.",
+      "Produeix, acompanyat, textos amb intenció literària i els complementa amb dibuix, música o moviment."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.1.b6.7",
+     "text": "Escriptura de textos literaris senzills (rodolins, endevinalles, contes…) a partir de models coneguts i analitzats, amb acompanyament."
+    },
+    {
+     "id": "llengua.1.b7.3",
+     "text": "Discriminació fonètica de sons, síl·labes i accents i correspondència entre els sons i les grafies en la lectura i en les diferents produccions escrites, tenint en compte les diferents etapes del procés evolutiu."
     }
    ]
   },
@@ -1144,6 +1731,42 @@
    ]
   },
   {
+   "id": "una-invitacio",
+   "titol": "Una invitació",
+   "resum": "Escriu una invitació que s'entengui bé.",
+   "paraules": "escriure invitació destinatari festa data",
+   "motor": "paraules",
+   "icona": "llengua",
+   "area": "llengua",
+   "cicle": 1,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.1.c5.1",
+     "text": "Redactar textos escrits i multimodals propers i viscuts, des de les diferents etapes del procés evolutiu de l’escriptura, de manera acompanyada, per a un destinatari i amb una intenció concreta, amb adequació, coherència, cohesió i correcció adaptades al moment evolutiu (ortografia natural o de base).",
+     "infant": "Escric textos curts perquè algú els llegeixi.",
+     "rubrica": [
+      "Escriu el nom, paraules o un dibuix amb intenció de comunicar.",
+      "Escriu paraules i frases curtes amb correspondència de so i lletra i ajuda.",
+      "Escriu un text curt d'un fet viscut que un altre pot entendre.",
+      "Redacta, acompanyat, textos propers per a un destinatari, coherents i adequats al moment evolutiu."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.1.b4.2",
+     "text": "Producció de textos propers o viscuts, de tipologia diversa, dirigits a diferents destinataris, amb acompanyament i una intenció concreta"
+    },
+    {
+     "id": "llengua.1.b4.4",
+     "text": "Utilització d’elements gràfics i paratextuals adequats al suport, de forma acompanyada, que facilitin l’organització i la comprensió del text produït a l’aula."
+    }
+   ]
+  },
+  {
    "id": "anem-dexcursio",
    "titol": "Anem d'excursió",
    "resum": "Organitza una sortida sense passar-te del pressupost.",
@@ -1198,6 +1821,97 @@
     {
      "id": "mates.2.b3.7",
      "text": "Aplicació d’estratègies per fer càlculs aproximats de sumes, restes, multiplicacions i divisions amb nombres naturals"
+    }
+   ]
+  },
+  {
+   "id": "detectius-dortografia",
+   "titol": "Detectius d'ortografia",
+   "resum": "Revisa textos de companys i explica què cal millorar.",
+   "paraules": "ortografia revisar corregir accent apòstrof majúscula",
+   "motor": "paraules",
+   "icona": "llengua",
+   "area": "llengua",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.2.c9.2",
+     "text": "Revisar i millorar els textos propis i aliens i esmenar alguns problemes de comprensió i producció, de manera acompanyada, a partir de la reflexió metalingüística i usant la terminologia bàsica adequada",
+     "infant": "Millorem textos propis i dels altres.",
+     "rubrica": [
+      "Corregeix el que se li assenyala.",
+      "Troba alguna errada amb una pauta.",
+      "Millora el text propi i fa un suggeriment a un altre.",
+      "Revisa textos propis i aliens, acompanyat, amb terminologia bàsica."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.2.b4.5",
+     "text": "Presentació acurada i aplicació de les normes ortogràfiques bàsiques de les produccions escrites en qualsevol suport."
+    },
+    {
+     "id": "llengua.2.b7.1",
+     "text": "Utilització de metallenguatge específic bàsic en el marc de propostes de producció i la comprensió de textos orals, escrits o multimodals."
+    },
+    {
+     "id": "llengua.2.b4.4",
+     "text": "Ús de bastides i altres suports, amb acompanyament, tant en paper com digitals, per millorar la producció de textos propis."
+    }
+   ]
+  },
+  {
+   "id": "dic-el-que-penso",
+   "titol": "Dic el que penso",
+   "resum": "Practica parlar de manera assertiva i arribar a acords.",
+   "paraules": "assertivitat conversa conflicte acord escoltar opinió",
+   "motor": "entorn",
+   "icona": "conversa",
+   "area": "llengua",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.2.c3.2",
+     "text": "Participar en interaccions orals espontànies i reglades, aportant idees i respectant les dels altres, així com les normes bàsiques de la cortesia lingüística i aplicant estratègies d’escolta activa.",
+     "infant": "Converso, aporto idees i escolto.",
+     "rubrica": [
+      "Participa amb preguntes directes.",
+      "Respecta el torn i diu la seva opinió.",
+      "Aporta idees i respon les dels altres.",
+      "Participa en converses espontànies i reglades amb cortesia i escolta activa."
+     ]
+    },
+    {
+     "id": "llengua.2.c10.2",
+     "text": "Utilitzar, amb l’acompanyament i planificació necessaris, estratègies bàsiques per a la comunicació assertiva i el consens, progressant en la gestió dialogada de conflictes.",
+     "infant": "Parlo de manera assertiva per entendre'ns.",
+     "rubrica": [
+      "Expressa el que vol amb una frase model.",
+      "Diu com se sent i escolta l'altre.",
+      "Busca un acord amb guia.",
+      "Fa servir estratègies assertives i de consens en conflictes, amb acompanyament."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.2.b2.8",
+     "text": "Interacció oral adequada en situacions d’aula i en contextos formals elementals, amb respecte a les normes bàsiques de cortesia lingüística."
+    },
+    {
+     "id": "llengua.2.b2.9",
+     "text": "Aplicació d’estratègies d’escolta activa i assertivitat en la resolució dialogada dels conflictes, tenint en compte la perspectiva de gènere."
+    },
+    {
+     "id": "llengua.2.b2.12",
+     "text": "Aplicació d’estratègies d’interpretació d’elements bàsics de la comunicació no verbal en les situacions comunicatives."
     }
    ]
   },
@@ -1289,6 +2003,57 @@
     {
      "id": "medi.2.b8.1",
      "text": "Aplicació de compromisos i normes per a la vida en societat per promoure una ciutadania que busqui una sortida als conflictes de forma pacífica i dialogada."
+    }
+   ]
+  },
+  {
+   "id": "el-diari-de-linfants",
+   "titol": "El diari dels infants",
+   "resum": "Llegeix una notícia, separa fets d'opinions i busca les proves.",
+   "paraules": "notícia llegir comprensió fets opinions fiable",
+   "motor": "paraules",
+   "icona": "llengua",
+   "area": "llengua",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.2.c4.2",
+     "text": "Comprendre textos escrits i multimodals progressivament complexos, a través de la identificació del sentit global i la informació rellevant, amb l’ajuda d’elements gràfics, textuals i paratextuals, i distingir idees principals i secundàries i també estratègies bàsiques de comprensió de forma progressivament autònoma.",
+     "infant": "Entenc textos i en distingeixo les idees.",
+     "rubrica": [
+      "Localitza informació explícita en un text curt.",
+      "Identifica el tema i informació rellevant amb ajuda.",
+      "Comprèn el sentit global i distingeix algunes idees principals.",
+      "Comprèn textos, distingeix idees principals i secundàries i usa estratègies amb autonomia creixent."
+     ]
+    },
+    {
+     "id": "llengua.2.c4.3",
+     "text": "Valorar, de manera acompanyada, el contingut i aspectes formals i paratextuals en textos escrits i multimodals, iniciant-se en l’avaluació de la seva fiabilitat.",
+     "infant": "Valoro textos i miro si són de fiar.",
+     "rubrica": [
+      "Opina sobre un text amb una frase.",
+      "Comenta contingut i presentació amb preguntes guia.",
+      "Valora el text i mira qui l'ha escrit.",
+      "Valora, acompanyat, contingut i forma i comença a avaluar-ne la fiabilitat."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.2.b3.3",
+     "text": "Aplicació d’estratègies de comprensió lectora abans, durant i després de la lectura (planificació, anticipació, inferències…), en textos diversos de forma progressivament autònoma."
+    },
+    {
+     "id": "llengua.2.b5.2",
+     "text": "Distinció entre fets i opinions en informacions de l’entorn proper i dels mitjans de comunicació."
+    },
+    {
+     "id": "llengua.2.b3.2",
+     "text": "Ús d’elements gràfics, textuals i paratextuals progressivament complexos que afavoreixen la comprensió abans, durant i després de l’experiència lectora, en textos de la vida quotidiana, mitjans de comunicació, escolars, de fets i esdeveniments d’interès general."
     }
    ]
   },
@@ -1402,6 +2167,57 @@
    ]
   },
   {
+   "id": "el-podcast-de-les-orenetes",
+   "titol": "El pòdcast de les orenetes",
+   "resum": "Escolta un pòdcast i distingeix les idees principals de les secundàries.",
+   "paraules": "escoltar pòdcast idea principal secundària comprensió oral",
+   "motor": "paraules",
+   "icona": "llengua",
+   "area": "llengua",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.2.c2.1",
+     "text": "Comprendre i extreure informació rellevant de produccions orals i multimodals relacionades amb situacions d’aprenentatge i la vida quotidiana de l’aula.",
+     "infant": "Comprenc el que escolto.",
+     "rubrica": [
+      "Capta informació literal amb suport.",
+      "Respon preguntes sobre el que ha escoltat.",
+      "Extreu informació i pren alguna nota.",
+      "Comprèn i extreu la informació rellevant de produccions orals i multimodals."
+     ]
+    },
+    {
+     "id": "llengua.2.c2.2",
+     "text": "Reconèixer en produccions orals i multimodals idees principals i secundàries, els missatges explícits i els implícits més senzills. Progressar, de manera acompanyada, en la valoració crítica del contingut i de la forma (elements no verbals).",
+     "infant": "Distingeixo idees principals i secundàries.",
+     "rubrica": [
+      "Reconeix el tema i una idea.",
+      "Identifica idees principals amb preguntes guia.",
+      "Distingeix idees principals de secundàries i algun implícit senzill.",
+      "Reconeix idees i missatges explícits i implícits, i valora contingut i forma amb suport."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.2.b2.2",
+     "text": "Comprensió de textos orals en diferents contextos: activitats d’aula, situacions d’aprenentatge en qualsevol àrea i en la vida quotidiana i en mitjans de comunicació."
+    },
+    {
+     "id": "llengua.2.b2.11",
+     "text": "Aplicació d’estratègies d’identificació i interpretació del sentit global del text i d’integració de la informació explícita de textos socials orals i multimodals senzills."
+    },
+    {
+     "id": "llengua.2.b2.5",
+     "text": "Descripció d’elements bàsics de contingut (tema, fórmules fixes, lèxic) i forma (estructura, format, títol, imatges) en les produccions orals"
+    }
+   ]
+  },
+  {
    "id": "expliquem-la-recerca",
    "titol": "Expliquem la recerca",
    "resum": "Feu una presentació digital clara per explicar què heu investigat.",
@@ -1511,6 +2327,57 @@
     {
      "id": "mates.2.b16.3",
      "text": "Representació de la relació major que i menor que, i ús dels signes < i >."
+    }
+   ]
+  },
+  {
+   "id": "frases-que-enllacen",
+   "titol": "Frases que enllacen",
+   "resum": "Tria els connectors i la puntuació perquè el text s'entengui.",
+   "paraules": "connectors puntuació text escriure perquè però després",
+   "motor": "paraules",
+   "icona": "llengua",
+   "area": "llengua",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.2.c5.1",
+     "text": "Redactar textos escrits i multimodals, propers, viscuts i escolars, de manera progressivament autònoma, a través de la selecció del model discursiu que millor respongui a la situació comunicativa, amb adequació, coherència i cohesió, iniciant-se en l’ús de les normes gramaticals i ortogràfiques més senzilles.",
+     "infant": "Escric textos ben organitzats.",
+     "rubrica": [
+      "Escriu frases enllaçades amb un model.",
+      "Escriu un text breu seguint una estructura donada.",
+      "Escriu textos coherents amb paràgrafs i ortografia bàsica.",
+      "Redacta textos adequats i cohesionats, tria el model i aplica normes senzilles."
+     ]
+    },
+    {
+     "id": "llengua.2.c5.2",
+     "text": "Aplicar estratègies de planificació, redacció, revisió i edició de textos de manera progressivament autònoma, amb ús de bastides, si escau, de manera individual o grupal.",
+     "infant": "Planifico, escric i reviso.",
+     "rubrica": [
+      "Segueix una pauta pas a pas.",
+      "Fa un esquema i un esborrany amb ajuda.",
+      "Revisa el text amb una pauta i fa canvis.",
+      "Planifica, redacta, revisa i edita amb autonomia creixent i bastides."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.2.b7.6",
+     "text": "Anàlisi i ús de mecanismes de cohesió, amb especial atenció a les formes verbals, als connectors textuals explicatius i a les substitucions pronominals com a mecanisme gramatical elemental de referència interna, a partir de la reflexió compartida sobre les produccions escrites."
+    },
+    {
+     "id": "llengua.2.b7.3",
+     "text": "Ús dels signes de puntuació com a mecanisme organitzador del text escrit i en relació amb el significat en les diferents produccions."
+    },
+    {
+     "id": "llengua.2.b4.2",
+     "text": "Aplicació d’estratègies elementals, individuals o grupals, de planificació, redacció, revisió i edició de textos escrits i multimodals d’ús escolar i social, en diferents suports, amb diferents propòsits comunicatius i de forma progressivament autònoma."
     }
    ]
   },
@@ -1805,6 +2672,46 @@
    ]
   },
   {
+   "id": "la-meva-primera-exposicio",
+   "titol": "La meva primera exposició",
+   "resum": "Prepara i fes una exposició oral clara amb suport visual.",
+   "paraules": "exposició oral parlar en públic presentació esquema",
+   "motor": "quadern",
+   "icona": "quadern",
+   "area": "llengua",
+   "cicle": 2,
+   "cobertura": "suport",
+   "durada": 50,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.2.c3.1",
+     "text": "Produir textos orals i multimodals coherents a partir d’una situació comunicativa coneguda, amb planificació acompanyada, ajustant el discurs i adaptant el to de veu i el gest a la situació, i usant recursos no verbals i elements de suport.",
+     "infant": "Faig exposicions clares.",
+     "rubrica": [
+      "Explica un tema amb frases preparades.",
+      "Fa una exposició breu amb guió.",
+      "Exposa amb ordre i una veu adequada.",
+      "Produeix textos orals coherents, planificats amb acompanyament, i adapta veu i gest."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.2.b2.1",
+     "text": "Interès per expressar-se oralment amb pronunciació i entonació adequades en les situacions d’aprenentatge i en la vida quotidiana del centre."
+    },
+    {
+     "id": "llengua.2.b2.7",
+     "text": "Ús de models textuals elementals (narració, descripció, diàleg i exposició) en les produccions orals, de forma progressivament autònoma."
+    },
+    {
+     "id": "llengua.2.b2.13",
+     "text": "Ús d’eines analògiques i digitals bàsiques d’ús comú per a la producció i coproducció oral i multimodal; ús de plataformes virtuals d’interacció i col·laboració educativa en el marc de les situacions d’aprenentatge, de forma guiada."
+    }
+   ]
+  },
+  {
    "id": "la-tanca-de-lhort",
    "titol": "La tanca de l'hort",
    "resum": "Dibuixa horts i calcula quanta tanca els cal.",
@@ -1922,6 +2829,78 @@
    ]
   },
   {
+   "id": "llegeixo-en-veu-alta",
+   "titol": "Llegeixo en veu alta",
+   "resum": "Prepara un text per llegir-lo en veu alta amb bon ritme.",
+   "paraules": "llegir veu alta fluïdesa entonació pauses",
+   "motor": "paraules",
+   "icona": "llengua",
+   "area": "llengua",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.2.c4.1",
+     "text": "Llegir textos progressivament complexos relacionats amb la vida quotidiana, els mitjans de comunicació i textos escolars, de fets i esdeveniments d’interès general, de manera silenciosa i en veu alta, amb fluïdesa (velocitat, precisió en el reconeixement de les paraules, ritme, fraseig i entonació).",
+     "infant": "Llegeixo amb fluïdesa.",
+     "rubrica": [
+      "Llegeix textos curts amb pauses freqüents.",
+      "Llegeix amb precisió textos coneguts.",
+      "Llegeix amb ritme i respecta la puntuació.",
+      "Llegeix textos progressivament complexos amb fluïdesa, en silenci i en veu alta."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.2.b3.1",
+     "text": "Lectura en veu alta, amb entonació i ritme adequats al nivell cognitiu, amb preparació prèvia."
+    },
+    {
+     "id": "llengua.2.b7.3",
+     "text": "Ús dels signes de puntuació com a mecanisme organitzador del text escrit i en relació amb el significat en les diferents produccions."
+    },
+    {
+     "id": "llengua.2.b7.5",
+     "text": "Anàlisi i ús de les modalitats oracionals en relació amb la intenció comunicativa."
+    }
+   ]
+  },
+  {
+   "id": "lletres-del-mon",
+   "titol": "Lletres del món",
+   "resum": "Compara com s'escriuen i se saluden llengües d'arreu.",
+   "paraules": "llengües món alfabets escriptura signes diversitat",
+   "motor": "entorn",
+   "icona": "llengua",
+   "area": "llengua",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.2.c1.3",
+     "text": "Descriure i valorar la pluralitat lingüística del món com a font de riquesa cultural, a partir de l’observació i comprensió de la realitat de l’entorn.",
+     "infant": "Valoro les llengües del món.",
+     "rubrica": [
+      "Diu llengües que es parlen al món.",
+      "Situa algunes llengües i on es parlen.",
+      "Descriu la diversitat lingüística i en diu un valor.",
+      "Descriu i valora la pluralitat lingüística del món a partir de l'entorn."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.2.b1.2",
+     "text": "Explicació de la diversitat lingüística i cultural de l’entorn, com a valor i eina d’aprenentatge."
+    }
+   ]
+  },
+  {
    "id": "missatgeria-al-barri",
    "titol": "Missatgeria al barri",
    "resum": "Programa un robot missatger amb ordres que es repeteixen.",
@@ -1969,6 +2948,173 @@
     {
      "id": "mates.2.b17.1",
      "text": "Comprensió i aplicació d’estratègies quan s’interpreten, modifiquen o creen algorismes senzills de programació per blocs que incorporen: diferenciació entre processos seqüencials i paral·lels; comprensió de les instruccions de bucle i condicionals; comprensió de la gestió de dades amb variables; ús d’operadors lògics i d’esdeveniments."
+    }
+   ]
+  },
+  {
+   "id": "paraules-que-discriminen",
+   "titol": "Paraules que discriminen",
+   "resum": "Detecta frases amb prejudicis i proposa'n de respectuoses.",
+   "paraules": "prejudicis estereotips discriminació llenguatge inclusiu",
+   "motor": "entorn",
+   "icona": "conversa",
+   "area": "llengua",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.2.c10.1",
+     "text": "Rebutjar els usos lingüístics discriminatoris i identificar els abusos de poder a través de la paraula mitjançant la reflexió grupal acompanyada sobre els aspectes bàsics, verbals i no verbals, que regeixen la comunicació, tenint en compte la perspectiva de gènere.",
+     "infant": "Detecto quan la paraula es fa servir malament.",
+     "rubrica": [
+      "Reconeix una expressió ofensiva.",
+      "Explica per què una paraula exclou.",
+      "Identifica usos discriminatoris en situacions properes.",
+      "Rebutja usos discriminatoris i identifica abusos de poder amb la paraula."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.2.b1.4",
+     "text": "Ús d’un llenguatge no discriminatori i respectuós amb les diferències en la vida quotidiana."
+    },
+    {
+     "id": "llengua.2.b2.10",
+     "text": "Detecció de possibles usos discriminatoris del llenguatge verbal i no verbal en diferents contextos comunicatius."
+    },
+    {
+     "id": "llengua.2.b3.4",
+     "text": "Aplicació d’estratègies per detectar usos discriminatoris del llenguatge verbal i icònic, de forma progressivament autònoma, en tots els contextos."
+    }
+   ]
+  },
+  {
+   "id": "parlars-del-catala",
+   "titol": "Parlars del català",
+   "resum": "Descobreix com canvia el català d'un lloc a l'altre.",
+   "paraules": "dialectes variants parlars valencià balear català",
+   "motor": "entorn",
+   "icona": "llengua",
+   "area": "llengua",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.2.c1.1",
+     "text": "Identificar les diferents llengües de l’entorn, inclosa la llengua de signes, i les seves variants dialectals, a través de la descripció i interpretació d’algunes expressions d’ús quotidià.",
+     "infant": "Conec llengües i parlars de l'entorn.",
+     "rubrica": [
+      "Reconeix algunes llengües de l'entorn.",
+      "Identifica una expressió d'una altra llengua o dialecte.",
+      "Descriu expressions de llengües i variants properes.",
+      "Identifica llengües, inclosa la de signes, i dialectes, i n'interpreta expressions."
+     ]
+    },
+    {
+     "id": "llengua.2.c1.2",
+     "text": "Detectar i rebutjar, amb autonomia creixent i en contextos senzills i propers, prejudicis i estereotips lingüístics, de gènere i culturals freqüents.",
+     "infant": "Detecto prejudicis i els rebutjo.",
+     "rubrica": [
+      "Reconeix un prejudici en un exemple donat.",
+      "Assenyala un estereotip en un text o anunci amb ajuda.",
+      "Detecta prejudicis freqüents i explica per què són injustos.",
+      "Detecta i rebutja amb autonomia creixent prejudicis i estereotips propers."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.2.b1.1",
+     "text": "Presa de consciència de la biografia lingüística personal i del mapa lingüístic de l’aula i de l’escola, de forma autònoma."
+    },
+    {
+     "id": "llengua.2.b1.2",
+     "text": "Explicació de la diversitat lingüística i cultural de l’entorn, com a valor i eina d’aprenentatge."
+    },
+    {
+     "id": "llengua.2.b1.3",
+     "text": "Identificació de prejudicis i estereotips lingüístics i cerca de solucions en l’àmbit personal i escolar"
+    }
+   ]
+  },
+  {
+   "id": "poemes-amb-comparacions",
+   "titol": "Poemes amb comparacions",
+   "resum": "Crea un poema amb comparacions i personificacions.",
+   "paraules": "poesia comparació personificació rima escriure literatura",
+   "motor": "paraules",
+   "icona": "estudi",
+   "area": "llengua",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.2.c8.2",
+     "text": "Produir textos individuals o col·lectius amb intenció literària, de manera acompanyada, emprant algun recurs literari i recreant de manera personal els models donats, en diferents suports, i complementant-los amb altres llenguatges artístics.",
+     "infant": "Escric textos literaris.",
+     "rubrica": [
+      "Completa un text literari donat.",
+      "Imita un model amb canvis propis.",
+      "Crea un text amb algun recurs literari.",
+      "Produeix textos literaris que recreen models i els combina amb altres llenguatges."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.2.b6.7",
+     "text": "Escriptura de textos narratius i poètics a partir de models coneguts i analitzats, utilitzant recursos literaris, amb progressiva autonomia."
+    },
+    {
+     "id": "llengua.2.b2.6",
+     "text": "Reproducció de textos orals memoritzats (cançons, poemes, dramatitzacions) en el marc de les propostes didàctiques d’aula."
+    }
+   ]
+  },
+  {
+   "id": "qui-ho-fa",
+   "titol": "Qui ho fa?",
+   "resum": "Canvia qui fa l'acció i fes concordar el verb i l'adjectiu.",
+   "paraules": "concordança persona nombre gènere verb adjectiu",
+   "motor": "paraules",
+   "icona": "llengua",
+   "area": "llengua",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.2.c9.1",
+     "text": "Formular conclusions elementals sobre el funcionament de la llengua fent especial atenció a la concordança, a partir de l’experimentació amb les paraules, els enunciats i els textos, en un procés acompanyat de producció i comprensió de textos en contextos significatius.",
+     "infant": "Descobreixo com funciona la llengua.",
+     "rubrica": [
+      "Observa canvis en paraules amb ajuda.",
+      "Comprova la concordança en frases senzilles.",
+      "Dedueix una regla a partir d'exemples.",
+      "Formula conclusions elementals sobre concordança i funcionament de la llengua."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.2.b7.4",
+     "text": "Identificació de diferents relacions formals, semàntiques i sintàctiques entre les paraules en la lectura i en les diferents produccions escrites."
+    },
+    {
+     "id": "llengua.2.b7.7",
+     "text": "Formulació i comprovació d’hipòtesis (substitució, canvi d’ordre, manipulació) i establiment de generalitzacions sobre aspectes ortogràfics i gramaticals bàsics, amb especial atenció a la concordança entre els elements de l’oració en les diferents produccions."
+    },
+    {
+     "id": "llengua.2.b7.1",
+     "text": "Utilització de metallenguatge específic bàsic en el marc de propostes de producció i la comprensió de textos orals, escrits o multimodals."
     }
    ]
   },
@@ -2245,6 +3391,68 @@
    ]
   },
   {
+   "id": "recerca-sobre-les-abelles",
+   "titol": "Recerca sobre les abelles",
+   "resum": "Busca informació fiable i cita d'on la treus.",
+   "paraules": "recerca fonts internet autoria citar abelles",
+   "motor": "entorn",
+   "icona": "fonts",
+   "area": "llengua",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 30,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.2.c6.1",
+     "text": "Aplicar estratègies de cerca d’informació (localització, selecció i contrast) en diferents fonts, incloses les digitals, sobre temes d’interès personal, ecològic i social, de forma progressivament autònoma, a la xarxa i a les biblioteques.",
+     "infant": "Busco i contrasto informació.",
+     "rubrica": [
+      "Localitza informació en una font indicada.",
+      "Selecciona dades amb paraules clau donades.",
+      "Consulta diverses fonts i en compara la informació.",
+      "Localitza, selecciona i contrasta informació amb autonomia creixent."
+     ]
+    },
+    {
+     "id": "llengua.2.c6.2",
+     "text": "Comunicar de forma creativa i respectant els drets de la propietat intel·lectual, els resultats d’un procés d’investigació, individual o grupal, realitzat de forma acompanyada, sobre temes d’interès personal, ecològic i social, que incloguin els objectius de desenvolupament sostenible.",
+     "infant": "Comunico la meva recerca de manera creativa.",
+     "rubrica": [
+      "Presenta una dada de la recerca amb suport.",
+      "Explica els resultats amb un format donat.",
+      "Presenta els resultats i diu d'on els ha tret.",
+      "Comunica la recerca de forma creativa i respecta la propietat intel·lectual."
+     ]
+    },
+    {
+     "id": "llengua.2.c6.3",
+     "text": "Adoptar hàbits d’ús segur, sostenible i saludable de les tecnologies digitals, amb acompanyament, en relació amb l’accés, la fiabilitat i verificació de les fonts d’informació i la comunicació al seu entorn immediat i a la xarxa.",
+     "infant": "Faig un ús segur i saludable de la tecnologia.",
+     "rubrica": [
+      "Segueix normes d'ús amb supervisió.",
+      "Respecta temps i postura i reconeix una web adequada.",
+      "Comprova amb ajuda qui publica una informació.",
+      "Adopta, acompanyat, hàbits segurs i verifica la fiabilitat de les fonts."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.2.b5.1",
+     "text": "Aplicació d’estratègies bàsiques per a la recerca guiada d’informació en fonts documentals variades i amb diferents suports i formats, reconeixent l’autoria i aplicant criteris de fiabilitat."
+    },
+    {
+     "id": "llengua.2.b5.3",
+     "text": "Aplicació d’estratègies per comparar i classificar la informació, reelaborar-la i comunicar-la en contextos escolars i amb progressiva autonomia."
+    },
+    {
+     "id": "llengua.2.b5.4",
+     "text": "Comunicació creativa del coneixement, amb respecte a la propietat intel·lectual, de forma progressivament autònoma."
+    }
+   ]
+  },
+  {
    "id": "rectangles-de-rajoles",
    "titol": "Rectangles de rajoles",
    "resum": "Fes rectangles i descobreix què amaguen les taules de multiplicar.",
@@ -2292,6 +3500,72 @@
     {
      "id": "mates.2.b4.3",
      "text": "Ús de les relacions entre les operacions per ajudar a comprendre-les i per agilitzar el càlcul, mental o escrit."
+    }
+   ]
+  },
+  {
+   "id": "rondalles-faules-i-poemes",
+   "titol": "Rondalles, faules i poemes",
+   "resum": "Compara gèneres literaris i descobreix què els fa diferents.",
+   "paraules": "literatura gèneres rondalla faula poema còmic lectura",
+   "motor": "entorn",
+   "icona": "estudi",
+   "area": "llengua",
+   "cicle": 2,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.2.c8.1",
+     "text": "Escoltar i llegir textos orals i escrits de la literatura infantil, d’autors i autores reconeguts, relacionant-los en funció de temes i aspectes elementals del gènere literari, i interpretant-los i relacionant-los amb altres manifestacions artístiques i culturals de manera acompanyada.",
+     "infant": "Relaciono obres literàries.",
+     "rubrica": [
+      "Reconeix personatges i fets d'una obra.",
+      "Diu el tema i el gènere amb ajuda.",
+      "Compara dues obres pel tema o els personatges.",
+      "Interpreta obres i les relaciona entre elles i amb altres arts, acompanyat."
+     ]
+    },
+    {
+     "id": "llengua.2.c7.1",
+     "text": "Llegir de manera autònoma o acompanyada textos de diversos autors i autores que s’adeqüin als seus gustos i interessos i seleccionats amb autonomia creixent, avançant en la construcció de la seva identitat lectora.",
+     "infant": "Llegeixo i trio els meus llibres.",
+     "rubrica": [
+      "Llegeix llibres recomanats amb acompanyament.",
+      "Tria entre lectures proposades.",
+      "Llegeix amb regularitat i tria segons els gustos.",
+      "Llegeix textos triats amb autonomia creixent i construeix la seva identitat lectora."
+     ]
+    },
+    {
+     "id": "llengua.2.c7.2",
+     "text": "Compartir lectures per mitjà de recomanacions, presentacions i a partir d’interaccions orals, mitjançant la biblioteca d’aula i de centre, per expressar gustos i interessos, valorar les obres de forma argumentada i sentir-se membre d’una comunitat lectora.",
+     "infant": "Comparteixo i valoro lectures.",
+     "rubrica": [
+      "Diu si una lectura li ha agradat i per què.",
+      "Presenta un llibre amb un guió.",
+      "Recomana lectures amb arguments senzills.",
+      "Comparteix lectures, les valora amb arguments i participa en la comunitat lectora."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.2.b6.1",
+     "text": "Lectura d’obres o fragments variats i diversos de la literatura infantil, adequats als propis interessos i organitzats en itineraris lectors."
+    },
+    {
+     "id": "llengua.2.b6.2",
+     "text": "Anàlisi dels elements constitutius essencials de l’obra literària (tema, protagonista, personatges secundaris, trama, escenari, llenguatge) i dels diferents gèneres literaris, a partir de la lectura compartida i guiada d’obres de qualitat."
+    },
+    {
+     "id": "llengua.2.b6.4",
+     "text": "Construcció de la identitat lectora, afavorint l’expressió de gustos i interessos i la valoració argumentada de les obres, mitjançant la lectura autònoma i la lectura compartida i guiada."
+    },
+    {
+     "id": "llengua.2.b6.5",
+     "text": "Ús de la biblioteca de l’aula, del centre i de l’entorn proper com a espai de trobada d’activitats literàries compartides i com a element impulsor de comunitats lectores."
     }
    ]
   },
@@ -2565,6 +3839,61 @@
    ]
   },
   {
+   "id": "de-lesborrany-al-text-final",
+   "titol": "De l'esborrany al text final",
+   "resum": "Revisa un esborrany: ortografia, connectors i precisió.",
+   "paraules": "revisar esborrany ortografia corregir millorar text",
+   "motor": "paraules",
+   "icona": "llengua",
+   "area": "llengua",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 30,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.3.c5.2",
+     "text": "Aplicar estratègies de planificació, redacció, revisió i edició de textos, de forma autònoma, amb ús de bastides, si escau, de manera individual o grupal.",
+     "infant": "Gestiono tot el procés d'escriure.",
+     "rubrica": [
+      "Planifica amb una pauta.",
+      "Fa esborrany i revisa amb criteris donats.",
+      "Revisa contingut i forma abans d'editar.",
+      "Planifica, redacta, revisa i edita de manera autònoma amb bastides si cal."
+     ]
+    },
+    {
+     "id": "llengua.3.c9.2",
+     "text": "Revisar i millorar els textos propis i aliens i esmenar alguns problemes de comprensió i producció, de manera progressivament autònoma, a partir de la reflexió metalingüística i usant la terminologia bàsica adequada.",
+     "infant": "Reviso textos amb arguments lingüístics.",
+     "rubrica": [
+      "Corregeix amb una pauta.",
+      "Detecta errors de sentit o concordança.",
+      "Millora textos propis i fa suggeriments a altres.",
+      "Revisa i esmena textos amb autonomia creixent i terminologia bàsica."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.3.b4.2",
+     "text": "Aplicació d’estratègies elementals, individuals o grupals, de planificació, redacció, revisió i edició de textos escrits i multimodals de tipus divers, amb diferents propòsits comunicatius de forma autònoma."
+    },
+    {
+     "id": "llengua.3.b4.4",
+     "text": "Ús de bastides i altres suports, de forma progressivament autònoma, tant en paper com digitals, per millorar la producció de textos propis."
+    },
+    {
+     "id": "llengua.3.b4.5",
+     "text": "Presentació acurada i aplicació de les normes ortogràfiques bàsiques de les produccions escrites en qualsevol suport."
+    },
+    {
+     "id": "llengua.3.b7.1",
+     "text": "Utilització de metallenguatge específic bàsic en el marc de propostes de producció i comprensió de textos orals, escrits o multimodals."
+    }
+   ]
+  },
+  {
    "id": "decimals-amb-lupa",
    "titol": "Decimals amb lupa",
    "resum": "Suma i resta dècimes, centèsimes i mil·lèsimes sense perdre't.",
@@ -2616,6 +3945,108 @@
     {
      "id": "mates.3.b4.2",
      "text": "Comparació i ordenació de nombres naturals, fraccions i decimals fins a les mil·lèsimes en contextos de la vida quotidiana."
+    }
+   ]
+  },
+  {
+   "id": "el-club-de-lectura",
+   "titol": "El club de lectura",
+   "resum": "Tria lectures amb criteri i comparteix-les amb esperit crític.",
+   "paraules": "club lectura recomanar criteri opinió llibres",
+   "motor": "entorn",
+   "icona": "conversa",
+   "area": "llengua",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.3.c7.1",
+     "text": "Llegir de manera autònoma textos de diversos autors i autores que s’adeqüin als seus gustos i interessos, seleccionats amb criteri propi, progressant en la construcció de la seva identitat lectora.",
+     "infant": "Trio lectures amb criteri propi.",
+     "rubrica": [
+      "Tria lectures entre recomanacions.",
+      "Explica per què tria un llibre.",
+      "Llegeix amb regularitat i amplia gustos.",
+      "Llegeix de manera autònoma textos triats amb criteri i consolida la identitat lectora."
+     ]
+    },
+    {
+     "id": "llengua.3.c7.2",
+     "text": "Compartir lectures per mitjà de recomanacions, presentacions i a partir d’interaccions orals, per mitjans analògics i digitals, mitjançant la biblioteca d’aula i de centre, per expressar gustos i interessos, valorar les obres de forma crítica i sentir-se membre d’una comunitat lectora.",
+     "infant": "Comparteixo lectures amb esperit crític.",
+     "rubrica": [
+      "Presenta una lectura amb guió.",
+      "Recomana amb arguments.",
+      "Comparteix lectures en format oral o digital.",
+      "Comparteix i valora obres críticament i participa en la comunitat lectora."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.3.b6.4",
+     "text": "Progrés en la construcció de la identitat lectora, afavorint l’expressió de gustos i interessos i la valoració crítica elemental de les obres, per mitjà de la lectura autònoma i la lectura compartida i guiada."
+    },
+    {
+     "id": "llengua.3.b6.5",
+     "text": "Ús de la biblioteca de l’aula, del centre i de l’entorn proper com a espai de trobada d’activitats literàries compartides i com a element impulsor de comunitats lectores."
+    },
+    {
+     "id": "llengua.3.b6.6",
+     "text": "Reconeixement de les dades bàsiques d’un llibre (persones autores, traductores, adaptadores, il·lustradores, editorial, col·lecció, localitat i any d’edició), en contextos variats i de forma autònoma."
+    }
+   ]
+  },
+  {
+   "id": "el-debat-del-pati",
+   "titol": "El debat del pati",
+   "resum": "Argumenta, escolta i busca una solució creativa en un debat.",
+   "paraules": "debat argumentar escoltar opinió consens solució",
+   "motor": "entorn",
+   "icona": "conversa",
+   "area": "llengua",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.3.c3.2",
+     "text": "Participar en interaccions orals espontànies i reglades, i respectar les normes de la cortesia lingüística, integrant en el propi discurs les opinions i punts de vista dels altres participants, i utilitzant el registre adequat i aplicant estratègies d’escolta activa i de gestió conversacional.",
+     "infant": "Dialogo i integro altres opinions.",
+     "rubrica": [
+      "Intervé i respecta torns.",
+      "Dona arguments i escolta.",
+      "Enllaça el discurs amb el que han dit els altres.",
+      "Participa amb cortesia, integra punts de vista i usa el registre adequat."
+     ]
+    },
+    {
+     "id": "llengua.3.c10.2",
+     "text": "Utilitzar, amb l’acompanyament i planificació necessaris, estratègies bàsiques per a la deliberació argumentada i la gestió dialogada de conflictes, proposant solucions creatives.",
+     "infant": "Argumento i busco solucions creatives.",
+     "rubrica": [
+      "Explica la seva posició.",
+      "Escolta i dona un argument.",
+      "Busca un acord amb arguments.",
+      "Usa estratègies de deliberació i gestió dialogada amb solucions creatives."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.3.b2.8",
+     "text": "Interacció oral adequada en situacions d’aula i en contextos formals pautats, amb respecte a les normes de cortesia lingüística."
+    },
+    {
+     "id": "llengua.3.b2.9",
+     "text": "Aplicació d’estratègies d’escolta activa, assertivitat i proposta de solució creativa en la resolució dialogada de conflictes, tenint en compte la perspectiva de gènere."
+    },
+    {
+     "id": "llengua.3.b2.12",
+     "text": "Aplicació d’estratègies d’interpretació i ús d’elements bàsics de la comunicació no verbal en les situacions comunicatives."
     }
    ]
   },
@@ -2810,6 +4241,61 @@
    ]
   },
   {
+   "id": "el-poder-de-les-paraules",
+   "titol": "El poder de les paraules",
+   "resum": "Detecta prejudicis i abusos de poder amb la paraula i actua.",
+   "paraules": "prejudicis abús poder llenguatge discriminació accent",
+   "motor": "entorn",
+   "icona": "conversa",
+   "area": "llengua",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.3.c1.2",
+     "text": "Detectar i rebutjar, amb autonomia creixent i en contextos diversos, prejudicis i estereotips lingüístics, de gènere i culturals freqüents.",
+     "infant": "Detecto prejudicis en contextos diversos.",
+     "rubrica": [
+      "Assenyala un prejudici en un text.",
+      "Explica un estereotip lingüístic o cultural.",
+      "Detecta prejudicis en situacions variades.",
+      "Detecta i rebutja prejudicis amb autonomia creixent en contextos diversos."
+     ]
+    },
+    {
+     "id": "llengua.3.c10.1",
+     "text": "Rebutjar els usos lingüístics discriminatoris i els abusos de poder a través de la paraula identificats mitjançant la reflexió grupal acompanyada sobre diferents aspectes, verbals i no verbals, que regeixen la comunicació, tenint en compte la perspectiva de gènere.",
+     "infant": "Denuncio els abusos amb la paraula.",
+     "rubrica": [
+      "Identifica un missatge discriminatori.",
+      "Explica com una expressió pot ser un abús.",
+      "Analitza missatges en grup i els rebutja.",
+      "Rebutja usos discriminatoris i abusos de poder en aspectes verbals i no verbals."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.3.b1.3",
+     "text": "Posada en pràctica d’estratègies d’identificació de prejudicis i estereotips lingüístics i cerca de solucions en comunicacions orals, escrites i multimodals"
+    },
+    {
+     "id": "llengua.3.b1.4",
+     "text": "Ús d’un llenguatge no discriminatori i respectuós amb les diferències en la vida quotidiana."
+    },
+    {
+     "id": "llengua.3.b2.10",
+     "text": "Aplicació d’estratègies per a l’ús d’un llenguatge no discriminatori en diferents contextos comunicatius."
+    },
+    {
+     "id": "llengua.3.b3.4",
+     "text": "Aplicació d’estratègies per detectar usos discriminatoris del llenguatge verbal i icònic en tots els contextos."
+    }
+   ]
+  },
+  {
    "id": "en-bici-per-la-comarca",
    "titol": "En bici per la comarca",
    "resum": "Planifica una sortida en bici i decideix davant dels riscos.",
@@ -2889,6 +4375,108 @@
     {
      "id": "medi.3.b9.3",
      "text": "Coneixement dels recursos limitats que ofereix el planeta, l’explotació que se’n fa i l’esgotament d’aquests."
+    }
+   ]
+  },
+  {
+   "id": "exposicio-amb-suport-digital",
+   "titol": "Exposició amb suport digital",
+   "resum": "Prepara una exposició formal amb un suport digital i respon preguntes.",
+   "paraules": "exposició oral formal presentació digital públic",
+   "motor": "quadern",
+   "icona": "quadern",
+   "area": "llengua",
+   "cicle": 3,
+   "cobertura": "suport",
+   "durada": 60,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.3.c3.1",
+     "text": "Produir textos orals i multimodals de manera autònoma, coherent i fluida, amb preparació prèvia, en contextos formals senzills amb adequació de l’entonació, el to de veu i el gest a la situació i un ús correcte de recursos verbals i no verbals amb suports audiovisuals.",
+     "infant": "Exposo amb seguretat i claredat.",
+     "rubrica": [
+      "Fa una exposició preparada amb guió.",
+      "Exposa amb ordre i suport visual.",
+      "Parla amb fluïdesa i adapta veu i gest.",
+      "Produeix textos orals autònoms i coherents en contextos formals amb recursos adequats."
+     ]
+    },
+    {
+     "id": "llengua.3.c2.1",
+     "text": "Extreure i interpretar informació rellevant de produccions orals i multimodals formals provinents de diferents mitjans i situacions.",
+     "infant": "Interpreto el que escolto i veig.",
+     "rubrica": [
+      "Extreu idees explícites amb pauta.",
+      "Identifica informació rellevant i pren notes.",
+      "Interpreta informació de mitjans diversos.",
+      "Extreu i interpreta informació de produccions formals de diferents mitjans."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.3.b2.1",
+     "text": "Interès per expressar-se oralment amb pronunciació i entonació adequades en totes les situacions."
+    },
+    {
+     "id": "llengua.3.b2.4",
+     "text": "Aplicació d’estratègies lingüístiques elementals de forma autònoma, en contextos formals, per dotar textos progressivament complexos d’adequació, coherència, cohesió i correcció."
+    },
+    {
+     "id": "llengua.3.b2.13",
+     "text": "Ús d’eines analògiques i digitals bàsiques d’ús comú per a la producció i coproducció oral i multimodal; ús de plataformes virtuals d’interacció i col·laboració educativa en el marc de les situacions d’aprenentatge."
+    }
+   ]
+  },
+  {
+   "id": "families-de-llengues",
+   "titol": "Famílies de llengües",
+   "resum": "Compara paraules i descobreix quines llengües són germanes.",
+   "paraules": "llengües famílies romàniques germàniques basc llatí",
+   "motor": "entorn",
+   "icona": "llengua",
+   "area": "llengua",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.3.c1.1",
+     "text": "Identificar les diferents llengües de l’entorn, inclosa la llengua de signes, i les seves variants dialectals, a través de la descripció i interpretació de les característiques fonamentals de les del seu entorn geogràfic, així com alguns trets dels dialectes i llengües familiars de l’alumnat.",
+     "infant": "Conec trets de llengües i dialectes.",
+     "rubrica": [
+      "Reconeix llengües i un dialecte de l'entorn.",
+      "Identifica una característica d'una varietat.",
+      "Compara trets de dialectes i llengües familiars.",
+      "Identifica llengües, inclosa la de signes, i dialectes a partir de trets fonamentals."
+     ]
+    },
+    {
+     "id": "llengua.3.c1.3",
+     "text": "Descriure, analitzar i valorar la pluralitat lingüística del món com a font de riquesa cultural, a partir de l’observació i comprensió de la realitat global.",
+     "infant": "Analitzo la diversitat lingüística del món.",
+     "rubrica": [
+      "Situa llengües del món.",
+      "Descriu una situació lingüística amb dades.",
+      "Analitza per què hi ha llengües en risc.",
+      "Descriu, analitza i valora la pluralitat lingüística com a riquesa."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.3.b1.1",
+     "text": "Presa de consciència de la biografia lingüística personal i del mapa lingüístic de l’entorn geogràfic, de forma autònoma."
+    },
+    {
+     "id": "llengua.3.b1.2",
+     "text": "Explicació de la diversitat lingüística i cultural del món com a valor i eina d’aprenentatge."
+    },
+    {
+     "id": "llengua.3.b7.4",
+     "text": "Identificació de diferents relacions formals, semàntiques i sintàctiques de les paraules en la lectura i en les diferents produccions escrites."
     }
    ]
   },
@@ -2983,6 +4571,57 @@
     {
      "id": "medi.3.b7.5",
      "text": "Reflexió sobre el paper dels invisibles (dones, infants, pobres...) en la història per entendre els principals moviments en defensa dels seus drets, la situació actual i els reptes de futur."
+    }
+   ]
+  },
+  {
+   "id": "lanunci-de-radio",
+   "titol": "L'anunci de ràdio",
+   "resum": "Escolta un anunci i descobreix com intenta convèncer-te.",
+   "paraules": "publicitat persuasió escoltar missatges implícits crític",
+   "motor": "paraules",
+   "icona": "llengua",
+   "area": "llengua",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.3.c2.1",
+     "text": "Extreure i interpretar informació rellevant de produccions orals i multimodals formals provinents de diferents mitjans i situacions.",
+     "infant": "Interpreto el que escolto i veig.",
+     "rubrica": [
+      "Extreu idees explícites amb pauta.",
+      "Identifica informació rellevant i pren notes.",
+      "Interpreta informació de mitjans diversos.",
+      "Extreu i interpreta informació de produccions formals de diferents mitjans."
+     ]
+    },
+    {
+     "id": "llengua.3.c2.2",
+     "text": "Reconèixer en produccions orals i multimodals formals les idees principals i les secundàries, els missatges explícits i implícits, valorar-ne el contingut i la forma (elements no verbals).",
+     "infant": "Valoro idees i missatges implícits.",
+     "rubrica": [
+      "Identifica el tema i idees principals.",
+      "Distingeix idees principals i secundàries.",
+      "Reconeix implícits amb pistes.",
+      "Reconeix idees i missatges implícits i valora contingut i forma."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.3.b2.2",
+     "text": "Comprensió de textos orals en diferents contextos: activitats d’aula, situacions d’aprenentatge en qualsevol àrea, en la vida quotidiana i en mitjans de comunicació."
+    },
+    {
+     "id": "llengua.3.b2.11",
+     "text": "Aplicació d’estratègies d’identificació i interpretació del sentit global, la informació rellevant, la integració de la informació explícita i la realització d’inferències per superar el sentit literal de textos socials orals i multimodals."
+    },
+    {
+     "id": "llengua.3.b5.2",
+     "text": "Distinció entre fets i opinions i detecció de la manipulació informativa en informacions de l’entorn social i dels mitjans de comunicació."
     }
    ]
   },
@@ -3249,6 +4888,86 @@
    ]
   },
   {
+   "id": "laboratori-de-frases",
+   "titol": "Laboratori de frases",
+   "resum": "Manipula frases, formula hipòtesis i descobreix les regles de la concordança.",
+   "paraules": "gramàtica concordança subjecte verb hipòtesi passat perifràstic",
+   "motor": "paraules",
+   "icona": "llengua",
+   "area": "llengua",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.3.c9.1",
+     "text": "Formular generalitzacions sobre aspectes bàsics del funcionament de la llengua de manera acompanyada, formulant hipòtesis i buscant exemples similars i contraris, a partir de l’experimentació amb les paraules, els enunciats i els textos, en un procés acompanyat de producció o comprensió de textos en contextos significatius.",
+     "infant": "Investigo com funciona la llengua.",
+     "rubrica": [
+      "Observa exemples i en diu una regularitat.",
+      "Classifica exemples amb ajuda.",
+      "Fa una hipòtesi i la prova.",
+      "Formula generalitzacions amb hipòtesis, exemples i contraexemples, acompanyat."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.3.b7.7",
+     "text": "Formulació i comprovació d’hipòtesis (substitució, inserció, supressió, canvi d’ordre, manipulació) i establiment de generalitzacions sobre normes ortogràfiques i gramaticals bàsiques, amb especial atenció a les diverses unitats comunicatives en les diferents produccions."
+    },
+    {
+     "id": "llengua.3.b7.4",
+     "text": "Identificació de diferents relacions formals, semàntiques i sintàctiques de les paraules en la lectura i en les diferents produccions escrites."
+    },
+    {
+     "id": "llengua.3.b7.6",
+     "text": "Anàlisi i ús de mecanismes de cohesió, amb especial atenció a les formes verbals, als connectors textuals explicatius i a les substitucions pronominals com a mecanisme gramatical elemental de referència interna (repeticions, sinònims), a partir de la reflexió compartida sobre les produccions escrites."
+    }
+   ]
+  },
+  {
+   "id": "lectura-expressiva",
+   "titol": "Lectura expressiva",
+   "resum": "Prepara un text per llegir-lo en veu alta amb entonació i ritme.",
+   "paraules": "llegir veu alta entonació fluïdesa pauses expressió",
+   "motor": "paraules",
+   "icona": "llengua",
+   "area": "llengua",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 20,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.3.c4.1",
+     "text": "Llegir tot tipus de textos de manera silenciosa i en veu alta amb bona fluïdesa (velocitat, precisió en el reconeixement de les paraules, ritme, fraseig i entonació).",
+     "infant": "Llegeixo amb bona fluïdesa.",
+     "rubrica": [
+      "Llegeix textos coneguts amb precisió.",
+      "Llegeix amb ritme i pauses adequades.",
+      "Llegeix textos variats amb entonació.",
+      "Llegeix tot tipus de textos amb bona fluïdesa en silenci i en veu alta."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.3.b3.1",
+     "text": "Lectura en veu alta amb entonació i ritme fluids, amb preparació prèvia."
+    },
+    {
+     "id": "llengua.3.b7.3",
+     "text": "Ús dels signes de puntuació com a mecanisme organitzador del text escrit i en relació amb el significat en les diferents produccions."
+    },
+    {
+     "id": "llengua.3.b7.5",
+     "text": "Anàlisi i ús de les modalitats oracionals en relació amb la intenció comunicativa."
+    }
+   ]
+  },
+  {
    "id": "les-dunes-de-la-platja",
    "titol": "Les dunes de la platja",
    "resum": "Decideix com protegir unes dunes que visita molta gent.",
@@ -3296,6 +5015,97 @@
     {
      "id": "medi.3.b6.2",
      "text": "Anàlisi de la Terra com a sistema, relacionant els elements que la conformen, les interaccions entre aquests i els canvis que provoquen en la vida quotidiana i en l’entorn."
+    }
+   ]
+  },
+  {
+   "id": "llegendes-mites-i-novelles",
+   "titol": "Llegendes, mites i novel·les",
+   "resum": "Relaciona gèneres literaris, èpoques i finalitats.",
+   "paraules": "literatura llegenda mite novel·la poesia Sant Jordi Rodoreda",
+   "motor": "entorn",
+   "icona": "estudi",
+   "area": "llengua",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.3.c8.1",
+     "text": "Escoltar i llegir de manera acompanyada textos literaris adequats a la seva edat, d’autors i autores reconeguts, relacionant-los en funció dels temes i aspectes elementals del gènere literari, i interpretant-los, valorant-los i relacionant-los amb altres manifestacions artístiques i culturals de manera progressivament autònoma.",
+     "infant": "Interpreto i relaciono obres literàries.",
+     "rubrica": [
+      "Identifica tema i gènere amb ajuda.",
+      "Relaciona dues obres pel tema.",
+      "Interpreta obres i les compara amb altres arts.",
+      "Relaciona, interpreta i valora textos literaris amb autonomia creixent."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.3.b6.1",
+     "text": "Lectura d’obres o fragments variats i diversos de la literatura adequats a la seva edat i organitzats en itineraris lectors."
+    },
+    {
+     "id": "llengua.3.b6.2",
+     "text": "Valoració dels elements constitutius de l’obra literària (tema, protagonista, personatges secundaris, trama, escenari) i dels diferents gèneres literaris, a partir de la lectura compartida i guiada d’obres de qualitat i de forma progressivament autònoma."
+    },
+    {
+     "id": "llengua.3.b6.3",
+     "text": "Establiment de vincles de la literatura amb altres manifestacions artístiques i culturals, de forma guiada, si cal."
+    }
+   ]
+  },
+  {
+   "id": "llegir-entre-linies",
+   "titol": "Llegir entre línies",
+   "resum": "Fes inferències: descobreix el que el text no diu però deixa entendre.",
+   "paraules": "inferència comprensió lectora implícit narració pistes",
+   "motor": "paraules",
+   "icona": "llengua",
+   "area": "llengua",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.3.c4.2",
+     "text": "Comprendre textos escrits i multimodals progressivament complexos, a través de la identificació del sentit global i la informació rellevant, amb l’ajuda d’elements gràfics, textuals i paratextuals, utilitzant l’estructura i el format de cada gènere textual, i també estratègies bàsiques de comprensió, més enllà de la interpretació literal.",
+     "infant": "Entenc textos més enllà del que diuen.",
+     "rubrica": [
+      "Localitza informació i el tema.",
+      "Identifica l'estructura i idees rellevants.",
+      "Dedueix informació amb pistes del text.",
+      "Comprèn textos complexos amb l'estructura del gènere i estratègies d'inferència."
+     ]
+    },
+    {
+     "id": "llengua.3.c4.3",
+     "text": "Valorar, de manera acompanyada, el contingut i aspectes formals i paratextuals en textos escrits i multimodals, avaluant la seva qualitat, la fiabilitat i la seva idoneïtat en funció del propòsit de lectura.",
+     "infant": "Avaluo la qualitat dels textos.",
+     "rubrica": [
+      "Comenta contingut i format.",
+      "Comprova autor, data i finalitat.",
+      "Valora si el text serveix per al propòsit.",
+      "Valora, acompanyat, qualitat, fiabilitat i idoneïtat segons el propòsit."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.3.b3.3",
+     "text": "Aplicació d’estratègies de comprensió lectora abans, durant i després de la lectura (planificació, anticipació, inferències…), en fonts documentals diverses de forma progressivament autònoma."
+    },
+    {
+     "id": "llengua.3.b3.2",
+     "text": "Ús d’elements gràfics, textuals i paratextuals progressivament complexos que afavoreixen la comprensió abans, durant i després de l’experiència lectora en tot tipus de textos."
+    },
+    {
+     "id": "llengua.3.b6.2",
+     "text": "Valoració dels elements constitutius de l’obra literària (tema, protagonista, personatges secundaris, trama, escenari) i dels diferents gèneres literaris, a partir de la lectura compartida i guiada d’obres de qualitat i de forma progressivament autònoma."
     }
    ]
   },
@@ -3631,6 +5441,42 @@
    ]
   },
   {
+   "id": "taller-de-poesia",
+   "titol": "Taller de poesia",
+   "resum": "Escriu poemes amb metàfores, personificacions i rima.",
+   "paraules": "poesia metàfora personificació rima escriure recursos",
+   "motor": "paraules",
+   "icona": "estudi",
+   "area": "llengua",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 25,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.3.c8.2",
+     "text": "Produir, de manera progressivament autònoma, textos individuals o col·lectius amb intenció literària, emprant diversitat de recursos literaris de manera original, en diferents suports, i complementant-los amb altres llenguatges artístics.",
+     "infant": "Creo textos literaris originals.",
+     "rubrica": [
+      "Escriu amb un model literari.",
+      "Incorpora un recurs literari.",
+      "Crea un text amb alguns recursos i estructura.",
+      "Produeix textos literaris originals amb recursos diversos i altres llenguatges."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.3.b6.7",
+     "text": "Escriptura de textos narratius i poètics a partir de models coneguts i analitzats, utilitzant recursos literaris de manera original i amb riquesa lèxica, de forma autònoma."
+    },
+    {
+     "id": "llengua.3.b2.6",
+     "text": "Reproducció de textos orals memoritzats (cançons, poemes, dramatitzacions) en el marc de les propostes didàctiques d’aula."
+    }
+   ]
+  },
+  {
    "id": "tres-maneres-de-dir-ho",
    "titol": "Tres maneres de dir-ho",
    "resum": "Una mateixa quantitat pot ser fracció, decimal i percentatge.",
@@ -3780,6 +5626,46 @@
    ]
   },
   {
+   "id": "una-carta-a-lajuntament",
+   "titol": "Una carta a l'ajuntament",
+   "resum": "Escriu una carta formal adequant el registre i l'estructura.",
+   "paraules": "carta formal registre ajuntament escriure proposta",
+   "motor": "paraules",
+   "icona": "llengua",
+   "area": "llengua",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 30,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.3.c5.1",
+     "text": "Redactar textos escrits i multimodals, de tipus divers, amb suports puntuals, a través de la selecció del model discursiu que millor respongui a cada situació comunicativa, progressant en l’ús de les normes gramaticals i ortogràfiques bàsiques, amb adequació, coherència, cohesió i correcció lingüística.",
+     "infant": "Escric textos diversos amb correcció.",
+     "rubrica": [
+      "Escriu textos amb un model.",
+      "Organitza idees en paràgrafs i usa normes bàsiques.",
+      "Tria el tipus de text i usa connectors.",
+      "Redacta textos adequats, coherents i cohesionats i progressa en correcció."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.3.b4.1",
+     "text": "Producció de textos de tipologia diversa, dirigits a diferents destinataris, de forma autònoma i amb una intenció concreta."
+    },
+    {
+     "id": "llengua.3.b2.3",
+     "text": "Anàlisi dels components del fet comunicatiu (situació, participants, propòsit comunicatiu, canal, registre) en qualsevol situació comunicativa."
+    },
+    {
+     "id": "llengua.3.b4.3",
+     "text": "Utilització d’elements gràfics i paratextuals adequats al suport, de forma autònoma, que facilitin l’organització i la comprensió del text produït a l’aula."
+    }
+   ]
+  },
+  {
    "id": "una-infografia-entre-tots",
    "titol": "Una infografia entre tots",
    "resum": "Organitzeu dades, feu una infografia compartida i adapteu-la al públic.",
@@ -3915,6 +5801,68 @@
    ]
   },
   {
+   "id": "verifiquem-la-informacio",
+   "titol": "Verifiquem la informació",
+   "resum": "Busca, contrasta i cita fonts per a un treball.",
+   "paraules": "fonts verificar autoria data citar propietat intel·lectual",
+   "motor": "entorn",
+   "icona": "fonts",
+   "area": "llengua",
+   "cicle": 3,
+   "cobertura": "parcial",
+   "durada": 30,
+   "estat": "esborrany",
+   "criteris": [
+    {
+     "id": "llengua.3.c6.1",
+     "text": "Aplicar estratègies de cerca d’informació (localització, selecció i contrast) en diferents fonts, incloses les digitals, sobre temes d’interès personal, ecològic i social, de forma progressivament autònoma, a la xarxa i a les biblioteques, valorant-ne críticament el resultat.",
+     "infant": "Investigo i jutjo les fonts.",
+     "rubrica": [
+      "Cerca amb paraules clau i fonts proposades.",
+      "Selecciona i anota informació rellevant.",
+      "Contrasta fonts i justifica la tria.",
+      "Localitza, selecciona i contrasta informació i en valora críticament el resultat."
+     ]
+    },
+    {
+     "id": "llengua.3.c6.2",
+     "text": "Comunicar de forma creativa i respectant els drets de la propietat intel·lectual, els resultats d’un procés d’investigació senzill, individual o grupal, sobre temes d’interès personal, ecològic i social que incloguin els objectius de desenvolupament sostenible.",
+     "infant": "Comunico la recerca respectant l'autoria.",
+     "rubrica": [
+      "Presenta resultats amb guió.",
+      "Organitza la recerca i cita alguna font.",
+      "Comunica amb creativitat i cita les fonts.",
+      "Comunica la recerca de forma creativa, respecta la propietat intel·lectual i connecta amb els ODS."
+     ]
+    },
+    {
+     "id": "llengua.3.c6.3",
+     "text": "Adoptar hàbits d’ús crític, segur, sostenible i saludable de les tecnologies digitals, de forma progressivament autònoma, en relació amb la fiabilitat i la verificació de les fonts, la credibilitat de la informació i la comunicació a l’entorn immediat i a la xarxa.",
+     "infant": "Uso la tecnologia amb esperit crític.",
+     "rubrica": [
+      "Segueix hàbits segurs amb recordatoris.",
+      "Comprova la credibilitat amb una pauta.",
+      "Verifica informació abans de compartir-la.",
+      "Adopta hàbits crítics, segurs, sostenibles i saludables amb autonomia creixent."
+     ]
+    }
+   ],
+   "sabers": [
+    {
+     "id": "llengua.3.b5.1",
+     "text": "Aplicació d’estratègies de recerca d’informació en fonts documentals variades i amb diferents suports i formats, reconeixent l’autoria i aplicant criteris de fiabilitat, de forma progressivament autònoma."
+    },
+    {
+     "id": "llengua.3.b5.2",
+     "text": "Distinció entre fets i opinions i detecció de la manipulació informativa en informacions de l’entorn social i dels mitjans de comunicació."
+    },
+    {
+     "id": "llengua.3.b5.4",
+     "text": "Comunicació creativa del coneixement, amb respecte per la propietat intel·lectual, de forma progressivament autònoma."
+    }
+   ]
+  },
+  {
    "id": "veins-deuropa",
    "titol": "Veïns d'Europa",
    "resum": "Compara quatre territoris i entén com el lloc influeix en la vida.",
@@ -4028,40 +5976,6 @@
       "Escolta buscant una informació concreta.",
       "Combina paraules conegudes i context.",
       "Aplica, guiat, estratègies per captar el sentit global i informació explícita."
-     ]
-    }
-   ],
-   "sabers": []
-  },
-  {
-   "id": "de-lesborrany-al-text-final",
-   "titol": "De l'esborrany al text final",
-   "resum": "Planifica, escriu i millora un text amb ajudes pas a pas.",
-   "motor": "taller-textos",
-   "area": "llengua",
-   "cicle": 3,
-   "estat": "prevista",
-   "criteris": [
-    {
-     "id": "llengua.3.c5.2",
-     "text": "Aplicar estratègies de planificació, redacció, revisió i edició de textos, de forma autònoma, amb ús de bastides, si escau, de manera individual o grupal.",
-     "infant": "Gestiono tot el procés d'escriure.",
-     "rubrica": [
-      "Planifica amb una pauta.",
-      "Fa esborrany i revisa amb criteris donats.",
-      "Revisa contingut i forma abans d'editar.",
-      "Planifica, redacta, revisa i edita de manera autònoma amb bastides si cal."
-     ]
-    },
-    {
-     "id": "llengua.3.c9.2",
-     "text": "Revisar i millorar els textos propis i aliens i esmenar alguns problemes de comprensió i producció, de manera progressivament autònoma, a partir de la reflexió metalingüística i usant la terminologia bàsica adequada.",
-     "infant": "Reviso textos amb arguments lingüístics.",
-     "rubrica": [
-      "Corregeix amb una pauta.",
-      "Detecta errors de sentit o concordança.",
-      "Millora textos propis i fa suggeriments a altres.",
-      "Revisa i esmena textos amb autonomia creixent i terminologia bàsica."
      ]
     }
    ],

@@ -1,0 +1,108 @@
+{
+  "id": "llegim-amb-ritme",
+  "titol": "Llegim amb ritme",
+  "resum": "Llegeix en veu alta fent les pauses on toca.",
+  "paraules": "llegir veu alta pausa punt coma fluïdesa",
+  "motor": "paraules",
+  "icona": "llengua",
+  "area": "llengua",
+  "cicle": 1,
+  "criteris": [
+    "llengua.1.c4.1"
+  ],
+  "sabers": [
+    "llengua.1.b3.2",
+    "llengua.1.b7.3"
+  ],
+  "cobertura": "parcial",
+  "durada": 15,
+  "estat": "esborrany",
+  "docent": "Feu-ho en parelles: un llegeix i l'altre segueix amb el dit. No cronometreu ni compareu: l'objectiu és llegir entenent. Repetir el mateix text diverses vegades millora la fluïdesa.",
+  "explora": {
+    "consigna": "Llegeix amb mi.",
+    "text": "Segueix el tros il·luminat i llegeix-lo en veu alta.",
+    "config": {
+      "eina": "pausa",
+      "text": "La Nil té un gos. El gos es diu Pipa. Cada dia van al parc, corren i juguen. Quina sort!"
+    },
+    "pistes": [
+      "Tria «Poc a poc» si vas de pressa.",
+      "A cada punt, respira."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "Què fas quan trobes un punt?",
+      "opcions": [
+        {
+          "text": "Paro i respiro",
+          "be": true,
+          "retro": "El punt diu que s'acaba una frase."
+        },
+        {
+          "text": "Llegeixo més de pressa",
+          "retro": "Al punt cal parar."
+        },
+        {
+          "text": "Torno a començar",
+          "retro": "Al punt pares i continues."
+        }
+      ],
+      "pistes": [
+        "Què vol dir el punt?"
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "On fas les pauses?",
+      "config": {
+        "eina": "pausa",
+        "text": "Al mercat hi ha pomes, peres i taronges. La Sara en compra moltes.",
+        "retro": "Has parat a les comes i al punt."
+      },
+      "pistes": [
+        "Busca les comes i els punts."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Com llegeixes una pregunta?",
+      "opcions": [
+        {
+          "text": "Pujant la veu al final",
+          "be": true,
+          "retro": "Així se sap que preguntes."
+        },
+        {
+          "text": "Molt fluixet",
+          "retro": "Cal que se senti bé."
+        },
+        {
+          "text": "Igual que les altres frases",
+          "retro": "Les preguntes sonen diferent."
+        }
+      ],
+      "pistes": [
+        "Pregunta-ho en veu alta: «Vens?»"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "El conte de la tortuga.",
+    "text": "Marca les pauses i després llegeix-lo en veu alta.",
+    "config": {
+      "eina": "pausa",
+      "text": "La tortuga camina a poc a poc. Quan arriba al riu, beu aigua. Després dorm sota un arbre.",
+      "retro": "Molt bé! Ara llegeix-lo en veu alta fent aquestes pauses."
+    },
+    "pistes": [
+      "Cada coma és una pausa curta.",
+      "Cada punt és una pausa llarga."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "id": "lanunci-de-radio",
+  "titol": "L'anunci de ràdio",
+  "resum": "Escolta un anunci i descobreix com intenta convèncer-te.",
+  "paraules": "publicitat persuasió escoltar missatges implícits crític",
+  "motor": "paraules",
+  "icona": "llengua",
+  "area": "llengua",
+  "cicle": 3,
+  "criteris": [
+    "llengua.3.c2.1",
+    "llengua.3.c2.2"
+  ],
+  "sabers": [
+    "llengua.3.b2.2",
+    "llengua.3.b2.11",
+    "llengua.3.b5.2"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "L'anunci és inventat. Analitzeu les estratègies: pressió de grup, promesa de popularitat, exageració. Després, que en creïn un d'honest per a un producte real de l'escola.",
+  "explora": {
+    "consigna": "Escolta l'anunci.",
+    "text": "Després mira el text si cal.",
+    "config": {
+      "eina": "llegeix",
+      "titol": "Anunci de bambes",
+      "frases": [
+        "Vols ser el més popular de la classe?",
+        "Les noves bambes Volta són les que porten els campions.",
+        "Ara, per només 120 euros.",
+        "Totes les teves amistats ja les tenen.",
+        "No et quedis enrere!",
+        "Bambes Volta: guanya sempre."
+      ],
+      "oral": true
+    },
+    "pistes": [
+      "Què et promet?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Què et promet l'anunci?",
+      "config": {
+        "eina": "llegeix",
+        "titol": "Anunci de bambes",
+        "frases": [
+          "Vols ser el més popular de la classe?",
+          "Les noves bambes Volta són les que porten els campions.",
+          "Ara, per només 120 euros.",
+          "Totes les teves amistats ja les tenen.",
+          "No et quedis enrere!",
+          "Bambes Volta: guanya sempre."
+        ],
+        "pregunta": {
+          "text": "Què promet, sense dir-ho clarament?",
+          "opcions": [
+            {
+              "text": "Que seràs popular si te les compres",
+              "be": true,
+              "retro": "Ho deixa entendre des de la primera frase."
+            },
+            {
+              "text": "Que són les més barates",
+              "retro": "No diu res de ser barates."
+            },
+            {
+              "text": "Que duren molts anys",
+              "retro": "No ho diu."
+            }
+          ]
+        },
+        "oral": true
+      },
+      "pistes": [
+        "Escolta la primera pregunta."
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Quina estratègia fa servir?",
+      "calaixos": [
+        "Pressió de grup",
+        "Exageració",
+        "Informació"
+      ],
+      "elements": [
+        {
+          "text": "Totes les teves amistats ja les tenen",
+          "calaix": 0,
+          "retro": "Et fa sentir que et quedaràs fora."
+        },
+        {
+          "text": "Guanya sempre",
+          "calaix": 1,
+          "retro": "Cap bamba fa guanyar sempre."
+        },
+        {
+          "text": "Costen 120 euros",
+          "calaix": 2,
+          "retro": "És una dada."
+        }
+      ],
+      "retro": {
+        "be": "Detectar l'estratègia et fa més lliure.",
+        "revisa": "Et dona dades o et vol fer sentir alguna cosa?"
+      },
+      "pistes": [
+        "Què et fa sentir cada frase?"
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Què no diu l'anunci?",
+      "config": {
+        "eina": "llegeix",
+        "titol": "Anunci de bambes",
+        "frases": [
+          "Vols ser el més popular de la classe?",
+          "Les noves bambes Volta són les que porten els campions.",
+          "Ara, per només 120 euros.",
+          "Totes les teves amistats ja les tenen.",
+          "No et quedis enrere!",
+          "Bambes Volta: guanya sempre."
+        ],
+        "pregunta": {
+          "text": "Què no explica l'anunci?",
+          "opcions": [
+            {
+              "text": "Si són còmodes i de bona qualitat",
+              "be": true,
+              "retro": "Parla d'èxit, no del producte."
+            },
+            {
+              "text": "El preu",
+              "retro": "El preu sí que el diu."
+            },
+            {
+              "text": "El nom de la marca",
+              "retro": "El repeteix."
+            }
+          ]
+        },
+        "oral": true
+      },
+      "pistes": [
+        "Escolta: què sabem de les bambes?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "El crític de publicitat.",
+    "text": "Escolta i respon.",
+    "config": {
+      "eina": "llegeix",
+      "titol": "Anunci de bambes",
+      "frases": [
+        "Vols ser el més popular de la classe?",
+        "Les noves bambes Volta són les que porten els campions.",
+        "Ara, per només 120 euros.",
+        "Totes les teves amistats ja les tenen.",
+        "No et quedis enrere!",
+        "Bambes Volta: guanya sempre."
+      ],
+      "pregunta": {
+        "text": "Per què diu «No et quedis enrere»?",
+        "opcions": [
+          {
+            "text": "Per fer-te por de quedar-te fora del grup",
+            "be": true,
+            "retro": "És pressió de grup."
+          },
+          {
+            "text": "Perquè hi ha una cursa",
+            "retro": "No parla de cap cursa."
+          },
+          {
+            "text": "Per informar de les talles",
+            "retro": "No parla de talles."
+          }
+        ]
+      },
+      "oral": true
+    },
+    "pistes": [
+      "Què vol que sentis?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

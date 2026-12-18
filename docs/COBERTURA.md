@@ -7,7 +7,7 @@ Fitxer generat per `scripts/genera.py`. No l'editis a mà.
 | Coneixement del medi natural, social i cultural | 24 / 24 | 32 / 32 | 33 / 33 |
 | Educació artística | 0 / 8 | 0 / 11 | 0 / 11 |
 | Educació física | 0 / 15 | 0 / 15 | 0 / 15 |
-| Llengua catalana, castellana i aranès | 0 / 23 | 0 / 23 | 0 / 23 |
+| Llengua catalana, castellana i aranès | 23 / 23 | 23 / 23 | 23 / 23 |
 | Llengua estrangera | 0 / 17 | 0 / 25 | 0 / 25 |
 | Matemàtiques | 14 / 14 | 20 / 20 | 21 / 21 |
 | Educació en valors cívics i ètics | – | – | 0 / 17 |
@@ -16,7 +16,7 @@ Fitxer generat per `scripts/genera.py`. No l'editis a mà.
 | Competència emprenedora | 0 / 7 | 0 / 9 | 0 / 9 |
 | Competència personal, social i d'aprendre a aprendre | 0 / 10 | 0 / 14 | 0 / 14 |
 
-Total: 144 de 503 criteris.
+Total: 213 de 503 criteris.
 
 ## Criteris pendents
 
@@ -112,84 +112,6 @@ Total: 144 de 503 criteris.
 - `ef.3.c5.3` Valorar les diferències individuals de tothom en la pràctica d’activitats físiques com un enriquiment personal i col·lectiu mostrant una actitud crítica amb els estereotips dels models corporals en els mitjans de comunicació i la publicitat.
 - `ef.3.c5.4` Mostrar habilitats socials en la resolució de conflictes de manera assertiva i respecte per la diversitat de tot tipus en contextos de pràctica motriu a l’escola i en la societat.
 - `ef.3.c5.5` Rebutjar críticament qualsevol tipus d’actuacions contràries a la convivència en la pràctica d’activitats físiques i a la societat.
-
-### Llengua catalana, castellana i aranès, cicle 1
-
-- `llengua.1.c1.1` Identificar les diferents llengües de l’entorn, inclosa la llengua de signes, i les seves variants dialectals, a través de la descripció d’algunes expressions d’ús quotidià.
-- `llengua.1.c1.2` Detectar i rebutjar, de manera acompanyada i en contextos senzills i propers, alguns prejudicis i estereotips lingüístics, de gènere i culturals molt freqüents.
-- `llengua.1.c1.3` Descriure i valorar la pluralitat lingüística de l’entorn com a font de riquesa cultural, a partir de l’observació i la identificació de la realitat pròxima.
-- `llengua.1.c2.1` Extreure informació rellevant de produccions orals i multimodals relacionats amb situacions d’aprenentatge i la vida quotidiana de l’aula.
-- `llengua.1.c2.2` Reconèixer, de forma acompanyada, el tema, idees principals i missatges explícits de textos orals i multimodals. Iniciar-se, també de forma acompanyada, en la valoració del contingut i de la forma (elements no verbals).
-- `llengua.1.c3.1` Produir textos orals i multimodals coherents a partir d’una situació comunicativa propera (vivències, fets i aprenentatges), amb planificació acompanyada, adaptant el to de veu i el gest a la situació, i utilitzant recursos no verbals elementals i elements de suport.
-- `llengua.1.c3.2` Participar en interaccions orals espontànies i en les situacions comunicatives habituals del context escolar respectant les normes d’interacció oral, mostrant interès i respecte quan parlen els altres i iniciant-se en l’ús d’estratègies d’escolta activa.
-- `llengua.1.c4.1` Llegir textos propers, de la vida quotidiana, dels mitjans de comunicació i textos escolars, de forma silenciosa i en veu alta, amb fluïdesa suficient (velocitat, precisió en el reconeixement de les paraules, ritme, fraseig i entonació).
-- `llengua.1.c4.2` Comprendre textos escrits i multimodals propers, adequats al desenvolupament cognitiu, amb l’ajuda d’elements gràfics i paratextuals bàsics, a través de la identificació del sentit global i informació rellevant i emprant, de forma guiada, estratègies bàsiques de comprensió
-- `llengua.1.c4.3` Valorar, de manera acompanyada, el contingut i aspectes formals i paratextuals en textos escrits i multimodals senzills.
-- `llengua.1.c5.1` Redactar textos escrits i multimodals propers i viscuts, des de les diferents etapes del procés evolutiu de l’escriptura, de manera acompanyada, per a un destinatari i amb una intenció concreta, amb adequació, coherència, cohesió i correcció adaptades al moment evolutiu (ortografia natural o de base).
-- `llengua.1.c5.2` Aplicar estratègies de planificació, redacció, revisió i edició de textos amb acompanyament, de manera individual o grupal
-- `llengua.1.c6.1` Aplicar estratègies de cerca d’informació (localització, selecció i contrast) en diferents fonts, incloses les digitals, sobre temes propers i d’interès personal, de forma guiada, a la xarxa i a les biblioteques
-- `llengua.1.c6.2` Comunicar els resultats d’un procés d’investigació, individual o grupal, realitzat de forma acompanyada, sobre temes propers i d’interès personal
-- `llengua.1.c6.3` Adoptar hàbits d’ús segur i saludable de les tecnologies digitals de forma guiada en relació amb l’accés a la informació i a la comunicació en l’entorn immediat.
-- `llengua.1.c7.1` Llegir de manera autònoma textos de diferents autors i autores que s’adeqüin als seus gustos i interessos, seleccionats de manera acompanyada, des de les diferents etapes del procés evolutiu de la lectura.
-- `llengua.1.c7.2` Compartir lectures, per mitjà de recomanacions, presentacions i a partir d’interaccions orals, mitjançant la biblioteca d’aula i de centre, per expressar gustos i interessos i iniciar-se en una comunitat lectora.
-- `llengua.1.c8.1` Escoltar i llegir textos orals i escrits de la literatura infantil, d’autors i autores reconeguts, descobrint de manera acompanyada els elements essencials de l’obra i establint relacions elementals entre els textos i amb altres manifestacions artístiques i culturals.
-- `llengua.1.c8.2` Produir textos individuals o col·lectius amb intenció literària, segons les diferents etapes del procés evolutiu de l’escriptura, de manera acompanyada, en diferents suports, i complementant-los amb altres llenguatges artístics.
-- `llengua.1.c9.1` Formular conclusions elementals sobre la construcció de paraules, frases i textos utilitzant l’ordre adequat i la concordança dels mots en una frase a partir de l’experimentació amb les paraules.
-- `llengua.1.c9.2` Revisar i millorar les diferents produccions, escrites, orals i multimodals, de manera acompanyada i usant la terminologia lingüística bàsica adequada.
-- `llengua.1.c10.1` Rebutjar els usos lingüístics discriminatoris identificats a partir de la reflexió grupal acompanyada sobre els aspectes elementals, verbals i no verbals, que regeixen la comunicació, tenint en compte la perspectiva de gènere.
-- `llengua.1.c10.2` Utilitzar, amb l’acompanyament i planificació necessaris, estratègies elementals per a l’escolta activa i el consens, iniciant-se en la gestió dialogada de conflictes.
-
-### Llengua catalana, castellana i aranès, cicle 2
-
-- `llengua.2.c1.1` Identificar les diferents llengües de l’entorn, inclosa la llengua de signes, i les seves variants dialectals, a través de la descripció i interpretació d’algunes expressions d’ús quotidià.
-- `llengua.2.c1.2` Detectar i rebutjar, amb autonomia creixent i en contextos senzills i propers, prejudicis i estereotips lingüístics, de gènere i culturals freqüents.
-- `llengua.2.c1.3` Descriure i valorar la pluralitat lingüística del món com a font de riquesa cultural, a partir de l’observació i comprensió de la realitat de l’entorn.
-- `llengua.2.c2.1` Comprendre i extreure informació rellevant de produccions orals i multimodals relacionades amb situacions d’aprenentatge i la vida quotidiana de l’aula.
-- `llengua.2.c2.2` Reconèixer en produccions orals i multimodals idees principals i secundàries, els missatges explícits i els implícits més senzills. Progressar, de manera acompanyada, en la valoració crítica del contingut i de la forma (elements no verbals).
-- `llengua.2.c3.1` Produir textos orals i multimodals coherents a partir d’una situació comunicativa coneguda, amb planificació acompanyada, ajustant el discurs i adaptant el to de veu i el gest a la situació, i usant recursos no verbals i elements de suport.
-- `llengua.2.c3.2` Participar en interaccions orals espontànies i reglades, aportant idees i respectant les dels altres, així com les normes bàsiques de la cortesia lingüística i aplicant estratègies d’escolta activa.
-- `llengua.2.c4.1` Llegir textos progressivament complexos relacionats amb la vida quotidiana, els mitjans de comunicació i textos escolars, de fets i esdeveniments d’interès general, de manera silenciosa i en veu alta, amb fluïdesa (velocitat, precisió en el reconeixement de les paraules, ritme, fraseig i entonació).
-- `llengua.2.c4.2` Comprendre textos escrits i multimodals progressivament complexos, a través de la identificació del sentit global i la informació rellevant, amb l’ajuda d’elements gràfics, textuals i paratextuals, i distingir idees principals i secundàries i també estratègies bàsiques de comprensió de forma progressivament autònoma.
-- `llengua.2.c4.3` Valorar, de manera acompanyada, el contingut i aspectes formals i paratextuals en textos escrits i multimodals, iniciant-se en l’avaluació de la seva fiabilitat.
-- `llengua.2.c5.1` Redactar textos escrits i multimodals, propers, viscuts i escolars, de manera progressivament autònoma, a través de la selecció del model discursiu que millor respongui a la situació comunicativa, amb adequació, coherència i cohesió, iniciant-se en l’ús de les normes gramaticals i ortogràfiques més senzilles.
-- `llengua.2.c5.2` Aplicar estratègies de planificació, redacció, revisió i edició de textos de manera progressivament autònoma, amb ús de bastides, si escau, de manera individual o grupal.
-- `llengua.2.c6.1` Aplicar estratègies de cerca d’informació (localització, selecció i contrast) en diferents fonts, incloses les digitals, sobre temes d’interès personal, ecològic i social, de forma progressivament autònoma, a la xarxa i a les biblioteques.
-- `llengua.2.c6.2` Comunicar de forma creativa i respectant els drets de la propietat intel·lectual, els resultats d’un procés d’investigació, individual o grupal, realitzat de forma acompanyada, sobre temes d’interès personal, ecològic i social, que incloguin els objectius de desenvolupament sostenible.
-- `llengua.2.c6.3` Adoptar hàbits d’ús segur, sostenible i saludable de les tecnologies digitals, amb acompanyament, en relació amb l’accés, la fiabilitat i verificació de les fonts d’informació i la comunicació al seu entorn immediat i a la xarxa.
-- `llengua.2.c7.1` Llegir de manera autònoma o acompanyada textos de diversos autors i autores que s’adeqüin als seus gustos i interessos i seleccionats amb autonomia creixent, avançant en la construcció de la seva identitat lectora.
-- `llengua.2.c7.2` Compartir lectures per mitjà de recomanacions, presentacions i a partir d’interaccions orals, mitjançant la biblioteca d’aula i de centre, per expressar gustos i interessos, valorar les obres de forma argumentada i sentir-se membre d’una comunitat lectora.
-- `llengua.2.c8.1` Escoltar i llegir textos orals i escrits de la literatura infantil, d’autors i autores reconeguts, relacionant-los en funció de temes i aspectes elementals del gènere literari, i interpretant-los i relacionant-los amb altres manifestacions artístiques i culturals de manera acompanyada.
-- `llengua.2.c8.2` Produir textos individuals o col·lectius amb intenció literària, de manera acompanyada, emprant algun recurs literari i recreant de manera personal els models donats, en diferents suports, i complementant-los amb altres llenguatges artístics.
-- `llengua.2.c9.1` Formular conclusions elementals sobre el funcionament de la llengua fent especial atenció a la concordança, a partir de l’experimentació amb les paraules, els enunciats i els textos, en un procés acompanyat de producció i comprensió de textos en contextos significatius.
-- `llengua.2.c9.2` Revisar i millorar els textos propis i aliens i esmenar alguns problemes de comprensió i producció, de manera acompanyada, a partir de la reflexió metalingüística i usant la terminologia bàsica adequada
-- `llengua.2.c10.1` Rebutjar els usos lingüístics discriminatoris i identificar els abusos de poder a través de la paraula mitjançant la reflexió grupal acompanyada sobre els aspectes bàsics, verbals i no verbals, que regeixen la comunicació, tenint en compte la perspectiva de gènere.
-- `llengua.2.c10.2` Utilitzar, amb l’acompanyament i planificació necessaris, estratègies bàsiques per a la comunicació assertiva i el consens, progressant en la gestió dialogada de conflictes.
-
-### Llengua catalana, castellana i aranès, cicle 3
-
-- `llengua.3.c1.1` Identificar les diferents llengües de l’entorn, inclosa la llengua de signes, i les seves variants dialectals, a través de la descripció i interpretació de les característiques fonamentals de les del seu entorn geogràfic, així com alguns trets dels dialectes i llengües familiars de l’alumnat.
-- `llengua.3.c1.2` Detectar i rebutjar, amb autonomia creixent i en contextos diversos, prejudicis i estereotips lingüístics, de gènere i culturals freqüents.
-- `llengua.3.c1.3` Descriure, analitzar i valorar la pluralitat lingüística del món com a font de riquesa cultural, a partir de l’observació i comprensió de la realitat global.
-- `llengua.3.c2.1` Extreure i interpretar informació rellevant de produccions orals i multimodals formals provinents de diferents mitjans i situacions.
-- `llengua.3.c2.2` Reconèixer en produccions orals i multimodals formals les idees principals i les secundàries, els missatges explícits i implícits, valorar-ne el contingut i la forma (elements no verbals).
-- `llengua.3.c3.1` Produir textos orals i multimodals de manera autònoma, coherent i fluida, amb preparació prèvia, en contextos formals senzills amb adequació de l’entonació, el to de veu i el gest a la situació i un ús correcte de recursos verbals i no verbals amb suports audiovisuals.
-- `llengua.3.c3.2` Participar en interaccions orals espontànies i reglades, i respectar les normes de la cortesia lingüística, integrant en el propi discurs les opinions i punts de vista dels altres participants, i utilitzant el registre adequat i aplicant estratègies d’escolta activa i de gestió conversacional.
-- `llengua.3.c4.1` Llegir tot tipus de textos de manera silenciosa i en veu alta amb bona fluïdesa (velocitat, precisió en el reconeixement de les paraules, ritme, fraseig i entonació).
-- `llengua.3.c4.2` Comprendre textos escrits i multimodals progressivament complexos, a través de la identificació del sentit global i la informació rellevant, amb l’ajuda d’elements gràfics, textuals i paratextuals, utilitzant l’estructura i el format de cada gènere textual, i també estratègies bàsiques de comprensió, més enllà de la interpretació literal.
-- `llengua.3.c4.3` Valorar, de manera acompanyada, el contingut i aspectes formals i paratextuals en textos escrits i multimodals, avaluant la seva qualitat, la fiabilitat i la seva idoneïtat en funció del propòsit de lectura.
-- `llengua.3.c5.1` Redactar textos escrits i multimodals, de tipus divers, amb suports puntuals, a través de la selecció del model discursiu que millor respongui a cada situació comunicativa, progressant en l’ús de les normes gramaticals i ortogràfiques bàsiques, amb adequació, coherència, cohesió i correcció lingüística.
-- `llengua.3.c5.2` Aplicar estratègies de planificació, redacció, revisió i edició de textos, de forma autònoma, amb ús de bastides, si escau, de manera individual o grupal.
-- `llengua.3.c6.1` Aplicar estratègies de cerca d’informació (localització, selecció i contrast) en diferents fonts, incloses les digitals, sobre temes d’interès personal, ecològic i social, de forma progressivament autònoma, a la xarxa i a les biblioteques, valorant-ne críticament el resultat.
-- `llengua.3.c6.2` Comunicar de forma creativa i respectant els drets de la propietat intel·lectual, els resultats d’un procés d’investigació senzill, individual o grupal, sobre temes d’interès personal, ecològic i social que incloguin els objectius de desenvolupament sostenible.
-- `llengua.3.c6.3` Adoptar hàbits d’ús crític, segur, sostenible i saludable de les tecnologies digitals, de forma progressivament autònoma, en relació amb la fiabilitat i la verificació de les fonts, la credibilitat de la informació i la comunicació a l’entorn immediat i a la xarxa.
-- `llengua.3.c7.1` Llegir de manera autònoma textos de diversos autors i autores que s’adeqüin als seus gustos i interessos, seleccionats amb criteri propi, progressant en la construcció de la seva identitat lectora.
-- `llengua.3.c7.2` Compartir lectures per mitjà de recomanacions, presentacions i a partir d’interaccions orals, per mitjans analògics i digitals, mitjançant la biblioteca d’aula i de centre, per expressar gustos i interessos, valorar les obres de forma crítica i sentir-se membre d’una comunitat lectora.
-- `llengua.3.c8.1` Escoltar i llegir de manera acompanyada textos literaris adequats a la seva edat, d’autors i autores reconeguts, relacionant-los en funció dels temes i aspectes elementals del gènere literari, i interpretant-los, valorant-los i relacionant-los amb altres manifestacions artístiques i culturals de manera progressivament autònoma.
-- `llengua.3.c8.2` Produir, de manera progressivament autònoma, textos individuals o col·lectius amb intenció literària, emprant diversitat de recursos literaris de manera original, en diferents suports, i complementant-los amb altres llenguatges artístics.
-- `llengua.3.c9.1` Formular generalitzacions sobre aspectes bàsics del funcionament de la llengua de manera acompanyada, formulant hipòtesis i buscant exemples similars i contraris, a partir de l’experimentació amb les paraules, els enunciats i els textos, en un procés acompanyat de producció o comprensió de textos en contextos significatius.
-- `llengua.3.c9.2` Revisar i millorar els textos propis i aliens i esmenar alguns problemes de comprensió i producció, de manera progressivament autònoma, a partir de la reflexió metalingüística i usant la terminologia bàsica adequada.
-- `llengua.3.c10.1` Rebutjar els usos lingüístics discriminatoris i els abusos de poder a través de la paraula identificats mitjançant la reflexió grupal acompanyada sobre diferents aspectes, verbals i no verbals, que regeixen la comunicació, tenint en compte la perspectiva de gènere.
-- `llengua.3.c10.2` Utilitzar, amb l’acompanyament i planificació necessaris, estratègies bàsiques per a la deliberació argumentada i la gestió dialogada de conflictes, proposant solucions creatives.
 
 ### Llengua estrangera, cicle 1
 

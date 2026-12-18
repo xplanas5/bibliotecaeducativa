@@ -1,0 +1,204 @@
+{
+  "id": "poemes-amb-comparacions",
+  "titol": "Poemes amb comparacions",
+  "resum": "Crea un poema amb comparacions i personificacions.",
+  "paraules": "poesia comparació personificació rima escriure literatura",
+  "motor": "paraules",
+  "icona": "estudi",
+  "area": "llengua",
+  "cicle": 2,
+  "criteris": [
+    "llengua.2.c8.2"
+  ],
+  "sabers": [
+    "llengua.2.b6.7",
+    "llengua.2.b2.6"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Hi ha moltes respostes bones: el que compta és que la comparació s'entengui. Llegiu en veu alta els poemes acabats i feu-ne un recull de classe.",
+  "explora": {
+    "consigna": "Juga amb el poema.",
+    "text": "Prova opcions. Quines fan imatge?",
+    "config": {
+      "eina": "buits",
+      "text": "La lluna és rodona com {0}. El vent {1} entre els arbres.",
+      "buits": [
+        {
+          "opcions": [
+            {
+              "text": "una taronja",
+              "be": true,
+              "diu": "Comparació! Les dues són rodones."
+            },
+            {
+              "text": "un llapis",
+              "diu": "Un llapis no és rodó."
+            },
+            {
+              "text": "un plat blanc",
+              "be": true,
+              "diu": "Comparació! Rodó i blanc."
+            }
+          ]
+        },
+        {
+          "opcions": [
+            {
+              "text": "canta",
+              "be": true,
+              "diu": "Personificació: el vent fa una cosa de persona."
+            },
+            {
+              "text": "bufa",
+              "be": true,
+              "diu": "És correcte, però no és personificació."
+            },
+            {
+              "text": "menja",
+              "diu": "No s'entén què vol dir."
+            }
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Una comparació fa servir «com»."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Fes una comparació.",
+      "config": {
+        "eina": "buits",
+        "text": "El mar és blau com {0}.",
+        "buits": [
+          {
+            "opcions": [
+              {
+                "text": "el cel",
+                "be": true
+              },
+              {
+                "text": "la nit",
+                "diu": "La nit és fosca, no blava."
+              },
+              {
+                "text": "una sabata",
+                "diu": "No s'entén la semblança."
+              }
+            ]
+          }
+        ],
+        "retro": "Mar i cel blaus: bona comparació."
+      },
+      "pistes": [
+        "Què és blau?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Comparació o personificació?",
+      "calaixos": [
+        "Comparació",
+        "Personificació"
+      ],
+      "elements": [
+        {
+          "text": "Els ulls brillen com estrelles",
+          "calaix": 0,
+          "retro": "Fa servir «com»."
+        },
+        {
+          "text": "La pluja balla a la teulada",
+          "calaix": 1,
+          "retro": "La pluja fa una cosa de persona."
+        },
+        {
+          "text": "Ets fort com un roure",
+          "calaix": 0,
+          "retro": "Compara amb «com»."
+        },
+        {
+          "text": "El sol somriu",
+          "calaix": 1,
+          "retro": "El sol no somriu de debò."
+        }
+      ],
+      "retro": {
+        "be": "Dos recursos per fer imatges amb paraules.",
+        "revisa": "Hi ha «com»?"
+      },
+      "pistes": [
+        "Qui pot somriure de debò?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quin vers rima amb «flor»?",
+      "opcions": [
+        {
+          "text": "Té un perfum de colors i amor.",
+          "be": true,
+          "retro": "Flor i amor rimen."
+        },
+        {
+          "text": "Té un perfum de colors i vent.",
+          "retro": "No rima."
+        },
+        {
+          "text": "Té un perfum de primavera.",
+          "retro": "No rima."
+        }
+      ],
+      "pistes": [
+        "Escolta el final."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "El poema de la tardor.",
+    "text": "Acaba el poema amb una comparació i una personificació.",
+    "config": {
+      "eina": "buits",
+      "text": "Les fulles cauen com {0}. L'arbre {1} perquè té fred.",
+      "buits": [
+        {
+          "opcions": [
+            {
+              "text": "pluja daurada",
+              "be": true
+            },
+            {
+              "text": "cotxes",
+              "diu": "No s'entén la semblança."
+            }
+          ]
+        },
+        {
+          "opcions": [
+            {
+              "text": "tremola",
+              "be": true
+            },
+            {
+              "text": "és un arbre",
+              "diu": "Fes que l'arbre faci una cosa de persona."
+            }
+          ]
+        }
+      ],
+      "retro": "Un poema amb imatges!"
+    },
+    "pistes": [
+      "Com cauen les fulles?",
+      "Què fa algú que té fred?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

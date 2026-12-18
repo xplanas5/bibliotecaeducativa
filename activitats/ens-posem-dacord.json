@@ -1,0 +1,214 @@
+{
+  "id": "ens-posem-dacord",
+  "titol": "Ens posem d'acord",
+  "resum": "Escolta, espera el torn i arriba a un acord.",
+  "paraules": "escoltar torn parlar acord conversa conflicte",
+  "motor": "entorn",
+  "icona": "conversa",
+  "area": "llengua",
+  "cicle": 1,
+  "criteris": [
+    "llengua.1.c3.2",
+    "llengua.1.c10.2"
+  ],
+  "sabers": [
+    "llengua.1.b2.8",
+    "llengua.1.b2.9"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "Feu servir un objecte per parlar (una pilota tova) a la rotllana. Repasseu les frases que ajuden: «Jo penso que…», «Has dit que…», «I si…?».",
+  "explora": {
+    "consigna": "Triem el nom del peix.",
+    "text": "Tothom vol un nom diferent. Què fas?",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "Tothom crida alhora. Què fas?",
+          "opcions": [
+            {
+              "text": "Proposo parlar per torns.",
+              "va": "torns"
+            },
+            {
+              "text": "Crido més fort.",
+              "va": "crido"
+            }
+          ]
+        },
+        "torns": {
+          "text": "La Iris diu «Bombolla». En Pol diu «Taronja».",
+          "opcions": [
+            {
+              "text": "Escolto i dic: «I si votem?»",
+              "va": "votem"
+            },
+            {
+              "text": "Dic que els dos noms són lletjos.",
+              "va": "lletjos"
+            }
+          ]
+        },
+        "crido": {
+          "text": "Ningú s'entén.",
+          "final": "revisa",
+          "retro": "Si tothom crida, ningú escolta."
+        },
+        "votem": {
+          "text": "Guanya Bombolla. En Pol l'escriurà al cartell.",
+          "final": "be",
+          "retro": "Heu escoltat i heu decidit junts."
+        },
+        "lletjos": {
+          "text": "La Iris i en Pol s'enfaden.",
+          "final": "revisa",
+          "retro": "Pots dir què penses sense ofendre."
+        }
+      }
+    },
+    "pistes": [
+      "Si tothom parla, ningú escolta.",
+      "Com decidiu entre dos noms?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena una bona conversa.",
+      "elements": [
+        "Escolto qui parla",
+        "Espero el meu torn",
+        "Dic la meva idea",
+        "Escolto la resposta"
+      ],
+      "retro": {
+        "be": "Parlar i escoltar van junts.",
+        "revisa": "Què fas primer?"
+      },
+      "pistes": [
+        "Primer, escoltar."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Algú parla i tu tens una idea. Què fas?",
+      "opcions": [
+        {
+          "text": "Espero que acabi",
+          "be": true,
+          "retro": "Així no talles ningú."
+        },
+        {
+          "text": "El tallo",
+          "retro": "No el deixes acabar."
+        },
+        {
+          "text": "Me'n vaig",
+          "retro": "La teva idea també compta."
+        }
+      ],
+      "pistes": [
+        "Com t'agrada que t'escoltin?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Ajuda a entendre's?",
+      "calaixos": [
+        "Sí",
+        "No"
+      ],
+      "elements": [
+        {
+          "text": "Mirar qui parla",
+          "calaix": 0,
+          "retro": "Demostra que escoltes."
+        },
+        {
+          "text": "Riure de la idea d'algú",
+          "calaix": 1,
+          "retro": "Ningú voldrà parlar."
+        },
+        {
+          "text": "Dir «I si…?»",
+          "calaix": 0,
+          "retro": "Proposes sense manar."
+        },
+        {
+          "text": "Cridar",
+          "calaix": 1,
+          "retro": "No s'entén res."
+        }
+      ],
+      "retro": {
+        "be": "Així ens entenem.",
+        "revisa": "Ajuda o fa nosa?"
+      },
+      "pistes": [
+        "Pensa en la rotllana."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Un racó per a tots.",
+    "text": "Dues amigues volen el mateix racó de joc.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "La Lucía i la Mei volen el racó de la cuineta. Què dius?",
+          "opcions": [
+            {
+              "text": "Què voleu fer cadascuna?",
+              "va": "pregunto"
+            },
+            {
+              "text": "Que hi vagi la primera!",
+              "va": "primera"
+            }
+          ]
+        },
+        "pregunto": {
+          "text": "La Lucía vol cuinar. La Mei vol fer de clienta.",
+          "opcions": [
+            {
+              "text": "I si hi jugueu juntes?",
+              "va": "juntes"
+            },
+            {
+              "text": "Que ho decideixi la mestra.",
+              "va": "mestra"
+            }
+          ]
+        },
+        "primera": {
+          "text": "La Mei plora.",
+          "final": "revisa",
+          "retro": "No heu parlat de què volia cadascuna."
+        },
+        "juntes": {
+          "text": "Fan un restaurant. Una cuina i l'altra demana!",
+          "final": "be",
+          "retro": "Escoltant, heu trobat un joc per a les dues."
+        },
+        "mestra": {
+          "text": "La mestra us demana que ho parleu vosaltres.",
+          "final": "revisa",
+          "retro": "Ho podeu arreglar parlant."
+        }
+      }
+    },
+    "pistes": [
+      "Què vol cadascuna?",
+      "Hi poden jugar juntes?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

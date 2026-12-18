@@ -1,0 +1,174 @@
+{
+  "id": "detectius-dortografia",
+  "titol": "Detectius d'ortografia",
+  "resum": "Revisa textos de companys i explica què cal millorar.",
+  "paraules": "ortografia revisar corregir accent apòstrof majúscula",
+  "motor": "paraules",
+  "icona": "llengua",
+  "area": "llengua",
+  "cicle": 2,
+  "criteris": [
+    "llengua.2.c9.2"
+  ],
+  "sabers": [
+    "llengua.2.b4.5",
+    "llengua.2.b7.1",
+    "llengua.2.b4.4"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Quan revisin el text d'un company, han de dir el motiu amb paraules de llengua: apòstrof, accent, majúscula. Feu servir el corrector com a ajuda, però feu notar que no veu tots els errors.",
+  "explora": {
+    "consigna": "Investiga el text.",
+    "text": "Toca les paraules que creguis que tenen error.",
+    "config": {
+      "eina": "revisa",
+      "text": "Ahir en Pau va anar a la escola amb el seu germa.",
+      "errors": [
+        {
+          "mot": "la",
+          "opcions": [
+            "l'",
+            "la"
+          ],
+          "bona": 0,
+          "motiu": "Davant de vocal, l'article fa apòstrof: l'escola."
+        },
+        {
+          "mot": "germa.",
+          "opcions": [
+            "germà.",
+            "germa."
+          ],
+          "bona": 0,
+          "motiu": "Germà porta accent."
+        }
+      ]
+    },
+    "pistes": [
+      "Mira les paraules que comencen per vocal."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Corregeix la postal.",
+      "config": {
+        "eina": "revisa",
+        "text": "Hola Pere! Estic a mallorca i fa molta calor.",
+        "errors": [
+          {
+            "mot": "mallorca",
+            "opcions": [
+              "Mallorca",
+              "mayorca"
+            ],
+            "bona": 0,
+            "motiu": "Els noms de lloc porten majúscula."
+          }
+        ],
+        "retro": "Ben escrit!"
+      },
+      "pistes": [
+        "Els noms de lloc, com comencen?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Porta apòstrof?",
+      "calaixos": [
+        "L'",
+        "La o el"
+      ],
+      "elements": [
+        {
+          "text": "___aigua",
+          "calaix": 0,
+          "retro": "Aigua comença amb vocal: l'aigua."
+        },
+        {
+          "text": "___taula",
+          "calaix": 1,
+          "retro": "Taula comença amb consonant: la taula."
+        },
+        {
+          "text": "___home",
+          "calaix": 0,
+          "retro": "Hac muda i vocal: l'home."
+        },
+        {
+          "text": "___gat",
+          "calaix": 1,
+          "retro": "Gat comença amb consonant: el gat."
+        }
+      ],
+      "retro": {
+        "be": "Davant de vocal o hac, l'article s'apostrofa.",
+        "revisa": "Comença amb vocal?"
+      },
+      "pistes": [
+        "Fixa't en la primera lletra."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "En Mohamed ha escrit «dimars». Com l'ajudes?",
+      "opcions": [
+        {
+          "text": "Li dic que diumenge, dimarts… acaben en -s i hi ha una t",
+          "be": true,
+          "retro": "Li dones una pista sense fer-li la feina."
+        },
+        {
+          "text": "Li ho corregeixo jo",
+          "retro": "Així no aprèn per què."
+        },
+        {
+          "text": "Li dic que ho ha fet malament",
+          "retro": "No l'ajuda a saber què canviar."
+        }
+      ],
+      "pistes": [
+        "Com t'agradaria que t'ajudessin?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "El diari de la Júlia.",
+    "text": "Revisa el text i corregeix els errors.",
+    "config": {
+      "eina": "revisa",
+      "text": "Diumenge vaig anar al riu amb la meva familia. Vam veure un anec i una tortuga.",
+      "errors": [
+        {
+          "mot": "familia.",
+          "opcions": [
+            "família.",
+            "familía."
+          ],
+          "bona": 0,
+          "motiu": "Família porta accent a la i."
+        },
+        {
+          "mot": "anec",
+          "opcions": [
+            "ànec",
+            "anèc"
+          ],
+          "bona": 0,
+          "motiu": "Ànec porta accent obert a la primera a."
+        }
+      ],
+      "retro": "Text revisat i corregit."
+    },
+    "pistes": [
+      "Llegeix-lo en veu alta.",
+      "Busca paraules que necessiten accent."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

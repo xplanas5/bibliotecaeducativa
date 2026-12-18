@@ -1,0 +1,216 @@
+{
+  "id": "frases-que-enllacen",
+  "titol": "Frases que enllacen",
+  "resum": "Tria els connectors i la puntuació perquè el text s'entengui.",
+  "paraules": "connectors puntuació text escriure perquè però després",
+  "motor": "paraules",
+  "icona": "llengua",
+  "area": "llengua",
+  "cicle": 2,
+  "criteris": [
+    "llengua.2.c5.1",
+    "llengua.2.c5.2"
+  ],
+  "sabers": [
+    "llengua.2.b7.6",
+    "llengua.2.b7.3",
+    "llengua.2.b4.2"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Feu una llista de connectors a la paret: de temps (primer, després, finalment), de causa (perquè), de contrast (però) i de conseqüència (per això). Revisa en parelles un text propi buscant-ne.",
+  "explora": {
+    "consigna": "Prova connectors.",
+    "text": "Canvia'ls i mira com canvia el sentit.",
+    "config": {
+      "eina": "buits",
+      "text": "Volíem anar a la platja, {0} plovia. {1} vam anar al museu.",
+      "buits": [
+        {
+          "opcions": [
+            {
+              "text": "però",
+              "be": true,
+              "diu": "«Però» marca un contrast: volíem una cosa i va passar l'altra."
+            },
+            {
+              "text": "perquè",
+              "diu": "«Perquè» explica una causa. No té sentit aquí."
+            },
+            {
+              "text": "i",
+              "diu": "«I» suma. Aquí hi ha un contrast."
+            }
+          ]
+        },
+        {
+          "opcions": [
+            {
+              "text": "Per això",
+              "be": true,
+              "diu": "«Per això» diu la conseqüència."
+            },
+            {
+              "text": "Primer",
+              "diu": "«Primer» ordena, però no diu per què."
+            },
+            {
+              "text": "Encara que",
+              "diu": "No lliga amb el sentit."
+            }
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Què volien fer? Què va passar?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Completa la notícia de l'escola.",
+      "config": {
+        "eina": "buits",
+        "text": "{0}, vam preparar l'hort. {1}, vam plantar tomàquets. {2}, els vam regar cada dia.",
+        "buits": [
+          {
+            "opcions": [
+              {
+                "text": "Primer",
+                "be": true
+              },
+              {
+                "text": "Finalment",
+                "diu": "És el principi, no el final."
+              }
+            ]
+          },
+          {
+            "opcions": [
+              {
+                "text": "Després",
+                "be": true
+              },
+              {
+                "text": "Primer",
+                "diu": "Ja has dit primer."
+              }
+            ]
+          },
+          {
+            "opcions": [
+              {
+                "text": "Finalment",
+                "be": true
+              },
+              {
+                "text": "Però",
+                "diu": "No hi ha cap contrast."
+              }
+            ]
+          }
+        ],
+        "retro": "Els connectors de temps ordenen el que va passar."
+      },
+      "pistes": [
+        "Primer, després i…"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quina frase té bona puntuació?",
+      "opcions": [
+        {
+          "text": "Al mercat hi ha pomes, peres i prunes.",
+          "be": true,
+          "retro": "Comes entre els elements i punt final."
+        },
+        {
+          "text": "Al mercat hi ha, pomes peres i prunes.",
+          "retro": "La coma no va després de «hi ha»."
+        },
+        {
+          "text": "Al mercat. Hi ha pomes peres i prunes",
+          "retro": "El punt talla la frase pel mig."
+        }
+      ],
+      "pistes": [
+        "On respiraries?"
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena els passos per escriure.",
+      "elements": [
+        "Pensar a qui escric",
+        "Fer un esquema",
+        "Escriure l'esborrany",
+        "Revisar i passar-lo a net"
+      ],
+      "retro": {
+        "be": "Planificar estalvia feina.",
+        "revisa": "Què fas abans d'escriure?"
+      },
+      "pistes": [
+        "L'esquema va abans de l'esborrany."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "La carta a la biblioteca.",
+    "text": "Fes que la carta s'entengui.",
+    "config": {
+      "eina": "buits",
+      "text": "Benvolguda bibliotecària: Us escrivim {0} volem fer una visita. {1} som molts, vindrem en dos grups. Gràcies{2}",
+      "buits": [
+        {
+          "opcions": [
+            {
+              "text": "perquè",
+              "be": true
+            },
+            {
+              "text": "però",
+              "diu": "No hi ha contrast. Expliques el motiu."
+            }
+          ]
+        },
+        {
+          "opcions": [
+            {
+              "text": "Com que",
+              "be": true
+            },
+            {
+              "text": "Primer",
+              "diu": "No ordena: explica una causa."
+            }
+          ]
+        },
+        {
+          "opcions": [
+            {
+              "text": ".",
+              "be": true
+            },
+            {
+              "text": ",",
+              "diu": "Al final de la carta cal un punt."
+            }
+          ]
+        }
+      ],
+      "retro": "Una carta clara i ben enllaçada."
+    },
+    "pistes": [
+      "Per quin motiu escriuen?",
+      "Com s'acaba una frase?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

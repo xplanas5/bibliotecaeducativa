@@ -1,0 +1,229 @@
+{
+  "id": "la-carta-del-drac",
+  "titol": "La carta del drac",
+  "resum": "Llegeix la carta i troba on diu les respostes.",
+  "paraules": "llegir comprensió carta drac pistes",
+  "motor": "paraules",
+  "icona": "llengua",
+  "area": "llengua",
+  "cicle": 1,
+  "criteris": [
+    "llengua.1.c4.2",
+    "llengua.1.c4.3"
+  ],
+  "sabers": [
+    "llengua.1.b3.3",
+    "llengua.1.b3.4",
+    "llengua.1.b4.1"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "Feu notar les parts de la carta: salutació, cos i comiat. Abans de llegir, pregunteu què creuen que dirà a partir del títol. La broma del drac que no sap llegir dona joc per parlar de l'humor.",
+  "explora": {
+    "consigna": "Llegeix la carta.",
+    "text": "Toca les paraules subratllades. Què volen dir?",
+    "config": {
+      "eina": "llegeix",
+      "titol": "Una carta per a la classe",
+      "frases": [
+        "Hola, nens i nenes de primer!",
+        "Soc en Drac Sant, i visc a la muntanya.",
+        "¶",
+        "Tinc un problema: no sé llegir.",
+        "Em podeu ensenyar les lletres?",
+        "Us espero divendres al pati.",
+        "¶",
+        "Portaré galetes per a tothom.",
+        "Una abraçada de drac!"
+      ],
+      "glossari": {
+        "abraçada": "Quan rodeges algú amb els braços.",
+        "divendres": "L'últim dia d'escola de la setmana."
+      }
+    },
+    "pistes": [
+      "Qui escriu la carta?",
+      "Toca «abraçada»."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Què li passa al drac?",
+      "config": {
+        "eina": "llegeix",
+        "titol": "Una carta per a la classe",
+        "frases": [
+          "Hola, nens i nenes de primer!",
+          "Soc en Drac Sant, i visc a la muntanya.",
+          "¶",
+          "Tinc un problema: no sé llegir.",
+          "Em podeu ensenyar les lletres?",
+          "Us espero divendres al pati.",
+          "¶",
+          "Portaré galetes per a tothom.",
+          "Una abraçada de drac!"
+        ],
+        "pregunta": {
+          "text": "Què li passa al drac?",
+          "opcions": [
+            {
+              "text": "No sap llegir",
+              "be": true,
+              "retro": "Ho diu a la carta."
+            },
+            {
+              "text": "Té gana",
+              "retro": "El drac porta galetes, però no diu que tingui gana."
+            },
+            {
+              "text": "Té por",
+              "retro": "No ho diu enlloc."
+            }
+          ],
+          "prova": [
+            3
+          ]
+        }
+      },
+      "pistes": [
+        "Busca la paraula «problema»."
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Quan ve el drac?",
+      "config": {
+        "eina": "llegeix",
+        "titol": "Una carta per a la classe",
+        "frases": [
+          "Hola, nens i nenes de primer!",
+          "Soc en Drac Sant, i visc a la muntanya.",
+          "¶",
+          "Tinc un problema: no sé llegir.",
+          "Em podeu ensenyar les lletres?",
+          "Us espero divendres al pati.",
+          "¶",
+          "Portaré galetes per a tothom.",
+          "Una abraçada de drac!"
+        ],
+        "pregunta": {
+          "text": "Quan ve el drac?",
+          "opcions": [
+            {
+              "text": "Divendres",
+              "be": true,
+              "retro": "Ho diu a la carta."
+            },
+            {
+              "text": "Dilluns",
+              "retro": "Busca el dia a la carta."
+            },
+            {
+              "text": "Ara mateix",
+              "retro": "Diu un dia concret."
+            }
+          ],
+          "prova": [
+            5
+          ]
+        }
+      },
+      "pistes": [
+        "Busca un dia de la setmana."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Com acaba la carta?",
+      "opcions": [
+        {
+          "text": "Amb una abraçada",
+          "be": true,
+          "retro": "Les cartes acaben amb un comiat."
+        },
+        {
+          "text": "Amb una pregunta",
+          "retro": "La pregunta és al mig."
+        },
+        {
+          "text": "Amb el nom del poble",
+          "retro": "No hi surt cap poble."
+        }
+      ],
+      "pistes": [
+        "Mira l'última frase."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "T'agrada la carta? Per què?",
+      "opcions": [
+        {
+          "text": "Sí, perquè és divertida i clara",
+          "be": true,
+          "retro": "Dones una raó: molt bé!"
+        },
+        {
+          "text": "Sí",
+          "retro": "Està bé, però digues per què."
+        },
+        {
+          "text": "No ho sé",
+          "retro": "Pensa: què t'ha fet riure?"
+        }
+      ],
+      "pistes": [
+        "Digues el perquè."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Detectiu de la carta.",
+    "text": "On és el drac? Busca la frase que ho diu.",
+    "config": {
+      "eina": "llegeix",
+      "titol": "Una carta per a la classe",
+      "frases": [
+        "Hola, nens i nenes de primer!",
+        "Soc en Drac Sant, i visc a la muntanya.",
+        "¶",
+        "Tinc un problema: no sé llegir.",
+        "Em podeu ensenyar les lletres?",
+        "Us espero divendres al pati.",
+        "¶",
+        "Portaré galetes per a tothom.",
+        "Una abraçada de drac!"
+      ],
+      "pregunta": {
+        "text": "On viu el drac?",
+        "opcions": [
+          {
+            "text": "A la muntanya",
+            "be": true,
+            "retro": "Ho diu a la carta."
+          },
+          {
+            "text": "Al pati",
+            "retro": "Al pati us espera, però no hi viu."
+          },
+          {
+            "text": "Al bosc",
+            "retro": "Mira bé la frase."
+          }
+        ],
+        "prova": [
+          1
+        ]
+      }
+    },
+    "pistes": [
+      "Busca «visc»."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

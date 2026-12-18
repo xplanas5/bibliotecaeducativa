@@ -1,0 +1,184 @@
+{
+  "id": "exposicio-amb-suport-digital",
+  "titol": "Exposició amb suport digital",
+  "resum": "Prepara una exposició formal amb un suport digital i respon preguntes.",
+  "paraules": "exposició oral formal presentació digital públic",
+  "motor": "quadern",
+  "icona": "quadern",
+  "area": "llengua",
+  "cicle": 3,
+  "criteris": [
+    "llengua.3.c3.1",
+    "llengua.3.c2.1"
+  ],
+  "sabers": [
+    "llengua.3.b2.1",
+    "llengua.3.b2.4",
+    "llengua.3.b2.13"
+  ],
+  "cobertura": "suport",
+  "durada": 60,
+  "estat": "esborrany",
+  "docent": "Feu-los gravar un assaig al dispositiu del centre per escoltar-se, si ho volen. Aquesta web no grava res. Valoreu el to, el ritme, la mirada i l'adequació al públic, i reserveu temps per a preguntes del públic.",
+  "explora": {
+    "consigna": "Repartiu-vos els rols.",
+    "text": "Prepareu una exposició de cinc minuts.",
+    "config": {
+      "joc": "rols",
+      "material": "un ordinador, el tema de la vostra recerca i un cronòmetre.",
+      "rols": [
+        {
+          "nom": "Qui presenta",
+          "fa": [
+            "Fa la introducció.",
+            "Presenta l'equip."
+          ]
+        },
+        {
+          "nom": "Qui desenvolupa",
+          "fa": [
+            "Explica les idees amb dades.",
+            "Comenta les diapositives."
+          ]
+        },
+        {
+          "nom": "Qui conclou",
+          "fa": [
+            "Fa el resum.",
+            "Modera les preguntes."
+          ]
+        },
+        {
+          "nom": "Qui observa",
+          "fa": [
+            "Pren nota del to i el temps.",
+            "Fa una proposta de millora."
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "Una diapositiva, una idea."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "Quin inici capta més l'atenció?",
+      "opcions": [
+        {
+          "text": "Una pregunta o una dada sorprenent",
+          "be": true,
+          "retro": "Desperta la curiositat del públic."
+        },
+        {
+          "text": "«Bé, doncs, eh…»",
+          "retro": "Dona sensació d'inseguretat."
+        },
+        {
+          "text": "Llegir el títol de la pantalla",
+          "retro": "El públic ja el veu."
+        }
+      ],
+      "pistes": [
+        "Què faria que escoltessis?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Llenguatge formal o col·loquial?",
+      "calaixos": [
+        "Formal",
+        "Col·loquial"
+      ],
+      "elements": [
+        {
+          "text": "En primer lloc, explicarem…",
+          "calaix": 0,
+          "retro": "Adequat per a una exposició."
+        },
+        {
+          "text": "O sigui, és molt guai",
+          "calaix": 1,
+          "retro": "Massa col·loquial."
+        },
+        {
+          "text": "Com podeu observar al gràfic…",
+          "calaix": 0,
+          "retro": "Formal i clar."
+        },
+        {
+          "text": "Bueno, i ja està",
+          "calaix": 1,
+          "retro": "És col·loquial i a més és un castellanisme."
+        }
+      ],
+      "retro": {
+        "be": "En una exposició formal, el registre també compta.",
+        "revisa": "Ho diries en una conferència?"
+      },
+      "pistes": [
+        "Imagina un públic de famílies."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Algú et fa una pregunta i no saps la resposta. Què fas?",
+      "opcions": [
+        {
+          "text": "Ho reconec i dic que ho buscaré",
+          "be": true,
+          "retro": "És honest i professional."
+        },
+        {
+          "text": "M'invento la resposta",
+          "retro": "Pots desinformar."
+        },
+        {
+          "text": "Faig veure que no l'he sentit",
+          "retro": "Queda malament i el públic se n'adona."
+        }
+      ],
+      "pistes": [
+        "Què és més honest?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Assaig i exposició.",
+    "text": "Assageu, observeu i milloreu.",
+    "config": {
+      "joc": "passos",
+      "passos": [
+        "Feu el guió amb introducció, cos i conclusió.",
+        "Prepareu el suport digital.",
+        "Assageu i cronometreu.",
+        "Escolteu la persona observadora i milloreu.",
+        "Feu l'exposició i responeu preguntes."
+      ],
+      "registre": {
+        "titol": "El quadern de l'exposició",
+        "files": [
+          "Assaig",
+          "Exposició final"
+        ],
+        "columnes": [
+          "Minuts",
+          "Preguntes respostes"
+        ]
+      },
+      "retro": {
+        "iguals": "Igual de llarga. Quina millora heu fet?",
+        "diferents": "Ha canviat. S'ha ajustat millor al temps?"
+      }
+    },
+    "pistes": [
+      "Mireu tot el públic.",
+      "Feu pauses entre idees."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

@@ -1,0 +1,399 @@
+{
+  "id": "la-frase-boja",
+  "titol": "La frase boja",
+  "resum": "Canvia les peces i fes que la frase soni bé.",
+  "paraules": "frase concordança singular plural masculí femení",
+  "motor": "paraules",
+  "icona": "llengua",
+  "area": "llengua",
+  "cicle": 1,
+  "criteris": [
+    "llengua.1.c9.1"
+  ],
+  "sabers": [
+    "llengua.1.b7.1",
+    "llengua.1.b7.3"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "Feu-ho primer de viva veu: «la gata és petit» sona estrany. Els termes gènere i nombre arribaran més endavant; ara n'hi ha prou amb «un o més d'un» i «nen o nena».",
+  "explora": {
+    "consigna": "Canvia les peces.",
+    "text": "Quan sona bé la frase?",
+    "config": {
+      "eina": "frase",
+      "caselles": [
+        {
+          "nom": "Qui?",
+          "opcions": [
+            {
+              "text": "El gat",
+              "g": "m",
+              "n": "s"
+            },
+            {
+              "text": "La gata",
+              "g": "f",
+              "n": "s"
+            },
+            {
+              "text": "Els gats",
+              "g": "m",
+              "n": "p"
+            },
+            {
+              "text": "Les gates",
+              "g": "f",
+              "n": "p"
+            }
+          ]
+        },
+        {
+          "nom": "Verb",
+          "opcions": [
+            {
+              "text": "és",
+              "n": "s"
+            },
+            {
+              "text": "són",
+              "n": "p"
+            }
+          ]
+        },
+        {
+          "nom": "Com és?",
+          "opcions": [
+            {
+              "text": "petit",
+              "g": "m",
+              "n": "s"
+            },
+            {
+              "text": "petita",
+              "g": "f",
+              "n": "s"
+            },
+            {
+              "text": "petits",
+              "g": "m",
+              "n": "p"
+            },
+            {
+              "text": "petites",
+              "g": "f",
+              "n": "p"
+            }
+          ]
+        }
+      ],
+      "final": ".",
+      "inici": [
+        0,
+        1,
+        3
+      ]
+    },
+    "pistes": [
+      "Canvia el gat per els gats.",
+      "Escolta la frase."
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Fes una frase de moltes gates.",
+      "config": {
+        "eina": "frase",
+        "caselles": [
+          {
+            "nom": "Qui?",
+            "opcions": [
+              {
+                "text": "El gat",
+                "g": "m",
+                "n": "s"
+              },
+              {
+                "text": "La gata",
+                "g": "f",
+                "n": "s"
+              },
+              {
+                "text": "Els gats",
+                "g": "m",
+                "n": "p"
+              },
+              {
+                "text": "Les gates",
+                "g": "f",
+                "n": "p"
+              }
+            ]
+          },
+          {
+            "nom": "Verb",
+            "opcions": [
+              {
+                "text": "és",
+                "n": "s"
+              },
+              {
+                "text": "són",
+                "n": "p"
+              }
+            ]
+          },
+          {
+            "nom": "Com és?",
+            "opcions": [
+              {
+                "text": "petit",
+                "g": "m",
+                "n": "s"
+              },
+              {
+                "text": "petita",
+                "g": "f",
+                "n": "s"
+              },
+              {
+                "text": "petits",
+                "g": "m",
+                "n": "p"
+              },
+              {
+                "text": "petites",
+                "g": "f",
+                "n": "p"
+              }
+            ]
+          }
+        ],
+        "final": ".",
+        "objectiu": {
+          "n": "p",
+          "conte": [
+            "Les gates"
+          ]
+        },
+        "retro": "Les gates són petites. Tot parla de més d'una gata."
+      },
+      "pistes": [
+        "Busca les gates."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quina frase sona bé?",
+      "opcions": [
+        {
+          "text": "Els nens juguen.",
+          "be": true,
+          "retro": "Molts nens, juguen."
+        },
+        {
+          "text": "Els nens juga.",
+          "retro": "Si són molts, juguen."
+        },
+        {
+          "text": "El nen juguen.",
+          "retro": "Si és un nen, juga."
+        }
+      ],
+      "pistes": [
+        "Un o molts?"
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena la frase.",
+      "elements": [
+        "La",
+        "pilota",
+        "és",
+        "vermella."
+      ],
+      "retro": {
+        "be": "Primer qui, després què fa.",
+        "revisa": "Comença per la majúscula."
+      },
+      "pistes": [
+        "Quina paraula té majúscula?"
+      ]
+    },
+    {
+      "tipus": "motor",
+      "consigna": "Fes una frase d'una sola gata.",
+      "config": {
+        "eina": "frase",
+        "caselles": [
+          {
+            "nom": "Qui?",
+            "opcions": [
+              {
+                "text": "El gat",
+                "g": "m",
+                "n": "s"
+              },
+              {
+                "text": "La gata",
+                "g": "f",
+                "n": "s"
+              },
+              {
+                "text": "Els gats",
+                "g": "m",
+                "n": "p"
+              },
+              {
+                "text": "Les gates",
+                "g": "f",
+                "n": "p"
+              }
+            ]
+          },
+          {
+            "nom": "Verb",
+            "opcions": [
+              {
+                "text": "és",
+                "n": "s"
+              },
+              {
+                "text": "són",
+                "n": "p"
+              }
+            ]
+          },
+          {
+            "nom": "Com és?",
+            "opcions": [
+              {
+                "text": "petit",
+                "g": "m",
+                "n": "s"
+              },
+              {
+                "text": "petita",
+                "g": "f",
+                "n": "s"
+              },
+              {
+                "text": "petits",
+                "g": "m",
+                "n": "p"
+              },
+              {
+                "text": "petites",
+                "g": "f",
+                "n": "p"
+              }
+            ]
+          }
+        ],
+        "final": ".",
+        "inici": [
+          3,
+          1,
+          2
+        ],
+        "objectiu": {
+          "n": "s",
+          "g": "f"
+        },
+        "retro": "La gata és petita. Totes les peces van juntes."
+      },
+      "pistes": [
+        "Un sol animal, i femení."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "La frase del drac.",
+    "text": "Fes una frase de molts dracs contents.",
+    "config": {
+      "eina": "frase",
+      "caselles": [
+        {
+          "nom": "Qui?",
+          "opcions": [
+            {
+              "text": "El drac",
+              "g": "m",
+              "n": "s"
+            },
+            {
+              "text": "La dragona",
+              "g": "f",
+              "n": "s"
+            },
+            {
+              "text": "Els dracs",
+              "g": "m",
+              "n": "p"
+            },
+            {
+              "text": "Les dragones",
+              "g": "f",
+              "n": "p"
+            }
+          ]
+        },
+        {
+          "nom": "Verb",
+          "opcions": [
+            {
+              "text": "vola",
+              "n": "s"
+            },
+            {
+              "text": "volen",
+              "n": "p"
+            }
+          ]
+        },
+        {
+          "nom": "Com?",
+          "opcions": [
+            {
+              "text": "content",
+              "g": "m",
+              "n": "s"
+            },
+            {
+              "text": "contenta",
+              "g": "f",
+              "n": "s"
+            },
+            {
+              "text": "contents",
+              "g": "m",
+              "n": "p"
+            },
+            {
+              "text": "contentes",
+              "g": "f",
+              "n": "p"
+            }
+          ]
+        }
+      ],
+      "final": ".",
+      "objectiu": {
+        "n": "p",
+        "g": "m"
+      },
+      "retro": "Els dracs volen contents. Ho has fet concordar tot!"
+    },
+    "pistes": [
+      "Molts dracs: els dracs.",
+      "Si són molts, volen."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

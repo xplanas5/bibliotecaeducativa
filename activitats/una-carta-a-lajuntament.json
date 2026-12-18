@@ -1,0 +1,219 @@
+{
+  "id": "una-carta-a-lajuntament",
+  "titol": "Una carta a l'ajuntament",
+  "resum": "Escriu una carta formal adequant el registre i l'estructura.",
+  "paraules": "carta formal registre ajuntament escriure proposta",
+  "motor": "paraules",
+  "icona": "llengua",
+  "area": "llengua",
+  "cicle": 3,
+  "criteris": [
+    "llengua.3.c5.1"
+  ],
+  "sabers": [
+    "llengua.3.b4.1",
+    "llengua.3.b2.3",
+    "llengua.3.b4.3"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "Compareu una carta a un amic i una a una institució. Si la carta és real, envieu-la de debò i comenteu la resposta a classe.",
+  "explora": {
+    "consigna": "Prova registres.",
+    "text": "Tria i mira com queda la carta.",
+    "config": {
+      "eina": "buits",
+      "text": "{0}: Ens adrecem a vostè {1} demanar més papereres al parc. {2}",
+      "buits": [
+        {
+          "opcions": [
+            {
+              "text": "Benvolguda alcaldessa",
+              "be": true,
+              "diu": "Registre formal: adequat."
+            },
+            {
+              "text": "Ei, tia",
+              "diu": "És massa col·loquial per a una institució."
+            }
+          ]
+        },
+        {
+          "opcions": [
+            {
+              "text": "per",
+              "be": true
+            },
+            {
+              "text": "perquè",
+              "diu": "Aquí cal «per» davant de l'infinitiu."
+            }
+          ]
+        },
+        {
+          "opcions": [
+            {
+              "text": "Atentament,",
+              "be": true,
+              "diu": "Comiat formal."
+            },
+            {
+              "text": "Petons!",
+              "diu": "És un comiat per a amistats."
+            }
+          ]
+        }
+      ]
+    },
+    "pistes": [
+      "A qui escrius?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena la carta formal.",
+      "elements": [
+        "Lloc i data",
+        "Salutació",
+        "Motiu de la carta",
+        "Petició i arguments",
+        "Comiat i signatura"
+      ],
+      "retro": {
+        "be": "És l'estructura d'una carta formal.",
+        "revisa": "Què va a dalt de tot?"
+      },
+      "pistes": [
+        "La data va a l'inici."
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Formal o col·loquial?",
+      "calaixos": [
+        "Formal",
+        "Col·loquial"
+      ],
+      "elements": [
+        {
+          "text": "Us agrairíem que",
+          "calaix": 0,
+          "retro": "Registre formal."
+        },
+        {
+          "text": "Va, porfa",
+          "calaix": 1,
+          "retro": "És col·loquial."
+        },
+        {
+          "text": "Restem a la vostra disposició",
+          "calaix": 0,
+          "retro": "Fórmula formal."
+        },
+        {
+          "text": "Flipo amb el parc",
+          "calaix": 1,
+          "retro": "És col·loquial."
+        }
+      ],
+      "retro": {
+        "be": "El registre s'adapta a qui escrius.",
+        "revisa": "Ho diries al director?"
+      },
+      "pistes": [
+        "Imagina que ho llegeix l'alcaldessa."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quin argument convenç més?",
+      "opcions": [
+        {
+          "text": "«Hem comptat 30 papers a terra en un sol dia.»",
+          "be": true,
+          "retro": "Dona una dada comprovable."
+        },
+        {
+          "text": "«És que sí.»",
+          "retro": "No és un argument."
+        },
+        {
+          "text": "«Tothom ho diu.»",
+          "retro": "No ho demostra."
+        }
+      ],
+      "pistes": [
+        "Quina frase porta una dada?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Carta a l'ajuntament.",
+    "text": "Demaneu un pas de vianants davant de l'escola.",
+    "config": {
+      "eina": "buits",
+      "text": "{0} Som l'alumnat de sisè. Us escrivim {1} cada matí és perillós travessar. {2} hem comptat 90 cotxes en mitja hora. {3}",
+      "buits": [
+        {
+          "opcions": [
+            {
+              "text": "Benvolgut regidor:",
+              "be": true
+            },
+            {
+              "text": "Hola, crack:",
+              "diu": "Massa col·loquial."
+            }
+          ]
+        },
+        {
+          "opcions": [
+            {
+              "text": "perquè",
+              "be": true
+            },
+            {
+              "text": "però",
+              "diu": "Expliques una causa."
+            }
+          ]
+        },
+        {
+          "opcions": [
+            {
+              "text": "A més,",
+              "be": true
+            },
+            {
+              "text": "Petons,",
+              "diu": "No és el moment d'acomiadar-se."
+            }
+          ]
+        },
+        {
+          "opcions": [
+            {
+              "text": "Atentament, l'alumnat de sisè.",
+              "be": true
+            },
+            {
+              "text": "Adeu!",
+              "diu": "Cal un comiat formal."
+            }
+          ]
+        }
+      ],
+      "retro": "Carta formal, clara i ben argumentada."
+    },
+    "pistes": [
+      "Quina causa expliques?",
+      "Com s'acomiada una carta formal?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

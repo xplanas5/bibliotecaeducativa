@@ -1,0 +1,331 @@
+{
+  "id": "bon-dia-en-moltes-llengues",
+  "titol": "Bon dia en moltes llengües",
+  "resum": "Descobreix com se saluda en les llengües del teu voltant.",
+  "paraules": "llengües saludar gràcies diversitat signes aranès",
+  "motor": "entorn",
+  "icona": "llengua",
+  "area": "llengua",
+  "cicle": 1,
+  "criteris": [
+    "llengua.1.c1.1",
+    "llengua.1.c1.3"
+  ],
+  "sabers": [
+    "llengua.1.b1.1"
+  ],
+  "cobertura": "parcial",
+  "durada": 20,
+  "estat": "esborrany",
+  "docent": "Feu el mapa de llengües de la classe: qui en parla quines, a casa o amb qui. Ningú ha d'explicar res que no vulgui. Les transcripcions de l'àrab i el romanès són aproximades: demaneu a les famílies que us les ensenyin i, si podeu, convideu algú que conegui la llengua de signes.",
+  "explora": {
+    "consigna": "Compara dues llengües.",
+    "text": "Com es diu hola? I gràcies?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Català",
+          "aspectes": {
+            "Hola": "Bon dia",
+            "Gràcies": "Gràcies",
+            "On es parla?": "A Catalunya i altres llocs."
+          }
+        },
+        {
+          "nom": "Castellà",
+          "aspectes": {
+            "Hola": "Buenos días",
+            "Gràcies": "Gracias",
+            "On es parla?": "A Espanya i a molts països."
+          }
+        },
+        {
+          "nom": "Aranès",
+          "aspectes": {
+            "Hola": "Bon dia",
+            "Gràcies": "Mercés",
+            "On es parla?": "A la Val d'Aran."
+          }
+        },
+        {
+          "nom": "Àrab",
+          "aspectes": {
+            "Hola": "Salam",
+            "Gràcies": "Xukran",
+            "On es parla?": "Al Marroc i molts països."
+          }
+        },
+        {
+          "nom": "Romanès",
+          "aspectes": {
+            "Hola": "Bună ziua",
+            "Gràcies": "Mulțumesc",
+            "On es parla?": "A Romania i Moldàvia."
+          }
+        },
+        {
+          "nom": "Llengua de signes catalana",
+          "aspectes": {
+            "Hola": "Es diu amb les mans.",
+            "Gràcies": "També amb les mans i la cara.",
+            "On es parla?": "La fan servir persones sordes."
+          }
+        }
+      ]
+    },
+    "pistes": [
+      "Compara el català i l'aranès.",
+      "Quina llengua es fa amb les mans?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Quina llengua és?",
+      "config": {
+        "eina": "compara",
+        "llocs": [
+          {
+            "nom": "Català",
+            "aspectes": {
+              "Hola": "Bon dia",
+              "Gràcies": "Gràcies",
+              "On es parla?": "A Catalunya i altres llocs."
+            }
+          },
+          {
+            "nom": "Castellà",
+            "aspectes": {
+              "Hola": "Buenos días",
+              "Gràcies": "Gracias",
+              "On es parla?": "A Espanya i a molts països."
+            }
+          },
+          {
+            "nom": "Aranès",
+            "aspectes": {
+              "Hola": "Bon dia",
+              "Gràcies": "Mercés",
+              "On es parla?": "A la Val d'Aran."
+            }
+          },
+          {
+            "nom": "Àrab",
+            "aspectes": {
+              "Hola": "Salam",
+              "Gràcies": "Xukran",
+              "On es parla?": "Al Marroc i molts països."
+            }
+          },
+          {
+            "nom": "Romanès",
+            "aspectes": {
+              "Hola": "Bună ziua",
+              "Gràcies": "Mulțumesc",
+              "On es parla?": "A Romania i Moldàvia."
+            }
+          },
+          {
+            "nom": "Llengua de signes catalana",
+            "aspectes": {
+              "Hola": "Es diu amb les mans.",
+              "Gràcies": "També amb les mans i la cara.",
+              "On es parla?": "La fan servir persones sordes."
+            }
+          }
+        ],
+        "casos": [
+          {
+            "text": "Mercés",
+            "lloc": 2,
+            "retro": "A la Val d'Aran diuen mercés."
+          },
+          {
+            "text": "Gracias",
+            "lloc": 1,
+            "retro": "És gràcies en castellà."
+          },
+          {
+            "text": "Xukran",
+            "lloc": 3,
+            "retro": "És gràcies en àrab."
+          },
+          {
+            "text": "Mulțumesc",
+            "lloc": 4,
+            "retro": "És gràcies en romanès."
+          }
+        ],
+        "retro": "Ja saps dir gràcies en moltes llengües!"
+      },
+      "pistes": [
+        "Mira la fila de gràcies."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "La Inés parla castellà a casa i català a l'escola. Què vol dir?",
+      "opcions": [
+        {
+          "text": "Que sap dues llengües",
+          "be": true,
+          "retro": "Saber-ne més d'una és un tresor."
+        },
+        {
+          "text": "Que no sap parlar bé",
+          "retro": "En sap dues! Això és molt."
+        },
+        {
+          "text": "Que s'ha d'oblidar el castellà",
+          "retro": "Pot fer servir les dues."
+        }
+      ],
+      "pistes": [
+        "Quantes llengües parla?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Es pot dir amb paraules o amb signes?",
+      "calaixos": [
+        "Amb la veu",
+        "Amb les mans"
+      ],
+      "elements": [
+        {
+          "text": "Català",
+          "calaix": 0,
+          "retro": "Es parla amb la veu."
+        },
+        {
+          "text": "Llengua de signes",
+          "calaix": 1,
+          "retro": "Es fa amb les mans i la cara."
+        },
+        {
+          "text": "Àrab",
+          "calaix": 0,
+          "retro": "Es parla amb la veu."
+        }
+      ],
+      "retro": {
+        "be": "Totes són llengües per entendre'ns.",
+        "revisa": "Com la fan servir?"
+      },
+      "pistes": [
+        "Què fan servir les persones sordes?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Un nen nou parla una llengua que no coneixes. Què fas?",
+      "opcions": [
+        {
+          "text": "Li pregunto com es diu hola",
+          "be": true,
+          "retro": "Així n'aprens una paraula i ell se sent benvingut."
+        },
+        {
+          "text": "Me'n ric",
+          "retro": "Riure's d'una llengua fa mal."
+        },
+        {
+          "text": "No hi parlo mai",
+          "retro": "Hi ha moltes maneres d'entendre's!"
+        }
+      ],
+      "pistes": [
+        "Com et sentiries tu?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "La festa de les llengües.",
+    "text": "Prepareu els cartells de gràcies. En quina llengua és cada un?",
+    "config": {
+      "eina": "compara",
+      "llocs": [
+        {
+          "nom": "Català",
+          "aspectes": {
+            "Hola": "Bon dia",
+            "Gràcies": "Gràcies",
+            "On es parla?": "A Catalunya i altres llocs."
+          }
+        },
+        {
+          "nom": "Castellà",
+          "aspectes": {
+            "Hola": "Buenos días",
+            "Gràcies": "Gracias",
+            "On es parla?": "A Espanya i a molts països."
+          }
+        },
+        {
+          "nom": "Aranès",
+          "aspectes": {
+            "Hola": "Bon dia",
+            "Gràcies": "Mercés",
+            "On es parla?": "A la Val d'Aran."
+          }
+        },
+        {
+          "nom": "Àrab",
+          "aspectes": {
+            "Hola": "Salam",
+            "Gràcies": "Xukran",
+            "On es parla?": "Al Marroc i molts països."
+          }
+        },
+        {
+          "nom": "Romanès",
+          "aspectes": {
+            "Hola": "Bună ziua",
+            "Gràcies": "Mulțumesc",
+            "On es parla?": "A Romania i Moldàvia."
+          }
+        },
+        {
+          "nom": "Llengua de signes catalana",
+          "aspectes": {
+            "Hola": "Es diu amb les mans.",
+            "Gràcies": "També amb les mans i la cara.",
+            "On es parla?": "La fan servir persones sordes."
+          }
+        }
+      ],
+      "casos": [
+        {
+          "text": "Gràcies",
+          "lloc": 0,
+          "retro": "És la llengua de l'escola."
+        },
+        {
+          "text": "Mercés",
+          "lloc": 2,
+          "retro": "Es parla a la Val d'Aran."
+        },
+        {
+          "text": "Xukran",
+          "lloc": 3,
+          "retro": "Es parla al Marroc i molts països."
+        },
+        {
+          "text": "Bună ziua",
+          "lloc": 4,
+          "retro": "Vol dir bon dia en romanès."
+        }
+      ],
+      "retro": "Moltes llengües, moltes maneres de dir el mateix."
+    },
+    "pistes": [
+      "Torna a mirar la taula.",
+      "Bună ziua no és gràcies!"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Tria una resposta per a cada frase."
+  }
+}

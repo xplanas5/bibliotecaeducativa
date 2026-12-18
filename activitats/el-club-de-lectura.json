@@ -1,0 +1,227 @@
+{
+  "id": "el-club-de-lectura",
+  "titol": "El club de lectura",
+  "resum": "Tria lectures amb criteri i comparteix-les amb esperit crític.",
+  "paraules": "club lectura recomanar criteri opinió llibres",
+  "motor": "entorn",
+  "icona": "conversa",
+  "area": "llengua",
+  "cicle": 3,
+  "criteris": [
+    "llengua.3.c7.1",
+    "llengua.3.c7.2"
+  ],
+  "sabers": [
+    "llengua.3.b6.4",
+    "llengua.3.b6.5",
+    "llengua.3.b6.6"
+  ],
+  "cobertura": "parcial",
+  "durada": 25,
+  "estat": "esborrany",
+  "docent": "Organitzeu un club real: cada mes un llibre triat per votació, amb un torn de paraula per opinar. Una opinió crítica justifica i respecta les altres.",
+  "explora": {
+    "consigna": "Primera sessió del club.",
+    "text": "Has llegit un llibre que no t'ha agradat gaire.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "La teva amiga diu que és el millor llibre del món. Què dius?",
+          "opcions": [
+            {
+              "text": "«A mi m'ha costat. El final m'ha semblat previsible.»",
+              "va": "critic"
+            },
+            {
+              "text": "«Sí, és el millor.»",
+              "va": "copia"
+            },
+            {
+              "text": "«És una porqueria.»",
+              "va": "insult"
+            }
+          ]
+        },
+        "critic": {
+          "text": "En Lluc pregunta per què ho dius.",
+          "opcions": [
+            {
+              "text": "Explico una escena concreta que ho demostra.",
+              "va": "escena"
+            },
+            {
+              "text": "«Perquè sí.»",
+              "va": "perquesi"
+            }
+          ]
+        },
+        "copia": {
+          "text": "Ningú sap què en penses tu.",
+          "final": "revisa",
+          "retro": "La teva opinió també compta."
+        },
+        "insult": {
+          "text": "La teva amiga s'ofèn.",
+          "final": "revisa",
+          "retro": "Pots criticar el llibre sense menysprear qui l'estima."
+        },
+        "escena": {
+          "text": "La conversa s'anima i tothom hi diu la seva.",
+          "final": "be",
+          "retro": "Has opinat amb arguments i respecte."
+        },
+        "perquesi": {
+          "text": "La conversa s'acaba.",
+          "final": "revisa",
+          "retro": "Sense arguments no es pot conversar."
+        }
+      }
+    },
+    "pistes": [
+      "Com opines sense ofendre?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "tria",
+      "consigna": "Quina recomanació és més crítica?",
+      "opcions": [
+        {
+          "text": "«M'ha atrapat el misteri, però el final és fluix. Recomanable per als qui els agraden els enigmes.»",
+          "be": true,
+          "retro": "Valora punts forts i febles, i diu per a qui és."
+        },
+        {
+          "text": "«És genial, llegiu-lo.»",
+          "retro": "No justifica res."
+        },
+        {
+          "text": "«No el llegiu, és horrible.»",
+          "retro": "Tampoc no dona raons."
+        }
+      ],
+      "pistes": [
+        "Quina diu el perquè?"
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Bon criteri per triar un llibre?",
+      "calaixos": [
+        "Bon criteri",
+        "Mal criteri"
+      ],
+      "elements": [
+        {
+          "text": "Llegir-ne la contracoberta",
+          "calaix": 0,
+          "retro": "Et dona una idea del contingut."
+        },
+        {
+          "text": "Que sigui el més llarg",
+          "calaix": 1,
+          "retro": "La llargada no diu si t'agradarà."
+        },
+        {
+          "text": "Que me'l recomani algú amb gustos semblants",
+          "calaix": 0,
+          "retro": "Bona pista."
+        },
+        {
+          "text": "Que tingui la coberta més brillant",
+          "calaix": 1,
+          "retro": "La coberta no ho diu tot."
+        }
+      ],
+      "retro": {
+        "be": "Triar amb criteri fa que llegeixis més a gust.",
+        "revisa": "T'informa del contingut?"
+      },
+      "pistes": [
+        "Què et diu la contracoberta?"
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Qui ha traduït un llibre, on ho trobes?",
+      "opcions": [
+        {
+          "text": "A la pàgina de crèdits, al principi",
+          "be": true,
+          "retro": "També hi ha l'editorial i l'any."
+        },
+        {
+          "text": "A l'última pàgina del conte",
+          "retro": "No és el lloc habitual."
+        },
+        {
+          "text": "Enlloc, no s'indica",
+          "retro": "La traducció sempre es fa constar."
+        }
+      ],
+      "pistes": [
+        "On hi ha les dades del llibre?"
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "La votació del mes.",
+    "text": "El club ha de triar el proper llibre.",
+    "config": {
+      "eina": "historia",
+      "inici": "inici",
+      "escenes": {
+        "inici": {
+          "text": "Hi ha dues propostes: una novel·la d'aventures i un còmic.",
+          "opcions": [
+            {
+              "text": "Proposo que cada grup en llegeixi un tros en veu alta.",
+              "va": "tros"
+            },
+            {
+              "text": "Proposo el meu sense escoltar l'altre.",
+              "va": "meu"
+            }
+          ]
+        },
+        "tros": {
+          "text": "Després dels trossos, la classe està dividida.",
+          "opcions": [
+            {
+              "text": "Votem i el perdedor serà el del mes següent.",
+              "va": "votem"
+            },
+            {
+              "text": "Deixem el club fins que tothom estigui d'acord.",
+              "va": "deixem"
+            }
+          ]
+        },
+        "meu": {
+          "text": "La meitat del club deixa de venir.",
+          "final": "revisa",
+          "retro": "Tots els gustos compten."
+        },
+        "votem": {
+          "text": "Guanya el còmic. La novel·la queda per al mes que ve.",
+          "final": "be",
+          "retro": "Una decisió justa que respecta tots els gustos."
+        },
+        "deixem": {
+          "text": "El club s'atura.",
+          "final": "revisa",
+          "retro": "Cal un acord, no unanimitat."
+        }
+      }
+    },
+    "pistes": [
+      "Com coneixeu els dos llibres?"
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
+}

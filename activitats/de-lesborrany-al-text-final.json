@@ -1,14 +1,194 @@
 {
   "id": "de-lesborrany-al-text-final",
   "titol": "De l'esborrany al text final",
-  "resum": "Planifica, escriu i millora un text amb ajudes pas a pas.",
-  "motor": "taller-textos",
+  "resum": "Revisa un esborrany: ortografia, connectors i precisió.",
+  "paraules": "revisar esborrany ortografia corregir millorar text",
+  "motor": "paraules",
+  "icona": "llengua",
   "area": "llengua",
   "cicle": 3,
   "criteris": [
     "llengua.3.c5.2",
     "llengua.3.c9.2"
   ],
-  "sabers": [],
-  "estat": "prevista"
+  "sabers": [
+    "llengua.3.b4.2",
+    "llengua.3.b4.4",
+    "llengua.3.b4.5",
+    "llengua.3.b7.1"
+  ],
+  "cobertura": "parcial",
+  "durada": 30,
+  "estat": "esborrany",
+  "docent": "Revisar no és només corregir ortografia: també cal mirar si el text diu el que volíem, si està ben ordenat i si les paraules són precises. Feu servir una pauta de revisió en tres passades: sentit, estructura i forma.",
+  "explora": {
+    "consigna": "Primera passada.",
+    "text": "Toca les paraules que creguis que tenen errors.",
+    "config": {
+      "eina": "revisa",
+      "text": "La setmana pasada vam anar al museu. Hi haviem molts quadres.",
+      "errors": [
+        {
+          "mot": "pasada",
+          "opcions": [
+            "passada",
+            "pasada"
+          ],
+          "bona": 0,
+          "motiu": "Entre vocals, so de essa sorda: dues esses."
+        },
+        {
+          "mot": "haviem",
+          "opcions": [
+            "havia",
+            "havien"
+          ],
+          "bona": 0,
+          "motiu": "Haver-hi es conjuga en singular: hi havia."
+        }
+      ]
+    },
+    "pistes": [
+      "Mira les esses.",
+      "Com es diu: hi havien o hi havia?"
+    ]
+  },
+  "practica": [
+    {
+      "tipus": "motor",
+      "consigna": "Revisa l'ortografia.",
+      "config": {
+        "eina": "revisa",
+        "text": "Diumenge passat vam anar d'excursió a Montserrat. Vam pujar amb el cremallera i a dalt feia molt de fred. Vam veure moltes roques amb formes extranyes. Una semblava un elefant. Després, vam menjar i vam tornar.",
+        "errors": [
+          {
+            "mot": "extranyes.",
+            "opcions": [
+              "estranyes.",
+              "extranyes."
+            ],
+            "bona": 0,
+            "motiu": "Estrany s'escriu amb s, no amb x."
+          }
+        ],
+        "retro": "Ortografia revisada."
+      },
+      "pistes": [
+        "Hi ha una paraula amb una lletra equivocada."
+      ]
+    },
+    {
+      "tipus": "tria",
+      "consigna": "Quina frase millora «Després, vam menjar i vam tornar»?",
+      "opcions": [
+        {
+          "text": "«Després de dinar a la vora del monestir, vam baixar a peu.»",
+          "be": true,
+          "retro": "És més precisa: diu on i com."
+        },
+        {
+          "text": "«Després vam fer coses.»",
+          "retro": "És encara menys precisa."
+        },
+        {
+          "text": "«Després, vam menjar i vam tornar i ja està.»",
+          "retro": "No aporta res nou."
+        }
+      ],
+      "pistes": [
+        "Quina diu més detalls?"
+      ]
+    },
+    {
+      "tipus": "ordena",
+      "consigna": "Ordena les passades de revisió.",
+      "elements": [
+        "Diu el que vull dir?",
+        "Està ben ordenat?",
+        "Les paraules són precises?",
+        "L'ortografia és correcta?"
+      ],
+      "retro": {
+        "be": "Del més general al més concret.",
+        "revisa": "Per què no començar per l'ortografia?"
+      },
+      "pistes": [
+        "Si canvies una frase, potser hauràs de tornar a corregir-la."
+      ]
+    },
+    {
+      "tipus": "classifica",
+      "consigna": "Què mira cada passada?",
+      "calaixos": [
+        "Sentit i estructura",
+        "Forma"
+      ],
+      "elements": [
+        {
+          "text": "Falta explicar què vam fer",
+          "calaix": 0,
+          "retro": "És una qüestió de contingut."
+        },
+        {
+          "text": "Falta un accent",
+          "calaix": 1,
+          "retro": "És ortografia."
+        },
+        {
+          "text": "Els paràgrafs estan desordenats",
+          "calaix": 0,
+          "retro": "És estructura."
+        },
+        {
+          "text": "Hi ha una coma de més",
+          "calaix": 1,
+          "retro": "És puntuació."
+        }
+      ],
+      "retro": {
+        "be": "Revisar és mirar el text de moltes maneres.",
+        "revisa": "És què dius o com ho escrius?"
+      },
+      "pistes": [
+        "Pensa en les tres passades."
+      ]
+    }
+  ],
+  "repte": {
+    "consigna": "Revisa la crònica.",
+    "text": "És per a la revista de l'escola. Corregeix els errors.",
+    "config": {
+      "eina": "revisa",
+      "text": "Ahir l'equip de basquet va guanyar el partit. Les jugadores estaven molt contentes, i l'entrenadora tambe.",
+      "errors": [
+        {
+          "mot": "basquet",
+          "opcions": [
+            "bàsquet",
+            "basquèt"
+          ],
+          "bona": 0,
+          "motiu": "Bàsquet porta accent obert a la a."
+        },
+        {
+          "mot": "tambe.",
+          "opcions": [
+            "també.",
+            "tambè."
+          ],
+          "bona": 0,
+          "motiu": "També porta accent tancat."
+        }
+      ],
+      "retro": "Crònica a punt per publicar!"
+    },
+    "pistes": [
+      "Llegeix-la en veu alta.",
+      "Busca les paraules que porten accent."
+    ]
+  },
+  "reflexiona": {
+    "consigna": "Com t'ha anat?",
+    "text": "Pensa en el que has fet i tria una resposta per a cada frase."
+  }
 }
